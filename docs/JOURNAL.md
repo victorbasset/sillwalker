@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3426) Son : les pièces d'une victoire montent d'un demi-ton par tranche de 10 victoires d'affilée (une octave au plus ; coin(n,
+  semis)), retour au grave quand le héros tombe ; autotest « pièces-série ». ATTENTION : un commentaire « // » mis en milieu de ligne a de nouveau
+  avalé la fin du code (sound.js, gestionnaire « kill ») : syntaxe cassée, l'autotest restait bloqué sans finir (deux fois 10 min perdues ;
+  check-comments ne l'a pas vu : le commentaire ne finissait pas par « ; »). Rattrapé : commentaire sur sa propre ligne. npm test 423, autotest 349/349.
 - 2026-11-28 (it. 3425) Perf après l'or qui défile : bande 19,6 %, panneau 19,4 %, mini 5,5 %, icône 0,5 % (inchangée).
 - 2026-11-28 (it. 3424) Récompense : l'or de la bande défile vers sa nouvelle valeur (strip.goldShown) quand il monte d'au moins 0,5 % (jackpot, boss,
   coffre…) : rattrapage en ≈ 0,4 s (relevé : 0,88 → 0,94 → 0,97 → 0,99 → 1 de l'or réel, toutes les 80 ms) ; baisse immédiate. Les petites

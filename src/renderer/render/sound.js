@@ -316,13 +316,14 @@ export class Sound {
   /** Pièce (demande C de Victor : satisfaction) : un tintement métallique (fondamentale + harmonique non entière,
    *  comme une vraie pièce), qui monte d'un cran à chaque victoire enchaînée (gamme pentatonique, retombe après une
    *  pause) ; `n` pièces = petite cascade (élites, boss). */
-  coin(n = 1) {
+  coin(n = 1, semis = 0) { // semis (it. 3426) : demi-tons de plus (série de victoires)
     if (!this.enabled || !this.ensure()) return;
+    const up = Math.pow(2, Math.max(0, Math.min(12, semis)) / 12);
     const now = performance.now();
     this.coinStep = now - (this.coinT || 0) < 4000 ? ((this.coinStep || 0) + 1) % COIN_SCALE.length : 0;
     this.coinT = now;
     for (let i = 0; i < Math.min(n, 6); i++) {
-      const f = COIN_SCALE[(this.coinStep + i) % COIN_SCALE.length] * (0.995 + Math.random() * 0.01), t = i * 0.055;
+      const f = COIN_SCALE[(this.coinStep + i) % COIN_SCALE.length] * up * (0.995 + Math.random() * 0.01), t = i * 0.055;
       this.tone(f, t, 0.16, "sine", 0.11);
       this.tone(f * 2.76, t, 0.09, "sine", 0.035); // partiel inharmonique : le « ting » du métal
       this.tone(f * 5.4, t + 0.004, 0.04, "triangle", 0.025);
@@ -533,7 +534,8 @@ export class Sound {
     // Victoire : le tintement de la victoire s'efface si les pièces volent vers la bourse (chacune sonne en rentrant) ;
     // il reste quand aucune pièce n'est animée (mode mini, effets réduits, bande cachée).
     // (it. 1649) Poupouce : la pluie de pièces d'un champion (avant : celle d'un monstre ordinaire)
-    game.on("kill", ({ mon }) => { if (performance.now() - (this.inT || 0) > 3000) this.coin(mon.boss ? 5 : mon.champion || mon.poupouce ? 4 : mon.elite ? 3 : 1); if (mon.boss) this.play("boss"); else if (mon.champion) this.play("champion"); });
+    // (it. 3426) les pièces montent d'un demi-ton par tranche de 10 victoires d'affilée (une octave au plus)
+    game.on("kill", ({ mon }) => { if (performance.now() - (this.inT || 0) > 3000) this.coin(mon.boss ? 5 : mon.champion || mon.poupouce ? 4 : mon.elite ? 3 : 1, Math.floor(((game.R && game.R.winStreak) || 0) / 10)); if (mon.boss) this.play("boss"); else if (mon.champion) this.play("champion"); });
     game.on("coinIn", ({ big }) => this.coinIn(big));
     // Moments qui n'avaient pas de son (suite de la demande C) ; les plus fréquents sont limités dans le temps.
     const on = (ev, ms, fn) => game.on(ev, (p) => { if (this.enabled && this.ensure() && this.throttle("ev-" + ev, ms)) fn(p); });
