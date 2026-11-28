@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-28 (it. 3425) Perf après l'or qui défile : bande 19,6 %, panneau 19,4 %, mini 5,5 %, icône 0,5 % (inchangée).
 - 2026-11-28 (it. 3424) Récompense : l'or de la bande défile vers sa nouvelle valeur (strip.goldShown) quand il monte d'au moins 0,5 % (jackpot, boss,
   coffre…) : rattrapage en ≈ 0,4 s (relevé : 0,88 → 0,94 → 0,97 → 0,99 → 1 de l'or réel, toutes les 80 ms) ; baisse immédiate. Les petites
   victoires ne déclenchent rien (pas de redessin de plus). npm test 423, autotest 349/349.
