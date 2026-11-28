@@ -1929,8 +1929,19 @@ export class StripRenderer {
     }
   }
 
+  /** (it. 3424, la sensation de récompense) Or affiché : rattrape l'or réel en ≈ 0,4 s quand il monte d'au moins 0,5 % (le compteur
+   *  défile, comme une machine à sous) ; une baisse (achat) est immédiate. Seulement pendant le rattrapage, la clé du dessin change. */
+  goldShown() {
+    const real = this.game.S.gold, now = performance.now(), dt = Math.min(0.1, (now - (this.goldT || now)) / 1000);
+    this.goldT = now;
+    if (this.goldV == null || real < this.goldV || real - this.goldV < real * 0.005) { this.goldV = real; return real; }
+    this.goldV += (real - this.goldV) * Math.min(1, dt * 9);
+    if (real - this.goldV < real * 0.005) this.goldV = real;
+    return this.goldV;
+  }
+
   drawHudRight() {
-    const S = this.game.S, gt = fmt(S.gold).replace(/[  ]/g, " "), // espaces fines : absentes de la police pixel du canevas
+    const S = this.game.S, gt = fmt(Math.round(this.goldShown())).replace(/[  ]/g, " "), // espaces fines : absentes de la police pixel du canevas
       lvlTxt = tx("Niv. ") + S.lvl,
       // (it. 1340) élixirs, parchemins et encens actifs : une icône chacun devant l'or (4 au plus, puis « +N »),
       // redessinés seulement quand la liste change (pas à chaque seconde)

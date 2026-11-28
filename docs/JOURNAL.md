@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-28 (it. 3424) Récompense : l'or de la bande défile vers sa nouvelle valeur (strip.goldShown) quand il monte d'au moins 0,5 % (jackpot, boss,
+  coffre…) : rattrapage en ≈ 0,4 s (relevé : 0,88 → 0,94 → 0,97 → 0,99 → 1 de l'or réel, toutes les 80 ms) ; baisse immédiate. Les petites
+  victoires ne déclenchent rien (pas de redessin de plus). npm test 423, autotest 349/349.
 - 2026-11-28 (it. 3423) « Quoi de neuf » : édition 213 (coffre aux paliers de série, compteurs du retour, gain de puissance), 10 langues. Attention :
   un sed sur keys.js n'avait pas pris (dernière ligne sans virgule) alors que news.js avait changé : vérifier KEYS.indexOf de chaque phrase.
 - 2026-11-28 (it. 3422) Montée en puissance visible : équiper un meilleur objet (à la main ou par le Valet d'armes) affiche « ▲ +N % puissance »
