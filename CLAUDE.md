@@ -446,6 +446,8 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
 - Un commentaire `//` ajouté au milieu d'une ligne (objet littéral, liste d'arguments) avale la fin du code de la
   ligne sans erreur de syntaxe (arrivé trois fois) : mettre le commentaire sur sa propre ligne, au-dessus.
   `scripts/check-comments.mjs` (lancé par `npm test`) repère les cas typiques (commentaire qui finit par « ; », « , » ou « ); »).
+  Depuis l'it. 3427, `npm run selftest:linux` vérifie d'abord la syntaxe (scripts/check-syntax.mjs) : avant, un fichier cassé le laissait
+  bloqué 10 min sans message. Ne pas enchaîner npm test et l'autotest dans une même commande à délai court : l'échec de npm test se perd.
 - Remplacement de texte par script (Python `replace(a, b, 1)`) : un même gabarit HTML peut exister deux fois (carte
   verrouillée et carte normale des héros, it. 505) : compter les occurrences avant de remplacer la première.
 - `sed` sur des chaînes JavaScript : attention aux `\u…` et aux `\n`, vérifier le résultat.

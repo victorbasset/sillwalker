@@ -1,12 +1,16 @@
 // Lance l'autotest sur une COPIE de dev-data (sauvegarde et réglages) dans un dossier temporaire :
 // les contrôles modifient l'état (déblocages, objets…) ; sans copie, ces changements s'accumulaient d'un passage
 // à l'autre dans dev-data et finissaient par fausser des contrôles. Usage : node scripts/selftest.mjs [--linux]
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+// (it. 3427) syntaxe vérifiée d'abord : un fichier illisible (commentaire « // » qui avale la fin d'une ligne, it. 3426) laissait
+// l'autotest bloqué jusqu'à son délai de 10 min, sans dire pourquoi
+{ const r = spawnSync(process.execPath, [path.join(ROOT, "scripts", "check-syntax.mjs")], { cwd: ROOT, encoding: "utf8" });
+  if (r.status !== 0) { console.error("[selftest] syntaxe cassée, autotest non lancé :\n" + ((r.stdout || "") + (r.stderr || "")).trim().slice(-1500)); process.exit(1); } }
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "sillwalker-selftest-"));
 for (const f of ["save.json", "settings.json"]) {
   const src = path.join(ROOT, "dev-data", f);
