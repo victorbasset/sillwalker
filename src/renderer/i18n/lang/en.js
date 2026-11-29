@@ -2508,4 +2508,6 @@ export default {
   3633: "Perfect items: about one item in 50 drops with its stats at their maximum. A golden banner when it drops, ✦ on its slot, and a counter in Statistics.",
   3634: "Perfectionist (10 perfect items)",
   3635: "Perfect items",
+  3636: "{n} victory in total: a treasure chest as a reward!|{n} victories in total: a treasure chest as a reward!",
+  3637: "{n} victory!|{n} victories!",
 };

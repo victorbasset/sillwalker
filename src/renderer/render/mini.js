@@ -11,7 +11,7 @@ import { PIXEL as P } from "./art.js";
 import { majorBoss, ECHO_OUTLINE } from "../game/relics.js";
 import { buildSpriteSet, buildHeroSprites, outlinedFrames, glowFrames, isDarkSprite } from "./sprites.js";
 import { heroVisual, visualKey } from "./equipvis.js";
-import { fmt, fmtShort, uS, uMin, durText, listJoin, unit } from "../game/format.js";
+import { fmt, fmtFull, fmtShort, uS, uMin, durText, listJoin, unit } from "../game/format.js";
 import { CONSUMABLES } from "../game/shop.js";
 import { xpNeed } from "../game/rules.js";
 import { nextUnlock, unlockAvailable, recordZone } from "../game/unlocks.js";
@@ -78,6 +78,7 @@ export class MiniRenderer {
     // Onglet débloqué : la bulle de la bande n'est pas visible en mode mini, l'annonce passe par la scène.
     // (it. 3410) récompenses de la bande, aussi en mode mini : jackpot, palier de série (dès 25), record de coup
     game.on("jackpot", ({ gold }) => this.showMoment("✦ " + tx("JACKPOT ! +{0} or", { 0: fmt(gold) })));
+    game.on("killStep", ({ n }) => this.showMoment("🏆 " + txn(n, "{n} victoire !|{n} victoires !", { n: fmtFull(n) }))); // (it. 3464)
     game.on("streak", ({ n }) => { if (n >= 25) this.showMoment("🔥 " + txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })); });
     game.on("perfectItem", () => this.showMoment("✦ " + tx("Objet parfait !"))); // (it. 3458)
     game.on("hitRecord", ({ dmg }) => this.showMoment("💥 " + tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })));

@@ -975,6 +975,14 @@ test("objets parfaits pendant l'absence (it. 3463) : comptés dans le résumé, 
   assert.ok(fired >= 1, "de retour en jeu : fêté");
 });
 
+test("victoires rondes (it. 3464) : la 1 000e victoire est fêtée et ouvre un coffre, la 1 001e non", () => {
+  const g = new Game(freshState()); const steps = []; let chests = 0; g.on("killStep", ({ n }) => steps.push(n)); g.on("chest", () => chests++);
+  g.S.stats.kills = 999;
+  const kill = () => { g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); };
+  kill(); assert.deepEqual(steps, [1000]); assert.ok(chests >= 1, "un coffre");
+  const c = chests; kill(); assert.deepEqual(steps, [1000], "1 001e : rien"); assert.ok(chests - c <= 1);
+});
+
 test("gain de puissance à l'équipement (it. 3422) : annoncé dès +1 %, pas pour un objet moins bon", () => {
   const g = new Game(freshState()); const got = []; g.on("powerUp", ({ pct }) => got.push(pct));
   const slot = "weapon"; const cur = g.S.equip[slot];

@@ -2508,4 +2508,6 @@ export default {
   3633: "Przedmioty idealne: mniej więcej jeden przedmiot na 50 wypada ze statystykami na maksimum. Złoty baner przy zdobyciu, ✦ na polu i licznik w Statystykach.",
   3634: "Perfekcjonista (10 idealnych przedmiotów)",
   3635: "Przedmioty idealne",
+  3636: "{n} zwycięstwo łącznie: skrzynia ze skarbem w nagrodę!|{n} zwycięstwa łącznie: skrzynia ze skarbem w nagrodę!|{n} zwycięstw łącznie: skrzynia ze skarbem w nagrodę!",
+  3637: "{n} zwycięstwo!|{n} zwycięstwa!|{n} zwycięstw!",
 };

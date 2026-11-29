@@ -44,7 +44,7 @@ import { PET_INDEX, PET_MAX_LVL, EGG_CHANCE, DUPLICATE_XP, petXpNeed, rollPet, E
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestigeEffects } from "./prestige.js";
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
-import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET } from "./events.js";
+import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS } from "./events.js";
 import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
@@ -85,7 +85,7 @@ export function skillBalance(m, sk) {
 export const zoneCount = () => Math.max(ZONE_COUNT.min, Math.min(ZONE_COUNT.max,
   Math.round(KILLS_PER_ZONE + (rand() + rand() - 1) * (ZONE_COUNT.max - KILLS_PER_ZONE + 0.5))));
 import { freshState } from "./state.js";
-import { fmt , durText, uH, uMin } from "./format.js";
+import { fmt, fmtFull, durText, uH, uMin } from "./format.js";
 import { SPELL_INDEX, SPELL_MAX, classSpells, spellPrice, spellRank, spellValue, spellCd, spellScale, PARTNER_SPELL, pierceTargets, PIERCE_FALLOFF } from "./spells.js";
 import { UNLOCK_INDEX, hasUnlock, unlockAvailable, nextUnlock, recordZone } from "./unlocks.js";
 
@@ -1338,6 +1338,12 @@ export class Game {
     // Boss à Malédiction vaincu sous la protection du Talisman de pureté (succès « Cœur pur »)
     if (m.boss && m.mech && m.mech.includes("curse") && hs.purity >= 100) S.stats.pureBoss = (S.stats.pureBoss || 0) + 1;
     S.stats.kills++;
+    // (it. 3464) victoire ronde (100e, 1 000e, 10 000e…) : fêtée, avec un coffre au trésor
+    if (KILL_STEPS.includes(S.stats.kills)) {
+      this.log(txn(S.stats.kills, "{n} victoire au total : un coffre au trésor en récompense !|{n} victoires au total : un coffre au trésor en récompense !", { n: fmtFull(S.stats.kills) }));
+      this.emit("killStep", { n: S.stats.kills });
+      this.openChest();
+    }
     if (m.elite) S.stats.elites++;
     // (it. 1382) élite explosive : une part des PV max du héros, sans jamais l'achever
     if (m.affix === "explosive" && R.hp > 1) { const d = Math.min(R.hp - 1, hs.hp * ELITE_AFFIXES.explosive.explode); R.hp -= d; this.emit("bossSkill", { id: "explode", dmg: d }); }

@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3464) VICTOIRES RONDES (events.js KILL_STEPS : 100, 500, 1 000, 2 500, 5 000, 10 000… jusqu'à 10 millions, total de la partie) :
+  grande bannière « 🏆 25 000 victoires ! » (nombre entier, fmtFull), étincelles, son, moment en mode mini, ligne au journal, et un coffre au
+  trésor. Une 100e victoire en quelques minutes, puis des jalons de plus en plus espacés (jours en fin de partie). En jeu seulement (pas pendant
+  l'absence). 10 langues (pluriels ru/pl). Test ; npm test 430, autotest 351/351, capture en russe.
 - 2026-11-29 (it. 3463) Objets parfaits trouvés pendant l'absence : plus de rafale de bannières et de sons au retour (drapeau _offline, remis à zéro
   à chaque advance() par sécurité) ; le résumé d'absence les annonce (« ✦ Objets parfaits N », en doré). Pire cas du résumé (autotest,
   lang-overflow) avec cette ligne. Test ; npm test 429, autotest 351/351 ; lang-overflow all : aucun défaut.

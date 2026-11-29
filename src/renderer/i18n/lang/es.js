@@ -2508,4 +2508,6 @@ export default {
   3633: "Objetos perfectos: más o menos un objeto de cada 50 sale con sus estadísticas al máximo. Pancarta dorada al caer, ✦ en su casilla y un contador en Estadísticas.",
   3634: "Perfeccionista (10 objetos perfectos)",
   3635: "Objetos perfectos",
+  3636: "{n} victoria en total: ¡un cofre del tesoro de recompensa!|{n} victorias en total: ¡un cofre del tesoro de recompensa!",
+  3637: "¡{n} victoria!|¡{n} victorias!",
 };

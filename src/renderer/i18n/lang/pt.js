@@ -2508,4 +2508,6 @@ export default {
   3633: "Itens perfeitos: cerca de um item a cada 50 sai com os atributos no máximo. Faixa dourada quando cai, ✦ no espaço dele e um contador em Estatísticas.",
   3634: "Perfeccionista (10 itens perfeitos)",
   3635: "Itens perfeitos",
+  3636: "{n} vitória no total: um baú do tesouro de recompensa!|{n} vitórias no total: um baú do tesouro de recompensa!",
+  3637: "{n} vitória!|{n} vitórias!",
 };

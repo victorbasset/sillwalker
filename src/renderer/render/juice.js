@@ -16,7 +16,7 @@ import { RARITIES, LEGENDARY, POUPOUCE } from "../game/data.js";
 import { EVENTS } from "../game/events.js";
 import { BOSS_MECHANICS, agreeDefeated } from "../game/bosses.js";
 import { UNLOCK_INDEX } from "../game/unlocks.js";
-import { fmt, durText } from "../game/format.js";
+import { fmt, fmtFull, durText } from "../game/format.js";
 import { itemIconURL, classPortraitURL, npcURL } from "./sprites.js";
 import { npcFor } from "../game/npcs.js";
 import { TAB_GATES } from "../game/tabs.js";
@@ -187,6 +187,8 @@ export class Juice {
     g.on("perfectItem", () => { this.banner(`✦ ${tx("Objet parfait !")}`, "#ffd34d", this.s.monX(), true); this.sparkles(this.s.monX() + 10, this.ground() - 30, "#ffd34d", 14); });
     g.on("hitRecord", ({ dmg }) => { this.banner(`💥 ${tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })}`, "#ff7a6b", this.s.monX(), true); this.sparkles(this.s.monX() + 10, this.ground() - 40, "#ff7a6b", 10); });
     // (it. 3406) Série de victoires : bannière à chaque palier (plus grande à partir de 100), étincelles ; série perdue : dite sobrement
+    // (it. 3464) victoire ronde : grande bannière et pluie de pièces
+    g.on("killStep", ({ n }) => { this.banner(`🏆 ${txn(n, "{n} victoire !|{n} victoires !", { n: fmtFull(n) })}`, "#ffd34d", this.s.heroX + 60, true); this.sparkles(this.s.heroX + 20, this.ground() - 40, "#ffd34d", 16); });
     g.on("streak", ({ n }) => { this.banner(`🔥 ${txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })}`, n >= 100 ? "#ff9a3a" : "#ffc76b", this.s.heroX + 60, n >= 100); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ff9a3a", n >= 100 ? 14 : 8); });
     g.on("streakLost", ({ n }) => this.banner(txn(n, "Série terminée : {n} victoire|Série terminée : {n} victoires", { n: fmt(n) }), "#c9a37a", this.s.heroX + 60));
     // (it. 3404) Jackpot : bannière dorée, gerbe de pièces et éclair
