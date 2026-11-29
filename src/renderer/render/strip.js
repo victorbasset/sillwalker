@@ -1973,7 +1973,8 @@ export class StripRenderer {
     drawText(ctx, lvlTxt, right, 15, "#ffffff", "right");
     const gw = Math.round(lw), gx = right - gw;
     ctx.fillStyle = "#3a3458"; ctx.fillRect(gx, 18, gw, 3);
-    ctx.fillStyle = flash ? "#ffe27a" : "#b48cff"; ctx.fillRect(gx, 18, flash ? gw : Math.round(gw * xpStep / 50), 3);
+    // (it. 3435) niveau tout proche (90 % et plus) : la jauge passe au doré, on sent le niveau arriver
+    ctx.fillStyle = flash || xpStep >= 45 ? "#ffe27a" : "#b48cff"; ctx.fillRect(gx, 18, flash ? gw : Math.round(gw * xpStep / 50), 3);
     drawText(ctx, gt, right - 14 - lw, 16, "#ffd34d", "right");
     ctx.font = FONT;
     drawCoin(ctx, right - 14 - lw - ctx.measureText(gt).width - 14, 6);

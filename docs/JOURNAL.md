@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3435) Anticipation : la jauge d'expérience sous le niveau (bande) passe au doré à partir de 90 % (le niveau arrive) ; capture à 95 %.
+  npm test 424, autotest 349/349.
 - 2026-11-29 (it. 3433) Préparation de la 0.1.14 : accroches en 10 langues (plus de récompenses : coffres de série, gain de puissance, niveaux ronds,
   or qui défile, pièces qui montent), couverture à 4 étiquettes (vérifiée).
 - 2026-11-29 (it. 3432) 78e succès, « Inarrêtable (100 victoires d'affilée) » (meilleure série ; icône de la hâte), 10 langues ; achievements.md,
