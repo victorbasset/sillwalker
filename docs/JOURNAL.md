@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3444) lang-overflow all, tous états, après les deux rangées de familiers : aucun défaut. « Quoi de neuf » 218 (deux rangées, touche F),
+  10 langues ; notes 0.1.14 à 8 nouveautés.
 - 2026-11-29 (it. 3443, demande de Victor : « l'onglet familier sur deux lignes horizontal vu le nombre de familiers ») Familiers sur DEUX
   rangées qui défilent ensemble de côté (grille en colonnes, 250 px) : deux fois plus de familiers visibles (10 à 1280 px). Cartes compactes à
   hauteur commune (168 px) : « Bonus » caché, « Niveau suivant » et effet entier en bulle du bonus (3 lignes au plus), expérience en barre seule

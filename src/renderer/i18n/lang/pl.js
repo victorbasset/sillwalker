@@ -2493,4 +2493,5 @@ export default {
   3618: "Samorodki złota: od czasu do czasu za bohaterem błyszczy na ziemi samorodek. Kliknij, zanim zgaśnie, a spora garść złota będzie twoja!",
   3619: "Złap spadającą gwiazdę lub samorodek złota",
   3620: "Poszukiwacz złota (25 samorodków)",
+  3621: "Pupile: zakładka ma teraz dwa rzędy przewijane razem – dwa razy więcej pupili naraz (szczegóły premii po najechaniu). Klawisz F podnosi też samorodki złota.",
 };

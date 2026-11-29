@@ -2493,4 +2493,5 @@ export default {
   3618: "Goldnuggets: Ab und zu glänzt ein Nugget hinter deinem Helden am Boden. Klick darauf, bevor es verblasst, und eine schöne Handvoll Gold gehört dir!",
   3619: "Sternschnuppe oder Goldnugget fangen",
   3620: "Goldsucher (25 Nuggets)",
+  3621: "Begleiter: Der Tab zeigt jetzt zwei Reihen, die zusammen scrollen – doppelt so viele Begleiter auf einen Blick (Details jedes Bonus beim Darüberfahren). Die Taste F hebt auch Goldnuggets auf.",
 };

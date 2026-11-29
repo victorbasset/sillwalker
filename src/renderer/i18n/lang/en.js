@@ -2493,4 +2493,5 @@ export default {
   3618: "Gold nuggets: now and then, a nugget glints on the ground behind your hero. Click it before it fades and a nice handful of gold is yours!",
   3619: "Catch the shooting star or the gold nugget",
   3620: "Gold Digger (25 nuggets)",
+  3621: "Pets: the tab now shows two rows that scroll together, twice as many pets at a glance (each bonus's details on hover). The F key also picks up gold nuggets.",
 };

@@ -2493,4 +2493,5 @@ export default {
   3618: "Pepitas de oro: de vez en cuando, una pepita brilla en el suelo detrás de tu héroe. ¡Haz clic antes de que se apague y un buen puñado de oro será tuyo!",
   3619: "Atrapar la estrella fugaz o la pepita de oro",
   3620: "Buscador de oro (25 pepitas)",
+  3621: "Mascotas: la pestaña pasa a dos filas que se desplazan juntas, el doble de mascotas de un vistazo (el detalle de cada bonificación al pasar el ratón). La tecla F también recoge las pepitas de oro.",
 };
