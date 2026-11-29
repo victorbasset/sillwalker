@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3432) 78e succès, « Inarrêtable (100 victoires d'affilée) » (meilleure série ; icône de la hâte), 10 langues ; achievements.md,
+  README, checklist, POUR-VICTOR à 78. « Quoi de neuf » 216. Pépites d'or cliquables notées en Idées (P2, hors jour de sortie). npm test 424,
+  autotest 349/349, lang-overflow all 1280/1600 : aucun défaut.
 - 2026-11-29 (it. 3431) REVUE GÉNÉRALE. Niveau 100 : gerbe réduite (20 pièces, arc bas) : elle cachait la bannière (capture d'un seul événement en fr).
   Simulations 12 h (graine 7) : guerrier, mage, rôdeur 62 (mur de la zone 62 ; balance.mjs du 28/11 : mêmes valeurs). Perf : bande 19,4 %,
   panneau 19,6 %, mini 5,2 %, icône 0,8 %. npm test 424.
@@ -10394,6 +10397,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P2 (it. 3432) Pépites d'or à cliquer sur la bande (récompense variable qu'on va chercher, comme les étoiles filantes : events.js STAR,
+  game.catchStar, juice.spawnStar « star hit ») : toutes les 3 à 6 min, une pépite brille au sol 8 s ; un clic = ≈ 30 fois l'or d'un monstre,
+  son et pièces. À faire hors jour de sortie : élément .hit (clickthrough), mode mini, autotest, déblocage pour l'attraper tout seul ?
 - CLOS (it. 3392 : cause trouvée, pas de réglage) P2 (it. 3391) Samouraï +3,7 zones depuis la rotation des capacités de boss (Ignifugé, it. 3383) : 70,0 sur 7 graines (moyenne des héros 65,1 ;
   écart 9,3). Avant tout réglage : comprendre quel mur il franchit (Écailles déplacées ? simulate.js RELIC_LOG / zones de défaite), 7 graines,
   comparer en worktree ; le mage reste le plus bas (62,0).

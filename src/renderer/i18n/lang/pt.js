@@ -2484,4 +2484,6 @@ export default {
   3609: "Ganho de poder: quando seu herói equipa um item melhor, o poder ganho (▲ +N %) aparece acima dele.",
   3610: "Som: durante uma sequência de vitórias, o tilintar das moedas sobe aos poucos (até uma oitava acima), e o ouro mostrado no topo da faixa sobe rolando após um grande ganho.",
   3611: "Níveis redondos: cada nível múltiplo de 25 ganha uma grande faixa, e os níveis 100, 200… são comemorados com chuva de moedas e fanfarra.",
+  3612: "Imparável (100 vitórias seguidas)",
+  3613: "Nova conquista: “Imparável (100 vitórias seguidas)”.",
 };

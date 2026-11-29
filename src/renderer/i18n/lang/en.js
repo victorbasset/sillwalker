@@ -2484,4 +2484,6 @@ export default {
   3609: "Power climb: when your hero equips a better item, the power gained (▲ +N%) shows above them.",
   3610: "Sound: during a winning streak, the coins’ chime slowly climbs (up to an octave higher), and the gold shown at the top of the strip rolls up after a big win.",
   3611: "Round levels: every level that's a multiple of 25 gets a big banner, and levels 100, 200… are celebrated with a shower of coins and a fanfare.",
+  3612: "Unstoppable (100 wins in a row)",
+  3613: "New achievement: “Unstoppable (100 wins in a row)”.",
 };

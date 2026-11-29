@@ -2484,4 +2484,6 @@ export default {
   3609: "Kraftzuwachs: Rüstet dein Held einen besseren Gegenstand aus, erscheint die gewonnene Stärke (▲ +N %) über ihm.",
   3610: "Sound: Während einer Siegesserie klingen die Münzen nach und nach höher (bis zu eine Oktave), und das Gold oben in der Leiste zählt nach einem großen Gewinn hoch.",
   3611: "Runde Stufen: Jede Stufe, die ein Vielfaches von 25 ist, bekommt ein großes Banner, und Stufe 100, 200… wird mit Münzregen und Fanfare gefeiert.",
+  3612: "Unaufhaltsam (100 Siege in Folge)",
+  3613: "Neuer Erfolg: „Unaufhaltsam (100 Siege in Folge)“.",
 };
