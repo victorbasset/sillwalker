@@ -2482,4 +2482,5 @@ export default {
   3607: "Winning streaks: from 50 wins in a row, every milestone also opens a treasure chest.",
   3608: "Back from a break: monsters defeated and gold earned count up before your eyes.",
   3609: "Power climb: when your hero equips a better item, the power gained (▲ +N%) shows above them.",
+  3610: "Sound: during a winning streak, the coins’ chime slowly climbs (up to an octave higher), and the gold shown at the top of the strip rolls up after a big win.",
 };

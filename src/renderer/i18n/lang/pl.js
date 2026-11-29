@@ -2482,4 +2482,5 @@ export default {
   3607: "Serie zwycięstw: od 50 zwycięstw z rzędu każdy próg otwiera też skrzynię skarbów.",
   3608: "Po powrocie: pokonane potwory i zdobyte złoto rosną na twoich oczach jak licznik.",
   3609: "Wzrost mocy: gdy bohater założy lepszy przedmiot, zdobyta moc (▲ +N %) pojawia się nad nim.",
+  3610: "Dźwięk: podczas serii zwycięstw brzęk monet stopniowo rośnie (aż o oktawę wyżej), a złoto u góry paska nabija się po dużej wygranej.",
 };

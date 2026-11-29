@@ -2482,4 +2482,5 @@ export default {
   3607: "Sequências de vitórias: a partir de 50 vitórias seguidas, cada marco também abre um baú do tesouro.",
   3608: "Na volta: os monstros derrotados e o ouro ganho sobem diante dos seus olhos, como um contador.",
   3609: "Ganho de poder: quando seu herói equipa um item melhor, o poder ganho (▲ +N %) aparece acima dele.",
+  3610: "Som: durante uma sequência de vitórias, o tilintar das moedas sobe aos poucos (até uma oitava acima), e o ouro mostrado no topo da faixa sobe rolando após um grande ganho.",
 };

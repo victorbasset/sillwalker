@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3428) « Quoi de neuf » : édition 214 (pièces qui montent, or qui défile), 10 langues. Rattrapé : une double virgule dans keys.js
+  (ligne réécrite à la main à l'it. 3423, puis i18n-append) créait un trou et décalait la clé suivante (« indice inconnu 3610 ») ; après l'étiquette
+  0.1.13, version publiée intacte. Nouveau test : aucun trou dans KEYS. npm test 424, autotest 349/349.
 - 2026-11-29 (it. 3427) Outils : l'autotest (scripts/selftest.mjs) vérifie d'abord la syntaxe et refuse de démarrer, en 3 s, si un fichier est
   cassé (avant : bloqué jusqu'à son délai de 10 min, it. 3426). Vérifié avec un fichier cassé temporaire. CLAUDE.md complété.
 - 2026-11-29 (it. 3426) Son : les pièces d'une victoire montent d'un demi-ton par tranche de 10 victoires d'affilée (une octave au plus ; coin(n,

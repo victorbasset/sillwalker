@@ -67,6 +67,7 @@ import { approachTime, heroStats, powerSources, heroDps, power, earlyPace, zoneM
 import { affixesSeenEffects as affixesSeenEffectsT } from "../src/renderer/game/data.js";
 import { TREES, cannotLearn, talentPointsFree, TIER_REQ, masteryMilestones, talentEffects } from "../src/renderer/game/talents.js";
 import { CLASS_KEYS, CLASS_KEYS_BY_UNLOCK, CLASS_UNLOCK_ZONE } from "../src/renderer/game/classes.js";
+import { KEYS as I18N_KEYS } from "../src/renderer/i18n/keys.js";
 import { TAB_GATES, tabOpen, openTabs } from "../src/renderer/game/tabs.js";
 import { lockLink, LOCK_LOOKAHEAD } from "../src/renderer/ui/locks.js";
 import { ZONES, MONSTERS, KILLS_PER_ZONE, LEGENDARY, ELITE_AFFIXES, relentlessMul, MAX_PLUS as MAX_PLUS_T, CHAMPION as CHAMPION_T } from "../src/renderer/game/data.js";
@@ -945,6 +946,11 @@ test("série de victoires (it. 3406) : paliers annoncés, bonus d'or plafonné, 
   assert.ok(chests >= 1, "coffre au palier de 50 : " + chests);
   let lost = 0; g.on("streakLost", ({ n }) => (lost = n)); g.heroDown();
   assert.equal(lost, 50, "série perdue annoncée"); assert.equal(g.R.winStreak, 0);
+});
+
+test("clés de traduction : aucun trou dans la liste (it. 3428 : une double virgule décalait toutes les clés suivantes d'un cran)", () => {
+  const holes = []; for (let i = 0; i < I18N_KEYS.length; i++) if (!(i in I18N_KEYS) || typeof I18N_KEYS[i] !== "string") holes.push(i);
+  assert.deepEqual(holes, []);
 });
 
 test("Jackpot (it. 3404) : une victoire sur 250 rapporte 20 fois son or, jamais sur un boss ; compté et annoncé", () => {
