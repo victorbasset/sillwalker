@@ -377,6 +377,19 @@ export class MiniRenderer {
       mark("star");
     }
 
+    // (it. 3439) Pépite d’or : un bouton au sol, à droite du monstre, tant qu’elle brille
+    const nug = !!R.nugget;
+    if (nug !== !!this.nugBtn) {
+      if (nug) {
+        this.nugBtn = el("button", "mininugget", this.root);
+        this.nugBtn.title = tx("Ramasse la pépite d’or !");
+        this.nugBtn.setAttribute("aria-label", tx("Ramasser la pépite d’or"));
+        this.nugBtn.innerHTML = "<i></i>";
+        this.nugBtn.addEventListener("click", (e) => { e.stopPropagation(); game.catchNugget(); });
+      } else { this.nugBtn.remove(); this.nugBtn = null; }
+      mark("star");
+    }
+
     // Barre d'expérience (largeur arrondie au pour cent)
     const xw = Math.max(0, Math.min(100, Math.floor((100 * S.xp) / xpNeed(S.lvl))));
     if (xw !== this.xpW) { this.xpW = xw; this.xp.style.width = xw + "%"; mark("hud"); }
