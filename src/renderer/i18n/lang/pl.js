@@ -2494,4 +2494,5 @@ export default {
   3619: "Złap spadającą gwiazdę lub samorodek złota",
   3620: "Poszukiwacz złota (25 samorodków)",
   3621: "Pupile: zakładka ma teraz dwa rzędy przewijane razem – dwa razy więcej pupili naraz (szczegóły premii po najechaniu). Klawisz F podnosi też samorodki złota.",
+  3622: "Nowe osiągnięcie: „Poszukiwacz złota (25 samorodków)”. A gdy następny poziom jest blisko (90 %), pasek doświadczenia pod poziomem staje się złoty.",
 };

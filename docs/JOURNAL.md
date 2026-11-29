@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3446) « Quoi de neuf » : édition 219 (Chercheur d'or, jauge dorée), 10 langues ; notes 0.1.14 à 9 nouveautés.
 - 2026-11-29 (it. 3445) early-pace (3 graines) : 60 min niveau 37-38, zone 21-22, plus bas qu'hier ; sur 10 graines, actuel 37-42 / zone 21-26
   contre 36-43 / 21-26 avant l'Ignifugé (b22d9da8, worktree) : même plage, les 3 graines tombaient bas. Rien à régler.
 - 2026-11-29 (it. 3444) lang-overflow all, tous états, après les deux rangées de familiers : aucun défaut. « Quoi de neuf » 218 (deux rangées, touche F),

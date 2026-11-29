@@ -2494,4 +2494,5 @@ export default {
   3619: "Pegar a estrela cadente ou a pepita de ouro",
   3620: "Garimpeiro (25 pepitas)",
   3621: "Mascotes: a aba agora tem duas fileiras que rolam juntas, o dobro de mascotes num relance (o detalhe de cada bônus ao passar o mouse). A tecla F também pega as pepitas de ouro.",
+  3622: "Nova conquista: “Garimpeiro (25 pepitas)”. E quando o próximo nível está perto (90 %), a barra de experiência sob o nível fica dourada.",
 };
