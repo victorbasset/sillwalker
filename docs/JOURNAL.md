@@ -7,7 +7,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 - 2026-11-29 (it. 3463) Objets parfaits trouvés pendant l'absence : plus de rafale de bannières et de sons au retour (drapeau _offline, remis à zéro
   à chaque advance() par sécurité) ; le résumé d'absence les annonce (« ✦ Objets parfaits N », en doré). Pire cas du résumé (autotest,
-  lang-overflow) avec cette ligne. Test ; npm test 429, autotest 351/351.
+  lang-overflow) avec cette ligne. Test ; npm test 429, autotest 351/351 ; lang-overflow all : aucun défaut.
 - 2026-11-29 (it. 3462) save-fuzz après les objets parfaits (it.perfect, stats.perfects) : dev-data et partie d'une semaine, 27 corruptions et
   balayage de 1274 : tout « ok ».
 - 2026-11-29 (it. 3461) REVUE GÉNÉRALE après les objets parfaits et le Tamis : balance.mjs 12 contre 3fdb39c7 : 65,9 → 64,9 (−1,0, bruit ±1,5 ;
