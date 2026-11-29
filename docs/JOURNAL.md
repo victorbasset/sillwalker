@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3438) « Quoi de neuf » : édition 217 (pépites d'or), 10 langues ; 0.1.14 : notes à 7 nouveautés, pépites en tête du titre, des
+  accroches et de la couverture. Perf avec les pépites : bande 20,0 %, panneau 19,2 %, mini 5,3 %, icône 0,6 %.
 - 2026-11-29 (it. 3437) Récompense active : PÉPITES D'OR. Toutes les 3 à 6 min de jeu (pas hors ligne), une pépite brille au sol derrière le héros
   8 s (NUGGET, events.js) ; un clic la ramasse : ≈ 30 fois l'or d'un monstre du record (l'étoile filante : 150), étincelles, pièces, bannière
   « ✦ Pépite d'or ! +N or », son ; manquée, elle s'éteint. Bouton « nugget hit » (clic à travers la bande), S.stats.nuggets. Placée d'abord devant le

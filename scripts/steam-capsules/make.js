@@ -23,7 +23,7 @@ const SIZES = [
   ["update-0.1.11", 1920, 1080, "update", { ver: "0.1.11", tags: "New pets: Wasp, Woodpecker|Pet Party event|Forge Day|Events & blessings counted" }], // (it. 3299, 3302, 3312, 3319)
   ["update-0.1.12", 1920, 1080, "update", { ver: "0.1.12", tags: "New elite: Hexing|New pets: Mantis, Octopus|Sky Forge event|Travel Day" }], // (it. 3342, 3347, 3351, 3362)
   ["update-0.1.13", 1920, 1080, "update", { ver: "0.1.13", tags: "Jackpot!|Winning streaks|New unlock: Foreman|Fireproof bosses" }], // (it. 3380, 3396, 3405, 3407)
-  ["update-0.1.14", 1920, 1080, "update", { ver: "0.1.14", tags: "Streak chests|Power gains shown|Round levels|Rolling gold" }], // (it. 3429, 3433)
+  ["update-0.1.14", 1920, 1080, "update", { ver: "0.1.14", tags: "Gold nuggets|Streak chests|Power gains shown|Round levels" }], // (it. 3429, 3433, 3438)
 ].filter(([name]) => !process.env.ONLY || name === process.env.ONLY); // ONLY=<nom> : une seule image
 app.whenReady().then(async () => {
   fs.mkdirSync(OUT, { recursive: true });

@@ -2490,4 +2490,5 @@ export default {
   3615: "Gold nugget! +{0} gold",
   3616: "Grab the gold nugget!",
   3617: "Pick up the gold nugget",
+  3618: "Gold nuggets: now and then, a nugget glints on the ground behind your hero. Click it before it fades and a nice handful of gold is yours!",
 };

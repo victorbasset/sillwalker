@@ -2490,4 +2490,5 @@ export default {
   3615: "Pepita de ouro! +{0} de ouro",
   3616: "Pegue a pepita de ouro!",
   3617: "Pegar a pepita de ouro",
+  3618: "Pepitas de ouro: de vez em quando, uma pepita brilha no chão atrás do seu herói. Clique antes que ela se apague e um bom punhado de ouro é seu!",
 };

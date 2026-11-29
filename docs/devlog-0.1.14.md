@@ -5,7 +5,7 @@ Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Repr
 
 ## Publication sur itch.io
 
-- **Titre :** Sillwalker 0.1.14 – streak chests and a hero who feels stronger
+- **Titre :** Sillwalker 0.1.14 – gold nuggets, streak chests and a hero who feels stronger
 - **Image de couverture :** steam/itch/cover-0.1.14.png (1920 × 1080 ; `ONLY=update-0.1.14 electron scripts/steam-capsules/make.js <dossier>`)
 - **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
   cozy game, gamedev
@@ -17,7 +17,7 @@ Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Repr
 
 ## Français
 
-**Titre :** Sillwalker 0.1.14 : des coffres de série et un héros qui se sent plus fort
+**Titre :** Sillwalker 0.1.14 : des pépites d’or, des coffres de série et un héros qui se sent plus fort
 
 Nouveautés retenues pour RELEASE_0114 (éditions, indice) : 213·0 coffres aux paliers de série, 213·1 compteurs du retour, 213·2 gain de
-puissance, 214·0 pièces qui montent et or qui défile, 215·0 niveaux ronds fêtés, 216·0 succès Inarrêtable. Plus les éditions parues d'ici 18 h (au moins 6 nouveautés).
+puissance, 214·0 pièces qui montent et or qui défile, 215·0 niveaux ronds fêtés, 216·0 succès Inarrêtable, 217·0 pépites d’or. Plus les éditions parues d'ici 18 h (au moins 6 nouveautés).

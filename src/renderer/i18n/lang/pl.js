@@ -2490,4 +2490,5 @@ export default {
   3615: "Samorodek złota! +{0} złota",
   3616: "Złap samorodek złota!",
   3617: "Podnieś samorodek złota",
+  3618: "Samorodki złota: od czasu do czasu za bohaterem błyszczy na ziemi samorodek. Kliknij, zanim zgaśnie, a spora garść złota będzie twoja!",
 };
