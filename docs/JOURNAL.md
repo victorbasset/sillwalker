@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3451) REVUE GÉNÉRALE. « Quoi de neuf » 220 (quête des pépites), 10 langues ; notes 0.1.14 à 10 nouveautés. Perf : bande 19,2 %,
+  panneau 19,3 %, mini 5,6 %, icône 0,5 % ; lang-overflow all, tous états : aucun défaut.
 - 2026-11-29 (it. 3450) Contenu : 23e sorte de quête, « Ramasser N pépites d'or » (3 à 5 ; seulement après une première pépite), 10 langues ; page
   Steam à 23 sortes de quêtes (10 langues), README, checklist. Test ; npm test 426 ; autotest 351/351 (un échec isolé « proie en meute » au
   premier passage, sans lien, passé au second : contrôle instable, à surveiller).
