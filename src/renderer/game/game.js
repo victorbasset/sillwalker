@@ -275,6 +275,7 @@ export class Game {
   /* ---------- Simulation ---------- */
   /** Avance la simulation de `dt` secondes (découpées en petits pas). */
   advance(dt) {
+    this._offline = false; // (it. 3463) filet : une absence interrompue par une erreur ne coupe pas la fête des objets parfaits pour toujours
     while (dt > 0) {
       const st = Math.min(dt, SIM_STEP);
       this.step(st);
@@ -1190,7 +1191,7 @@ export class Game {
     this.S.stats.items = (this.S.stats.items || 0) + 1;
     if (it.r === LEGENDARY && ++this.S.stats.legendaries === 1) this.milestone("leg");
     // (it. 3458) objet parfait (rules.js PERFECT) : compté et fêté (bannière, son, mode mini)
-    if (it.perfect) { this.S.stats.perfects = (+this.S.stats.perfects || 0) + 1; this.emit("perfectItem", { item: it }); }
+    if (it.perfect) { this.S.stats.perfects = (+this.S.stats.perfects || 0) + 1; if (!this._offline) this.emit("perfectItem", { item: it }); }
     const newPower = it.power && !(this.S.powersSeen || {})[it.power];
     const fresh = codexRecord(this.S, it);
     if (newPower) this.log(`${tx("Nouveau pouvoir légendaire découvert : {0} !", { 0: POWER_INDEX[it.power]?.name || it.power })}`);
@@ -1591,6 +1592,8 @@ export class Game {
     // d'absence : 0,4 objet attendu), son retour ne rapportait jamais rien à ranger
     const dropsRaw = kills * DROP_CHANCE * earlyPace(S) * (1 + (hs.drop + BUFF_EFFECTS.luck.drop * share("luck")) / 100) * 0.3;
     const drops = Math.min(30, Math.floor(dropsRaw) + (rand() < dropsRaw % 1 ? 1 : 0));
+    // (it. 3463) objets parfaits trouvés pendant l'absence : comptés pour le résumé, sans bannière ni son au retour (_offline)
+    const perfects0 = +S.stats.perfects || 0; this._offline = true;
     const grounded0 = +S.stats.grounded || 0; // (it. 2567) tout ce qui reste au sol pendant l'absence (coffres compris), pas seulement le butin des combats
     let best = -1, bestItem = null, onGround = 0, bestLost = null; // (it. 2523) bestLost : le plus rare ni gardé (sol, vente auto)
     // (it. 1730) chaque Poupouce vaincu pendant l'absence laisse aussi son objet légendaire
@@ -1660,7 +1663,9 @@ export class Game {
     // kept : objets nouveaux dans le sac (remplacements quand il est plein et coffres compris ; avant, la différence
     // de taille du sac affichait « 0 » dès qu'il était plein).
     onGround = Math.max(onGround, (+S.stats.grounded || 0) - grounded0);
+    this._offline = false;
     const summary = {
+      perfects: Math.max(0, (+S.stats.perfects || 0) - perfects0),
       seconds: sec, duration: durText(sec), zone: zoneName(S.zone),
       // (it. 3257) l'absence a traversé minuit : le résumé annonce la bénédiction du nouveau jour
       newDay: new Date(Date.now() - sec * 1000).toDateString() !== new Date().toDateString(),

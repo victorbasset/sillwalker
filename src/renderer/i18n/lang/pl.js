@@ -2507,4 +2507,5 @@ export default {
   3632: "Znalezione idealne przedmioty",
   3633: "Przedmioty idealne: mniej więcej jeden przedmiot na 50 wypada ze statystykami na maksimum. Złoty baner przy zdobyciu, ✦ na polu i licznik w Statystykach.",
   3634: "Perfekcjonista (10 idealnych przedmiotów)",
+  3635: "Przedmioty idealne",
 };

@@ -964,6 +964,17 @@ test("objet parfait (it. 3458) : statistiques au plafond, compté et fêté ; la
   void before;
 });
 
+test("objets parfaits pendant l'absence (it. 3463) : comptés dans le résumé, sans fête au retour ; fêtés de nouveau ensuite", () => {
+  const g = new Game(freshState()); let fired = 0; g.on("perfectItem", () => fired++);
+  g.S.stats.perfects = 0; g.S.stats.kills = 100;
+  const sum = g.applyOffline(8 * 3600);
+  assert.ok(sum); assert.equal(fired, 0, "aucune bannière pour l'absence");
+  assert.equal(sum.perfects, g.S.stats.perfects, "le résumé les compte");
+  g.advance(0.05);
+  for (let i = 0; i < 400 && !fired; i++) g.newItem(0);
+  assert.ok(fired >= 1, "de retour en jeu : fêté");
+});
+
 test("gain de puissance à l'équipement (it. 3422) : annoncé dès +1 %, pas pour un objet moins bon", () => {
   const g = new Game(freshState()); const got = []; g.on("powerUp", ({ pct }) => got.push(pct));
   const slot = "weapon"; const cur = g.S.equip[slot];

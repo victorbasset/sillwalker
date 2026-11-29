@@ -2507,4 +2507,5 @@ export default {
   3632: "Perfekte Gegenstände gefunden",
   3633: "Perfekte Gegenstände: Etwa einer von 50 Gegenständen erscheint mit maximalen Werten. Goldenes Banner beim Fund, ✦ auf seinem Feld und ein Zähler in Statistiken.",
   3634: "Perfektionist (10 perfekte Gegenstände)",
+  3635: "Perfekte Gegenstände",
 };

@@ -3636,5 +3636,6 @@ export const KEYS = [
   "Objet parfait !",
   "Objets parfaits trouvés",
   "Objets parfaits : environ un objet sur 50 sort avec ses statistiques au maximum. Bannière dorée à sa chute, ✦ sur sa case, et un compteur dans les Statistiques.",
-  "Perfectionniste (10 objets parfaits)"
+  "Perfectionniste (10 objets parfaits)",
+  "Objets parfaits"
 ];
