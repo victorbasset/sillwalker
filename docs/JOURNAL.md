@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3429) Préparation de la 0.1.14 : docs/devlog-0.1.14.md (titre provisoire « streak chests and a hero who feels stronger »),
+  entrée de couverture ; accroches et 2 nouveautés de plus à venir dans la journée.
 - 2026-11-29 (it. 3428) « Quoi de neuf » : édition 214 (pièces qui montent, or qui défile), 10 langues. Rattrapé : une double virgule dans keys.js
   (ligne réécrite à la main à l'it. 3423, puis i18n-append) créait un trou et décalait la clé suivante (« indice inconnu 3610 ») ; après l'étiquette
   0.1.13, version publiée intacte. Nouveau test : aucun trou dans KEYS. npm test 424, autotest 349/349.
