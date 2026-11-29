@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3430) Récompense : niveaux ronds fêtés. Multiple de 25 : grande bannière « ✦ Niveau N ! », plus d'étincelles ; de 100 : aussi une
+  gerbe de pièces, un éclair et la fanfare du légendaire ; mode mini : moment dès 50. « Quoi de neuf » 215, 10 langues. npm test 424, autotest 349/349.
 - 2026-11-29 (it. 3429) Préparation de la 0.1.14 : docs/devlog-0.1.14.md (titre provisoire « streak chests and a hero who feels stronger »),
   entrée de couverture ; accroches et 2 nouveautés de plus à venir dans la journée.
 - 2026-11-29 (it. 3428) « Quoi de neuf » : édition 214 (pièces qui montent, or qui défile), 10 langues. Rattrapé : une double virgule dans keys.js

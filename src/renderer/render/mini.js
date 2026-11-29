@@ -80,6 +80,7 @@ export class MiniRenderer {
     game.on("jackpot", ({ gold }) => this.showMoment("✦ " + tx("JACKPOT ! +{0} or", { 0: fmt(gold) })));
     game.on("streak", ({ n }) => { if (n >= 25) this.showMoment("🔥 " + txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })); });
     game.on("hitRecord", ({ dmg }) => this.showMoment("💥 " + tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })));
+    game.on("levelUp", ({ lvl }) => { if (lvl % 50 === 0) this.showMoment("✦ " + tx("Niveau {0} !", { 0: lvl })); }); // (it. 3430) niveaux ronds
     game.on("graphOpen", () => this.showMoment("✦ " + tx("Le grand graphe s’ouvre !"))); // (it. 1106)
     game.on("graphFull", () => this.showMoment("✦ " + tx("Grand graphe complet !"))); // (it. 1117)
     game.on("masteryStep", ({ at }) => this.showMoment("✦ " + tx("Palier de maîtrise : rang {0}", { 0: at }))); // (it. 1124)

@@ -191,7 +191,13 @@ export class Juice {
     g.on("jackpot", ({ gold }) => { this.banner(`✦ ${tx("JACKPOT ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", this.s.monX() - 20, true); this.coins(this.s.monX() + 10, this.ground() - 20, 48, true); this.sparkles(this.s.monX() + 10, this.ground() - 34, "#ffd34d", 14); this.flash("#ffe9a8", 0.25); });
     g.on("bossNemesis", ({ name, fem, gender }) => this.banner(agreeDefeated(tx(fem ? "{0} enfin vaincue !" : "{0} enfin vaincu !", { 0: name }), gender), "#ffb733", this.s.monX() - 40)); // (it. 960, 966)
     g.on("loot", ({ item, mon, chest, ground }) => this.loot(item, chest ? this.s.heroX + 50 : mon ? this.s.monX() + 8 : this.s.heroX + 10, ground));
-    g.on("levelUp", ({ lvl }) => { this.banner(`${tx("Niveau {0} !", { 0: lvl })}`, "#ffe27a", this.s.heroX); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffe27a", 10); });
+    // (it. 3430) niveaux ronds : multiple de 25, grande bannière ; de 100, aussi une gerbe de pièces et un éclair
+    g.on("levelUp", ({ lvl }) => {
+      const big = lvl % 25 === 0, huge = lvl % 100 === 0;
+      this.banner(big ? `✦ ${tx("Niveau {0} !", { 0: lvl })}` : `${tx("Niveau {0} !", { 0: lvl })}`, big ? "#ffd34d" : "#ffe27a", this.s.heroX, big);
+      this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffe27a", big ? 18 : 10);
+      if (huge) { this.coins(this.s.heroX + 18, this.ground() - 20, 36, true); this.flash("#ffe9a8", 0.3); }
+    });
     g.on("zoneUp", ({ zone, record }) => {
       if (!record) return;
       // Grand palier (zone 50, 100, 150, 200…) : bannière dorée, plus marquante qu'un record ordinaire.

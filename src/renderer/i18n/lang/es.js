@@ -2483,4 +2483,5 @@ export default {
   3608: "Al volver: los monstruos vencidos y el oro ganado suben ante tus ojos, como un contador.",
   3609: "Subida de poder: cuando tu héroe se equipa un objeto mejor, el poder ganado (▲ +N %) aparece sobre él.",
   3610: "Sonido: durante una racha de victorias, el tintineo de las monedas sube poco a poco (hasta una octava más), y el oro de la parte superior de la franja sube rodando tras una gran ganancia.",
+  3611: "Niveles redondos: cada nivel múltiplo de 25 tiene su gran pancarta, y los niveles 100, 200… se celebran con lluvia de monedas y fanfarria.",
 };

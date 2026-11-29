@@ -3612,5 +3612,6 @@ export const KEYS = [
   "Séries de victoires : à partir de 50 victoires d’affilée, chaque palier ouvre aussi un coffre au trésor.",
   "Retour d’absence : les monstres vaincus et l’or gagné montent sous tes yeux, comme un compteur.",
   "Montée en puissance : quand ton héros s’équipe d’un meilleur objet, son gain de puissance (▲ +N %) s’affiche au-dessus de lui.",
-  "Son : pendant une série de victoires, le tintement des pièces monte peu à peu (jusqu’à une octave plus haut), et l’or affiché en haut de la bande défile après un gros gain."
+  "Son : pendant une série de victoires, le tintement des pièces monte peu à peu (jusqu’à une octave plus haut), et l’or affiché en haut de la bande défile après un gros gain.",
+  "Niveaux ronds : chaque niveau multiple de 25 a sa grande bannière, et les niveaux 100, 200… sont fêtés avec une pluie de pièces et une fanfare."
 ];

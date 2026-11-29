@@ -20,4 +20,4 @@ Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Repr
 **Titre :** Sillwalker 0.1.14 : des coffres de série et un héros qui se sent plus fort
 
 Nouveautés retenues pour RELEASE_0114 (éditions, indice) : 213·0 coffres aux paliers de série, 213·1 compteurs du retour, 213·2 gain de
-puissance, 214·0 pièces qui montent et or qui défile. Plus les éditions parues d'ici 18 h (au moins 6 nouveautés).
+puissance, 214·0 pièces qui montent et or qui défile, 215·0 niveaux ronds fêtés. Plus les éditions parues d'ici 18 h (au moins 6 nouveautés).

@@ -574,7 +574,7 @@ export class Sound {
     on("spellLearned", 500, () => [NOTES.E5, NOTES.A5, NOTES.E6].forEach((f, i) => this.tone(f, i * 0.07, 0.25, "triangle", 0.1)));
     on("flee", 1000, () => [N.G5, N.E5, N.C5].forEach((f, i) => this.tone(f * 1.2, i * 0.07, 0.1, "square", 0.05))); // le gobelin s'échappe : petite moquerie qui descend
     game.on("loot", ({ item }) => { if (item.r >= 4) this.play("legendary"); else if (item.r >= 2) this.play("loot"); });
-    game.on("levelUp", () => this.play("level"));
+    game.on("levelUp", ({ lvl } = {}) => this.play(lvl && lvl % 100 === 0 ? "legendary" : "level")); // (it. 3430) niveau 100, 200… : la fanfare
     game.on("unlock", () => this.play("chest"));
     game.on("smash", () => this.play("smash"));
     game.on("bossSkill", ({ id }) => { if (id !== "smash") this.play("bossSkill", id); }); // smash a déjà son coup
