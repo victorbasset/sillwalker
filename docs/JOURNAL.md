@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3461) REVUE GÉNÉRALE après les objets parfaits et le Tamis : balance.mjs 12 contre 3fdb39c7 : 65,9 → 64,9 (−1,0, bruit ±1,5 ;
+  les héros bougent dans les deux sens, guerrier 62 → 72, assassin 74 → 62 : trajectoires) ; fuzz 60 graines : 1200 parties, 0 bloquées.
 - 2026-11-29 (it. 3460) 80e succès, « Perfectionniste (10 objets parfaits) » (PERFECT_10), progression en bulle, icône Steam (étoile), 10 langues ;
   steam/achievements.md, README, checklist, POUR-VICTOR. npm test 428, autotest 351/351, lang-overflow all : aucun défaut.
 - 2026-11-29 (it. 3459) lang-overflow all après les objets parfaits : aucun défaut. « Quoi de neuf » 222 (objets parfaits), 10 langues.
