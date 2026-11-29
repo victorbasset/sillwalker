@@ -2486,4 +2486,8 @@ export default {
   3611: "Niveles redondos: cada nivel múltiplo de 25 tiene su gran pancarta, y los niveles 100, 200… se celebran con lluvia de monedas y fanfarria.",
   3612: "Imparable (100 victorias seguidas)",
   3613: "Nuevo logro: «Imparable (100 victorias seguidas)».",
+  3614: "Pepita de oro recogida: ¡+{0} de oro!",
+  3615: "¡Pepita de oro! +{0} de oro",
+  3616: "¡Recoge la pepita de oro!",
+  3617: "Recoger la pepita de oro",
 };

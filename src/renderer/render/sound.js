@@ -595,6 +595,8 @@ export class Sound {
     }, 250);
     game.on("feather", () => this.play("event"));
     game.on("starCaught", () => { this.play("star"); this.coin(4); }); // attrapée : l'étoile tinte, puis l'or tombe
+    game.on("nuggetCaught", () => this.coin(6)); // (it. 3437) pépite ramassée : une poignée de pièces
+    game.on("nugget", () => { if (this.enabled && this.ensure()) this.tone(NOTES.G6, 0, 0.08, "sine", 0.05); }); // un petit « ting » : elle brille
     game.on("chest", () => this.play("chest"));
     game.on("chestOpen", () => this.play("chest")); // (it. 1604) coffre ouvert sous les yeux (boutique, quête)
     game.on("expedition", () => this.play("loot"));

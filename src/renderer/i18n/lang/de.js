@@ -2486,4 +2486,8 @@ export default {
   3611: "Runde Stufen: Jede Stufe, die ein Vielfaches von 25 ist, bekommt ein großes Banner, und Stufe 100, 200… wird mit Münzregen und Fanfare gefeiert.",
   3612: "Unaufhaltsam (100 Siege in Folge)",
   3613: "Neuer Erfolg: „Unaufhaltsam (100 Siege in Folge)“.",
+  3614: "Goldnugget aufgehoben: +{0} Gold!",
+  3615: "Goldnugget! +{0} Gold",
+  3616: "Schnapp dir das Goldnugget!",
+  3617: "Goldnugget aufheben",
 };

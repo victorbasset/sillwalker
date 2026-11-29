@@ -238,6 +238,16 @@ export class Juice {
       this.flash("#9fd8ff", 0.25);
     });
     g.on("star", () => this.spawnStar());
+    // (it. 3437) pépite d'or au sol, devant le héros : un clic la ramasse
+    g.on("nugget", () => this.spawnNugget());
+    g.on("nuggetGone", () => this.removeNugget());
+    g.on("nuggetCaught", ({ gold }) => {
+      const x = this.nuggetX || this.s.heroX + 120, y = this.ground() - 14;
+      this.removeNugget();
+      this.sparkles(x + 6, y, "#ffd34d", 14);
+      this.coins(x + 6, y, 18, false);
+      this.banner(`✦ ${tx("Pépite d’or ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", x, false);
+    });
     g.on("spawn", (m) => {
       if (!m.boss) return;
       this.banner(`${tx("⚔ {0} approche !", { 0: m.name || tx("Boss") })}`, "#ff7a6b", this.s.monX() - 120, true);
@@ -725,6 +735,21 @@ export class Juice {
     this.star = node;
     this.onStarChange?.();
   }
+  /** (it. 3437) Pépite d'or : un bouton au sol, derrière le héros. */
+  spawnNugget() {
+    if (!this.active) return;
+    this.removeNugget();
+    const node = el("button", "nugget hit", this.layer);
+    node.title = tx("Ramasse la pépite d’or !");
+    node.setAttribute("aria-label", tx("Ramasser la pépite d’or"));
+    node.innerHTML = "<i></i>";
+    node.addEventListener("click", () => this.s.game.catchNugget());
+    // derrière le héros, après le familier (devant, elle tombait aux pieds du monstre au corps à corps)
+    this.nuggetX = Math.max(24, Math.min(this.s.W - 220, this.s.heroX - 90));
+    this.place(node, this.nuggetX, this.ground() - 22);
+    this.nugget = node;
+  }
+  removeNugget() { if (this.nugget) { this.nugget.remove(); this.nugget = null; } }
   removeStar() { if (this.star) { this.star.remove(); this.star = null; this.onStarChange?.(); } }
   starPos() {
     const st = this.s.game.R.star, k = st ? 1 - st.t / st.life : 1;

@@ -1860,6 +1860,20 @@ async function runSelfTest(strip) {
     await sleep(200);
   }
   check("étoile filante attrapée : vitesse permanente", (await state("S.speed")) > speed0, `${speed0} -> ${await state("S.speed")}`);
+  // (it. 3437) Pépite d'or : apparaît au sol, zone cliquable de la bande, un vrai clic la ramasse
+  await js("window.__pause = false; const R = window.__game.R; R.mode = R.mode === 'dead' ? 'walk' : R.mode; R.nuggetT = 0.01");
+  await sleep(500);
+  await js("window.__pause = true");
+  await sleep(600);
+  const nugN0 = await state("+S.stats.nuggets || 0");
+  const nugRect = await js(`(() => { const s = document.querySelector('.nugget'); if (!s) return null; const r = s.getBoundingClientRect(); return { x: Math.round(r.x + r.width / 2), y: Math.round(r.y + r.height / 2) }; })()`);
+  check("pépite d’or : zone cliquable", !!nugRect && strip.hitTest(b0.x + nugRect.x, b0.y + nugRect.y), JSON.stringify(nugRect));
+  if (nugRect) {
+    wc.sendInputEvent({ type: "mouseDown", x: nugRect.x, y: nugRect.y, button: "left", clickCount: 1 });
+    wc.sendInputEvent({ type: "mouseUp", x: nugRect.x, y: nugRect.y, button: "left", clickCount: 1 });
+    await sleep(200);
+  }
+  check("pépite d’or : ramassée d’un clic", (await state("+S.stats.nuggets || 0")) > nugN0);
   // Clic sur le monstre combattu : coup bonus
   await js("window.__pause = false");
   // Dès qu'un combat commence : pause, et monstre increvable le temps du test.

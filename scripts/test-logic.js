@@ -915,6 +915,17 @@ test("quête « expérience du familier » (it. 3333) : avance avec l'expérienc
   g.S.pets.owned.cat.lvl = 10; assert.ok(!QUEST_KINDS.petxp.ok(g.S), "niveau max : exclue");
 });
 
+test("pépite d'or (it. 3437) : apparaît en jeu, se ramasse d'un clic, disparaît sinon ; jamais pendant l'absence", () => {
+  const { NUGGET } = M_events_js;
+  const g = new Game(freshState()); let shown = 0, gone = 0; g.on("nugget", () => shown++); g.on("nuggetGone", () => gone++);
+  g.R.mode = "fight"; g.R.nuggetT = 0.01; g.tickEvents(0.05);
+  assert.equal(shown, 1); assert.ok(g.R.nugget);
+  const g0 = g.S.gold; assert.ok(g.catchNugget()); assert.ok(g.S.gold > g0, "or gagné"); assert.equal(g.S.stats.nuggets, 1);
+  assert.equal(g.catchNugget(), false, "plus rien à ramasser");
+  g.R.nuggetT = 0.01; g.tickEvents(0.05); g.tickEvents(NUGGET.life + 1); assert.equal(gone, 1, "manquée : elle disparaît");
+  g.R.mode = "dead"; g.R.nugget = null; g.R.nuggetT = 0.01; const s0 = shown; g.tickEvents(0.05); assert.equal(shown, s0, "héros à terre : pas de pépite");
+});
+
 test("gain de puissance à l'équipement (it. 3422) : annoncé dès +1 %, pas pour un objet moins bon", () => {
   const g = new Game(freshState()); const got = []; g.on("powerUp", ({ pct }) => got.push(pct));
   const slot = "weapon"; const cur = g.S.equip[slot];

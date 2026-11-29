@@ -2486,4 +2486,8 @@ export default {
   3611: "Okrągłe poziomy: każdy poziom będący wielokrotnością 25 ma duży baner, a poziomy 100, 200… świętuje deszcz monet i fanfara.",
   3612: "Nie do zatrzymania (100 zwycięstw z rzędu)",
   3613: "Nowe osiągnięcie: „Nie do zatrzymania (100 zwycięstw z rzędu)”.",
+  3614: "Podniesiono samorodek złota: +{0} złota!",
+  3615: "Samorodek złota! +{0} złota",
+  3616: "Złap samorodek złota!",
+  3617: "Podnieś samorodek złota",
 };

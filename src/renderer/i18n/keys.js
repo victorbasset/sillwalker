@@ -3615,5 +3615,9 @@ export const KEYS = [
   "Son : pendant une série de victoires, le tintement des pièces monte peu à peu (jusqu’à une octave plus haut), et l’or affiché en haut de la bande défile après un gros gain.",
   "Niveaux ronds : chaque niveau multiple de 25 a sa grande bannière, et les niveaux 100, 200… sont fêtés avec une pluie de pièces et une fanfare.",
   "Inarrêtable (100 victoires d’affilée)",
-  "Nouveau succès : « Inarrêtable (100 victoires d’affilée) »."
+  "Nouveau succès : « Inarrêtable (100 victoires d’affilée) ».",
+  "Pépite d’or ramassée : +{0} or !",
+  "Pépite d’or ! +{0} or",
+  "Ramasse la pépite d’or !",
+  "Ramasser la pépite d’or"
 ];

@@ -2486,4 +2486,8 @@ export default {
   3611: "Níveis redondos: cada nível múltiplo de 25 ganha uma grande faixa, e os níveis 100, 200… são comemorados com chuva de moedas e fanfarra.",
   3612: "Imparável (100 vitórias seguidas)",
   3613: "Nova conquista: “Imparável (100 vitórias seguidas)”.",
+  3614: "Pepita de ouro coletada: +{0} de ouro!",
+  3615: "Pepita de ouro! +{0} de ouro",
+  3616: "Pegue a pepita de ouro!",
+  3617: "Pegar a pepita de ouro",
 };

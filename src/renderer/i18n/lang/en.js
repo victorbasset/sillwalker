@@ -2486,4 +2486,8 @@ export default {
   3611: "Round levels: every level that's a multiple of 25 gets a big banner, and levels 100, 200… are celebrated with a shower of coins and a fanfare.",
   3612: "Unstoppable (100 wins in a row)",
   3613: "New achievement: “Unstoppable (100 wins in a row)”.",
+  3614: "Gold nugget picked up: +{0} gold!",
+  3615: "Gold nugget! +{0} gold",
+  3616: "Grab the gold nugget!",
+  3617: "Pick up the gold nugget",
 };

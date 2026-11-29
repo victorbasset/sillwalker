@@ -44,7 +44,7 @@ import { PET_INDEX, PET_MAX_LVL, EGG_CHANCE, DUPLICATE_XP, petXpNeed, rollPet, E
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestigeEffects } from "./prestige.js";
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
-import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, JACKPOT, STREAK, streakGold, HIT_RECORD } from "./events.js";
+import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET } from "./events.js";
 import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
@@ -119,7 +119,7 @@ export class Game {
     this._stats = null;
     this.R = { mode: "walk", hp: 0, mon: null, corpse: null, spawnT: 1, atkT: 0, scroll: 0, time: 0, deadT: 0, deaths: 0,
       legT: 0, legDur: 1, lineup: null, lineupZone: 0, firstHit: true, windUsed: false, potionCd: 0,
-      events: {}, star: null, starT: STAR.minS + rand() * (STAR.maxS - STAR.minS) };
+      events: {}, star: null, starT: STAR.minS + rand() * (STAR.maxS - STAR.minS), nugget: null, nuggetT: NUGGET.minS + rand() * (NUGGET.maxS - NUGGET.minS) };
     this.startLeg(1);
     this.R.hp = this.stats().hp;
     this.ensureQuests();
@@ -2458,6 +2458,9 @@ export class Game {
 
   tickEvents(dt) {
     const R = this.R;
+    // (it. 3437) Pépite d'or : brille au sol quelques secondes, un clic la ramasse (seulement en jeu, pas pendant l'absence)
+    if (R.nugget) { R.nugget.t -= dt; if (R.nugget.t <= 0) { R.nugget = null; this.emit("nuggetGone"); } }
+    else if (R.mode === "fight" || R.mode === "walk") { if ((R.nuggetT = (R.nuggetT ?? NUGGET.maxS) - dt) <= 0) { R.nuggetT = NUGGET.minS + rand() * (NUGGET.maxS - NUGGET.minS); R.nugget = { t: NUGGET.life }; this.emit("nugget"); } }
     for (const id in R.events) {
       if (R.events[id] <= 0) continue;
       R.events[id] -= dt;
@@ -2624,6 +2627,19 @@ export class Game {
     this.emit("loot", { item, chest: true, ground: this.R.grounded === item.id });
     this.changed();
     return { gold, item };
+  }
+
+  /** (it. 3437) Clic sur la pépite d'or. */
+  catchNugget() {
+    if (!this.R.nugget) return false;
+    this.R.nugget = null;
+    const gold = Math.round(3 * Math.pow(1.25, this.S.best - 1) * NUGGET.gold * (1 + (this.stats().gold || 0) / 100));
+    this.S.gold += gold; this.S.stats.goldTotal = (this.S.stats.goldTotal || 0) + gold;
+    this.S.stats.nuggets = (+this.S.stats.nuggets || 0) + 1;
+    this.emit("nuggetCaught", { gold });
+    this.log(tx("Pépite d’or ramassée : +{0} or !", { 0: fmt(gold) }));
+    this.changed();
+    return true;
   }
 
   /** Clic sur l'étoile filante. */
