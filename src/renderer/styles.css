@@ -1256,6 +1256,22 @@ body.hud-center #toast { right: auto; left: 50%; translate: -50% 0; max-width: 1
 /* Héros et Familiers en rangée latérale (demande 32). */
 .classgrid.hscroll > .classcard { width: 300px; }
 .petgrid.hscroll > .petcard { width: 250px; }
+/* (it. 3443, demande de Victor : « l'onglet familier sur deux lignes horizontal vu le nombre de familiers ») deux rangées qui défilent ensemble
+   de côté (grille en colonnes) : deux fois plus de familiers visibles d'un coup */
+.petgrid.hscroll { display: grid !important; grid-auto-flow: column; grid-template-rows: repeat(2, auto); grid-auto-columns: 250px; }
+.petgrid.hscroll > .petcard { width: auto; }
+/* cartes compactes en deux rangées : « Bonus » et « Niveau suivant » (en bulle sur le bonus) et la note des œufs (en bulle sur la carte) cachés */
+.petgrid.hscroll > .petcard { padding: 6px 8px; gap: 2px; }
+.petgrid.hscroll .petcard .detail-head img, .petgrid.hscroll .petcard .petimg { width: 28px; height: 28px; }
+.petgrid.hscroll .petcard .lines { font-size: 12px; }
+.petgrid.hscroll .petcard .lines li:first-child > span:first-child { display: none; }
+.petgrid.hscroll .petcard .lines li:not(:first-child):not(.petday) { display: none; }
+.petgrid.hscroll .petcard.unknown > .note { display: none; }
+/* hauteur commune (deux rangées qui tiennent à 1280 px dans toutes les langues) : bonus sur 3 lignes au plus (texte entier en bulle),
+   expérience en barre seule (chiffres en bulle) */
+.petgrid.hscroll > .petcard { height: 168px; overflow: hidden; }
+.petgrid.hscroll .petcard .delta-p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.petgrid.hscroll .petcard > .kv { display: none; }
 .classgrid.hscroll, .petgrid.hscroll { align-items: stretch; padding-bottom: 2px; }
 /* Détail d'objet sous le sac, compact (demandes 12 et 18) : boutons serrés, statistiques sur deux colonnes. */
 .bagdetail .detail-head .nm { font-size: 15px; line-height: 1.2; }

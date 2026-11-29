@@ -1,7 +1,7 @@
 // Onglet Familiers : collection, œufs à faire éclore, familier actif.
 import { npcHTML } from "../npc.js";
 import { subtabsHTML } from "../subtabs.js";
-import { t as tx, txn, lc } from "../../i18n/index.js";
+import { t as tx, txn, lc, colon } from "../../i18n/index.js";
 import { PETS, PET_MAX_LVL, EGG_CHANCE, petXpNeed, EXPEDITIONS, expeditionMin } from "../../game/pets.js";
 import { describeEffects } from "../../game/talents.js";
 import { activeDayMod } from "../../game/daymods.js";
@@ -48,7 +48,7 @@ export class PetsTab {
       const own = P.owned[p.id], active = P.active === p.id;
       if (!own) {
         // (it. 1366) nom gardé secret, mais son bonus au niveau 1 et sa rareté : un but pour les œufs
-        return `<article class="panel petcard unknown"><div class="detail-head"><div class="petimg">?</div><div>
+        return `<article class="panel petcard unknown" title="${esc(tx("Sort d’un œuf : boss ({0} %), élites ({1} %) ou quêtes.", { 0: Math.round(EGG_CHANCE.boss * 100), 1: Math.round(EGG_CHANCE.elite * 100) }))}"><div class="detail-head"><div class="petimg">?</div><div>
           <div class="nm">???</div><div class="sub">${tx("Pas encore trouvé")}${(p.weight ?? 1) < 1 ? " · " + tx("Rare") : ""}</div></div></div>
           <p class="delta-p" title="${esc(tx("au niveau {0} : {1}", { 0: PET_MAX_LVL, 1: describeEffects(p.eff, PET_MAX_LVL) }))}">${esc(tx("Bonus au niveau 1 : {0}", { 0: describeEffects(p.eff) }))}</p>
           <p class="note">${tx("Sort d’un œuf : boss ({0} %), élites ({1} %) ou quêtes.", { 0: Math.round(EGG_CHANCE.boss * 100), 1: Math.round(EGG_CHANCE.elite * 100) })}</p></article>`;
@@ -58,10 +58,10 @@ export class PetsTab {
       return `<article class="panel petcard${active ? " current" : ""}" title="${esc(p.desc)}"${active ? " data-hs-start" : ""}>
         <div class="detail-head"><img src="${petURL(p.id)}" alt=""><div>
           <div class="nm">${esc(p.name)} <small>${tx("niv. {0}", { 0: own.lvl })}${maxed ? ` (${tx("max")})` : ""}</small></div></div></div>
-        <ul class="lines"><li><span>${tx("Bonus")}</span><span class="delta-p">${esc(describeEffects(p.eff, own.lvl * (petDay && active ? 2 : 1)))}</span></li>
+        <ul class="lines"><li><span>${tx("Bonus")}</span><span class="delta-p" title="${esc(describeEffects(p.eff, own.lvl * (petDay && active ? 2 : 1)) + (maxed ? "" : " · " + tx("Niveau suivant") + colon() + describeEffects(p.eff, own.lvl + 1)))}">${esc(describeEffects(p.eff, own.lvl * (petDay && active ? 2 : 1)))}</span></li>
         ${petDay && active ? `<li class="note petday">${esc(tx("×2 aujourd’hui (Jour des familiers)"))}</li>` : "" /* (it. 1706) le bonus affiché est celui qui s'applique */}
         ${maxed ? "" : `<li><span>${tx("Niveau suivant")}</span><span>${esc(describeEffects(p.eff, own.lvl + 1))}</span></li>`}</ul>
-        ${maxed ? "" : `<div class="kv"><span>${tx("Expérience")}</span><span>${Math.floor(own.xp)} / ${need}</span></div><div class="bar"><i style="width:${(100 * own.xp) / need}%"></i></div>`}
+        ${maxed ? "" : `<div class="kv"><span>${tx("Expérience")}</span><span>${Math.floor(own.xp)} / ${need}</span></div><div class="bar" title="${esc(tx("Expérience") + colon() + Math.floor(own.xp) + " / " + need)}"><i style="width:${(100 * own.xp) / need}%"></i></div>`}
         <div class="row">${active ? `<button disabled>${tx("Compagnon actuel")}</button>` : (this.game.S.pets.exp || {})[p.id] ? "" : `<button data-action="p-set" data-id="${p.id}">${tx("Emmener")}</button>`}</div>
         ${this.expeditionHTML(p, active)}
       </article>`;

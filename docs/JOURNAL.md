@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3443, demande de Victor : « l'onglet familier sur deux lignes horizontal vu le nombre de familiers ») Familiers sur DEUX
+  rangées qui défilent ensemble de côté (grille en colonnes, 250 px) : deux fois plus de familiers visibles (10 à 1280 px). Cartes compactes à
+  hauteur commune (168 px) : « Bonus » caché, « Niveau suivant » et effet entier en bulle du bonus (3 lignes au plus), expérience en barre seule
+  (chiffres en bulle), note des œufs en bulle de la carte. Première mesure : 61 défauts (cartes de hauteurs inégales, jusqu'à 85 px) ; après la
+  hauteur commune : ru, ja, ko, zh, de à 1280/1600, tous états : aucun défaut. Captures fr (dev-data) et ru (6 h). npm test 425, autotest 351/351.
 - 2026-11-29 (it. 3442) 79e succès, « Chercheur d'or (25 pépites) » (S.stats.nuggets ; icône de l'or), 10 langues ; achievements.md, README,
   checklist, POUR-VICTOR à 79. La liste des succès défilait en pl à 1600 px (partie d'une heure, 13 px) : progression en bulle (sauf les trois
   « presque obtenus ») jusqu'à 1855 px de panneau. lang-overflow all 1280/1600/1920 : aucun défaut ; autotest 351/351.
