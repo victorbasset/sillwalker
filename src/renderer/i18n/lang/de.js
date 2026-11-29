@@ -2491,4 +2491,5 @@ export default {
   3616: "Schnapp dir das Goldnugget!",
   3617: "Goldnugget aufheben",
   3618: "Goldnuggets: Ab und zu glänzt ein Nugget hinter deinem Helden am Boden. Klick darauf, bevor es verblasst, und eine schöne Handvoll Gold gehört dir!",
+  3619: "Sternschnuppe oder Goldnugget fangen",
 };

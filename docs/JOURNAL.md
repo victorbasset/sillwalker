@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3440) Moins de clics : la touche F ramasse aussi la pépite d'or (en plus de l'étoile filante) ; libellé des raccourcis mis à jour,
+  10 langues. npm test 425, autotest 351/351, lang-overflow de, ru, pl, pt 1280 : aucun défaut.
 - 2026-11-29 (it. 3439) Mode mini : la pépite d'or y a aussi son bouton, au sol à droite du monstre (à gauche, elle couvrait le héros) ; un clic la
   ramasse (vérifié par mise en scène ; capture). npm test 425, autotest 351/351.
 - 2026-11-29 (it. 3438) « Quoi de neuf » : édition 217 (pépites d'or), 10 langues ; 0.1.14 : notes à 7 nouveautés, pépites en tête du titre, des

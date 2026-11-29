@@ -1109,7 +1109,7 @@ export class Panel {
     const K = [[tx("Changer d’onglet"), "1 … 9, 0, -, ="], [tx("Équiper le meilleur"), "E"], [tx("Vendre ce qui n’améliore pas"), "V"],
       [tx("Ranger le sac"), "S"], [tx("Transmuter les objets inutiles"), "T"], [tx("Réclamer une quête terminée (toutes avec le Bureau des contrats)"), "R"],
       [tx("Confirmer une fenêtre"), tx("Entrée")], [tx("Fermer le panneau"), tx("Échap")], [tx("Réduire en mode mini"), "M"], [tx("Couper / rallumer le son"), "C"], [tx("Couper / rallumer la musique"), "B"],
-      [tx("Acheter le prochain déblocage (s’il est prêt)"), "U"], [tx("Attraper l’étoile filante"), "F"], [tx("Ouvrir le Journal (Statistiques)"), "J"], [tx("Compétences : aller au nœud suivant, l’apprendre"), `Tab · ${tx("Entrée")}`], [tx("Carte : parcourir les zones atteintes, y aller"), `← → ↑ ↓ · ${tx("Entrée")}`],
+      [tx("Acheter le prochain déblocage (s’il est prêt)"), "U"], [tx("Attraper l’étoile filante ou la pépite d’or"), "F"], [tx("Ouvrir le Journal (Statistiques)"), "J"], [tx("Compétences : aller au nœud suivant, l’apprendre"), `Tab · ${tx("Entrée")}`], [tx("Carte : parcourir les zones atteintes, y aller"), `← → ↑ ↓ · ${tx("Entrée")}`],
       // (it. 2119) le libellé disait l'inverse : un clic monte au maximum, Maj n'ajoute qu'un rang (comme « +1 »)
       [tx("Talents : un seul rang (comme « +1 »)"), `${tx("Maj")} + ${tx("Entrée")} / ${tx("clic")}`],
       [tx("Annuler le dernier choix (Talents, Compétences)"), "Z"], [tx("Talents, compétences et sac : se déplacer"), "← → ↑ ↓"]];
@@ -1469,7 +1469,8 @@ export class Panel {
     if (k === "j" && tabOpen(this.game.S, "stats")) { this.tabs.stats.sec = "log"; this.setTab("stats"); return true; } // (it. 1694) le Journal, parti dans les Statistiques
     // (it. 2119) annuler le dernier choix de l'onglet ouvert (Talents : dernier clic ; Compétences : dernier nœud)
     if (k === "z" && (this.tab === "talents" || this.tab === "skills")) { if (this.tab === "talents") this.game.undoTalent(); else this.game.undoSkill(); this.renderAll(); return true; }
-    if (k === "f") return this.game.catchStar(); // (it. 900) attraper l'étoile filante sans viser (Nuée d'étoiles)
+    // (it. 900) attraper l'étoile filante sans viser (Nuée d'étoiles) ; (it. 3440) et la pépite d'or
+    if (k === "f") { const n = this.game.catchNugget(); return this.game.catchStar() || n; }
     if (k === "r") { // réclamer les quêtes terminées : une par appui, toutes avec le Bureau des contrats
       const done = this.game.S.quests.slots.filter((q) => questDone(q));
       if (!done.length) return false;
