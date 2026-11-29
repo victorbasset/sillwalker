@@ -2496,4 +2496,5 @@ export default {
   3621: "Pets: the tab now shows two rows that scroll together, twice as many pets at a glance (each bonus's details on hover). The F key also picks up gold nuggets.",
   3622: "New achievement: “Gold Digger (25 nuggets)”. And when the next level is close (90%), the experience gauge under the level turns gold.",
   3623: "A gold nugget! Click it before it fades!",
+  3624: "Pick up {n} gold nugget|Pick up {n} gold nuggets",
 };

@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3450) Contenu : 23e sorte de quête, « Ramasser N pépites d'or » (3 à 5 ; seulement après une première pépite), 10 langues ; page
+  Steam à 23 sortes de quêtes (10 langues), README, checklist. Test ; npm test 426 ; autotest 351/351 (un échec isolé « proie en meute » au
+  premier passage, sans lien, passé au second : contrôle instable, à surveiller).
 - 2026-11-29 (it. 3449) hud-probe à 1280 px avec les nouveautés du jour (pépites, bannières de série, de jackpot, de record) : partie neuve 0 / 20,
   partie d'une semaine 0 / 239.
 - 2026-11-29 (it. 3448) Découverte : tant qu'aucune pépite n'a été ramassée, le héros dit « Une pépite d'or ! Clique dessus avant qu'elle s'éteigne ! »

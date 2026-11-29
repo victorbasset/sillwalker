@@ -2636,6 +2636,7 @@ export class Game {
     const gold = Math.round(3 * Math.pow(1.25, this.S.best - 1) * NUGGET.gold * (1 + (this.stats().gold || 0) / 100));
     this.S.gold += gold; this.S.stats.goldTotal = (this.S.stats.goldTotal || 0) + gold;
     this.S.stats.nuggets = (+this.S.stats.nuggets || 0) + 1;
+    this.questProgress("nugget", 1); // (it. 3450) quête « Ramasser N pépites d'or »
     this.emit("nuggetCaught", { gold });
     this.log(tx("Pépite d’or ramassée : +{0} or !", { 0: fmt(gold) }));
     this.changed();

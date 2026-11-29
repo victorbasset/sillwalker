@@ -915,6 +915,13 @@ test("quête « expérience du familier » (it. 3333) : avance avec l'expérienc
   g.S.pets.owned.cat.lvl = 10; assert.ok(!QUEST_KINDS.petxp.ok(g.S), "niveau max : exclue");
 });
 
+test("quête « Ramasser N pépites d'or » (it. 3450) : avance au ramassage, proposée seulement après une première pépite", () => {
+  const { QUEST_TEMPLATES } = M_quests_js; const g = new Game(freshState());
+  g.S.stats.nuggets = 0; assert.ok(!QUEST_TEMPLATES.nugget.ok(g.S), "jamais ramassé : pas proposée");
+  const q = { kind: "nugget", goal: 3, progress: 0, reward: { gold: 1 } }; g.S.quests.slots = [q];
+  g.R.nugget = { t: 5 }; g.catchNugget(); assert.equal(q.progress, 1); assert.ok(QUEST_TEMPLATES.nugget.ok(g.S));
+});
+
 test("pépite d'or (it. 3437) : apparaît en jeu, se ramasse d'un clic, disparaît sinon ; jamais pendant l'absence", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); let shown = 0, gone = 0; g.on("nugget", () => shown++); g.on("nuggetGone", () => gone++);
