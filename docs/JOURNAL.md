@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3454) 0.1.14 ENVOYÉE : itch-push.sh (essai de l'AppImage : 2 monstres en 30 s), Médias/dist-itch (SHA256-0.1.14.txt),
+  windows et linux en 0.1.14, mac en traitement ; devlog publié 1817487.
 - 2026-11-29 (it. 3453) SORTIE 0.1.14 préparée : notes RELEASE_0114 (10 nouveautés), version 0.1.14, tests des notes (after: 212), CLAUDE.md
   (0.1.15 prendra after: 220), devlog-0.1.14.html (10 × 10 langues), POUR-VICTOR. npm test 426, autotest 351/351 ; fenêtre de version en russe
   à 1280 px : tient. Envoi par itch-push.sh vers 19 h.
