@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3453) SORTIE 0.1.14 préparée : notes RELEASE_0114 (10 nouveautés), version 0.1.14, tests des notes (after: 212), CLAUDE.md
+  (0.1.15 prendra after: 220), devlog-0.1.14.html (10 × 10 langues), POUR-VICTOR. npm test 426, autotest 351/351 ; fenêtre de version en russe
+  à 1280 px : tient. Envoi par itch-push.sh vers 19 h.
 - 2026-11-29 (it. 3451) REVUE GÉNÉRALE. « Quoi de neuf » 220 (quête des pépites), 10 langues ; notes 0.1.14 à 10 nouveautés. Perf : bande 19,2 %,
   panneau 19,3 %, mini 5,6 %, icône 0,5 % ; lang-overflow all, tous états : aucun défaut.
 - 2026-11-29 (it. 3450) Contenu : 23e sorte de quête, « Ramasser N pépites d'or » (3 à 5 ; seulement après une première pépite), 10 langues ; page

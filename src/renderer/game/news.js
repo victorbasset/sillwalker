@@ -1184,9 +1184,21 @@ const RELEASE_0113 = [
   "Succès : sur un écran de portable, la progression des succès s’affiche au survol (sauf pour les trois presque obtenus), pour que la liste tienne.",
   "Familiers : les familiers encore à découvrir montrent aussi leur bonus au niveau 10, pour savoir ce qu’ils vaudront.",
 ];
+const RELEASE_0114 = [
+  "Pépites d’or : de temps en temps, une pépite brille au sol derrière ton héros. Un clic avant qu’elle s’éteigne, et une belle poignée d’or est à toi !",
+  "Séries de victoires : à partir de 50 victoires d’affilée, chaque palier ouvre aussi un coffre au trésor.",
+  "Retour d’absence : les monstres vaincus et l’or gagné montent sous tes yeux, comme un compteur.",
+  "Montée en puissance : quand ton héros s’équipe d’un meilleur objet, son gain de puissance (▲ +N %) s’affiche au-dessus de lui.",
+  "Son : pendant une série de victoires, le tintement des pièces monte peu à peu (jusqu’à une octave plus haut), et l’or affiché en haut de la bande défile après un gros gain.",
+  "Niveaux ronds : chaque niveau multiple de 25 a sa grande bannière, et les niveaux 100, 200… sont fêtés avec une pluie de pièces et une fanfare.",
+  "Nouveau succès : « Inarrêtable (100 victoires d’affilée) ».",
+  "Familiers : l’onglet passe sur deux rangées qui défilent ensemble, deux fois plus de familiers d’un coup d’œil (le détail de chaque bonus est au survol). La touche F ramasse aussi les pépites d’or.",
+  "Nouveau succès : « Chercheur d’or (25 pépites) ». Et quand le prochain niveau approche (90 %), la jauge d’expérience sous le niveau passe au doré.",
+  "Nouvelle sorte de quête : ramasser des pépites d’or (proposée dès ta première pépite), et le héros te prévient de tes premières pépites.",
+];
 // 0.1.3 distribuée avec l'édition 58, 0.1.4 avec l'édition 101, 0.1.5 avec l'édition 114, 0.1.6 avec l'édition 132, 0.1.7 avec l'édition 152, 0.1.8 avec l'édition 176, 0.1.9 avec l'édition 183, 0.1.10 avec l'édition 189,
-// 0.1.11 avec l'édition 195, 0.1.12 avec l'édition 202, 0.1.13 avec l'édition 212 (NEWS_ID) : la suivante prendra after: 212.
-export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }];
+// 0.1.11 avec l'édition 195, 0.1.12 avec l'édition 202, 0.1.13 avec l'édition 212, 0.1.14 avec l'édition 220 (NEWS_ID) : la suivante prendra after: 220.
+export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }, { version: "0.1.14", after: 212, items: RELEASE_0114 }];
 /** Notes de version à montrer à un joueur qui a lu jusqu'à l'édition `seen` (la plus récente qu'il n'a pas vue), ou null. */
 export function releaseFor(seen = 0) {
   const r = NEWS_RELEASES.filter((x) => seen <= x.after && NEWS_ID > x.after);

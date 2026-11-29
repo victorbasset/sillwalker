@@ -4,6 +4,15 @@ Tenu à jour par les itérations automatiques (it. 1386). Les décisions et les 
 détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 
+## Version 0.1.14 (préparée le 29/11, it. 3453 ; envoi prévu vers 19 h)
+
+- Récompenses (ta demande du 28/11) : pépites d'or à cliquer sur la bande (touche F, aussi en mode mini) ; coffre aux paliers de séries dès 50
+  victoires ; compteurs qui défilent dans le résumé d'absence ; « ▲ +N % » quand un objet rend plus fort ; niveaux ronds fêtés (25, 100…) ;
+  jauge d'expérience dorée à 90 % ; son des pièces qui monte pendant une série.
+- Ta demande du 29/11 : l'onglet Familiers sur deux rangées qui défilent ensemble (cartes compactes, détails en bulle).
+- Contenu : 23e sorte de quête (ramasser des pépites d'or) ; succès Inarrêtable (100 victoires d'affilée) et Chercheur d'or (25 pépites).
+- Steam (si déjà saisi) : page du magasin à 23 sortes de quêtes ; créer les succès STREAK_100 et NUGGETS_25 (79 succès) et téléverser leurs icônes.
+
 ## Version 0.1.13 (envoyée le 28/11 vers 19 h 30, it. 3418, devlog https://victor-basset.itch.io/sillwalker/devlog/1814920)
 
 - Récompenses (ta demande du 28/11, la dopamine d'abord) : Jackpot (une victoire sur 250 rapporte 20 fois son or), séries de victoires
