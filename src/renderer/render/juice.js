@@ -196,7 +196,7 @@ export class Juice {
       const big = lvl % 25 === 0, huge = lvl % 100 === 0;
       this.banner(big ? `✦ ${tx("Niveau {0} !", { 0: lvl })}` : `${tx("Niveau {0} !", { 0: lvl })}`, big ? "#ffd34d" : "#ffe27a", this.s.heroX, big);
       this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffe27a", big ? 18 : 10);
-      if (huge) { this.coins(this.s.heroX + 18, this.ground() - 20, 36, true); this.flash("#ffe9a8", 0.3); }
+      if (huge) { this.coins(this.s.heroX + 18, this.ground() - 20, 20, false); this.flash("#ffe9a8", 0.3); }
     });
     g.on("zoneUp", ({ zone, record }) => {
       if (!record) return;

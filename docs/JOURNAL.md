@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3431) REVUE GÉNÉRALE. Niveau 100 : gerbe réduite (20 pièces, arc bas) : elle cachait la bannière (capture d'un seul événement en fr).
+  Simulations 12 h (graine 7) : guerrier, mage, rôdeur 62 (mur de la zone 62 ; balance.mjs du 28/11 : mêmes valeurs). Perf : bande 19,4 %,
+  panneau 19,6 %, mini 5,2 %, icône 0,8 %. npm test 424.
 - 2026-11-29 (it. 3430) Récompense : niveaux ronds fêtés. Multiple de 25 : grande bannière « ✦ Niveau N ! », plus d'étincelles ; de 100 : aussi une
   gerbe de pièces, un éclair et la fanfare du légendaire ; mode mini : moment dès 50. « Quoi de neuf » 215, 10 langues. npm test 424, autotest 349/349.
 - 2026-11-29 (it. 3429) Préparation de la 0.1.14 : docs/devlog-0.1.14.md (titre provisoire « streak chests and a hero who feels stronger »),
