@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3449) hud-probe à 1280 px avec les nouveautés du jour (pépites, bannières de série, de jackpot, de record) : partie neuve 0 / 20,
+  partie d'une semaine 0 / 239.
 - 2026-11-29 (it. 3448) Découverte : tant qu'aucune pépite n'a été ramassée, le héros dit « Une pépite d'or ! Clique dessus avant qu'elle s'éteigne ! »
   quand elle apparaît (un nouveau joueur sait quoi faire). 10 langues. npm test 425, autotest 351/351.
 - 2026-11-29 (it. 3447) mem-watch 10 min avec pépites, bannières et compteurs : réel 603-610 Mo, plat (30 s → 570 s) : aucune fuite.
