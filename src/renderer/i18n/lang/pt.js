@@ -2505,4 +2505,5 @@ export default {
   3630: "atributos no máximo (1 item a cada {0}).",
   3631: "Item perfeito!",
   3632: "Itens perfeitos encontrados",
+  3633: "Itens perfeitos: cerca de um item a cada 50 sai com os atributos no máximo. Faixa dourada quando cai, ✦ no espaço dele e um contador em Estatísticas.",
 };

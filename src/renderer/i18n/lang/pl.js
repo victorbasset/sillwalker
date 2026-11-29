@@ -2505,4 +2505,5 @@ export default {
   3630: "statystyki na maksimum (1 przedmiot na {0}).",
   3631: "Przedmiot idealny!",
   3632: "Znalezione idealne przedmioty",
+  3633: "Przedmioty idealne: mniej więcej jeden przedmiot na 50 wypada ze statystykami na maksimum. Złoty baner przy zdobyciu, ✦ na polu i licznik w Statystykach.",
 };

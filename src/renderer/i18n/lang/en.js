@@ -2505,4 +2505,5 @@ export default {
   3630: "stats at their maximum (1 item in {0}).",
   3631: "Perfect item!",
   3632: "Perfect items found",
+  3633: "Perfect items: about one item in 50 drops with its stats at their maximum. A golden banner when it drops, ✦ on its slot, and a counter in Statistics.",
 };

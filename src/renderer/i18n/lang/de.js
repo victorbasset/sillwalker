@@ -2505,4 +2505,5 @@ export default {
   3630: "Werte am Maximum (1 von {0} Gegenständen).",
   3631: "Perfekter Gegenstand!",
   3632: "Perfekte Gegenstände gefunden",
+  3633: "Perfekte Gegenstände: Etwa einer von 50 Gegenständen erscheint mit maximalen Werten. Goldenes Banner beim Fund, ✦ auf seinem Feld und ein Zähler in Statistiken.",
 };
