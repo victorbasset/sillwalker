@@ -12,7 +12,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Ta demande du 29/11 : l'onglet Familiers sur deux rangées qui défilent ensemble (cartes compactes, détails en bulle).
 - Contenu : 23e sorte de quête (ramasser des pépites d'or) ; succès Inarrêtable (100 victoires d'affilée) et Chercheur d'or (25 pépites).
 - Fichiers dans Médias/dist-itch (SHA256-0.1.14.txt) ; les trois canaux itch.io en 0.1.14.
-- Steam (si déjà saisi) : page du magasin à 23 sortes de quêtes ; créer les succès STREAK_100 et NUGGETS_25 (79 succès) et téléverser leurs icônes.
+- Steam (si déjà saisi) : page du magasin à 23 sortes de quêtes ; créer les succès STREAK_100 et NUGGETS_25 (79 succès ; puis PERFECT_10, 80e, dans la 0.1.15) et téléverser leurs icônes.
 
 ## Version 0.1.13 (envoyée le 28/11 vers 19 h 30, it. 3418, devlog https://victor-basset.itch.io/sillwalker/devlog/1814920)
 
@@ -496,7 +496,7 @@ Détail : `docs/MONSTRES-VIVANTS.md`. Vidéo envoyée le 17/11 vers 4 h 30 (zone
   11 sortes d'élites (le Colossal, it. 1617) et 19 sortes de quêtes (it. 1375, 1382, 1406, 1452 et 1617).
 - **Succès** : déclarer `CHAMPIONS_25` « Fléau des champions » (it. 1266) et `EXPLOSIVE_25` « Démineur (25 explosifs) »
   (it. 1395), `CHESTS_50` « Pilleur de coffres (50 coffres) » (it. 1430), `POUPOUCE` « Poupouce ?! » (it. 1576), `COLOSSAL_25` « Tombeur de colosses (25 colossaux) » (it. 1622), chacun avec ses deux icônes (`steam/achievement-icons/`) ; renommer `BLESSINGS_ALL` en « Toutes les bénédictions du jour » (était « Dix jours bénis », it. 1293).
-  Liste complète : `steam/achievements.md` (79 succès).
+  Liste complète : `steam/achievements.md` (80 succès).
 
 ## Version 0.1.4 (sortie le 15/11)
 

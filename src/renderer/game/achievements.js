@@ -81,6 +81,7 @@ export const ACHIEVEMENTS = [
   { id: "BOSSES_100",      name: "Tueur de boss (100)", test: (S) => (S.stats.bosses || 0) >= 100 },
   { id: "GOLD_MILLION",    name: "Millionnaire (1 M d’or gagnés)", test: (S) => (S.stats.goldTotal || 0) >= 1e6 },
   { id: "NUGGETS_25",      name: "Chercheur d’or (25 pépites)", test: (S) => (+S.stats.nuggets || 0) >= 25 }, // (it. 3442)
+  { id: "PERFECT_10",      name: "Perfectionniste (10 objets parfaits)", test: (S) => (+S.stats.perfects || 0) >= 10 }, // (it. 3460)
   { id: "STREAK_100",      name: "Inarrêtable (100 victoires d’affilée)", test: (S) => (+S.stats.bestStreak || 0) >= 100 }, // (it. 3432)
   { id: "JACKPOT_10",      name: "Main en or (10 jackpots)", test: (S) => (+S.stats.jackpots || 0) >= 10 }, // (it. 3412)
   { id: "SPEND_1B",        name: "Grand dépensier (1 milliard d’or dépensé)", test: (S) => (+S.stats.spent || 0) >= 1e9 }, // (it. 3393)
@@ -167,6 +168,7 @@ export const ACH_PROGRESS = {
   BOSSES_100: (S) => [S.stats.bosses || 0, 100],
   GOLD_MILLION: (S) => [Math.floor(S.stats.goldTotal || 0), 1e6],
   NUGGETS_25: (S) => [Math.min(25, +S.stats.nuggets || 0), 25],
+  PERFECT_10: (S) => [Math.min(10, +S.stats.perfects || 0), 10],
   STREAK_100: (S) => [Math.min(100, +S.stats.bestStreak || 0), 100],
   JACKPOT_10: (S) => [Math.min(10, +S.stats.jackpots || 0), 10],
   SPEND_1B: (S) => [Math.min(1e9, Math.floor(+S.stats.spent || 0)), 1e9],

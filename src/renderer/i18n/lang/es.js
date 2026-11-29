@@ -2506,4 +2506,5 @@ export default {
   3631: "¡Objeto perfecto!",
   3632: "Objetos perfectos encontrados",
   3633: "Objetos perfectos: más o menos un objeto de cada 50 sale con sus estadísticas al máximo. Pancarta dorada al caer, ✦ en su casilla y un contador en Estadísticas.",
+  3634: "Perfeccionista (10 objetos perfectos)",
 };

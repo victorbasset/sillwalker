@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3460) 80e succès, « Perfectionniste (10 objets parfaits) » (PERFECT_10), progression en bulle, icône Steam (étoile), 10 langues ;
+  steam/achievements.md, README, checklist, POUR-VICTOR. npm test 428, autotest 351/351, lang-overflow all : aucun défaut.
 - 2026-11-29 (it. 3459) lang-overflow all après les objets parfaits : aucun défaut. « Quoi de neuf » 222 (objets parfaits), 10 langues.
 - 2026-11-29 (it. 3458) Butin : OBJET PARFAIT (rules.js PERFECT) : ≈ 1 objet sur 50 sort avec ses statistiques au plafond (principale ×1,3 au lieu de
   0,85-1,15, bonus ×0,85 au lieu de 0,5-0,8 ; la réforge les garde au plafond). Bannière dorée « ✦ Objet parfait ! » et étincelles sur la bande,
