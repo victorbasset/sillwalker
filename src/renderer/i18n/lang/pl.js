@@ -2500,4 +2500,5 @@ export default {
   3625: "Nowy rodzaj zadania: zbieranie samorodków złota (od pierwszego samorodka), a bohater zwraca uwagę na pierwsze samorodki.",
   3626: "Sito poszukiwacza",
   3627: "Samo podnosi samorodki złota, których nie kliknąłeś na czas.",
+  3628: "Nowe odblokowanie (strefa 92), „Sito poszukiwacza”: samo podnosi samorodki złota, których nie kliknąłeś na czas.",
 };

@@ -2500,4 +2500,5 @@ export default {
   3625: "Nuevo tipo de misión: recoger pepitas de oro (se ofrece desde tu primera pepita), y tu héroe te avisa de tus primeras pepitas.",
   3626: "Tamiz del buscador",
   3627: "Recoge solo las pepitas de oro que no clicaste a tiempo.",
+  3628: "Nuevo desbloqueo (zona 92), el «Tamiz del buscador»: recoge solo las pepitas de oro que no clicaste a tiempo.",
 };

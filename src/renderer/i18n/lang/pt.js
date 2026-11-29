@@ -2500,4 +2500,5 @@ export default {
   3625: "Novo tipo de missão: pegar pepitas de ouro (oferecida a partir da sua primeira pepita), e seu herói avisa das primeiras pepitas.",
   3626: "Peneira do garimpeiro",
   3627: "Pega sozinha as pepitas de ouro que você não clicou a tempo.",
+  3628: "Novo desbloqueio (zona 92), a “Peneira do garimpeiro”: pega sozinha as pepitas de ouro que você não clicou a tempo.",
 };

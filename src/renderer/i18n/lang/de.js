@@ -2500,4 +2500,5 @@ export default {
   3625: "Neue Questart: Goldnuggets aufheben (ab deinem ersten Nugget angeboten), und dein Held macht dich auf deine ersten Nuggets aufmerksam.",
   3626: "Goldwäschersieb",
   3627: "Hebt automatisch die Goldnuggets auf, die du nicht rechtzeitig angeklickt hast.",
+  3628: "Neue Freischaltung (Zone 92), das „Goldwäschersieb“: Es hebt automatisch die Goldnuggets auf, die du nicht rechtzeitig angeklickt hast.",
 };

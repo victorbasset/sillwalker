@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3457) lang-overflow all après le Tamis : aucun défaut. « Quoi de neuf » 221 (Tamis d'orpailleur), 10 langues.
 - 2026-11-29 (it. 3456) 28e déblocage, le Tamis d'orpailleur (zone 92, 1,7 T) : ramasse tout seul la pépite d'or oubliée à mi-vie (le clic reste plus
   rapide), comme le Filet à étoiles ; nouvelle icône (batée). 10 langues ; page Steam à 28 automatismes (10 langues), README, checklist. Tests
   (avec et sans le déblocage) ; npm test 427, autotest 351/351 ; capture de la boutique.
