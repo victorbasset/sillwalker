@@ -2495,4 +2495,5 @@ export default {
   3620: "Buscador de oro (25 pepitas)",
   3621: "Mascotas: la pestaña pasa a dos filas que se desplazan juntas, el doble de mascotas de un vistazo (el detalle de cada bonificación al pasar el ratón). La tecla F también recoge las pepitas de oro.",
   3622: "Nuevo logro: «Buscador de oro (25 pepitas)». Y cuando el siguiente nivel está cerca (90 %), la barra de experiencia bajo el nivel se vuelve dorada.",
+  3623: "¡Una pepita de oro! ¡Haz clic antes de que se apague!",
 };

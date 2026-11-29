@@ -2495,4 +2495,5 @@ export default {
   3620: "Garimpeiro (25 pepitas)",
   3621: "Mascotes: a aba agora tem duas fileiras que rolam juntas, o dobro de mascotes num relance (o detalhe de cada bônus ao passar o mouse). A tecla F também pega as pepitas de ouro.",
   3622: "Nova conquista: “Garimpeiro (25 pepitas)”. E quando o próximo nível está perto (90 %), a barra de experiência sob o nível fica dourada.",
+  3623: "Uma pepita de ouro! Clique antes que ela se apague!",
 };

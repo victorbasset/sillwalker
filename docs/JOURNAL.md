@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3448) Découverte : tant qu'aucune pépite n'a été ramassée, le héros dit « Une pépite d'or ! Clique dessus avant qu'elle s'éteigne ! »
+  quand elle apparaît (un nouveau joueur sait quoi faire). 10 langues. npm test 425, autotest 351/351.
 - 2026-11-29 (it. 3447) mem-watch 10 min avec pépites, bannières et compteurs : réel 603-610 Mo, plat (30 s → 570 s) : aucune fuite.
 - 2026-11-29 (it. 3446) « Quoi de neuf » : édition 219 (Chercheur d'or, jauge dorée), 10 langues ; notes 0.1.14 à 9 nouveautés.
 - 2026-11-29 (it. 3445) early-pace (3 graines) : 60 min niveau 37-38, zone 21-22, plus bas qu'hier ; sur 10 graines, actuel 37-42 / zone 21-26

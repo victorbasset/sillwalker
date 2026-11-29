@@ -2495,4 +2495,5 @@ export default {
   3620: "Goldsucher (25 Nuggets)",
   3621: "Begleiter: Der Tab zeigt jetzt zwei Reihen, die zusammen scrollen – doppelt so viele Begleiter auf einen Blick (Details jedes Bonus beim Darüberfahren). Die Taste F hebt auch Goldnuggets auf.",
   3622: "Neuer Erfolg: „Goldsucher (25 Nuggets)“. Und wenn die nächste Stufe nah ist (90 %), wird die Erfahrungsleiste unter der Stufe golden.",
+  3623: "Ein Goldnugget! Klick drauf, bevor es verblasst!",
 };

@@ -3624,5 +3624,6 @@ export const KEYS = [
   "Attraper l’étoile filante ou la pépite d’or",
   "Chercheur d’or (25 pépites)",
   "Familiers : l’onglet passe sur deux rangées qui défilent ensemble, deux fois plus de familiers d’un coup d’œil (le détail de chaque bonus est au survol). La touche F ramasse aussi les pépites d’or.",
-  "Nouveau succès : « Chercheur d’or (25 pépites) ». Et quand le prochain niveau approche (90 %), la jauge d’expérience sous le niveau passe au doré."
+  "Nouveau succès : « Chercheur d’or (25 pépites) ». Et quand le prochain niveau approche (90 %), la jauge d’expérience sous le niveau passe au doré.",
+  "Une pépite d’or ! Clique dessus avant qu’elle s’éteigne !"
 ];

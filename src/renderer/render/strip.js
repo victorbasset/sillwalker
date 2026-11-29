@@ -89,6 +89,7 @@ const SPEECH = {
   colossal: [tx("Il est immense, celui-là…"), tx("Plus il est grand, plus il tombe de haut !")], // (it. 1625) premier Colossal
   relentless: [tx("Plus je le frappe, plus il s’énerve… Finissons-en vite !")], // (it. 3200) premier Acharné
   hexer: [tx("Une aura maléfique… Gare à ses malédictions !")], // (it. 3343) premier Maléfique
+  nuggetFirst: [tx("Une pépite d’or ! Clique dessus avant qu’elle s’éteigne !")], // (it. 3448) tant qu'aucune n'est ramassée
   eliteNew: [tx("Une de plus pour ma collection !"), tx("Celle-là, je ne l’avais jamais battue !")],
   setFull: [tx("Panoplie au complet !"), tx("Tout est assorti, enfin !")], // (it. 1037) palier de 4 pièces
   // (it. 1038) ascension, héros libéré, œuf trouvé
@@ -456,6 +457,8 @@ export class StripRenderer {
     });
 
     g.on("heroDown", () => this.float(this.heroX + 6, 40, "K.O.", "#ff7a6b", true));
+    // (it. 3448) les premières pépites : le héros dit qu'il faut cliquer (tant qu'aucune n'a été ramassée)
+    g.on("nugget", () => { if (!(+(g.S.stats || {}).nuggets > 0)) this.say(SPEECH.nuggetFirst, true); });
     // (it. 3422) meilleur objet équipé : le gain de puissance monte au-dessus du héros
     g.on("powerUp", ({ pct }) => { const t = performance.now(); if (t - (this.powerUpAt || 0) < 1000) return; this.powerUpAt = t; this.float(this.heroX + 6, 30, `▲ ${tx("+{0} puissance", { 0: pct + unit("%") })}`, "#7fe08a", true); });
     // (it. 1867, journée des monstres : comportements de groupe) mort d'un voisin : les suivants de la file sursautent et
