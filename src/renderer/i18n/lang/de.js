@@ -2498,4 +2498,6 @@ export default {
   3623: "Ein Goldnugget! Klick drauf, bevor es verblasst!",
   3624: "{n} Goldnugget aufheben|{n} Goldnuggets aufheben",
   3625: "Neue Questart: Goldnuggets aufheben (ab deinem ersten Nugget angeboten), und dein Held macht dich auf deine ersten Nuggets aufmerksam.",
+  3626: "Goldwäschersieb",
+  3627: "Hebt automatisch die Goldnuggets auf, die du nicht rechtzeitig angeklickt hast.",
 };

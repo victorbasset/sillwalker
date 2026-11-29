@@ -8,6 +8,8 @@ const CLOVER = ["...GG.GG..", "..GGGGGGG.", "..GGgGGGG.", "...GGGGG..", "..GGGgG
 const CHEST = ["..KKKKKKKK..", ".KBBBBBBBBK.", "KBBBBBBBBBBK", "KMMMMYYMMMMK", "KBBBBYYBBBBK", "KBBBBBBBBBBK", "KBBBBBBBBBBK", "KMMMMMMMMMMK", ".KKKKKKKKKK."];
 const EGG = ["....KK....", "...KWWK...", "..KWWSWK..", "..KWWWWK..", ".KWSWWWSK.", ".KWWWWWWK.", ".KWWWSWWK.", "..KWWWWK..", "...KKKK..."];
 const PURSE = ["...KKKK...", "....KK....", "..KYYYYK..", ".KYYYYYYK.", "KYYYDYYYYK", "KYYDYDYYYK", "KYYYDYYYYK", ".KYYYYYYK.", "..KKKKKK.."];
+// (it. 3456) batée d'orpailleur (Tamis d'orpailleur) : bord de bois, fond de tamis, pépites
+const SIEVE = ["..........", "..Y...W...", ".YWY..YY..", "KKKKKKKKKK", "KBMBMBMBMK", ".KBMBMBMK.", "..KBMBMK..", "...KKKK...", ".........."];
 const BAG = ["...KKKK...", "..K....K..", ".KBBBBBBK.", "KBBMMMMBBK", "KBBMYYMBBK", "KBBBBBBBBK", "KBBBBBBBBK", "KBBBBBBBBK", ".KKKKKKKK."];
 const SWORD = [".........W", "........WK", ".......WK.", "......WK..", ".....WK...", "..Y.WK....", "...YK.....", "..GKY.....", ".G........"];
 const SHIELD = ["KKKKKKKKK", "KMMMMMMMK", "KMRRYRRMK", "KMRRYRRMK", "KMYYYYYMK", "KMRRYRRMK", ".KMRYRMK.", "..KMMMK..", "...KKK..."];
@@ -62,6 +64,7 @@ export const SHOP_ICON_DEFS = {
   chest_royal: [CHEST, { B: "#7a3a8a", M: "#e9b949", Y: "#fff6c8" }],
   egg:     [EGG, { W: "#f4ecd8", S: "#5fae4a" }],
   ws_gold: [PURSE, { Y: "#ffd34d", D: "#c99a1a" }],
+  sieve:   [SIEVE, { B: "#a8703a", M: "#6b4a2b", Y: "#ffd34d", W: "#fff6c8" }],
   bag:     [BAG, { B: "#8a5a2b", M: "#5c3a1a", Y: "#e9b949" }],
   ws_atk:  [SWORD, { W: "#dfe7ef", Y: "#e9b949", G: "#6b4a2b" }],
   ws_hp:   [SHIELD, { M: "#9aa3ad", R: "#c0392b", Y: "#e9b949" }],

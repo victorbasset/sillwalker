@@ -2498,4 +2498,6 @@ export default {
   3623: "¡Una pepita de oro! ¡Haz clic antes de que se apague!",
   3624: "Recoger {n} pepita de oro|Recoger {n} pepitas de oro",
   3625: "Nuevo tipo de misión: recoger pepitas de oro (se ofrece desde tu primera pepita), y tu héroe te avisa de tus primeras pepitas.",
+  3626: "Tamiz del buscador",
+  3627: "Recoge solo las pepitas de oro que no clicaste a tiempo.",
 };

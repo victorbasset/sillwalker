@@ -3627,5 +3627,7 @@ export const KEYS = [
   "Nouveau succès : « Chercheur d’or (25 pépites) ». Et quand le prochain niveau approche (90 %), la jauge d’expérience sous le niveau passe au doré.",
   "Une pépite d’or ! Clique dessus avant qu’elle s’éteigne !",
   "Ramasser {n} pépite d’or|Ramasser {n} pépites d’or",
-  "Nouvelle sorte de quête : ramasser des pépites d’or (proposée dès ta première pépite), et le héros te prévient de tes premières pépites."
+  "Nouvelle sorte de quête : ramasser des pépites d’or (proposée dès ta première pépite), et le héros te prévient de tes premières pépites.",
+  "Tamis d’orpailleur",
+  "Ramasse tout seul les pépites d’or que tu n’as pas cliquées à temps."
 ];

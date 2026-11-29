@@ -2498,4 +2498,6 @@ export default {
   3623: "A gold nugget! Click it before it fades!",
   3624: "Pick up {n} gold nugget|Pick up {n} gold nuggets",
   3625: "New quest type: pick up gold nuggets (offered once you've found your first one), and your hero points out your first nuggets.",
+  3626: "Prospector's Sieve",
+  3627: "Automatically picks up the gold nuggets you didn't click in time.",
 };

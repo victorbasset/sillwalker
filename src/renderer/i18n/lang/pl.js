@@ -2498,4 +2498,6 @@ export default {
   3623: "Samorodek złota! Kliknij, zanim zgaśnie!",
   3624: "Zbierz {n} samorodek złota|Zbierz {n} samorodki złota|Zbierz {n} samorodków złota",
   3625: "Nowy rodzaj zadania: zbieranie samorodków złota (od pierwszego samorodka), a bohater zwraca uwagę na pierwsze samorodki.",
+  3626: "Sito poszukiwacza",
+  3627: "Samo podnosi samorodki złota, których nie kliknąłeś na czas.",
 };

@@ -26,6 +26,8 @@ export const UNLOCKS = [
   { id: "foreman",     price: 4e9, zone: 65,  icon: "clock",    name: "Contremaître", desc: "Achète tout seul l’amélioration d’atelier la moins chère, tant qu’elle coûte moins d’un dixième de ton or (option)." },
   { id: "transmute",   price: 1.6e10, zone: 72,  icon: "cauldron", name: "Creuset du transmutateur", desc: "Transforme 3 objets inutiles en 1 objet de la rareté au-dessus." },
   { id: "autoLevel",   price: 3.4e11, zone: 85,  icon: "keys",     name: "Grimoire de l’éveil",      desc: "À chaque niveau, les points se dépensent tout seuls (option)." },
+  // (it. 3456) les pépites d'or (it. 3437) ramassées toutes seules à mi-vie, comme le Filet à étoiles
+  { id: "nuggetSieve", price: 1.7e12, zone: 92, icon: "sieve",  name: "Tamis d’orpailleur",       desc: "Ramasse tout seul les pépites d’or que tu n’as pas cliquées à temps." },
   { id: "armsValet",   price: 1.1e13, zone: 100, icon: "ws_atk",   name: "Valet d’armes",            desc: "Équipe tout seul un objet plus puissant dès qu’il tombe (option)." },
   { id: "masterForge", price: 3.5e14, zone: 115, icon: "hammer",   name: "Maître de forge",          desc: "Forge tout seul l’équipement porté avec l’or en trop (option)." },
   { id: "charmKeeper", price: 2e15, zone: 122, icon: "talisman",    name: "Porte-talisman",           desc: "Face à un boss qui maudit ou empoisonne, équipe tout seul le Talisman de pureté du sac, puis remet l’objet d’avant." },

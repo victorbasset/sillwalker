@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3456) 28e déblocage, le Tamis d'orpailleur (zone 92, 1,7 T) : ramasse tout seul la pépite d'or oubliée à mi-vie (le clic reste plus
+  rapide), comme le Filet à étoiles ; nouvelle icône (batée). 10 langues ; page Steam à 28 automatismes (10 langues), README, checklist. Tests
+  (avec et sans le déblocage) ; npm test 427, autotest 351/351 ; capture de la boutique.
 - 2026-11-29 (it. 3454) 0.1.14 ENVOYÉE : itch-push.sh (essai de l'AppImage : 2 monstres en 30 s), Médias/dist-itch (SHA256-0.1.14.txt),
   windows et linux en 0.1.14, mac en traitement ; devlog publié 1817487.
 - 2026-11-29 (it. 3453) SORTIE 0.1.14 préparée : notes RELEASE_0114 (10 nouveautés), version 0.1.14, tests des notes (after: 212), CLAUDE.md
@@ -10443,7 +10446,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- FAIT (it. 3437) P2 (it. 3432) Pépites d'or à cliquer sur la bande (récompense variable qu'on va chercher, comme les étoiles filantes : events.js STAR,
+- FAIT (it. 3437 ; ramassage automatique : Tamis d'orpailleur, it. 3456) P2 (it. 3432) Pépites d'or à cliquer sur la bande (récompense variable qu'on va chercher, comme les étoiles filantes : events.js STAR,
   game.catchStar, juice.spawnStar « star hit ») : toutes les 3 à 6 min, une pépite brille au sol 8 s ; un clic = ≈ 30 fois l'or d'un monstre,
   son et pièces. À faire hors jour de sortie : élément .hit (clickthrough), mode mini, autotest, déblocage pour l'attraper tout seul ?
 - CLOS (it. 3392 : cause trouvée, pas de réglage) P2 (it. 3391) Samouraï +3,7 zones depuis la rotation des capacités de boss (Ignifugé, it. 3383) : 70,0 sur 7 graines (moyenne des héros 65,1 ;

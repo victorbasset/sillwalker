@@ -925,12 +925,25 @@ test("quête « Ramasser N pépites d'or » (it. 3450) : avance au ramassage, pr
 test("pépite d'or (it. 3437) : apparaît en jeu, se ramasse d'un clic, disparaît sinon ; jamais pendant l'absence", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); let shown = 0, gone = 0; g.on("nugget", () => shown++); g.on("nuggetGone", () => gone++);
+  delete g.S.unlocks.nuggetSieve; // (it. 3456) sans le Tamis d'orpailleur (testé à part)
   g.R.mode = "fight"; g.R.nuggetT = 0.01; g.tickEvents(0.05);
   assert.equal(shown, 1); assert.ok(g.R.nugget);
   const g0 = g.S.gold; assert.ok(g.catchNugget()); assert.ok(g.S.gold > g0, "or gagné"); assert.equal(g.S.stats.nuggets, 1);
   assert.equal(g.catchNugget(), false, "plus rien à ramasser");
   g.R.nuggetT = 0.01; g.tickEvents(0.05); g.tickEvents(NUGGET.life + 1); assert.equal(gone, 1, "manquée : elle disparaît");
   g.R.mode = "dead"; g.R.nugget = null; g.R.nuggetT = 0.01; const s0 = shown; g.tickEvents(0.05); assert.equal(shown, s0, "héros à terre : pas de pépite");
+});
+
+test("Tamis d'orpailleur (it. 3456) : la pépite oubliée est ramassée à mi-vie, pas avant ; rien sans le déblocage", () => {
+  const { NUGGET } = M_events_js;
+  for (const has of [true, false]) {
+    const g = new Game(freshState()); if (!has) delete g.S.unlocks.nuggetSieve; else g.S.unlocks.nuggetSieve = true;
+    g.R.mode = "fight"; g.R.nugget = { t: NUGGET.life }; g.S.stats.nuggets = 0; const g0 = g.S.gold;
+    g.tickEvents(NUGGET.life / 2 - 0.5); assert.ok(g.R.nugget, "encore au sol avant la mi-vie");
+    g.tickEvents(1);
+    if (has) { assert.equal(g.R.nugget, null); assert.equal(g.S.stats.nuggets, 1); assert.ok(g.S.gold > g0); }
+    else { assert.ok(g.R.nugget, "sans le Tamis : toujours là"); assert.equal(g.S.stats.nuggets, 0); }
+  }
 });
 
 test("gain de puissance à l'équipement (it. 3422) : annoncé dès +1 %, pas pour un objet moins bon", () => {

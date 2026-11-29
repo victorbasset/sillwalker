@@ -2459,7 +2459,12 @@ export class Game {
   tickEvents(dt) {
     const R = this.R;
     // (it. 3437) Pépite d'or : brille au sol quelques secondes, un clic la ramasse (seulement en jeu, pas pendant l'absence)
-    if (R.nugget) { R.nugget.t -= dt; if (R.nugget.t <= 0) { R.nugget = null; this.emit("nuggetGone"); } }
+    if (R.nugget) {
+      R.nugget.t -= dt;
+      // (it. 3456) Tamis d'orpailleur : la pépite oubliée est ramassée à mi-vie (le clic reste plus rapide)
+      if (R.nugget.t <= NUGGET.life / 2 && hasUnlock(this.S, "nuggetSieve")) this.catchNugget();
+      else if (R.nugget.t <= 0) { R.nugget = null; this.emit("nuggetGone"); }
+    }
     else if (R.mode === "fight" || R.mode === "walk") { if ((R.nuggetT = (R.nuggetT ?? NUGGET.maxS) - dt) <= 0) { R.nuggetT = NUGGET.minS + rand() * (NUGGET.maxS - NUGGET.minS); R.nugget = { t: NUGGET.life }; this.emit("nugget"); } }
     for (const id in R.events) {
       if (R.events[id] <= 0) continue;
