@@ -2497,4 +2497,5 @@ export default {
   3622: "Nuevo logro: «Buscador de oro (25 pepitas)». Y cuando el siguiente nivel está cerca (90 %), la barra de experiencia bajo el nivel se vuelve dorada.",
   3623: "¡Una pepita de oro! ¡Haz clic antes de que se apague!",
   3624: "Recoger {n} pepita de oro|Recoger {n} pepitas de oro",
+  3625: "Nuevo tipo de misión: recoger pepitas de oro (se ofrece desde tu primera pepita), y tu héroe te avisa de tus primeras pepitas.",
 };

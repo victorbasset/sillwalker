@@ -2497,4 +2497,5 @@ export default {
   3622: "New achievement: “Gold Digger (25 nuggets)”. And when the next level is close (90%), the experience gauge under the level turns gold.",
   3623: "A gold nugget! Click it before it fades!",
   3624: "Pick up {n} gold nugget|Pick up {n} gold nuggets",
+  3625: "New quest type: pick up gold nuggets (offered once you've found your first one), and your hero points out your first nuggets.",
 };

@@ -2497,4 +2497,5 @@ export default {
   3622: "Nowe osiągnięcie: „Poszukiwacz złota (25 samorodków)”. A gdy następny poziom jest blisko (90 %), pasek doświadczenia pod poziomem staje się złoty.",
   3623: "Samorodek złota! Kliknij, zanim zgaśnie!",
   3624: "Zbierz {n} samorodek złota|Zbierz {n} samorodki złota|Zbierz {n} samorodków złota",
+  3625: "Nowy rodzaj zadania: zbieranie samorodków złota (od pierwszego samorodka), a bohater zwraca uwagę na pierwsze samorodki.",
 };

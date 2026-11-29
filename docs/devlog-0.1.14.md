@@ -20,4 +20,4 @@ Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Repr
 **Titre :** Sillwalker 0.1.14 : des pépites d’or, des coffres de série et un héros qui se sent plus fort
 
 Nouveautés retenues pour RELEASE_0114 (éditions, indice) : 213·0 coffres aux paliers de série, 213·1 compteurs du retour, 213·2 gain de
-puissance, 214·0 pièces qui montent et or qui défile, 215·0 niveaux ronds fêtés, 216·0 succès Inarrêtable, 217·0 pépites d’or, 218·0 Familiers sur deux rangées et touche F, 219·0 Chercheur d’or et jauge dorée. Plus les éditions parues d'ici 18 h (au moins 6 nouveautés).
+puissance, 214·0 pièces qui montent et or qui défile, 215·0 niveaux ronds fêtés, 216·0 succès Inarrêtable, 217·0 pépites d’or, 218·0 Familiers sur deux rangées et touche F, 219·0 Chercheur d’or et jauge dorée, 220·0 quête des pépites. Plus les éditions parues d'ici 18 h (au moins 6 nouveautés).

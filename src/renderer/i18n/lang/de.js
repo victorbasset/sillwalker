@@ -2497,4 +2497,5 @@ export default {
   3622: "Neuer Erfolg: „Goldsucher (25 Nuggets)“. Und wenn die nächste Stufe nah ist (90 %), wird die Erfahrungsleiste unter der Stufe golden.",
   3623: "Ein Goldnugget! Klick drauf, bevor es verblasst!",
   3624: "{n} Goldnugget aufheben|{n} Goldnuggets aufheben",
+  3625: "Neue Questart: Goldnuggets aufheben (ab deinem ersten Nugget angeboten), und dein Held macht dich auf deine ersten Nuggets aufmerksam.",
 };

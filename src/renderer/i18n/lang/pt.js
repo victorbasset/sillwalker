@@ -2497,4 +2497,5 @@ export default {
   3622: "Nova conquista: “Garimpeiro (25 pepitas)”. E quando o próximo nível está perto (90 %), a barra de experiência sob o nível fica dourada.",
   3623: "Uma pepita de ouro! Clique antes que ela se apague!",
   3624: "Pegar {n} pepita de ouro|Pegar {n} pepitas de ouro",
+  3625: "Novo tipo de missão: pegar pepitas de ouro (oferecida a partir da sua primeira pepita), e seu herói avisa das primeiras pepitas.",
 };
