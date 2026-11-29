@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3447) mem-watch 10 min avec pépites, bannières et compteurs : réel 603-610 Mo, plat (30 s → 570 s) : aucune fuite.
 - 2026-11-29 (it. 3446) « Quoi de neuf » : édition 219 (Chercheur d'or, jauge dorée), 10 langues ; notes 0.1.14 à 9 nouveautés.
 - 2026-11-29 (it. 3445) early-pace (3 graines) : 60 min niveau 37-38, zone 21-22, plus bas qu'hier ; sur 10 graines, actuel 37-42 / zone 21-26
   contre 36-43 / 21-26 avant l'Ignifugé (b22d9da8, worktree) : même plage, les 3 graines tombaient bas. Rien à régler.
