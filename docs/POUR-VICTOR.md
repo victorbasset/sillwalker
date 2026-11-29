@@ -11,7 +11,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   jauge d'expérience dorée à 90 % ; son des pièces qui monte pendant une série.
 - Ta demande du 29/11 : l'onglet Familiers sur deux rangées qui défilent ensemble (cartes compactes, détails en bulle).
 - Contenu : 23e sorte de quête (ramasser des pépites d'or) ; succès Inarrêtable (100 victoires d'affilée) et Chercheur d'or (25 pépites).
-- Fichiers dans Médias/dist-itch (SHA256-0.1.14.txt) ; canaux windows et linux en 0.1.14 (mac en traitement chez itch.io).
+- Fichiers dans Médias/dist-itch (SHA256-0.1.14.txt) ; les trois canaux itch.io en 0.1.14.
 - Steam (si déjà saisi) : page du magasin à 23 sortes de quêtes ; créer les succès STREAK_100 et NUGGETS_25 (79 succès) et téléverser leurs icônes.
 
 ## Version 0.1.13 (envoyée le 28/11 vers 19 h 30, it. 3418, devlog https://victor-basset.itch.io/sillwalker/devlog/1814920)
