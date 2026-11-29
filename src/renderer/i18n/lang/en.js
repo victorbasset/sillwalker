@@ -2492,4 +2492,5 @@ export default {
   3617: "Pick up the gold nugget",
   3618: "Gold nuggets: now and then, a nugget glints on the ground behind your hero. Click it before it fades and a nice handful of gold is yours!",
   3619: "Catch the shooting star or the gold nugget",
+  3620: "Gold Digger (25 nuggets)",
 };

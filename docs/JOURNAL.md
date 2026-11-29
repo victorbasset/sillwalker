@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-29 (it. 3442) 79e succès, « Chercheur d'or (25 pépites) » (S.stats.nuggets ; icône de l'or), 10 langues ; achievements.md, README,
+  checklist, POUR-VICTOR à 79. La liste des succès défilait en pl à 1600 px (partie d'une heure, 13 px) : progression en bulle (sauf les trois
+  « presque obtenus ») jusqu'à 1855 px de panneau. lang-overflow all 1280/1600/1920 : aucun défaut ; autotest 351/351.
 - 2026-11-29 (it. 3441) REVUE GÉNÉRALE. --crawl partie d'une semaine en allemand : 1 012 clics, 0 erreur ; lang-overflow all, tous états : aucun
   défaut. Rien pour « Idées ».
 - 2026-11-29 (it. 3440) Moins de clics : la touche F ramasse aussi la pépite d'or (en plus de l'étoile filante) ; libellé des raccourcis mis à jour,

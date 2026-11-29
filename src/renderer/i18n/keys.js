@@ -3621,5 +3621,6 @@ export const KEYS = [
   "Ramasse la pépite d’or !",
   "Ramasser la pépite d’or",
   "Pépites d’or : de temps en temps, une pépite brille au sol derrière ton héros. Un clic avant qu’elle s’éteigne, et une belle poignée d’or est à toi !",
-  "Attraper l’étoile filante ou la pépite d’or"
+  "Attraper l’étoile filante ou la pépite d’or",
+  "Chercheur d’or (25 pépites)"
 ];

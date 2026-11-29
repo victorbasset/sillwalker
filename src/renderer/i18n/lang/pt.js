@@ -2492,4 +2492,5 @@ export default {
   3617: "Pegar a pepita de ouro",
   3618: "Pepitas de ouro: de vez em quando, uma pepita brilha no chão atrás do seu herói. Clique antes que ela se apague e um bom punhado de ouro é seu!",
   3619: "Pegar a estrela cadente ou a pepita de ouro",
+  3620: "Garimpeiro (25 pepitas)",
 };
