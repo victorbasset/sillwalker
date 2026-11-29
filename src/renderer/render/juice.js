@@ -183,6 +183,8 @@ export class Juice {
       if (mon.boss) this.flash("#ffe9a8", 0.3);
     });
     // (it. 3409) Record de coup : bannière et étincelles au-dessus du monstre
+    // (it. 3458) objet parfait : bannière dorée et étincelles au-dessus du monstre vaincu
+    g.on("perfectItem", () => { this.banner(`✦ ${tx("Objet parfait !")}`, "#ffd34d", this.s.monX(), true); this.sparkles(this.s.monX() + 10, this.ground() - 30, "#ffd34d", 14); });
     g.on("hitRecord", ({ dmg }) => { this.banner(`💥 ${tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })}`, "#ff7a6b", this.s.monX(), true); this.sparkles(this.s.monX() + 10, this.ground() - 40, "#ff7a6b", 10); });
     // (it. 3406) Série de victoires : bannière à chaque palier (plus grande à partir de 100), étincelles ; série perdue : dite sobrement
     g.on("streak", ({ n }) => { this.banner(`🔥 ${txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })}`, n >= 100 ? "#ff9a3a" : "#ffc76b", this.s.heroX + 60, n >= 100); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ff9a3a", n >= 100 ? 14 : 8); });

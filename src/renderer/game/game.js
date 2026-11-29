@@ -1189,6 +1189,8 @@ export class Game {
     const it = this.decorate(rollItem(this.S.nextId++, zone, minRarity));
     this.S.stats.items = (this.S.stats.items || 0) + 1;
     if (it.r === LEGENDARY && ++this.S.stats.legendaries === 1) this.milestone("leg");
+    // (it. 3458) objet parfait (rules.js PERFECT) : compté et fêté (bannière, son, mode mini)
+    if (it.perfect) { this.S.stats.perfects = (+this.S.stats.perfects || 0) + 1; this.emit("perfectItem", { item: it }); }
     const newPower = it.power && !(this.S.powersSeen || {})[it.power];
     const fresh = codexRecord(this.S, it);
     if (newPower) this.log(`${tx("Nouveau pouvoir légendaire découvert : {0} !", { 0: POWER_INDEX[it.power]?.name || it.power })}`);

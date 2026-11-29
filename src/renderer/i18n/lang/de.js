@@ -2501,4 +2501,8 @@ export default {
   3626: "Goldwäschersieb",
   3627: "Hebt automatisch die Goldnuggets auf, die du nicht rechtzeitig angeklickt hast.",
   3628: "Neue Freischaltung (Zone 92), das „Goldwäschersieb“: Es hebt automatisch die Goldnuggets auf, die du nicht rechtzeitig angeklickt hast.",
+  3629: "Perfekter Gegenstand",
+  3630: "Werte am Maximum (1 von {0} Gegenständen).",
+  3631: "Perfekter Gegenstand!",
+  3632: "Perfekte Gegenstände gefunden",
 };

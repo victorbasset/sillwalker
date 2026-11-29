@@ -2501,4 +2501,8 @@ export default {
   3626: "Sito poszukiwacza",
   3627: "Samo podnosi samorodki złota, których nie kliknąłeś na czas.",
   3628: "Nowe odblokowanie (strefa 92), „Sito poszukiwacza”: samo podnosi samorodki złota, których nie kliknąłeś na czas.",
+  3629: "Przedmiot idealny",
+  3630: "statystyki na maksimum (1 przedmiot na {0}).",
+  3631: "Przedmiot idealny!",
+  3632: "Znalezione idealne przedmioty",
 };

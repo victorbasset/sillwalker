@@ -2501,4 +2501,8 @@ export default {
   3626: "Peneira do garimpeiro",
   3627: "Pega sozinha as pepitas de ouro que você não clicou a tempo.",
   3628: "Novo desbloqueio (zona 92), a “Peneira do garimpeiro”: pega sozinha as pepitas de ouro que você não clicou a tempo.",
+  3629: "Item perfeito",
+  3630: "atributos no máximo (1 item a cada {0}).",
+  3631: "Item perfeito!",
+  3632: "Itens perfeitos encontrados",
 };

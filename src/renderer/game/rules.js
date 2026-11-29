@@ -48,18 +48,22 @@ export function rollRarity(min = 0) {
 }
 
 /** Crée un objet. `id` est fourni par l'appelant (compteur de la sauvegarde). */
+/** (it. 3458) Objet parfait : environ 1 objet sur 50 sort avec ses statistiques au plafond (principale ×1,3 au lieu de 0,85-1,15,
+ *  bonus ×0,85 au lieu de 0,5-0,8) : une surprise de butin, fêtée à sa chute (game.newItem, « perfectItem »). */
+export const PERFECT = { oneIn: 50, main: 1.3, affix: 0.85 };
 export function rollItem(id, zone, minRarity = 0) {
   const slot = pick(SLOT_KEYS);
   const r = rollRarity(minRarity);
   const rar = RARITIES[r];
   const il = Math.max(1, zone + (rand() < 0.3 ? 1 : 0));
   const main = SLOTS[slot].main;
+  const perfect = rand() < 1 / PERFECT.oneIn;
   const st = {};
-  st[main] = Math.round(mainValue(main, il) * (SLOTS[slot].scale || 1) * rar.mult * rnd(0.85, 1.15) * 10) / 10;
+  st[main] = Math.round(mainValue(main, il) * (SLOTS[slot].scale || 1) * rar.mult * (perfect ? PERFECT.main : rnd(0.85, 1.15)) * 10) / 10;
   const pool = shuffled(Object.keys(STAT_NAMES).filter((k) => k !== main));
   for (let i = 0; i < rar.affixes; i++) {
     const k = pool[i];
-    st[k] = Math.round(affixValue(k, il) * rar.mult * rnd(0.5, 0.8) * 10) / 10;
+    st[k] = Math.round(affixValue(k, il) * rar.mult * (perfect ? PERFECT.affix : rnd(0.5, 0.8)) * 10) / 10;
   }
   const bi = Math.floor(rand() * ITEM_BASES[slot].length), base = ITEM_BASES[slot][bi];
   const { mat } = materialFor(base.kind, il);
@@ -71,6 +75,7 @@ export function rollItem(id, zone, minRarity = 0) {
   const color = base.kind === "cloth" || base.kind === "leather" ? (r >= 2 ? DYES[r] : mat.color) : mat.color;
   const it = { id, slot, r, il, plus: 0, st, name, icon: base.icon, kind: base.kind, color, base: slot + ":" + base.n };
   if (set) it.set = set;
+  if (perfect) it.perfect = true;
   return it;
 }
 
@@ -81,7 +86,8 @@ export function rerollAffixes(it) {
   const pool = shuffled(Object.keys(STAT_NAMES).filter((k) => k !== main));
   for (let i = 0; i < rar.affixes; i++) {
     const k = pool[i];
-    st[k] = Math.round(affixValue(k, it.il) * rar.mult * rnd(0.5, 0.8) * 10) / 10;
+    // (it. 3458) un objet parfait le reste à la réforge : ses nouveaux bonus aussi au plafond
+    st[k] = Math.round(affixValue(k, it.il) * rar.mult * (it.perfect ? PERFECT.affix : rnd(0.5, 0.8)) * 10) / 10;
   }
   it.st = st;
   return it;

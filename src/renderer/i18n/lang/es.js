@@ -2501,4 +2501,8 @@ export default {
   3626: "Tamiz del buscador",
   3627: "Recoge solo las pepitas de oro que no clicaste a tiempo.",
   3628: "Nuevo desbloqueo (zona 92), el «Tamiz del buscador»: recoge solo las pepitas de oro que no clicaste a tiempo.",
+  3629: "Objeto perfecto",
+  3630: "estadísticas al máximo (1 objeto de cada {0}).",
+  3631: "¡Objeto perfecto!",
+  3632: "Objetos perfectos encontrados",
 };

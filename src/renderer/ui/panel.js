@@ -13,7 +13,7 @@ import { shopIconURL, spellIconURL, relicIconURL } from "../render/shopart.js";
 import { classSpells, spellRank } from "../game/spells.js";
 import { dayModNotes } from "./daymodnotes.js";
 import { RARITIES, LEGENDARY, SLOTS, SLOT_KEYS, STAT_NAMES, KILLS_PER_ZONE, MAX_PLUS, DROP_CHANCE, MONSTERS, ELITE, CHAMPION, POUPOUCE } from "../game/data.js";
-import { forgeCost, reforgeCost, levelUpCost, sellValue, monsterBase, itemMult, earlyPace, power as heroPower, powerSources, zoneDef } from "../game/rules.js";
+import { forgeCost, reforgeCost, levelUpCost, sellValue, monsterBase, itemMult, earlyPace, power as heroPower, powerSources, zoneDef, PERFECT } from "../game/rules.js";
 import { CONSUMABLES } from "../game/shop.js";
 import { EXPEDITIONS } from "../game/pets.js";
 import { fmt, fmtShort, fmtFull, fmtStat, esc, NB, dec, unit, listJoin , uH, uMin, uS, durText } from "../game/format.js";
@@ -53,6 +53,8 @@ const $ = (root, s) => root.querySelector(s);
 export const power = (it, equip) => {
   const p = it.power && POWER_INDEX[it.power];
   let out = p ? `<p class="power"><b>★ ${esc(p.name)}</b>${colon()}${esc(describeEffects(p.eff))}</p>` : "";
+  // (it. 3458) objet parfait : statistiques tirées au plafond
+  if (it.perfect) out = `<p class="power perfect"><b>✦ ${tx("Objet parfait")}</b>${colon()}${esc(tx("statistiques au maximum (1 objet sur {0}).", { 0: PERFECT.oneIn }))}</p>` + out;
   const st = it.set && SETS[it.set];
   if (st) {
     const n = equip ? setCounts(equip)[it.set] || 0 : 0;
@@ -841,7 +843,7 @@ export class Panel {
     const up = from === "bag" && this.game.isUpgrade(it);
     return `<button class="slot rb${it.r}${sel ? " sel" : ""}" draggable="true" data-action="sel" data-from="${from}" ${from === "bag" ? `data-id="${it.id}"` : `data-slot="${slotKey}"`}
       aria-label="${esc(itemName(it))}${csep()}${RARITIES[it.r].name}${up ? tx(", amélioration") : ""}">
-      <img src="${itemIconURL(it)}" alt="">${RARITY_PIP[it.r] ? `<span class="rpip" aria-hidden="true">${RARITY_PIP[it.r]}</span>` : ""}${it.plus ? `<span class="plus">+${it.plus}</span>` : ""}${up ? `<span class="up" aria-hidden="true">▲</span>` : ""}${it.set && SETS[it.set] ? `<span class="setmark tint" style="--c:${SETS[it.set].color}" aria-hidden="true">◆</span>` : ""}</button>`;
+      <img src="${itemIconURL(it)}" alt="">${RARITY_PIP[it.r] ? `<span class="rpip" aria-hidden="true">${RARITY_PIP[it.r]}</span>` : ""}${it.plus ? `<span class="plus">+${it.plus}</span>` : ""}${up ? `<span class="up" aria-hidden="true">▲</span>` : ""}${it.perfect ? `<span class="perfmark" aria-hidden="true">✦</span>` : ""}${it.set && SETS[it.set] ? `<span class="setmark tint" style="--c:${SETS[it.set].color}" aria-hidden="true">◆</span>` : ""}</button>`;
   }
 
   /** Survol d'un emplacement : infobulle avec statistiques et comparaison. */

@@ -3630,5 +3630,9 @@ export const KEYS = [
   "Nouvelle sorte de quête : ramasser des pépites d’or (proposée dès ta première pépite), et le héros te prévient de tes premières pépites.",
   "Tamis d’orpailleur",
   "Ramasse tout seul les pépites d’or que tu n’as pas cliquées à temps.",
-  "Nouveau déblocage (zone 92), le « Tamis d’orpailleur » : il ramasse tout seul les pépites d’or que tu n’as pas cliquées à temps."
+  "Nouveau déblocage (zone 92), le « Tamis d’orpailleur » : il ramasse tout seul les pépites d’or que tu n’as pas cliquées à temps.",
+  "Objet parfait",
+  "statistiques au maximum (1 objet sur {0}).",
+  "Objet parfait !",
+  "Objets parfaits trouvés"
 ];

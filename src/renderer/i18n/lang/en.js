@@ -2501,4 +2501,8 @@ export default {
   3626: "Prospector's Sieve",
   3627: "Automatically picks up the gold nuggets you didn't click in time.",
   3628: "New unlock (zone 92), the “Prospector's Sieve”: it automatically picks up the gold nuggets you didn't click in time.",
+  3629: "Perfect item",
+  3630: "stats at their maximum (1 item in {0}).",
+  3631: "Perfect item!",
+  3632: "Perfect items found",
 };

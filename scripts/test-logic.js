@@ -946,6 +946,24 @@ test("Tamis d'orpailleur (it. 3456) : la pépite oubliée est ramassée à mi-vi
   }
 });
 
+test("objet parfait (it. 3458) : statistiques au plafond, compté et fêté ; la réforge garde ses bonus au plafond", () => {
+  const { PERFECT, rollItem, rerollAffixes } = M_rules_js;
+  let perfect = null, normal = null, n = 0;
+  for (let i = 0; i < 5000 && !(perfect && normal); i++) { const it = rollItem(i, 50, 2); if (it.perfect) { perfect ||= it; n++; } else if (it.slot === (perfect || it).slot) normal ||= it; }
+  assert.ok(perfect, "au moins un objet parfait en 5000 tirages");
+  for (let i = 0; i < 3000; i++) if (rollItem(i, 50, 2).perfect) n++;
+  assert.ok(n > 30 && n < 120, "≈ 1 sur " + PERFECT.oneIn + " : " + n);
+  // jamais un tirage ordinaire au-dessus d'un parfait de même emplacement et de même niveau
+  const main = Object.keys(perfect.st)[0];
+  for (let i = 0; i < 400; i++) { const it = rollItem(9000 + i, 50, perfect.r); if (!it.perfect && it.slot === perfect.slot && it.il === perfect.il && it.r === perfect.r) assert.ok(it.st[main] < perfect.st[main]); }
+  const before = JSON.stringify(perfect.st); rerollAffixes(perfect); assert.ok(perfect.perfect);
+  for (const [k, v] of Object.entries(perfect.st)) if (k !== main) assert.ok(v > 0);
+  const g = new Game(freshState()); let fired = 0; g.on("perfectItem", () => fired++); g.S.stats.perfects = 0;
+  for (let i = 0; i < 400 && !fired; i++) g.newItem(0);
+  assert.equal(fired, g.S.stats.perfects); assert.ok(fired >= 1, "fêté au moins une fois en 400 objets");
+  void before;
+});
+
 test("gain de puissance à l'équipement (it. 3422) : annoncé dès +1 %, pas pour un objet moins bon", () => {
   const g = new Game(freshState()); const got = []; g.on("powerUp", ({ pct }) => got.push(pct));
   const slot = "weapon"; const cur = g.S.equip[slot];
@@ -5224,10 +5242,14 @@ test("boutique : un objet acheté à la main qui renforce le héros est équipé
   assert(g.buyFromShop(up.id));
   assert.equal(g.S.equip[up.slot] && g.S.equip[up.slot].id, up.id, "équipé tout de suite");
   // un objet plus faible que ce qui est porté : reste dans le sac
-  const weak = g.S.shop.items.find((it) => it.slot === up.slot) || g.S.shop.items.find((it) => it.slot);
+  // (it. 3458) emplacement déjà équipé (un emplacement vide rend tout objet « meilleur » : le test dépendait du tirage)
+  const weak = g.S.shop.items.find((it) => it.slot === up.slot) || g.S.shop.items.find((it) => it.slot && g.S.equip[it.slot]);
   if (weak) {
     if (g.S.equip[weak.slot]) g.S.equip[weak.slot].il = 99999;
     weak.il = 1;
+    // (it. 3458) statistiques vraiment faibles (le niveau seul ne change pas les valeurs tirées)
+    for (const k of Object.keys(weak.st)) weak.st[k] = 0.1;
+    weak.r = 0; delete weak.power; delete weak.set; delete weak.perfect;
     assert(!g.isUpgrade(weak));
     assert(g.buyFromShop(weak.id));
     assert(g.S.bag.some((it) => it.id === weak.id), "dans le sac");

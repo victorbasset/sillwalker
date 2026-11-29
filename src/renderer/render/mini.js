@@ -79,6 +79,7 @@ export class MiniRenderer {
     // (it. 3410) récompenses de la bande, aussi en mode mini : jackpot, palier de série (dès 25), record de coup
     game.on("jackpot", ({ gold }) => this.showMoment("✦ " + tx("JACKPOT ! +{0} or", { 0: fmt(gold) })));
     game.on("streak", ({ n }) => { if (n >= 25) this.showMoment("🔥 " + txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })); });
+    game.on("perfectItem", () => this.showMoment("✦ " + tx("Objet parfait !"))); // (it. 3458)
     game.on("hitRecord", ({ dmg }) => this.showMoment("💥 " + tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })));
     game.on("levelUp", ({ lvl }) => { if (lvl % 50 === 0) this.showMoment("✦ " + tx("Niveau {0} !", { 0: lvl })); }); // (it. 3430) niveaux ronds
     game.on("graphOpen", () => this.showMoment("✦ " + tx("Le grand graphe s’ouvre !"))); // (it. 1106)
