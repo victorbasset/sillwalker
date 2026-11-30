@@ -399,6 +399,8 @@ button.primary { background: var(--accent); color: var(--panel); border-color: v
 .beast .nm.two { line-height: 9.8px; margin: -2px 0; } /* 2 × 9,8 − 4 = 15,6 px : exactement la ligne de .nm.tight */
 .beast .pips { font-size: 11px; line-height: 1.2; white-space: nowrap; }
 .beast.unknown .nm { color: var(--muted); }
+/* (it. 3507) palier tout proche : la carte ressort (anticipation) */
+.beast.near { border-color: var(--star); } .beast.near .pips span { color: var(--accent); }
 .pips { display: flex; gap: 3px; align-items: center; font-size: 12px; color: var(--muted); margin-top: 3px; }
 .pips i { width: 9px; height: 9px; border: 1px solid var(--line); background: var(--bar); }
 .pips i.on { background: var(--accent); border-color: var(--accent); }

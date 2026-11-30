@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3507) Bestiaire : les monstres à 90 % ou plus de leur prochain palier ressortent (bordure dorée, compteur en couleur d'accent ; bulle
+  « Presque : encore 2 victoires pour le prochain palier. »), en complément des paliers fêtés (it. 3506) : on voit ce qui va tomber. Captures
+  thème sombre et clair ; 10 langues ; npm test 439, autotest 351/351.
 - 2026-11-30 (it. 3506) PALIERS DU BESTIAIRE FÊTÉS : la 10e, 100e, 1 000e, 10 000e victoire contre un monstre donnait déjà +0,5 % d'attaque et +1 % d'or
   pour toujours, mais en silence. Désormais bannière « 📖 Lavaschleim × 1.000 ! » (dorée et plus grande dès 1 000), étincelles, son de collection,
   mode mini (dès 100), ligne de Journal (dès 100, pour ne pas l'inonder au début) ; bonus appliqué aussitôt (statistiques recalculées). Simulation

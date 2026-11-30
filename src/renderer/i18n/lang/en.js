@@ -2543,5 +2543,6 @@ export default {
   3668: "Previous run caught up: after an ascension, when your hero reaches the previous run’s record zone, the strip announces it with both times (“zone 62 in 46 min, before: 1 h 18”). The time to beat is in Statistics > Records.",
   3669: "New legendary power, the “Torrent Hourglass”: 50% more time to extend a surge, and a quicker step.",
   3670: "Bestiary: {0} × {1}! +{2} attack and +{3} gold forever.",
-  3671: "{0} × {1}!"
+  3671: "{0} × {1}!",
+  3672: "Almost there: {n} more win to the next milestone.|Almost there: {n} more wins to the next milestone."
 };

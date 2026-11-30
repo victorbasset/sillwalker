@@ -2543,5 +2543,6 @@ export default {
   3668: "Partida anterior alcanzada: tras una ascensión, cuando tu héroe llega a la zona récord de la partida anterior, la franja lo anuncia con los dos tiempos («zona 62 en 46 min, antes: 1 h 18»). El tiempo a batir está en Estadísticas > Récords.",
   3669: "Nuevo poder legendario, el «Reloj del torrente»: un 50 % más de plazo para prolongar una racha arrolladora, y un paso más rápido.",
   3670: "Bestiario: ¡{0} × {1}! +{2} de ataque y +{3} de oro para siempre.",
-  3671: "¡{0} × {1}!"
+  3671: "¡{0} × {1}!",
+  3672: "Casi: falta {n} victoria para el próximo hito.|Casi: faltan {n} victorias para el próximo hito."
 };
