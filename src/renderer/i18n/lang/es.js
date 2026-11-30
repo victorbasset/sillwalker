@@ -2518,4 +2518,5 @@ export default {
   3643: "¡Pepita grande! +{0} de oro",
   3644: "Pepitas grandes: una de cada diez es el doble de grande y da 5 veces más oro. Las Estadísticas también muestran tu próxima victoria redonda.",
   3645: "Cada tipo de objeto encontrado perfecto (✦) da {0}, para siempre.",
+  3646: "Colección perfecta: cada tipo de objeto encontrado perfecto recibe un ✦ en la Colección de objetos del Bestiario y da +0,5 % de PV para siempre.",
 };

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3473) lang-overflow all après la collection parfaite : aucun défaut ; save-fuzz : ok (1274 corruptions). « Quoi de neuf » 225
+  (collection parfaite), 10 langues (noms du Bestiaire repris tels qu'affichés en zh, ja, ko).
 - 2026-11-30 (it. 3472) COLLECTION PARFAITE (codex.js CODEX_PERFECT_BONUS, S.codexPerfect) : chaque type d'objet trouvé parfait (it. 3458) au moins une
   fois reçoit un ✦ doré dans Bestiaire > Collection d'objets et donne +0,5 % de PV pour toujours (gardé à l'ascension ; compteur « ✦ 9 / 44 » dans
   le titre, bonus en bulle ; une ancienne sauvegarde y met ses objets parfaits possédés). Une collection de plus à remplir, sur la durée.
