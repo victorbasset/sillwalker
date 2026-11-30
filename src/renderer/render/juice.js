@@ -245,12 +245,12 @@ export class Juice {
     // (it. 3437) pépite d'or au sol, devant le héros : un clic la ramasse
     g.on("nugget", () => this.spawnNugget());
     g.on("nuggetGone", () => this.removeNugget());
-    g.on("nuggetCaught", ({ gold }) => {
+    g.on("nuggetCaught", ({ gold, big }) => {
       const x = this.nuggetX || this.s.heroX + 120, y = this.ground() - 14;
       this.removeNugget();
-      this.sparkles(x + 6, y, "#ffd34d", 14);
-      this.coins(x + 6, y, 18, false);
-      this.banner(`✦ ${tx("Pépite d’or ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", x, false);
+      this.sparkles(x + 6, y, "#ffd34d", big ? 24 : 14);
+      this.coins(x + 6, y, big ? 30 : 18, false);
+      this.banner(`✦ ${big ? tx("Grosse pépite ! +{0} or", { 0: fmt(gold) }) : tx("Pépite d’or ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", x, big);
     });
     g.on("spawn", (m) => {
       if (!m.boss) return;
@@ -743,7 +743,7 @@ export class Juice {
   spawnNugget() {
     if (!this.active) return;
     this.removeNugget();
-    const node = el("button", "nugget hit", this.layer);
+    const node = el("button", "nugget hit" + (this.s.game.R.nugget?.big ? " big" : ""), this.layer); // (it. 3469) grosse pépite
     node.title = tx("Ramasse la pépite d’or !");
     node.setAttribute("aria-label", tx("Ramasser la pépite d’or"));
     node.innerHTML = "<i></i>";

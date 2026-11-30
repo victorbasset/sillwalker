@@ -2514,4 +2514,6 @@ export default {
   3639: "Nova conquista: “Perfeccionista (10 itens perfeitos)”. O resumo da ausência também conta os itens perfeitos encontrados enquanto você não estava.",
   3640: "Próxima vitória redonda: {0} (faltam {1}), com um baú do tesouro.",
   3641: "Próxima vitória redonda",
+  3642: "Pepita de ouro grande coletada: +{0} de ouro!",
+  3643: "Pepita grande! +{0} de ouro",
 };

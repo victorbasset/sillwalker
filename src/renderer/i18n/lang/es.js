@@ -2514,4 +2514,6 @@ export default {
   3639: "Nuevo logro: «Perfeccionista (10 objetos perfectos)». El resumen de ausencia también cuenta los objetos perfectos encontrados mientras no estabas.",
   3640: "Próxima victoria redonda: {0} (faltan {1}), con un cofre del tesoro.",
   3641: "Próxima victoria redonda",
+  3642: "Pepita de oro grande recogida: ¡+{0} de oro!",
+  3643: "¡Pepita grande! +{0} de oro",
 };

@@ -3643,5 +3643,7 @@ export const KEYS = [
   "Victoires rondes : la 100e, la 1 000e, la 10 000e victoire… sont fêtées par une grande bannière et un coffre au trésor.",
   "Nouveau succès : « Perfectionniste (10 objets parfaits) ». Le résumé d’absence compte aussi les objets parfaits trouvés pendant que tu n’étais pas là.",
   "Prochaine victoire ronde : {0} (encore {1}), avec un coffre au trésor.",
-  "Prochaine victoire ronde"
+  "Prochaine victoire ronde",
+  "Grosse pépite d’or ramassée : +{0} or !",
+  "Grosse pépite ! +{0} or"
 ];

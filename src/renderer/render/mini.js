@@ -383,7 +383,7 @@ export class MiniRenderer {
     const nug = !!R.nugget;
     if (nug !== !!this.nugBtn) {
       if (nug) {
-        this.nugBtn = el("button", "mininugget", this.root);
+        this.nugBtn = el("button", "mininugget" + (R.nugget.big ? " big" : ""), this.root); // (it. 3469) grosse pépite
         this.nugBtn.title = tx("Ramasse la pépite d’or !");
         this.nugBtn.setAttribute("aria-label", tx("Ramasser la pépite d’or"));
         this.nugBtn.innerHTML = "<i></i>";

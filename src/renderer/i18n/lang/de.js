@@ -2514,4 +2514,6 @@ export default {
   3639: "Neuer Erfolg: „Perfektionist (10 perfekte Gegenstände)“. Die Abwesenheitsübersicht zählt auch die perfekten Gegenstände, die während deiner Abwesenheit gefunden wurden.",
   3640: "Nächster runder Sieg: {0} (noch {1}), mit einer Schatztruhe.",
   3641: "Nächster runder Sieg",
+  3642: "Großes Goldnugget aufgehoben: +{0} Gold!",
+  3643: "Großes Nugget! +{0} Gold",
 };

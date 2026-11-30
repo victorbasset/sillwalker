@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3469) GROSSE PÉPITE (events.js NUGGET.bigOneIn 10, bigMul 5) : une pépite sur 10 est deux fois plus grande, plus lumineuse, et rapporte
+  5 fois l'or ; bannière « Grosse pépite ! », plus d'étincelles et de pièces, son du jackpot en plus, aussi en mode mini (récompense variable).
+  10 langues. Test (rapport d'or, taux) ; npm test 431, autotest 351/351, capture.
 - 2026-11-30 (it. 3468) --crawl sur dev-data en français et en russe après les changements d'interface des deux derniers jours (familiers sur deux
   rangées, Tamis, objets parfaits, Statistiques) : 532 et 526 clics, aucune erreur.
 - 2026-11-30 (it. 3467) Statistiques > Records : ligne « Prochaine victoire ronde 🏆 25 k », bulle « encore N, avec un coffre au trésor » (anticipation

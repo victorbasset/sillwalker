@@ -2478,7 +2478,7 @@ export class Game {
       if (R.nugget.t <= NUGGET.life / 2 && hasUnlock(this.S, "nuggetSieve")) this.catchNugget();
       else if (R.nugget.t <= 0) { R.nugget = null; this.emit("nuggetGone"); }
     }
-    else if (R.mode === "fight" || R.mode === "walk") { if ((R.nuggetT = (R.nuggetT ?? NUGGET.maxS) - dt) <= 0) { R.nuggetT = NUGGET.minS + rand() * (NUGGET.maxS - NUGGET.minS); R.nugget = { t: NUGGET.life }; this.emit("nugget"); } }
+    else if (R.mode === "fight" || R.mode === "walk") { if ((R.nuggetT = (R.nuggetT ?? NUGGET.maxS) - dt) <= 0) { R.nuggetT = NUGGET.minS + rand() * (NUGGET.maxS - NUGGET.minS); R.nugget = { t: NUGGET.life, big: rand() < 1 / NUGGET.bigOneIn }; this.emit("nugget"); } }
     for (const id in R.events) {
       if (R.events[id] <= 0) continue;
       R.events[id] -= dt;
@@ -2650,13 +2650,15 @@ export class Game {
   /** (it. 3437) Clic sur la pépite d'or. */
   catchNugget() {
     if (!this.R.nugget) return false;
+    // (it. 3469) grosse pépite (1 sur NUGGET.bigOneIn) : NUGGET.bigMul fois l'or, plus grande, fêtée à part
+    const big = !!this.R.nugget.big;
     this.R.nugget = null;
-    const gold = Math.round(3 * Math.pow(1.25, this.S.best - 1) * NUGGET.gold * (1 + (this.stats().gold || 0) / 100));
+    const gold = Math.round(3 * Math.pow(1.25, this.S.best - 1) * NUGGET.gold * (big ? NUGGET.bigMul : 1) * (1 + (this.stats().gold || 0) / 100));
     this.S.gold += gold; this.S.stats.goldTotal = (this.S.stats.goldTotal || 0) + gold;
     this.S.stats.nuggets = (+this.S.stats.nuggets || 0) + 1;
     this.questProgress("nugget", 1); // (it. 3450) quête « Ramasser N pépites d'or »
-    this.emit("nuggetCaught", { gold });
-    this.log(tx("Pépite d’or ramassée : +{0} or !", { 0: fmt(gold) }));
+    this.emit("nuggetCaught", { gold, big });
+    this.log(big ? tx("Grosse pépite d’or ramassée : +{0} or !", { 0: fmt(gold) }) : tx("Pépite d’or ramassée : +{0} or !", { 0: fmt(gold) }));
     this.changed();
     return true;
   }

@@ -2514,4 +2514,6 @@ export default {
   3639: "New achievement: “Perfectionist (10 perfect items)”. The away summary also counts the perfect items found while you were gone.",
   3640: "Next round victory: {0} ({1} to go), with a treasure chest.",
   3641: "Next round victory",
+  3642: "Big gold nugget picked up: +{0} gold!",
+  3643: "Big nugget! +{0} gold",
 };

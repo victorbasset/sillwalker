@@ -983,6 +983,18 @@ test("victoires rondes (it. 3464) : la 1 000e victoire est fêtée et ouvre un c
   const c = chests; kill(); assert.deepEqual(steps, [1000], "1 001e : rien"); assert.ok(chests - c <= 1);
 });
 
+test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
+  const { NUGGET } = M_events_js;
+  const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));
+  g.R.nugget = { t: 5 }; let g0 = g.S.gold; g.catchNugget(); const small = g.S.gold - g0;
+  g.R.nugget = { t: 5, big: true }; g0 = g.S.gold; g.catchNugget(); const big = g.S.gold - g0;
+  assert.ok(Math.abs(big / small - NUGGET.bigMul) < 0.01, big + " / " + small);
+  assert.deepEqual(got.map((e) => !!e.big), [false, true]);
+  // tirage : environ 1 pépite sur bigOneIn
+  let n = 0; for (let i = 0; i < 2000; i++) { g.R.nugget = null; g.R.mode = "fight"; g.R.nuggetT = 0.001; g.tickEvents(0.01); if (g.R.nugget?.big) n++; }
+  assert.ok(n > 100 && n < 320, "≈ 1 sur " + NUGGET.bigOneIn + " : " + n);
+});
+
 test("gain de puissance à l'équipement (it. 3422) : annoncé dès +1 %, pas pour un objet moins bon", () => {
   const g = new Game(freshState()); const got = []; g.on("powerUp", ({ pct }) => got.push(pct));
   const slot = "weapon"; const cur = g.S.equip[slot];

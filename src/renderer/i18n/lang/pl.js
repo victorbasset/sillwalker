@@ -2514,4 +2514,6 @@ export default {
   3639: "Nowe osiągnięcie: „Perfekcjonista (10 idealnych przedmiotów)”. Podsumowanie nieobecności liczy też idealne przedmioty znalezione pod twoją nieobecność.",
   3640: "Następne okrągłe zwycięstwo: {0} (jeszcze {1}), ze skrzynią ze skarbem.",
   3641: "Następne okrągłe zwycięstwo",
+  3642: "Podniesiono duży samorodek złota: +{0} złota!",
+  3643: "Duży samorodek! +{0} złota",
 };

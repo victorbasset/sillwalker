@@ -21,7 +21,7 @@ export const HOARD_CHANCE = 0.1; // (it. 1439) Trésor enfoui : chance de coffre
 export const STAR = { minS: 40 * 60, maxS: 90 * 60, life: 12, speedGain: 2 };
 /** (it. 3437, demande de Victor : le circuit de la récompense) Pépite d'or : brille au sol toutes les 3 à 6 min, `life` s pour cliquer ;
  *  rapporte `gold` fois l'or d'un monstre du record (l'étoile filante : 150). */
-export const NUGGET = { minS: 180, maxS: 360, life: 8, gold: 30 };
+export const NUGGET = { minS: 180, maxS: 360, life: 8, gold: 30, bigOneIn: 10, bigMul: 5 };
 
 /** Événements temporaires : chance par victoire, durée, effet. */
 export const EVENTS = {
