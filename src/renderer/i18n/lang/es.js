@@ -2565,5 +2565,6 @@ export default {
   3690: "Cuerno del Pródigo",
   3691: "más probabilidad de que una élite sea un Pródigo",
   3692: "Nuevo poder legendario, el «Cuerno del Pródigo»: los Pródigos son tres veces más frecuentes entre las élites, y +10 % de oro.",
-  3693: "¡Nuevo poder: {0} ({1} / {2})!"
+  3693: "¡Nuevo poder: {0} ({1} / {2})!",
+  3694: "Gremio: ¡rango {0}, {1}!"
 };

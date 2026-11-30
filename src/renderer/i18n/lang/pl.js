@@ -2565,5 +2565,6 @@ export default {
   3690: "Róg Hojnego",
   3691: "większa szansa, że elita będzie Hojna",
   3692: "Nowa legendarna moc, „Róg Hojnego”: Hojni stają się trzy razy częstsi wśród elit, i +10 % złota.",
-  3693: "Nowa moc: {0} ({1} / {2})!"
+  3693: "Nowa moc: {0} ({1} / {2})!",
+  3694: "Gildia: ranga {0}, {1}!"
 };

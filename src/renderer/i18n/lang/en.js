@@ -2565,5 +2565,6 @@ export default {
   3690: "Lavish Horn",
   3691: "more chance that an elite is a Lavish one",
   3692: "New legendary power, the “Lavish Horn”: Lavish elites become three times more common, and +10% gold.",
-  3693: "New power: {0} ({1} / {2})!"
+  3693: "New power: {0} ({1} / {2})!",
+  3694: "Guild: rank {0}, {1}!"
 };

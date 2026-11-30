@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3539) Rang de guilde : fêté sur la bande (« 🛡 Gilde: Rang 8, Legende! », étincelles, son « legendary », mode mini) ; avant, seul le
+  Journal le disait, alors que chaque rang augmente le bonus permanent et donne un coffre. Relevé des « premières fois » sans célébration
+  visible (juice/strip/mini/son) : codex (son seul, annoncé avec le butin), guildRank (rien : corrigé). Test ; 10 langues ; npm test 447,
+  autotest 351/351, capture en allemand.
 - 2026-12-01 (it. 3538) Nouveau pouvoir légendaire découvert : fêté sur la bande (« ★ Neue Kraft: Horn des Verschwenderischen (31 / 32)! », étincelles, son de
   collection, mode mini) ; avant, seul le Journal le disait, alors que chaque pouvoir découvert donne +1 % d'attaque et de PV pour toujours. Pas
   pendant l'absence. Test (une seule fois, compte de la collection) ; 10 langues ; npm test 446, autotest 351/351, capture en allemand.

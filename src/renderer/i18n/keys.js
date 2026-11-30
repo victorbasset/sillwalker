@@ -3695,5 +3695,6 @@ export const KEYS = [
   "Corne du Prodigue",
   "de chances en plus qu’une élite soit un Prodigue",
   "Nouveau pouvoir légendaire, la « Corne du Prodigue » : les Prodigues deviennent trois fois plus fréquents parmi les élites, et +10 % d’or.",
-  "Nouveau pouvoir : {0} ({1} / {2}) !"
+  "Nouveau pouvoir : {0} ({1} / {2}) !",
+  "Guilde : rang {0}, {1} !"
 ];

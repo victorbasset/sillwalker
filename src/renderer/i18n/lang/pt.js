@@ -2565,5 +2565,6 @@ export default {
   3690: "Chifre do Pródigo",
   3691: "mais chance de uma elite ser um Pródigo",
   3692: "Novo poder lendário, o “Chifre do Pródigo”: os Pródigos ficam três vezes mais frequentes entre as elites, e +10 % de ouro.",
-  3693: "Novo poder: {0} ({1} / {2})!"
+  3693: "Novo poder: {0} ({1} / {2})!",
+  3694: "Guilda: posto {0}, {1}!"
 };

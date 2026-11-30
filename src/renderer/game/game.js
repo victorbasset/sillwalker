@@ -2951,7 +2951,7 @@ export class Game {
       const gift = this.bagFull() ? null : this.newItem(Math.min(4, 2 + Math.floor(after / 3)), S.best);
       if (gift) { S.bag.push(gift); this.emit("loot", { item: gift, mon: null }); }
       this.log(`${tx("Guilde : tu deviens {0} ! Bonus permanent augmenté{1}.", { 0: guildRankName(after), 1: gift ? tx(", et un coffre : ") + itemName(gift) : "" })}`);
-      this.emit("guildRank", { rank: after });
+      this.emit("guildRank", { rank: after, name: guildRankName(after) }); // (it. 3539) nom du rang pour la bannière
     }
     this.log(tx("Récompense de quête : ") + parts.join(csep()) + cend());
     this.ensureQuests();
