@@ -2554,5 +2554,6 @@ export default {
   3679: "Nowe osiągnięcie: „Erudyta (100 progów Bestiariusza)”. A podsumowanie nieobecności liczy też progi Bestiariusza osiągnięte pod twoją nieobecność.",
   3680: "{0} złota zdobyte łącznie!",
   3681: "Następny próg złota: {0} (jeszcze {1}).",
-  3682: "Następny próg złota"
+  3682: "Następny próg złota",
+  3683: "Zdobyte złoto: każda potęga 10 twojego złota zdobytego łącznie (1 mln, 1 mld, 1 T…) jest świętowana na pasku deszczem monet. Następny próg widać w Statystykach."
 };

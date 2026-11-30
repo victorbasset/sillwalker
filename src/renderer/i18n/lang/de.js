@@ -2554,5 +2554,6 @@ export default {
   3679: "Neuer Erfolg: „Gelehrter (100 Bestiarium-Stufen)“. Und die Abwesenheitsübersicht zählt auch die Bestiarium-Stufen, die während deiner Abwesenheit erreicht wurden.",
   3680: "{0} Gold insgesamt verdient!",
   3681: "Nächste Goldstufe: {0} (noch {1}).",
-  3682: "Nächste Goldstufe"
+  3682: "Nächste Goldstufe",
+  3683: "Verdientes Gold: Jede Zehnerpotenz deines insgesamt verdienten Golds (1 Mio., 1 Mrd., 1 T …) wird auf der Leiste mit einem Münzregen gefeiert. Die nächste Stufe steht in den Statistiken."
 };

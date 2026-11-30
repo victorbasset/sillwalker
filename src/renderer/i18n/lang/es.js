@@ -2554,5 +2554,6 @@ export default {
   3679: "Nuevo logro: «Erudito (100 hitos del Bestiario)». Y el resumen de ausencia también cuenta los hitos del Bestiario alcanzados mientras no estabas.",
   3680: "¡{0} de oro ganado en total!",
   3681: "Próximo hito de oro: {0} (faltan {1}).",
-  3682: "Próximo hito de oro"
+  3682: "Próximo hito de oro",
+  3683: "Oro ganado: cada potencia de 10 de tu oro ganado en total (1 M, 1 B, 1 T…) se celebra en la franja con una lluvia de monedas. El próximo hito aparece en Estadísticas."
 };

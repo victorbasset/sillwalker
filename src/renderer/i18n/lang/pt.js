@@ -2554,5 +2554,6 @@ export default {
   3679: "Nova conquista: “Erudito (100 marcos do Bestiário)”. E o resumo da ausência também conta os marcos do Bestiário alcançados enquanto você estava fora.",
   3680: "{0} de ouro ganho no total!",
   3681: "Próximo marco de ouro: {0} (faltam {1}).",
-  3682: "Próximo marco de ouro"
+  3682: "Próximo marco de ouro",
+  3683: "Ouro ganho: cada potência de 10 do seu ouro ganho no total (1 M, 1 B, 1 T…) é comemorada na faixa com uma chuva de moedas. O próximo marco aparece em Estatísticas."
 };

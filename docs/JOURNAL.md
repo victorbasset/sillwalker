@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3519) « Quoi de neuf » 232 (or total fêté à chaque puissance de 10, prochain palier dans les Statistiques), 10 langues. Fenêtre en
+  allemand à 1280 px : tient. npm test 443, autotest 351/351.
 - 2026-11-30 (it. 3518) Statistiques > Or et butin : « Prochain palier d'or 💰 1 T » sous l'or gagné au total (bulle : « encore 720,37 Md »), l'anticipation
   des paliers fêtés depuis l'it. 3516. Captures de et ru à 1280 px ; 10 langues ; npm test 443, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-11-30 (it. 3517) Densité des annonces au début de partie, après les nouvelles bannières de la soirée (paliers du Bestiaire, or total) : 15 min, 3

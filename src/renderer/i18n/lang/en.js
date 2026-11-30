@@ -2554,5 +2554,6 @@ export default {
   3679: "New achievement: “Scholar (100 Bestiary milestones)”. And the away summary also counts the Bestiary milestones reached while you were gone.",
   3680: "{0} gold earned in total!",
   3681: "Next gold milestone: {0} ({1} to go).",
-  3682: "Next gold milestone"
+  3682: "Next gold milestone",
+  3683: "Gold earned: each power of 10 of your total gold earned (1M, 1B, 1T…) is celebrated on the strip with a shower of coins. The next milestone shows in Statistics."
 };
