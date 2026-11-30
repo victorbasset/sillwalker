@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3513) mem-watch 10 min (vitesse ×10) après les nouveautés de la soirée (bannières du Bestiaire, compteur de Déferlement, course
+  rattrapée) : réel 570-588 Mo, plat (retombée à 577 au passage du ramasse-miettes, 420 s), dans la plage habituelle. Jeu inchangé.
 - 2026-11-30 (it. 3512) 82e succès, « Érudit (100 paliers du Bestiaire) » : objectif à moyen terme pour les paliers fêtés depuis l'it. 3506 (simulation
   guerrier : 98 paliers en 12 h, donc vers 12-15 h de jeu). Icône livre (achicons s:book), steam/achievements.md, checklist, Pour Victor. 10 langues.
   Test ; npm test 441, lang-overflow all : aucun défaut, autotest 351/351.
