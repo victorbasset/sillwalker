@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3506) PALIERS DU BESTIAIRE FÊTÉS : la 10e, 100e, 1 000e, 10 000e victoire contre un monstre donnait déjà +0,5 % d'attaque et +1 % d'or
+  pour toujours, mais en silence. Désormais bannière « 📖 Lavaschleim × 1.000 ! » (dorée et plus grande dès 1 000), étincelles, son de collection,
+  mode mini (dès 100), ligne de Journal (dès 100, pour ne pas l'inonder au début) ; bonus appliqué aussitôt (statistiques recalculées). Simulation
+  12 h guerrier : ≈ 20 paliers par heure les 4 premières heures (un toutes les 3 min : 83 × 10, 15 × 100), puis quelques-uns par heure. 10 langues.
+  Test ; npm test 439, autotest 351/351, capture en allemand.
 - 2026-11-30 (it. 3505) Contrôle après les changements du passage de zone (Déferlement, course rattrapée) : fuzz 60 graines, 1200 parties, 0 bloquée ;
   stall-check, 120 parties, 0 figée ; save-fuzz sur la partie d'une semaine (runTime, bestTime, lastRun) : ok (1288 corruptions). Jeu inchangé.
 - 2026-11-30 (it. 3504) Mode mini : pendant un Déferlement, la ligne « Zone 57 · 12/13 » devient « Zone 57 · ⚡ 7/10 » (série et prochain palier, en bleu,

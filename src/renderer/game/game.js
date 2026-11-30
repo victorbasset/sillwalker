@@ -85,7 +85,8 @@ export function skillBalance(m, sk) {
 export const zoneCount = () => Math.max(ZONE_COUNT.min, Math.min(ZONE_COUNT.max,
   Math.round(KILLS_PER_ZONE + (rand() + rand() - 1) * (ZONE_COUNT.max - KILLS_PER_ZONE + 0.5))));
 import { freshState } from "./state.js";
-import { fmt, fmtFull, durText, uH, uMin } from "./format.js";
+import { fmt, fmtFull, durText, uH, uMin, dec, unit } from "./format.js";
+import { BESTIARY_TIERS, BESTIARY_BONUS } from "./bestiary.js";
 import { SPELL_INDEX, SPELL_MAX, classSpells, spellPrice, spellRank, spellValue, spellCd, spellScale, PARTNER_SPELL, pierceTargets, PIERCE_FALLOFF } from "./spells.js";
 import { UNLOCK_INDEX, hasUnlock, unlockAvailable, nextUnlock, recordZone } from "./unlocks.js";
 
@@ -1364,6 +1365,13 @@ export class Game {
     if (m.poupouce) { S.stats.poupouce = (S.stats.poupouce || 0) + 1; this.log(tx("{0} vaincu : {1} or et un objet légendaire !", { 0: POUPOUCE.name, 1: fmt(gold) })); }
     if (m.goblin) { S.stats.goblins = (S.stats.goblins || 0) + 1; this.questProgress("goblin", 1); this.log(`${tx("Gobelin doré attrapé : {0} or !", { 0: fmt(gold) })}`); }
     S.bestiary[m.type] = (S.bestiary[m.type] || 0) + 1;
+    // (it. 3506) palier du Bestiaire (10, 100, 1 000, 10 000 victoires d'un monstre) : bonus permanent, autrefois gagné en silence
+    if (BESTIARY_TIERS.includes(S.bestiary[m.type]) && MONSTERS[m.type]) {
+      const n = S.bestiary[m.type], name = MONSTERS[m.type].name;
+      this.invalidateStats();
+      if (n >= 100) this.log(tx("Bestiaire : {0} × {1} ! +{2} d’attaque et +{3} d’or pour toujours.", { 0: name, 1: fmt(n), 2: dec(String(BESTIARY_BONUS.atkPct)) + unit("%"), 3: dec(String(BESTIARY_BONUS.gold)) + unit("%") }));
+      this.emit("bestiaryTier", { type: m.type, name, n });
+    }
     this.questProgress("kill", 1);
     this.questProgress("hunt", 1, m.type);
     if (m.elite) this.questProgress("elite", 1);

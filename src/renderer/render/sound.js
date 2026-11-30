@@ -601,6 +601,7 @@ export class Sound {
     game.on("chestOpen", () => this.play("chest")); // (it. 1604) coffre ouvert sous les yeux (boutique, quête)
     game.on("expedition", () => this.play("loot"));
     game.on("codex", () => this.play("codex"));
+    game.on("bestiaryTier", () => this.play("codex")); // (it. 3506) palier du Bestiaire
     game.on("heroDown", () => this.play("ko"));
     // Moments marquants qui n'avaient pas de son
     game.on("cinematic", ({ kind, id }) => { if (kind === "intro" || kind === "credits" || kind === "chronicle" || kind === "freed") this.play(kind, id); });

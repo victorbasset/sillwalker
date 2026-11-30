@@ -1043,6 +1043,16 @@ test("Sablier du torrent (it. 3502) : +50 % de délai pour prolonger un déferle
   assert.equal(g.R.surge, 1, "sans lui : rompue");
 });
 
+test("palier du Bestiaire (it. 3506) : la 10e victoire contre un monstre est fêtée et son bonus compte tout de suite, la 11e non", () => {
+  const g = new Game(freshState()); const got = []; g.on("bestiaryTier", (e) => got.push(e));
+  const kill = () => { g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mon.elite = false; g.R.mon.type = "slime"; g.R.mode = "fight"; g.killMonster(); };
+  g.S.bestiary = { slime: 8 }; kill(); assert.equal(got.length, 0);
+  const atk0 = g.stats().atk; kill();
+  assert.equal(got.length, 1); assert.equal(got[0].type, "slime"); assert.equal(got[0].n, 10);
+  assert.ok(g.stats().atk > atk0, "bonus du palier appliqué sans attendre");
+  kill(); assert.equal(got.length, 1, "11e : rien");
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));
