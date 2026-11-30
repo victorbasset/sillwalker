@@ -2540,12 +2540,12 @@ export default {
   3665: "Vorheriger Lauf bis Zone {0}",
   3666: "Sanduhr des Sturzbachs",
   3667: "mehr Zeit, um einen Sturmlauf zu verlängern",
-  3668: "Vorheriger Lauf eingeholt: Erreicht dein Held nach einem Aufstieg die Rekordzone des vorherigen Laufs, verkündet die Leiste es mit beiden Zeiten („Zone 62 in 46 Min., vorher: 1 Std. 18“). Die Zeit zum Schlagen steht unter Statistiken > Rekorde.",
+  3668: "Vorheriger Lauf eingeholt: Erreicht dein Held nach einem Aufstieg die Rekordzone des vorherigen Laufs, zeigt die Leiste beide Zeiten. Die Zeit zum Schlagen steht unter Statistiken > Rekorde.",
   3669: "Neue legendäre Kraft, die „Sanduhr des Sturzbachs“: 50 % mehr Zeit, um einen Sturmlauf zu verlängern, und ein schnellerer Schritt.",
   3670: "Bestiarium: {0} × {1}! +{2} Angriff und +{3} Gold für immer.",
   3671: "{0} × {1}!",
   3672: "Fast: noch {n} Sieg bis zur nächsten Stufe.|Fast: noch {n} Siege bis zur nächsten Stufe.",
-  3673: "Bestiarium: Jede Stufe eines Monsters (10, 100, 1.000, 10.000 Siege) wird jetzt auf der Leiste gefeiert, und ihr dauerhafter Bonus zählt sofort. Monster kurz vor ihrer nächsten Stufe heben sich golden ab.",
+  3673: "Bestiarium: Jede Stufe eines Monsters (10, 100, 1.000, 10.000 Siege) wird auf der Leiste gefeiert, ihr Bonus zählt sofort. Monster kurz vor der nächsten Stufe leuchten golden.",
   3674: "Mini-Modus: Während eines Sturmlaufs wird die laufende Serie ebenfalls angezeigt („⚡ 7/10“).",
   3675: "Bestiarium-Stufen",
   3676: "Gelehrter (100 Bestiarium-Stufen)",
@@ -2555,5 +2555,7 @@ export default {
   3680: "{0} Gold insgesamt verdient!",
   3681: "Nächste Goldstufe: {0} (noch {1}).",
   3682: "Nächste Goldstufe",
-  3683: "Verdientes Gold: Jede Zehnerpotenz deines insgesamt verdienten Golds (1 Mio., 1 Mrd., 1 T …) wird auf der Leiste mit einem Münzregen gefeiert. Die nächste Stufe steht in den Statistiken."
+  3683: "Verdientes Gold: Jede Zehnerpotenz deines insgesamt verdienten Golds (1 Mio., 1 Mrd., 1 T …) wird auf der Leiste mit einem Münzregen gefeiert. Die nächste Stufe steht in den Statistiken.",
+  3684: "Verschwenderisch",
+  3685: "Keine zusätzliche Gefahr: lässt immer einen epischen Gegenstand oder besser fallen, und doppelt so viel Gold."
 };

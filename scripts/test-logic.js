@@ -1086,6 +1086,17 @@ test("or total (it. 3516) : chaque puissance de 10 fêtée une fois ; plusieurs 
   const g2 = new Game(migrate(o)); let n = 0; g2.on("goldStep", () => n++); g2.goldStepCheck(); g2.goldStepCheck(); assert.equal(n, 1);
 });
 
+test("élite Prodigue (it. 3522) : objet épique ou mieux garanti et deux fois plus d'or, sans danger de plus", () => {
+  const g = new Game(freshState()); g.S.zone = g.S.best = 10;
+  for (let i = 0; i < 20; i++) {
+    const m = g.makeMonster(false); m.elite = true; m.affix = null; const base = { gold: m.gold, atk: m.atk, hp: m.max };
+    m.affix = "lavish"; g.applyAffix(m);
+    assert.equal(m.gold, base.gold * 2); assert.equal(m.atk, base.atk); assert.equal(m.max, base.hp);
+    const got = []; const off = g.on("loot", (e) => got.push(e.item)); g.R.mon = m; g.R.mode = "fight"; g.killMonster(); off();
+    assert.ok(got.length >= 1 && got[0].r >= 3, "objet épique ou mieux : " + (got[0] && got[0].r));
+  }
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

@@ -3685,5 +3685,7 @@ export const KEYS = [
   "{0} d’or gagnés au total !",
   "Prochain palier d’or : {0} (encore {1}).",
   "Prochain palier d’or",
-  "Or gagné : chaque puissance de 10 de ton or gagné au total (1 M, 1 Md, 1 T…) est fêtée sur la bande, avec une pluie de pièces. Le prochain palier s’affiche dans les Statistiques."
+  "Or gagné : chaque puissance de 10 de ton or gagné au total (1 M, 1 Md, 1 T…) est fêtée sur la bande, avec une pluie de pièces. Le prochain palier s’affiche dans les Statistiques.",
+  "Prodigue",
+  "Aucun danger de plus : laisse toujours un objet épique ou mieux, et deux fois plus d’or."
 ];

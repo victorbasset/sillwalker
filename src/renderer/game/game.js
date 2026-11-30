@@ -1166,6 +1166,7 @@ export class Game {
     if (a.interval) m.interval *= a.interval;
     if (a.hp) { m.hp = Math.round(m.hp * a.hp); m.max = m.hp; }
     if (a.atk) m.atk *= a.atk;
+    if (a.goldMul) m.gold *= a.goldMul; // (it. 3522) Prodigue
   }
 
   gainXp(x) {
@@ -1401,7 +1402,7 @@ export class Game {
       // (it. 1730, demande de Victor) Poupouce : un objet légendaire garanti
       // (it. 3180) Faveur royale : au moins rare pendant l'événement
       const regal = (R.events.regal || 0) > 0;
-      const it = this.newItem(Math.max(regal ? REGAL_MIN : 0, m.poupouce ? LEGENDARY : m.champion ? CHAMPION.minRarity : m.boss ? 2 : m.elite ? ELITE.minRarity : 0), this.S.zone, true);
+      const it = this.newItem(Math.max(regal ? REGAL_MIN : 0, m.poupouce ? LEGENDARY : m.champion ? CHAMPION.minRarity : m.boss ? 2 : m.elite ? Math.max(ELITE.minRarity, ELITE_AFFIXES[m.affix]?.minRarity || 0) : 0), this.S.zone, true);
       if (regal) this.R.regalGot = (this.R.regalGot || 0) + 1;
       // (it. 3361) Forge céleste : l'objet arrive déjà forgé
       if ((R.events.skyforge || 0) > 0 && (it.plus || 0) < SKYFORGE_PLUS) { it.plus = SKYFORGE_PLUS; this.R.skyforgeGot = (this.R.skyforgeGot || 0) + 1; }

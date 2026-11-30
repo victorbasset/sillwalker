@@ -10,7 +10,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   81e succès, Raz-de-marée (25 zones d'affilée) ; course précédente rattrapée (après une ascension, bannière avec le temps mis contre celui d'avant) ;
   31e pouvoir légendaire, le Sablier du torrent (déferlements plus faciles à prolonger) ; paliers du Bestiaire fêtés (× 10, × 100…) ;
   82e succès, Érudit (100 paliers du Bestiaire) ; 25e sorte de quête (franchir des paliers du Bestiaire) ; or total fêté à chaque
-  puissance de 10 (1 M, 1 Md, 1 T…).
+  puissance de 10 (1 M, 1 Md, 1 T…) ; 14e sorte d'élite, le Prodigue (sans danger, objet épique garanti).
+- Steam (si déjà saisi) : page du magasin à 14 sortes d'élites.
 - Steam (si déjà saisi) : page du magasin à 25 sortes de quêtes.
 - Steam (si déjà saisi) : créer les succès SURGE_25 et BESTIARY_TIERS_100 (82 succès) et téléverser leurs icônes.
 

@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3522) Contenu : 14e sorte d'élite, le PRODIGUE (data.js ELITE_AFFIXES.lavish) : aucun danger de plus, un objet ÉPIQUE ou mieux garanti
+  (au lieu de « peu commun ») et deux fois plus d'or : une bonne surprise dans la file. fight-odds 4 h : 21 victoires, 0 défaite ; fuzz 1200
+  parties, 0 bloquée. Page Steam à 14 sortes d'élites (10 langues), checklist. Au passage, lang-overflow : « Quoi de neuf » au pire cas défilait
+  de 10 px en allemand et en russe (premier écran = éditions de ce soir) : deux textes raccourcis dans ces langues (exemple chiffré retiré). Test ;
+  10 langues ; npm test 444, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-11-30 (it. 3521) REVUE GÉNÉRALE. Perf de la partie d'une SEMAINE (PERF_SAVE) : bande 25,8 %, panneau 26,4 %, mini 7,0 %, icône 0,8 % (comme à l'it.
   3478 : 25,7 % ; les récompenses de la soirée n'alourdissent pas le rendu). simulate.js 12 h : lancier 62, prêtresse 62, cryomancien 65 ; aucune
   erreur. Captures à 1280 px : Compétences, Statistiques, Bestiaire en français, anglais, japonais : rien de coupé ni de recouvert. Texte russe de

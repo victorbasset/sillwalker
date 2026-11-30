@@ -2555,5 +2555,7 @@ export default {
   3680: "¡{0} de oro ganado en total!",
   3681: "Próximo hito de oro: {0} (faltan {1}).",
   3682: "Próximo hito de oro",
-  3683: "Oro ganado: cada potencia de 10 de tu oro ganado en total (1 M, 1 B, 1 T…) se celebra en la franja con una lluvia de monedas. El próximo hito aparece en Estadísticas."
+  3683: "Oro ganado: cada potencia de 10 de tu oro ganado en total (1 M, 1 B, 1 T…) se celebra en la franja con una lluvia de monedas. El próximo hito aparece en Estadísticas.",
+  3684: "Pródigo",
+  3685: "Sin peligro extra: siempre suelta un objeto épico o mejor, y el doble de oro."
 };

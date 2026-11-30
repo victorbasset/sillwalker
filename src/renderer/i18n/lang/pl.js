@@ -2555,5 +2555,7 @@ export default {
   3680: "{0} złota zdobyte łącznie!",
   3681: "Następny próg złota: {0} (jeszcze {1}).",
   3682: "Następny próg złota",
-  3683: "Zdobyte złoto: każda potęga 10 twojego złota zdobytego łącznie (1 mln, 1 mld, 1 T…) jest świętowana na pasku deszczem monet. Następny próg widać w Statystykach."
+  3683: "Zdobyte złoto: każda potęga 10 twojego złota zdobytego łącznie (1 mln, 1 mld, 1 T…) jest świętowana na pasku deszczem monet. Następny próg widać w Statystykach.",
+  3684: "Hojny",
+  3685: "Bez dodatkowego zagrożenia: zawsze zostawia przedmiot epicki lub lepszy i dwa razy więcej złota."
 };
