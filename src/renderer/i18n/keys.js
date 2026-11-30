@@ -3687,5 +3687,6 @@ export const KEYS = [
   "Prochain palier d’or",
   "Or gagné : chaque puissance de 10 de ton or gagné au total (1 M, 1 Md, 1 T…) est fêtée sur la bande, avec une pluie de pièces. Le prochain palier s’affiche dans les Statistiques.",
   "Prodigue",
-  "Aucun danger de plus : laisse toujours un objet épique ou mieux, et deux fois plus d’or."
+  "Aucun danger de plus : laisse toujours un objet épique ou mieux, et deux fois plus d’or.",
+  "Nouvelle sorte d’élite, le « Prodigue » : aucun danger de plus, il laisse toujours un objet épique ou mieux et deux fois plus d’or. Une bonne surprise dans la file !"
 ];

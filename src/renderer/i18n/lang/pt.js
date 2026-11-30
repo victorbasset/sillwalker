@@ -2557,5 +2557,6 @@ export default {
   3682: "Próximo marco de ouro",
   3683: "Ouro ganho: cada potência de 10 do seu ouro ganho no total (1 M, 1 B, 1 T…) é comemorada na faixa com uma chuva de moedas. O próximo marco aparece em Estatísticas.",
   3684: "Pródigo",
-  3685: "Sem perigo extra: sempre deixa um item épico ou melhor, e o dobro de ouro."
+  3685: "Sem perigo extra: sempre deixa um item épico ou melhor, e o dobro de ouro.",
+  3686: "Novo tipo de elite, o “Pródigo”: sem perigo extra, sempre deixa um item épico ou melhor e o dobro de ouro. Uma boa surpresa na fila!"
 };

@@ -2557,5 +2557,6 @@ export default {
   3682: "Następny próg złota",
   3683: "Zdobyte złoto: każda potęga 10 twojego złota zdobytego łącznie (1 mln, 1 mld, 1 T…) jest świętowana na pasku deszczem monet. Następny próg widać w Statystykach.",
   3684: "Hojny",
-  3685: "Bez dodatkowego zagrożenia: zawsze zostawia przedmiot epicki lub lepszy i dwa razy więcej złota."
+  3685: "Bez dodatkowego zagrożenia: zawsze zostawia przedmiot epicki lub lepszy i dwa razy więcej złota.",
+  3686: "Nowy rodzaj elity, „Hojny”: bez dodatkowego zagrożenia, zawsze zostawia przedmiot epicki lub lepszy i dwa razy więcej złota. Miła niespodzianka w kolejce!"
 };

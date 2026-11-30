@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3523) stall-check après le Prodigue : 120 parties, 0 figée. « Quoi de neuf » 233 (le Prodigue), 10 langues ; lang-overflow all (premier
+  écran de « Quoi de neuf » au pire cas compris) : aucun défaut. npm test 444, autotest 351/351.
 - 2026-11-30 (it. 3522) Contenu : 14e sorte d'élite, le PRODIGUE (data.js ELITE_AFFIXES.lavish) : aucun danger de plus, un objet ÉPIQUE ou mieux garanti
   (au lieu de « peu commun ») et deux fois plus d'or : une bonne surprise dans la file. fight-odds 4 h : 21 victoires, 0 défaite ; fuzz 1200
   parties, 0 bloquée. Page Steam à 14 sortes d'élites (10 langues), checklist. Au passage, lang-overflow : « Quoi de neuf » au pire cas défilait
