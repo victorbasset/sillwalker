@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3489) SORTIE 0.1.15 préparée : notes RELEASE_0115 (8 nouveautés), version 0.1.15, tests des notes (after: 220), CLAUDE.md
+  (0.1.16 prendra after: 227), devlog-0.1.15.html (8 × 10 langues). npm test 433, autotest 351/351 ; fenêtre de version en allemand et en russe à
+  1280 px : tient. Envoi par itch-push.sh vers 19 h.
 - 2026-11-30 (it. 3488) Gardien des étoiles : essai bossDmg 20 → 10 dans un worktree (7 graines) : 70,4 contre 70,3, sans effet ; piste écartée
   (idée mise à jour). Jeu inchangé.
 - 2026-11-30 (it. 3485) fuzz 60 graines : 1200 parties, 0 bloquées. Notes 0.1.15 à 8 nouveautés (édition 227 ajoutée), devlog-0.1.15.md à jour.

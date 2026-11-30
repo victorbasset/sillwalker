@@ -4,7 +4,7 @@ Tenu à jour par les itérations automatiques (it. 1386). Les décisions et les 
 détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 
-## Version 0.1.15 (préparée le 30/11 ; envoi prévu vers 19 h)
+## Version 0.1.15 (préparée le 30/11, it. 3489 ; envoi prévu vers 19 h)
 
 - Récompenses (ta demande du 28/11) : objets parfaits (1 objet sur 50, statistiques au maximum, ✦, bannière) et leur collection dans le Bestiaire
   (+0,5 % de PV par type, pour toujours) ; grosses pépites (1 sur 10, 5 fois l'or) ; victoires rondes (100e, 1 000e, 10 000e… : bannière et coffre),

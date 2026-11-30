@@ -1218,9 +1218,20 @@ const RELEASE_0114 = [
   "Nouveau succès : « Chercheur d’or (25 pépites) ». Et quand le prochain niveau approche (90 %), la jauge d’expérience sous le niveau passe au doré.",
   "Nouvelle sorte de quête : ramasser des pépites d’or (proposée dès ta première pépite), et le héros te prévient de tes premières pépites.",
 ];
+const RELEASE_0115 = [
+  "Objets parfaits : environ un objet sur 50 sort avec ses statistiques au maximum. Bannière dorée à sa chute, ✦ sur sa case, et un compteur dans les Statistiques.",
+  "Collection parfaite : chaque type d’objet trouvé parfait reçoit un ✦ dans la Collection d’objets du Bestiaire et donne +0,5 % de PV pour toujours.",
+  "Victoires rondes : la 100e, la 1 000e, la 10 000e victoire… sont fêtées par une grande bannière et un coffre au trésor.",
+  "Grosses pépites : une pépite sur dix est deux fois plus grande et rapporte 5 fois plus d’or. Les Statistiques montrent aussi ta prochaine victoire ronde.",
+  "Nouveau déblocage (zone 92), le « Tamis d’orpailleur » : il ramasse tout seul les pépites d’or que tu n’as pas cliquées à temps.",
+  "Nouvelle sorte de quête : trouver un objet parfait (proposée dès ton premier), récompensée par trois coffres au trésor.",
+  "Nouveau succès : « Perfectionniste (10 objets parfaits) ». Le résumé d’absence compte aussi les objets parfaits trouvés pendant que tu n’étais pas là.",
+  "Ton héros encourage : quand un boss tombe sous 15 % de ses PV, il annonce que la victoire est proche ; et il t’explique ton premier objet parfait.",
+];
+
 // 0.1.3 distribuée avec l'édition 58, 0.1.4 avec l'édition 101, 0.1.5 avec l'édition 114, 0.1.6 avec l'édition 132, 0.1.7 avec l'édition 152, 0.1.8 avec l'édition 176, 0.1.9 avec l'édition 183, 0.1.10 avec l'édition 189,
-// 0.1.11 avec l'édition 195, 0.1.12 avec l'édition 202, 0.1.13 avec l'édition 212, 0.1.14 avec l'édition 220 (NEWS_ID) : la suivante prendra after: 220.
-export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }, { version: "0.1.14", after: 212, items: RELEASE_0114 }];
+// 0.1.11 avec l'édition 195, 0.1.12 avec l'édition 202, 0.1.13 avec l'édition 212, 0.1.14 avec l'édition 220, 0.1.15 avec l'édition 227 (NEWS_ID) : la suivante prendra after: 227.
+export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }, { version: "0.1.14", after: 212, items: RELEASE_0114 }, { version: "0.1.15", after: 220, items: RELEASE_0115 }];
 /** Notes de version à montrer à un joueur qui a lu jusqu'à l'édition `seen` (la plus récente qu'il n'a pas vue), ou null. */
 export function releaseFor(seen = 0) {
   const r = NEWS_RELEASES.filter((x) => seen <= x.after && NEWS_ID > x.after);
