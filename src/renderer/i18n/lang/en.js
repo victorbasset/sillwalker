@@ -2516,4 +2516,5 @@ export default {
   3641: "Next round victory",
   3642: "Big gold nugget picked up: +{0} gold!",
   3643: "Big nugget! +{0} gold",
+  3644: "Big nuggets: one nugget in ten is twice as large and gives 5 times more gold. Statistics also show your next round victory.",
 };

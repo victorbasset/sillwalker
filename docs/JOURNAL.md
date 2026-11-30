@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3470) « Quoi de neuf » 224 (grosses pépites, prochaine victoire ronde), 10 langues.
 - 2026-11-30 (it. 3469) GROSSE PÉPITE (events.js NUGGET.bigOneIn 10, bigMul 5) : une pépite sur 10 est deux fois plus grande, plus lumineuse, et rapporte
   5 fois l'or ; bannière « Grosse pépite ! », plus d'étincelles et de pièces, son du jackpot en plus, aussi en mode mini (récompense variable).
   10 langues. Test (rapport d'or, taux) ; npm test 431, autotest 351/351, capture.

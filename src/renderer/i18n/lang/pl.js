@@ -2516,4 +2516,5 @@ export default {
   3641: "Następne okrągłe zwycięstwo",
   3642: "Podniesiono duży samorodek złota: +{0} złota!",
   3643: "Duży samorodek! +{0} złota",
+  3644: "Duże samorodki: co dziesiąty jest dwa razy większy i daje 5 razy więcej złota. Statystyki pokazują też następne okrągłe zwycięstwo.",
 };

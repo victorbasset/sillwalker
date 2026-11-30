@@ -3645,5 +3645,6 @@ export const KEYS = [
   "Prochaine victoire ronde : {0} (encore {1}), avec un coffre au trésor.",
   "Prochaine victoire ronde",
   "Grosse pépite d’or ramassée : +{0} or !",
-  "Grosse pépite ! +{0} or"
+  "Grosse pépite ! +{0} or",
+  "Grosses pépites : une pépite sur dix est deux fois plus grande et rapporte 5 fois plus d’or. Les Statistiques montrent aussi ta prochaine victoire ronde."
 ];

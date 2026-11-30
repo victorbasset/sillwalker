@@ -2516,4 +2516,5 @@ export default {
   3641: "Nächster runder Sieg",
   3642: "Großes Goldnugget aufgehoben: +{0} Gold!",
   3643: "Großes Nugget! +{0} Gold",
+  3644: "Große Nuggets: Jedes zehnte Nugget ist doppelt so groß und bringt 5-mal mehr Gold. Die Statistiken zeigen auch deinen nächsten runden Sieg.",
 };
