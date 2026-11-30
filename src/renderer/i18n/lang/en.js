@@ -2558,5 +2558,7 @@ export default {
   3683: "Gold earned: each power of 10 of your total gold earned (1M, 1B, 1T…) is celebrated on the strip with a shower of coins. The next milestone shows in Statistics.",
   3684: "Lavish",
   3685: "No extra danger: always drops an epic item or better, and twice the gold.",
-  3686: "New kind of elite, the “Lavish”: no extra danger, it always drops an epic item or better and twice the gold. A nice surprise in the line!"
+  3686: "New kind of elite, the “Lavish”: no extra danger, it always drops an epic item or better and twice the gold. A nice surprise in the line!",
+  3687: "A Lavish one! This one will pay well.",
+  3688: "Oh, a Lavish one… I smell great loot!"
 };

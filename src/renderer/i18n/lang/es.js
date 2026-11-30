@@ -2558,5 +2558,7 @@ export default {
   3683: "Oro ganado: cada potencia de 10 de tu oro ganado en total (1 M, 1 B, 1 T…) se celebra en la franja con una lluvia de monedas. El próximo hito aparece en Estadísticas.",
   3684: "Pródigo",
   3685: "Sin peligro extra: siempre suelta un objeto épico o mejor, y el doble de oro.",
-  3686: "Nuevo tipo de élite, el «Pródigo»: sin peligro extra, siempre suelta un objeto épico o mejor y el doble de oro. ¡Una buena sorpresa en la fila!"
+  3686: "Nuevo tipo de élite, el «Pródigo»: sin peligro extra, siempre suelta un objeto épico o mejor y el doble de oro. ¡Una buena sorpresa en la fila!",
+  3687: "¡Un Pródigo! Este va a pagar bien.",
+  3688: "Oh, un Pródigo… ¡Huele a buen botín!"
 };

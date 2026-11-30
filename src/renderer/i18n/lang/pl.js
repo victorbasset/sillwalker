@@ -2558,5 +2558,7 @@ export default {
   3683: "Zdobyte złoto: każda potęga 10 twojego złota zdobytego łącznie (1 mln, 1 mld, 1 T…) jest świętowana na pasku deszczem monet. Następny próg widać w Statystykach.",
   3684: "Hojny",
   3685: "Bez dodatkowego zagrożenia: zawsze zostawia przedmiot epicki lub lepszy i dwa razy więcej złota.",
-  3686: "Nowy rodzaj elity, „Hojny”: bez dodatkowego zagrożenia, zawsze zostawia przedmiot epicki lub lepszy i dwa razy więcej złota. Miła niespodzianka w kolejce!"
+  3686: "Nowy rodzaj elity, „Hojny”: bez dodatkowego zagrożenia, zawsze zostawia przedmiot epicki lub lepszy i dwa razy więcej złota. Miła niespodzianka w kolejce!",
+  3687: "Hojny! Ten dobrze zapłaci.",
+  3688: "Och, Hojny… Pachnie dobrym łupem!"
 };

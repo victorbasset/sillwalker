@@ -89,6 +89,7 @@ const SPEECH = {
   colossal: [tx("Il est immense, celui-là…"), tx("Plus il est grand, plus il tombe de haut !")], // (it. 1625) premier Colossal
   relentless: [tx("Plus je le frappe, plus il s’énerve… Finissons-en vite !")], // (it. 3200) premier Acharné
   hexer: [tx("Une aura maléfique… Gare à ses malédictions !")], // (it. 3343) premier Maléfique
+  lavish: [tx("Un Prodigue ! Celui-là va bien payer."), tx("Oh, un Prodigue… Ça sent le beau butin !")], // (it. 3524) élite généreuse
   nuggetFirst: [tx("Une pépite d’or ! Clique dessus avant qu’elle s’éteigne !")],
   // (it. 3483) premier objet parfait : ce que c'est (le compteur passe à 1 juste avant l'événement)
   perfectFirst: [tx("Un objet parfait ! Ses statistiques sont au maximum, regarde le ✦ dans le sac.")],
@@ -262,6 +263,8 @@ export class StripRenderer {
       else if (m && m.affix === "colossal" && !((g.S.stats || {}).affixesSeen || {}).colossal) this.say(SPEECH.colossal, true); // (it. 1625) tant qu'aucun n'est vaincu
       else if (m && m.affix === "relentless" && !((g.S.stats || {}).affixesSeen || {}).relentless) this.say(SPEECH.relentless, true); // (it. 3200) premier Acharné
       else if (m && m.affix === "hexer" && !((g.S.stats || {}).affixesSeen || {}).hexer) this.say(SPEECH.hexer, true); // (it. 3343) premier Maléfique
+      // (it. 3524) Prodigue : l'anticipation du butin (le premier en grand, les suivants comme une réplique ordinaire)
+      else if (m && m.affix === "lavish") this.say(SPEECH.lavish, !((g.S.stats || {}).affixesSeen || {}).lavish);
       // (it. 1894) entrée en scène d'un boss de zone : il se dresse de toute sa hauteur, la bande tremble, « !! » (les
       // lieutenants et le Briseur ont leur propre mise en scène)
       if (m && m.boss && !m.final && !m.major) {

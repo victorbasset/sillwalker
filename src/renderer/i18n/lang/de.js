@@ -2558,5 +2558,7 @@ export default {
   3683: "Verdientes Gold: Jede Zehnerpotenz deines insgesamt verdienten Golds (1 Mio., 1 Mrd., 1 T …) wird auf der Leiste mit einem Münzregen gefeiert. Die nächste Stufe steht in den Statistiken.",
   3684: "Verschwenderisch",
   3685: "Keine zusätzliche Gefahr: lässt immer einen epischen Gegenstand oder besser fallen, und doppelt so viel Gold.",
-  3686: "Neue Eliteart, der „Verschwenderische“: keine zusätzliche Gefahr, lässt immer einen epischen Gegenstand oder besser und doppelt so viel Gold fallen. Eine schöne Überraschung!"
+  3686: "Neue Eliteart, der „Verschwenderische“: keine zusätzliche Gefahr, lässt immer einen epischen Gegenstand oder besser und doppelt so viel Gold fallen. Eine schöne Überraschung!",
+  3687: "Ein Verschwenderischer! Der zahlt gut.",
+  3688: "Oh, ein Verschwenderischer … Das riecht nach guter Beute!"
 };

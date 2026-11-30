@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3524) Bande : quand un Prodigue entre en combat, le héros le remarque (« Un Prodigue ! Celui-là va bien payer. », « Oh, un Prodigue… Ça
+  sent le beau butin ! ») : le premier en grand, les suivants comme une réplique ordinaire (au plus une toutes les 45 s). Vérifié en jeu (mise en
+  scène, console : bulle affichée « Ein Verschwenderischer! Der zahlt gut. ») ; la capture ne la montre pas pendant le combat de boss permanent de
+  dev-data (règle existante : pas de bulle sur le nom du boss ; un Prodigue n'est jamais un boss). 10 langues ; npm test 444, autotest 351/351.
 - 2026-11-30 (it. 3523) stall-check après le Prodigue : 120 parties, 0 figée. « Quoi de neuf » 233 (le Prodigue), 10 langues ; lang-overflow all (premier
   écran de « Quoi de neuf » au pire cas compris) : aucun défaut. npm test 444, autotest 351/351.
 - 2026-11-30 (it. 3522) Contenu : 14e sorte d'élite, le PRODIGUE (data.js ELITE_AFFIXES.lavish) : aucun danger de plus, un objet ÉPIQUE ou mieux garanti
