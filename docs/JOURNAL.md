@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3482) Suite de la revue : captures en japonais à 1280 px (Aventure, Quêtes, mode mini) : textes entiers, rien de coupé ni de recouvert.
 - 2026-11-30 (it. 3481) REVUE GÉNÉRALE. hero-table 12 h (graines 7/3/11) : moyenne 64,9, gardien des étoiles 73,0 (+8,1). Vérifié contre les versions
   (git worktree, simulate.js 12 starwarden) : 0.1.13 66/70/71, 0.1.14 69/65/71 puis 74/72/66/71 (graines 21-51), actuel 74/71/74 puis 68/62/69/74 :
   sur 7 graines 69,7 (0.1.14) contre 70,3 : bruit, pas un effet des nouveautés. Le gardien reste le héros le plus fort (≈ +5 sur la moyenne,
