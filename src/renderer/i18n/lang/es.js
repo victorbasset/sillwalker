@@ -2535,5 +2535,7 @@ export default {
   3660: "Nuevo logro: «Maremoto (25 zonas seguidas)». Tu mejor racha arrolladora queda anotada en Estadísticas.",
   3661: "Franja: junto a un nombre de jefe muy largo, su barra de vida se estrecha en lugar de desaparecer.",
   3662: "¡Partida anterior alcanzada: zona {0} en {1} (antes: {2})!",
-  3663: "¡Partida anterior alcanzada: zona {0} en {1}!"
+  3663: "¡Partida anterior alcanzada: zona {0} en {1}!",
+  3664: "Partida anterior",
+  3665: "Partida anterior hasta la zona {0}"
 };

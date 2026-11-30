@@ -2535,5 +2535,7 @@ export default {
   3660: "Nova conquista: “Maremoto (25 zonas seguidas)”. Sua melhor avalanche fica registrada em Estatísticas.",
   3661: "Faixa: ao lado de um nome de chefe muito longo, a barra de vida dele fica mais estreita em vez de sumir.",
   3662: "Corrida anterior alcançada: zona {0} em {1} (antes: {2})!",
-  3663: "Corrida anterior alcançada: zona {0} em {1}!"
+  3663: "Corrida anterior alcançada: zona {0} em {1}!",
+  3664: "Corrida anterior",
+  3665: "Corrida anterior até a zona {0}"
 };

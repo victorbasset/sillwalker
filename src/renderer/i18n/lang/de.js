@@ -2535,5 +2535,7 @@ export default {
   3660: "Neuer Erfolg: „Flutwelle (25 Zonen am Stück)“. Dein bester Sturmlauf wird in den Statistiken festgehalten.",
   3661: "Leiste: Neben einem sehr langen Bossnamen wird seine Lebensleiste schmaler, statt zu verschwinden.",
   3662: "Vorheriger Lauf eingeholt: Zone {0} in {1} (vorher: {2})!",
-  3663: "Vorheriger Lauf eingeholt: Zone {0} in {1}!"
+  3663: "Vorheriger Lauf eingeholt: Zone {0} in {1}!",
+  3664: "Vorheriger Lauf",
+  3665: "Vorheriger Lauf bis Zone {0}"
 };

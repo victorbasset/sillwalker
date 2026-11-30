@@ -2535,5 +2535,7 @@ export default {
   3660: "New achievement: “Tidal Wave (25 zones in a row)”. Your best surge is recorded in Statistics.",
   3661: "Strip: next to a very long boss name, its health bar gets narrower instead of disappearing.",
   3662: "Previous run caught up: zone {0} in {1} (before: {2})!",
-  3663: "Previous run caught up: zone {0} in {1}!"
+  3663: "Previous run caught up: zone {0} in {1}!",
+  3664: "Previous run",
+  3665: "Previous run up to zone {0}"
 };

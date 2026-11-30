@@ -2535,5 +2535,7 @@ export default {
   3660: "Nowe osiągnięcie: „Fala przypływu (25 stref z rzędu)”. Twoja najlepsza szarża jest zapisana w Statystykach.",
   3661: "Pasek: obok bardzo długiej nazwy bossa jego pasek zdrowia zwęża się, zamiast znikać.",
   3662: "Poprzedni bieg dogoniony: strefa {0} w {1} (wcześniej: {2})!",
-  3663: "Poprzedni bieg dogoniony: strefa {0} w {1}!"
+  3663: "Poprzedni bieg dogoniony: strefa {0} w {1}!",
+  3664: "Poprzedni bieg",
+  3665: "Poprzedni bieg do strefy {0}"
 };

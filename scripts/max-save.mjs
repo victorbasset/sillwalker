@@ -45,6 +45,7 @@ s.daily.seen = Object.fromEntries(DAY_MOD_KEYS.map((k) => [k, 9999])); // (it. 3
 s.stats.champions = 12345; s.stats.elites = Math.max(s.stats.elites || 0, 987654);
 s.stats.poupouce = 4242; // (it. 1553) ligne « Poupouce vaincus » des Statistiques
 s.stats.bestStreak = 99999; s.stats.bestSurge = 9999; // (it. 3490) Records : série et déferlement au pire cas
+s.prestige.lastRun = { best: 9999, time: 3600 * 99 + 59 * 60 }; // (it. 3499) Records : course précédente au pire cas
 s.stats.grounded = 987654; // (it. 2567) ligne « Laissés au sol (sac plein) » des Statistiques
 // (it. 2973) montants des suffixes prolongés (it. 2972 : Ud à Vg), parmi les plus larges : « 888.00Qid », « 888.00Sxd »,
 // « 888.00Qad » (or, or gagné au total, plus gros coup ; une semaine de jeu en est à ≈ 2e39 d'or)

@@ -3665,5 +3665,7 @@ export const KEYS = [
   "Nouveau succès : « Raz-de-marée (25 zones d’affilée) ». Ton meilleur déferlement est noté dans les Statistiques.",
   "Bande : à côté d’un nom de boss très long, sa barre de vie se fait plus étroite au lieu de disparaître.",
   "Course précédente rattrapée : zone {0} en {1} (avant : {2}) !",
-  "Course précédente rattrapée : zone {0} en {1} !"
+  "Course précédente rattrapée : zone {0} en {1} !",
+  "Course précédente",
+  "Course précédente jusqu’à la zone {0}"
 ];

@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3499) Statistiques > Records : « Course précédente jusqu'à la zone 62 … 1 h 18 » (P.lastRun, it. 3498), l'objectif à rattraper
+  pendant la course en cours (« Course précédente … zone 62 » si le temps est inconnu). Premier essai « zone 62 en 1 Std. 18 Min. » en valeur :
+  en allemand à 1280 px, la valeur passait sur le libellé replié sur deux lignes, et lang-overflow ne le voyait pas (son contrôle de
+  chevauchement ne vise que les libellés d'un seul mot) : seule la capture l'a montré ; valeur raccourcie au temps seul. max-save au pire cas.
+  first-minutes : dans les repères (premier boss 53-79 s). 10 langues ; npm test 437, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-11-30 (it. 3498) COURSE PRÉCÉDENTE RATTRAPÉE : après une ascension, quand la nouvelle course atteint la zone record de la précédente, bannière
   « ⏱ Course précédente rattrapée : zone 62 en 46 min (avant : 1 h 18) ! », étincelles, son, mode mini et Journal (game.caughtUpCheck). Données :
   S.runTime (durée de la course ; null pour une course commencée avant la mise à jour, jamais comparée), S.bestTime (moment où la course atteint
