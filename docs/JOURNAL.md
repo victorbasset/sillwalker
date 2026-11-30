@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3505) Contrôle après les changements du passage de zone (Déferlement, course rattrapée) : fuzz 60 graines, 1200 parties, 0 bloquée ;
+  stall-check, 120 parties, 0 figée ; save-fuzz sur la partie d'une semaine (runTime, bestTime, lastRun) : ok (1288 corruptions). Jeu inchangé.
 - 2026-11-30 (it. 3504) Mode mini : pendant un Déferlement, la ligne « Zone 57 · 12/13 » devient « Zone 57 · ⚡ 7/10 » (série et prochain palier, en bleu,
   comme la pastille de la bande ; un événement reste prioritaire ; délai du Sablier compris). Captures fr et ru ; npm test 438, autotest 351/351.
 - 2026-11-30 (it. 3503) « Quoi de neuf » 229 (course précédente rattrapée et son temps dans Statistiques > Records, Sablier du torrent), 10 langues ;
