@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3471) REVUE GÉNÉRALE. Perf : bande 19,2 %, panneau 19,0 %, mini 5,4 %, icône 0,5 % (stable). Texte russe de la partie d'une
+  semaine (--dump-text) : aucun mot non traduit (« attributs » = séparateur de l'outil ; Ud, Dc, Sp = suffixes des nombres). stall-check :
+  120 parties, 0 figées.
 - 2026-11-30 (it. 3470) « Quoi de neuf » 224 (grosses pépites, prochaine victoire ronde), 10 langues.
 - 2026-11-30 (it. 3469) GROSSE PÉPITE (events.js NUGGET.bigOneIn 10, bigMul 5) : une pépite sur 10 est deux fois plus grande, plus lumineuse, et rapporte
   5 fois l'or ; bannière « Grosse pépite ! », plus d'étincelles et de pièces, son du jackpot en plus, aussi en mode mini (récompense variable).
