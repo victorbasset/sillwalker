@@ -1273,7 +1273,7 @@ export class StripRenderer {
         // (it. 947) ✦ : sorte jamais vaincue (elle compte pour la collection du Bestiaire et le succès « Tueur d'élites »)
         const fresh = af && !((this.game.S.stats && this.game.S.stats.affixesSeen) || {})[line[k].affix] ? " ✦" : "";
         if (line[k].champion) { const tag = el("div", "affix champ", a.el); tag.textContent = (af ? upFirst(tx("Champion {0}", { 0: af.name.toLowerCase() })) : tx("Champion")) + fresh + (wantChamp || preyAffixes.has(line[k].affix) || huntTypes.has(line[k].type) ? " ◆" : ""); }
-        else if (af) { const tag = el("div", "affix", a.el); tag.textContent = af.name + fresh + (preyAffixes.has(line[k].affix) || huntTypes.has(line[k].type) ? " ◆" : ""); tag.style.color = af.color; }
+        else if (af) { const tag = el("div", "affix", a.el); tag.textContent = (line[k].affix === "lavish" ? "💰 " : "") /* (it. 3529) Prodigue : une promesse de butin */ + af.name + fresh + (preyAffixes.has(line[k].affix) || huntTypes.has(line[k].type) ? " ◆" : ""); tag.style.color = af.color; }
       }
       if (!boss && line[k].goblin) a.el.classList.add("goblin");
       // (it. 1458) monstre visé par une quête de chasse en cours : petite marque ◆ (posée avec la série, pas à chaque image)
