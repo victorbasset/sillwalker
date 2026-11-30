@@ -2539,5 +2539,7 @@ export default {
   3664: "Vorheriger Lauf",
   3665: "Vorheriger Lauf bis Zone {0}",
   3666: "Sanduhr des Sturzbachs",
-  3667: "mehr Zeit, um einen Sturmlauf zu verlängern"
+  3667: "mehr Zeit, um einen Sturmlauf zu verlängern",
+  3668: "Vorheriger Lauf eingeholt: Erreicht dein Held nach einem Aufstieg die Rekordzone des vorherigen Laufs, verkündet die Leiste es mit beiden Zeiten („Zone 62 in 46 Min., vorher: 1 Std. 18“). Die Zeit zum Schlagen steht unter Statistiken > Rekorde.",
+  3669: "Neue legendäre Kraft, die „Sanduhr des Sturzbachs“: 50 % mehr Zeit, um einen Sturmlauf zu verlängern, und ein schnellerer Schritt."
 };

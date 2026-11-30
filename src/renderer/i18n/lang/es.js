@@ -2539,5 +2539,7 @@ export default {
   3664: "Partida anterior",
   3665: "Partida anterior hasta la zona {0}",
   3666: "Reloj del torrente",
-  3667: "más plazo para prolongar una racha arrolladora"
+  3667: "más plazo para prolongar una racha arrolladora",
+  3668: "Partida anterior alcanzada: tras una ascensión, cuando tu héroe llega a la zona récord de la partida anterior, la franja lo anuncia con los dos tiempos («zona 62 en 46 min, antes: 1 h 18»). El tiempo a batir está en Estadísticas > Récords.",
+  3669: "Nuevo poder legendario, el «Reloj del torrente»: un 50 % más de plazo para prolongar una racha arrolladora, y un paso más rápido."
 };

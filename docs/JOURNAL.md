@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3503) « Quoi de neuf » 229 (course précédente rattrapée et son temps dans Statistiques > Records, Sablier du torrent), 10 langues ;
+  temps cités avec espaces insécables (« 1 ч / 18 » coupé en fin de ligne en russe). Fenêtre en allemand et en russe à 1280 px : tient.
+  npm test 438, autotest 351/351.
 - 2026-11-30 (it. 3502) 31e pouvoir légendaire, « Sablier du torrent » : +50 % de délai pour prolonger un Déferlement (40 → 60 s entre deux zones),
   +10 % de vitesse de déplacement (powers.js p_torrent, effet `surge`, events.js surgeGap ; compteur de la bande compris). Un objet qui change
   la chasse aux paliers. README (31 pouvoirs ; il en annonçait 29 pour 30). Test « vente… légendaires » rendu indépendant du tirage (il

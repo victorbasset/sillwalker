@@ -3669,5 +3669,7 @@ export const KEYS = [
   "Course précédente",
   "Course précédente jusqu’à la zone {0}",
   "Sablier du torrent",
-  "de délai en plus pour prolonger un déferlement"
+  "de délai en plus pour prolonger un déferlement",
+  "Course précédente rattrapée : après une ascension, quand ton héros rejoint la zone record de la course d’avant, la bande l’annonce avec les deux temps (« zone 62 en 46 min, avant : 1 h 18 »). Le temps à battre est dans Statistiques > Records.",
+  "Nouveau pouvoir légendaire, le « Sablier du torrent » : 50 % de délai en plus pour prolonger un déferlement, et un pas plus rapide."
 ];

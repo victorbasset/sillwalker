@@ -2539,5 +2539,7 @@ export default {
   3664: "Poprzedni bieg",
   3665: "Poprzedni bieg do strefy {0}",
   3666: "Klepsydra potoku",
-  3667: "więcej czasu na przedłużenie szarży"
+  3667: "więcej czasu na przedłużenie szarży",
+  3668: "Poprzedni bieg dogoniony: po wniebowstąpieniu, gdy bohater dotrze do rekordowej strefy poprzedniego biegu, pasek ogłasza to z oboma czasami („strefa 62 w 46 min, wcześniej: 1 h 18”). Czas do pobicia jest w Statystyki > Rekordy.",
+  3669: "Nowa legendarna moc, „Klepsydra potoku”: o 50 % więcej czasu na przedłużenie szarży i szybszy krok."
 };

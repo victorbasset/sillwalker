@@ -2539,5 +2539,7 @@ export default {
   3664: "Previous run",
   3665: "Previous run up to zone {0}",
   3666: "Torrent Hourglass",
-  3667: "more time to extend a surge"
+  3667: "more time to extend a surge",
+  3668: "Previous run caught up: after an ascension, when your hero reaches the previous run’s record zone, the strip announces it with both times (“zone 62 in 46 min, before: 1 h 18”). The time to beat is in Statistics > Records.",
+  3669: "New legendary power, the “Torrent Hourglass”: 50% more time to extend a surge, and a quicker step."
 };

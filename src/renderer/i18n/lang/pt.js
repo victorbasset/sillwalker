@@ -2539,5 +2539,7 @@ export default {
   3664: "Corrida anterior",
   3665: "Corrida anterior até a zona {0}",
   3666: "Ampulheta da torrente",
-  3667: "mais prazo para prolongar uma avalanche"
+  3667: "mais prazo para prolongar uma avalanche",
+  3668: "Corrida anterior alcançada: depois de uma ascensão, quando seu herói chega à zona recorde da corrida anterior, a faixa anuncia com os dois tempos (“zona 62 em 46 min, antes: 1 h 18”). O tempo a bater está em Estatísticas > Recordes.",
+  3669: "Novo poder lendário, a “Ampulheta da torrente”: 50 % mais prazo para prolongar uma avalanche, e um passo mais rápido."
 };
