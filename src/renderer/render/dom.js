@@ -245,6 +245,7 @@ export class Bar {
  *  pastille comme celles de la zone et de l'or, icône, barre, bouclier (segment bleu-blanc) et nombres. Le DOM n'est
  *  touché que quand la valeur affichée change (barre au pixel près, nombres arrondis). */
 export const HUD_BAR_W = 186;
+export const HUD_BAR_W_SLIM = 106; // (it. 3492) jauge étroite (pastille de 144 px, strip.js HUD_BAR_PILL_SLIM)
 export class HudBar {
   constructor(parent, cls) {
     this.el = el("div", "hudbar " + cls, parent);
@@ -254,11 +255,13 @@ export class HudBar {
     // (it. 1539) les nombres dans la barre elle-même (avant : à droite, place vide la plupart du temps sans bouclier)
     const lb = el("span", "lbl", t);
     this.txt = el("span", "t", lb); this.stxt = el("span", "ts", lb);
-    this.key = null; this.icKey = null; this.shown = true; this.x = null;
+    this.key = null; this.icKey = null; this.shown = true; this.x = null; this.W = HUD_BAR_W; this.slim = false;
   }
+  /** (it. 3492) version étroite (jauge de HUD_BAR_W_SLIM px) quand la place manque, au lieu de cacher la barre */
+  narrow(v) { v = !!v; if (v !== this.slim) { this.slim = v; this.W = v ? HUD_BAR_W_SLIM : HUD_BAR_W; this.el.classList.toggle("slim", v); this.key = null; mark("hudbar"); } }
   icon(url, key) { if (key !== this.icKey) { this.icKey = key; this.ic.src = url || ""; this.ic.hidden = !url; mark("hudbar"); } }
   set(hp, max, shield, text, stext = "") {
-    const W = HUD_BAR_W, f = max > 0 ? Math.max(0, Math.min(1, hp / max)) : 0, q = Math.round(f * W);
+    const W = this.W, f = max > 0 ? Math.max(0, Math.min(1, hp / max)) : 0, q = Math.round(f * W);
     const s = max > 0 ? Math.round(Math.max(0, Math.min(1, (shield || 0) / max)) * W) : 0;
     const key = q + "|" + s + "|" + text + "|" + stext;
     if (key === this.key) return;

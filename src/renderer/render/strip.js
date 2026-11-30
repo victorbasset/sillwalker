@@ -146,6 +146,7 @@ const LEFT = 24;            // position de départ du héros
 const RIGHT_MARGIN = 300;   // le boss (2× plus large) s'arrête avant l'or, le niveau et les boutons
 const HUD_L_W = 520, HUD_R_W = 260, HUD_H = 24;
 const HUD_BAR_PILL = 224; // (it. 1531) largeur d'une pastille de barre de vie (styles.css .hudbar)
+const HUD_BAR_PILL_SLIM = 144; // (it. 3492) pastille étroite du monstre (styles.css .hudbar.slim)
 const CENTER_HUD_W = 2400; // au-delà : informations au milieu de la bande (écrans ultra-larges)
 // Caractères pleine chasse (chinois, japonais, coréen, ponctuation « ！ ») : deux fois la largeur d'un chiffre.
 const WIDE_CHARS = /[\u1100-\u11ff\u2e80-\u9fff\uac00-\ud7af\uf900-\ufaff\ufe30-\ufe4f\uff00-\uff60\uffe0-\uffe6]/g;
@@ -1816,7 +1817,7 @@ export class StripRenderer {
    *  les boutons ; aux bords : à la suite de la pastille de la zone, s'il y a la place. Le monstre seulement en combat. */
   updateHudBars() {
     const g = this.game, S = g.S, R = g.R, BW = HUD_BAR_PILL, gap = 8;
-    let hx = 0, mx = 0, fits = false, monFits = false;
+    let hx = 0, mx = 0, fits = false, monFits = false, mw = BW; // mw : largeur de la barre du monstre (étroite si la place manque)
     if (S.settings.hudBars !== false) {
       if (this.centerHud && this.hudSpan) { hx = Math.round((this.hudLX || 0) + 3 - gap - BW); mx = Math.round(this.hudSpan[1] + gap); fits = hx >= 0; monFits = fits && mx + BW <= this.W; }
       // aux bords : les deux à la suite de la pastille de la zone (avant la pastille or / niveau, le monstre passait sur le
@@ -1828,7 +1829,10 @@ export class StripRenderer {
         hx = Math.round((this.hudLRight || 0) + gap); mx = hx + BW + gap; const rl = this.hudRLeft || this.W, lim = rl - 300; fits = hx + BW + 24 <= lim;
         const now = performance.now();
         if (now - (this.bossLT || 0) > 500) { this.bossLT = now; const t = this.bossTag, r = t && t.isConnected ? t.getBoundingClientRect() : null; this.bossL = r && r.width > 0 ? r.left : null; }
-        monFits = fits && mx + BW + 24 <= (this.bossL == null ? lim : Math.min(rl, this.bossL));
+        const lim2 = this.bossL == null ? lim : Math.min(rl, this.bossL);
+        // (it. 3492) nom de boss long (« Chapeau-Pourpre l'Éveillé », 1280 px) : barre étroite plutôt que rien
+        if (fits && mx + BW + 24 > lim2 && mx + HUD_BAR_PILL_SLIM + 24 <= lim2) mw = HUD_BAR_PILL_SLIM;
+        monFits = fits && mx + mw + 24 <= lim2;
         // (it. 3165) nom de boss long qui s'étend jusqu'à la barre du héros (« Der mechanische Kerkermeister », 1280 px) : les barres s'effacent
         // comme celle du monstre, le nom reste lisible
         if (fits && this.bossL != null && hx + BW + 8 > this.bossL) { fits = false; monFits = false; }
@@ -1838,14 +1842,17 @@ export class StripRenderer {
     if (monFits && this.centerHud) {
       const now = performance.now();
       if (now - (this.bossCT || 0) > 500) { this.bossCT = now; const t = this.bossTag, r = t && t.isConnected ? t.getBoundingClientRect() : null; this.bossC = r && r.width > 0 ? [r.left, r.right] : null; }
-      if (this.bossC && mx + BW + 8 > this.bossC[0] && mx < this.bossC[1] + 8) monFits = false;
+      if (this.bossC && mx + BW + 8 > this.bossC[0] && mx < this.bossC[1] + 8) {
+        if (mx + HUD_BAR_PILL_SLIM + 8 <= this.bossC[0]) mw = HUD_BAR_PILL_SLIM; else monFits = false; // (it. 3492) étroite si elle tient
+      }
     }
     // (it. 1536, demande de Victor) la barre du monstre reste affichée entre deux combats : le dernier monstre, vide
     const fight = R.mode === "fight" && R.mon;
     // (it. 3479) boss à bout de forces : le héros le dit (une fois par combat ; pas le boss final, qui a ses cinématiques)
     if (fight && R.mon.boss && R.mon !== this.bossLowMon && R.mon.max > 0 && R.mon.hp > 0 && R.mon.hp / R.mon.max < 0.15 && !isFinalZone(S.zone)) { this.bossLowMon = R.mon; this.say(SPEECH.bossLow); }
     this.hpHero.visible(fits); this.hpMon.visible(monFits);
-    this.hpBars = fits ? [[hx, hx + BW]].concat(monFits ? [[mx, mx + BW]] : []) : null;
+    this.hpMon.narrow(mw < BW);
+    this.hpBars = fits ? [[hx, hx + BW]].concat(monFits ? [[mx, mx + mw]] : []) : null;
     // (it. 3212) la rangée du haut change (barres de vie qui apparaissent au début d'un combat) : les textes flottants déjà lancés
     // dessous (nom d'un sort lancé à l'entrée en combat, en grand) montaient sur les barres ; même parade que la bulle (it. 3168)
     { const sig = this.hpBars ? this.hpBars.flat().join(",") : ""; if (sig !== this.hpSig) { this.hpSig = sig; this.reclampFloats(); } }

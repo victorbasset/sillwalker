@@ -514,6 +514,9 @@ button.primary { background: var(--accent); color: var(--panel); border-color: v
 .hudbar.mon .tr > i { background: linear-gradient(#ff9a8a, #d0453a 70%); }
 .hudbar .tr > b { position: absolute; top: 0; height: 14px; background: linear-gradient(#ffffff, #8fd8ff); box-shadow: 0 0 3px #bfefff; }
 .hudbar .tr > b[hidden] { display: none; }
+/* (it. 3492) barre étroite : nom de boss long à côté (1280 px), plutôt que de la cacher */
+.hudbar.slim { width: 144px; }
+.hudbar.slim .tr, .hudbar.slim .tr > i { width: 106px; }
 .hudbar .lbl { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 4px; line-height: 14px; text-shadow: 1px 0 #14121f, -1px 0 #14121f, 0 1px #14121f, 0 -1px #14121f; }
 .hudbar .ts { color: #bfefff; }
 .hudbar .ts:empty { display: none; }

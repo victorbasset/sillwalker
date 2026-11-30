@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3492) Bande à 1280 px : à côté d'un nom de boss long (« Chapeau-Pourpre l'Éveillé »), la barre de vie du monstre ne disparaît
+  plus : elle passe en version étroite (144 px, jauge de 106 px ; dom.js HudBar.narrow, strip.js HUD_BAR_PILL_SLIM), cachée seulement si même
+  celle-ci ne tient pas. Capture en français : « 57,6 M » visible, nom du boss intact. hud-probe en français : partie neuve 0 / 80, dev-data
+  0 / 25, partie d'une semaine 0 / 247. npm test 434, autotest 351/351.
 - 2026-11-30 (it. 3491) REVUE GÉNÉRALE. Perf : bande 19,8 %, panneau 19,5 %, mini 5,1 %, icône 0,7 % (stable). simulate.js 12 h : guerrier 62,
   mage 65, druide 66 (records habituels ; aucune erreur). Captures à 1280 px (Aventure, Héros, Quêtes, mode mini) en français, anglais, coréen :
   rien de coupé ni de recouvert ; en français, la barre de vie du boss s'efface dans la rangée de la bande (nom « Chapeau-Pourpre l'Éveillé » trop
@@ -10531,7 +10535,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
+- FAIT (it. 3492, barre étroite) P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
   entière (strip.js updateHudBars, monFits) alors qu'il manque ≈ 40 px. Piste : une barre du monstre plus étroite (texte seul, 140 px au plus bas)
   avant de la cacher ; vérifier avec hud-probe (partie neuve, dev-data, semaine) et les captures dans les 10 langues.
 - P3 (it. 3481) Gardien des étoiles ≈ 70 en 12 h sur 7 graines, ≈ +5 zones sur la moyenne des héros (64,9) : le plus fort depuis l'it. 2609.
