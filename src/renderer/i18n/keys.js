@@ -3677,5 +3677,6 @@ export const KEYS = [
   "Presque : encore {n} victoire pour le prochain palier.|Presque : encore {n} victoires pour le prochain palier.",
   "Bestiaire : chaque palier d’un monstre (10, 100, 1 000, 10 000 victoires) est maintenant fêté sur la bande, et son bonus permanent compte tout de suite. Les monstres tout proches de leur prochain palier ressortent en doré.",
   "Mode mini : pendant un déferlement, la série en cours s’affiche aussi (« ⚡ 7/10 »).",
-  "Paliers du Bestiaire"
+  "Paliers du Bestiaire",
+  "Érudit (100 paliers du Bestiaire)"
 ];

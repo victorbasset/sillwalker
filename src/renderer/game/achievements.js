@@ -10,6 +10,7 @@ import { CLASS_KEYS, duoSynergy } from "./classes.js";
 import { setCounts } from "./sets.js";
 import { codexCounts } from "./codex.js";
 import { POWERS } from "./powers.js";
+import { bestiaryTiersTotal } from "./bestiary.js";
 import { SKILL_TREE, activeSkillSet } from "./skilltree.js";
 import { activeGraphSet, GRAPH_MAX_TAKE } from "./skillgraph.js";
 import { CHRONICLES } from "./story.js";
@@ -83,6 +84,7 @@ export const ACHIEVEMENTS = [
   { id: "NUGGETS_25",      name: "Chercheur d’or (25 pépites)", test: (S) => (+S.stats.nuggets || 0) >= 25 }, // (it. 3442)
   { id: "PERFECT_10",      name: "Perfectionniste (10 objets parfaits)", test: (S) => (+S.stats.perfects || 0) >= 10 }, // (it. 3460)
   { id: "STREAK_100",      name: "Inarrêtable (100 victoires d’affilée)", test: (S) => (+S.stats.bestStreak || 0) >= 100 }, // (it. 3432)
+  { id: "BESTIARY_TIERS_100", name: "Érudit (100 paliers du Bestiaire)", test: (S) => bestiaryTiersTotal(S) >= 100 }, // (it. 3512) paliers fêtés depuis l'it. 3506
   { id: "SURGE_25",        name: "Raz-de-marée (25 zones d’affilée)", test: (S) => (+S.stats.bestSurge || 0) >= 25 }, // (it. 3493) déferlement (events.js SURGE)
   { id: "JACKPOT_10",      name: "Main en or (10 jackpots)", test: (S) => (+S.stats.jackpots || 0) >= 10 }, // (it. 3412)
   { id: "SPEND_1B",        name: "Grand dépensier (1 milliard d’or dépensé)", test: (S) => (+S.stats.spent || 0) >= 1e9 }, // (it. 3393)
@@ -171,6 +173,7 @@ export const ACH_PROGRESS = {
   NUGGETS_25: (S) => [Math.min(25, +S.stats.nuggets || 0), 25],
   PERFECT_10: (S) => [Math.min(10, +S.stats.perfects || 0), 10],
   STREAK_100: (S) => [Math.min(100, +S.stats.bestStreak || 0), 100],
+  BESTIARY_TIERS_100: (S) => [Math.min(100, bestiaryTiersTotal(S)), 100],
   SURGE_25: (S) => [Math.min(25, +S.stats.bestSurge || 0), 25],
   JACKPOT_10: (S) => [Math.min(10, +S.stats.jackpots || 0), 10],
   SPEND_1B: (S) => [Math.min(1e9, Math.floor(+S.stats.spent || 0)), 1e9],

@@ -1060,6 +1060,13 @@ test("absence (it. 3509) : les paliers du Bestiaire franchis pendant l'absence s
   assert.ok(sum.beastTiers >= g.zoneDef().monsters.length, "chaque monstre de la zone passe son palier de 10 : " + sum.beastTiers);
 });
 
+test("succès Érudit (it. 3512) : 100 paliers du Bestiaire, progression affichée avant", () => {
+  const S = freshState(); const ks = Object.keys(MONSTERS1904).slice(0, 50);
+  S.bestiary = Object.fromEntries(ks.map((k) => [k, 100])); // 50 monstres × 2 paliers = 100
+  assert.ok(reachedAchievements(S).includes("BESTIARY_TIERS_100"));
+  S.bestiary[ks[0]] = 99; assert.ok(!reachedAchievements(S).includes("BESTIARY_TIERS_100")); assert.deepEqual(ACH_PROGRESS.BESTIARY_TIERS_100(S), [99, 100]);
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

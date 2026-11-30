@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3512) 82e succès, « Érudit (100 paliers du Bestiaire) » : objectif à moyen terme pour les paliers fêtés depuis l'it. 3506 (simulation
+  guerrier : 98 paliers en 12 h, donc vers 12-15 h de jeu). Icône livre (achicons s:book), steam/achievements.md, checklist, Pour Victor. 10 langues.
+  Test ; npm test 441, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-11-30 (it. 3511) REVUE GÉNÉRALE. Perf : bande 19,2 %, panneau 19,4 %, mini 5,6 %, icône 0,5 % (stable). simulate.js 12 h : samouraï 69, barde 70,
   artificier 66 ; aucune erreur. Captures à 1280 px : Quêtes, Boutique, Carte en français, anglais, chinois : rien de coupé ni de recouvert. Texte
   polonais de dev-data (avec course précédente et déferlement) : aucun mot français ou anglais resté (recherche de mots courants : la recherche
