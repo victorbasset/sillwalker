@@ -2560,5 +2560,6 @@ export default {
   3685: "Bez dodatkowego zagrożenia: zawsze zostawia przedmiot epicki lub lepszy i dwa razy więcej złota.",
   3686: "Nowy rodzaj elity, „Hojny”: bez dodatkowego zagrożenia, zawsze zostawia przedmiot epicki lub lepszy i dwa razy więcej złota. Miła niespodzianka w kolejce!",
   3687: "Hojny! Ten dobrze zapłaci.",
-  3688: "Och, Hojny… Pachnie dobrym łupem!"
+  3688: "Och, Hojny… Pachnie dobrym łupem!",
+  3689: "Hojny: jego etykieta ma „💰” w kolejce, bohater zauważa go, gdy nadchodzi, a pada w deszczu monet. Szarże mają też własny dźwięk."
 };
