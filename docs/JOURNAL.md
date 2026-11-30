@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3497) Équilibrage du Déferlement (or des paliers, it. 3490) : balance.mjs 12 h contre la 0.1.15 (2fb66483), graines 7 / 3 / 11 :
+  +2,8, +0,2, +0,4 zone, soit +1,1 en moyenne : dans le bruit (±1,5), aucune compensation. Jeu inchangé.
 - 2026-11-30 (it. 3496) « Quoi de neuf » 228 (Déferlement et son compteur sur la bande, succès Raz-de-marée, barre de boss étroite), 10 langues
   (noms du succès et de l'onglet repris tels que traduits). Fenêtre en allemand et en russe à 1280 px : tient ; au passage, la barre étroite du
   boss s'affiche aussi en russe à côté de « Пурпурная Шляпка Пробуждённая ». npm test 436, autotest 351/351.
