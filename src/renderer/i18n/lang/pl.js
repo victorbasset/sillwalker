@@ -2526,4 +2526,8 @@ export default {
   3651: "Jeszcze jeden cios… albo dwa!",
   3652: "Idealny przedmiot! Statystyki na maksimum, szukaj ✦ w torbie.",
   3653: "Bohater dopinguje: gdy boss spada poniżej 15 % PŻ, zapowiada bliskie zwycięstwo; wyjaśnia też twój pierwszy idealny przedmiot.",
+  3654: "Szarża: {n} strefa z rzędu! +{0} złota|Szarża: {n} strefy z rzędu! +{0} złota|Szarża: {n} stref z rzędu! +{0} złota",
+  3655: "Szarża: {n} strefa z rzędu!|Szarża: {n} strefy z rzędu!|Szarża: {n} stref z rzędu!",
+  3656: "Najlepsza szarża",
+  3657: "{n} strefa|{n} strefy|{n} stref"
 };

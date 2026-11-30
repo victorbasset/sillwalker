@@ -2526,4 +2526,8 @@ export default {
   3651: "Just one more hit… or two!",
   3652: "A perfect item! Its stats are maxed out, look for the ✦ in the bag.",
   3653: "Your hero cheers you on: when a boss drops below 15% HP, they say victory is near; and they explain your first perfect item.",
+  3654: "Surge: {n} zone in a row! +{0} gold|Surge: {n} zones in a row! +{0} gold",
+  3655: "Surge: {n} zone in a row!|Surge: {n} zones in a row!",
+  3656: "Best surge",
+  3657: "{n} zone|{n} zones"
 };

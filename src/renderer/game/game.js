@@ -44,7 +44,7 @@ import { PET_INDEX, PET_MAX_LVL, EGG_CHANCE, DUPLICATE_XP, petXpNeed, rollPet, E
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestigeEffects } from "./prestige.js";
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
-import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS } from "./events.js";
+import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE } from "./events.js";
 import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
@@ -1428,6 +1428,7 @@ export class Game {
         if (S.zone > S.best) R.wallDeaths = []; // il avance : plus bloqué (fin de l'alerte, demande 22)
         S.best = Math.max(S.best, S.zone);
         this.emit("zoneUp", { zone: S.zone, record });
+        this.surgeStep(gold);
         // Carnet : record tous les 5 zones jusqu'à 50, puis tous les 10 (sinon 40 entrées d'ici la zone 200).
         if (record && journeyZoneStep(S.zone)) this.milestone("zone", S.zone);
         this.questProgress("zone", 0);
@@ -1457,6 +1458,19 @@ export class Game {
     this.changed();
   }
 
+  /** (it. 3490) Déferlement : une zone franchie moins de SURGE.gap s après la précédente prolonge la série ; paliers fêtés et payés. */
+  surgeStep(bossGold) {
+    const S = this.S, R = this.R, t = R.time;
+    R.surge = R.surgeT != null && t - R.surgeT <= SURGE.gap ? (R.surge || 1) + 1 : 1;
+    R.surgeT = t;
+    if (R.surge > (+S.stats.bestSurge || 0)) S.stats.bestSurge = R.surge;
+    if (!SURGE.steps.includes(R.surge)) return;
+    const gold = Math.round(Math.max(0, +bossGold || 0) * SURGE.goldMul * R.surge / 5);
+    S.gold += gold; S.stats.goldTotal = (S.stats.goldTotal || 0) + gold;
+    this.log(txn(R.surge, "Déferlement : {n} zone d’affilée ! +{0} or|Déferlement : {n} zones d’affilée ! +{0} or", { n: R.surge, 0: fmt(gold) }));
+    this.emit("surge", { n: R.surge, gold });
+  }
+
   heroDown() {
     const S = this.S, R = this.R;
     if (R.mon && R.mon.boss) (S.bossDefeats ||= {})[S.zone] = (S.bossDefeats[S.zone] || 0) + 1; // usure du boss
@@ -1468,6 +1482,7 @@ export class Game {
     // (it. 3406) la série de victoires s'arrête (dite si elle était belle)
     if ((R.winStreak || 0) >= 25) this.emit("streakLost", { n: R.winStreak });
     R.winStreak = 0;
+    R.surge = 0; R.surgeT = null; // (it. 3490) le déferlement s'arrête aussi
     this.emit("heroDown");
     // Bloqué depuis peu : prévenir une fois par record (l'interface affiche aussi un repère tant que ça dure).
     const st = this.stuckInfo();
@@ -1957,6 +1972,7 @@ export class Game {
     const R = this.R;
     this.S.zone = z; this.S.kills = 0;
     R.mon = null; R.mode = "walk"; R.deaths = 0;
+    R.surge = 0; R.surgeT = null; // (it. 3490) voyage : le déferlement repart de zéro
     this.startLeg(1);
     this.changed();
   }

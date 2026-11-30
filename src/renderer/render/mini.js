@@ -81,6 +81,7 @@ export class MiniRenderer {
     game.on("killStep", ({ n }) => this.showMoment("🏆 " + txn(n, "{n} victoire !|{n} victoires !", { n: fmtFull(n) }))); // (it. 3464)
     game.on("streak", ({ n }) => { if (n >= 25) this.showMoment("🔥 " + txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })); });
     game.on("perfectItem", () => this.showMoment("✦ " + tx("Objet parfait !"))); // (it. 3458)
+    game.on("surge", ({ n }) => this.showMoment("⚡ " + txn(n, "Déferlement : {n} zone d’affilée !|Déferlement : {n} zones d’affilée !", { n: fmt(n) }))); // (it. 3490)
     game.on("hitRecord", ({ dmg }) => this.showMoment("💥 " + tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })));
     game.on("levelUp", ({ lvl }) => { if (lvl % 50 === 0) this.showMoment("✦ " + tx("Niveau {0} !", { 0: lvl })); }); // (it. 3430) niveaux ronds
     game.on("graphOpen", () => this.showMoment("✦ " + tx("Le grand graphe s’ouvre !"))); // (it. 1106)

@@ -2526,4 +2526,8 @@ export default {
   3651: "Nur noch ein Schlag … oder zwei!",
   3652: "Ein perfekter Gegenstand! Seine Werte sind am Maximum, achte auf das ✦ in der Tasche.",
   3653: "Dein Held feuert an: Fällt ein Boss unter 15 % LP, kündigt er den nahen Sieg an; und er erklärt dir deinen ersten perfekten Gegenstand.",
+  3654: "Sturmlauf: {n} Zone am Stück! +{0} Gold|Sturmlauf: {n} Zonen am Stück! +{0} Gold",
+  3655: "Sturmlauf: {n} Zone am Stück!|Sturmlauf: {n} Zonen am Stück!",
+  3656: "Bester Sturmlauf",
+  3657: "{n} Zone|{n} Zonen"
 };

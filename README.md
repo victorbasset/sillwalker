@@ -95,6 +95,8 @@ Trois affichages (bouton sur la bande / l'encart, panneau, ou menu de l'icône d
   puissance), et s'apprennent aussi à la main. Gardés à l'ascension.
 - **Ascension** (dès la zone 20) : recommencer contre des éclats d'étoile, dépensés dans 16 constellations permanentes
   (attaque, PV, or, expérience, points de talent, zone de départ, temps hors ligne...).
+  Déferlement (it. 3490, `SURGE` d'events.js) : zones franchies d'affilée en moins de 40 s chacune (après une ascension surtout) ;
+  paliers 5, 10, 25, 50… fêtés (bannière, pièces, son) avec de l'or, meilleur déferlement dans les Records.
 - **Son** (render/sound.js, render/music.js) : effets variés, ambiance de chaque zone (bulles, braises, oiseaux…),
   bande originale de 5 morceaux composés pour le jeu (zones 1-50, 51-100, 101-150, 151-199, puis les mêmes ; la zone 200, le
   combat final, a le sien : « La Dernière Étoile »), autour

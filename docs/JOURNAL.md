@@ -5,6 +5,12 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3490) DÉFERLEMENT (events.js SURGE, game.surgeStep) : quand le héros franchit des zones d'affilée en moins de 40 s chacune (après
+  une ascension, il traverse ses anciennes zones), les paliers 5, 10, 25, 50, 100, 200 sont fêtés : bannière « ⚡ Déferlement : 10 zones d'affilée ! +N or »,
+  étincelles, pièces, son, aussi en mode mini ; récompense : 3 fois l'or du boss par tranche de 5 zones (≈ 20 % de l'or en main). Une défaite ou un voyage
+  l'arrête. « Meilleur déferlement » dans Statistiques > Records (dès 2 zones ; max-save au pire cas). Simulation 12 h : ≈ 2 paliers par heure (guerrier
+  11 × 5, 7 × 10, 5 × 25 ; mage 12 / 10 / 8). La montée en puissance d'après l'ascension se voit et se fête. 10 langues. Test ; npm test 434,
+  autotest 351/351, lang-overflow all : aucun défaut ; captures en allemand (bannière, Records).
 - 2026-11-30 (it. 3489) SORTIE 0.1.15 préparée : notes RELEASE_0115 (8 nouveautés), version 0.1.15, tests des notes (after: 220), CLAUDE.md
   (0.1.16 prendra after: 227), devlog-0.1.15.html (8 × 10 langues). npm test 433, autotest 351/351 ; fenêtre de version en allemand et en russe à
   1280 px : tient. Envoi par itch-push.sh vers 19 h.

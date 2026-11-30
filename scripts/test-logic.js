@@ -983,6 +983,22 @@ test("victoires rondes (it. 3464) : la 1 000e victoire est fêtée et ouvre un c
   const c = chests; kill(); assert.deepEqual(steps, [1000], "1 001e : rien"); assert.ok(chests - c <= 1);
 });
 
+test("déferlement (it. 3490) : zones franchies vite d'affilée, paliers fêtés et payés ; une zone lente, une défaite ou un voyage l'arrêtent", () => {
+  const { SURGE } = M_events_js;
+  const g = new Game(freshState()); const got = []; g.on("surge", (e) => got.push(e));
+  const zone = (dt) => { g.R.time += dt; g.surgeStep(1000); };
+  for (let i = 0; i < 5; i++) zone(SURGE.gap - 1);
+  assert.equal(g.R.surge, 5); assert.equal(got.length, 1); assert.equal(got[0].n, 5);
+  assert.equal(got[0].gold, Math.round(1000 * SURGE.goldMul)); assert.equal(g.S.stats.bestSurge, 5);
+  zone(SURGE.gap + 1); assert.equal(g.R.surge, 1, "zone lente : repart à 1"); assert.equal(g.S.stats.bestSurge, 5, "le meilleur reste");
+  zone(1); zone(1); g.heroDown(); assert.equal(g.R.surge, 0, "défaite");
+  zone(1); zone(1); g.S.best = 9; g.setZone(3); assert.equal(g.R.surge, 0, "voyage");
+  // vrai passage de zone par un boss vaincu
+  const g2 = new Game(freshState()); g2.S.autoAdvance = true; g2.S.zone = 20; g2.S.best = 30; let n = 0; g2.on("surge", () => n++);
+  for (let i = 0; i < 5; i++) { g2.R.time += 10; g2.R.mon = g2.makeMonster(true); g2.R.mode = "fight"; g2.killMonster(); }
+  assert.equal(g2.R.surge, 5); assert.equal(n, 1);
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

@@ -87,6 +87,9 @@ export const STREAK = { goldPer: 1, cap: 30, steps: [10, 25, 50, 100, 250, 500, 
 export const streakGold = (n) => Math.min(STREAK.cap, Math.floor((n || 0) / 10) * STREAK.goldPer);
 /** (it. 3404) Jackpot : une victoire sur `oneIn` (hors boss) rapporte `mul` fois son or (≈ +8 % d'or en moyenne). */
 export const JACKPOT = { oneIn: 250, mul: 20 };
+/** (it. 3490) Déferlement : zones franchies d'affilée, chacune moins de `gap` s après la précédente ; paliers fêtés, avec `goldMul` fois l'or
+ *  du boss par tranche de 5 zones (après une ascension, le héros traverse ses anciennes zones : la montée en puissance se voit). */
+export const SURGE = { gap: 40, steps: [5, 10, 25, 50, 100, 200], goldMul: 3 };
 /** (it. 3361) Forge céleste : niveau de forge minimal des objets trouvés au combat. */
 export const SKYFORGE_PLUS = 2;
 /** (it. 3318) Fête des familiers : multiplicateur de l'expérience du familier. */

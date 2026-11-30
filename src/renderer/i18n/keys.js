@@ -3655,5 +3655,9 @@ export const KEYS = [
   "Presque à terre !",
   "Plus qu’un dernier coup… ou deux !",
   "Un objet parfait ! Ses statistiques sont au maximum, regarde le ✦ dans le sac.",
-  "Ton héros encourage : quand un boss tombe sous 15 % de ses PV, il annonce que la victoire est proche ; et il t’explique ton premier objet parfait."
+  "Ton héros encourage : quand un boss tombe sous 15 % de ses PV, il annonce que la victoire est proche ; et il t’explique ton premier objet parfait.",
+  "Déferlement : {n} zone d’affilée ! +{0} or|Déferlement : {n} zones d’affilée ! +{0} or",
+  "Déferlement : {n} zone d’affilée !|Déferlement : {n} zones d’affilée !",
+  "Meilleur déferlement",
+  "{n} zone|{n} zones"
 ];

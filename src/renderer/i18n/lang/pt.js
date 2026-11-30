@@ -2526,4 +2526,8 @@ export default {
   3651: "Só mais um golpe… ou dois!",
   3652: "Um item perfeito! Os atributos estão no máximo, procure o ✦ na bolsa.",
   3653: "Seu herói incentiva: quando um chefe cai abaixo de 15 % de PV, ele anuncia que a vitória está perto; e explica seu primeiro item perfeito.",
+  3654: "Avalanche: {n} zona seguida! +{0} de ouro|Avalanche: {n} zonas seguidas! +{0} de ouro",
+  3655: "Avalanche: {n} zona seguida!|Avalanche: {n} zonas seguidas!",
+  3656: "Melhor avalanche",
+  3657: "{n} zona|{n} zonas"
 };

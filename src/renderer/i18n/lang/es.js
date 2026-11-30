@@ -2526,4 +2526,8 @@ export default {
   3651: "¡Un golpe más… o dos!",
   3652: "¡Un objeto perfecto! Sus estadísticas están al máximo, busca la ✦ en la bolsa.",
   3653: "Tu héroe te anima: cuando un jefe baja del 15 % de PV, anuncia que la victoria está cerca; y te explica tu primer objeto perfecto.",
+  3654: "Arrollador: ¡{n} zona seguida! +{0} de oro|Arrollador: ¡{n} zonas seguidas! +{0} de oro",
+  3655: "Arrollador: ¡{n} zona seguida!|Arrollador: ¡{n} zonas seguidas!",
+  3656: "Mejor racha arrolladora",
+  3657: "{n} zona|{n} zonas"
 };

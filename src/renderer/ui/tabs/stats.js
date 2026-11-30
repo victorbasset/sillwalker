@@ -4,7 +4,7 @@ import { logHTML } from "../log.js";
 import { npcHTML } from "../npc.js";
 import { CHRONICLES } from "../../game/story.js";
 import { subtabsHTML } from "../subtabs.js";
-import { t as tx, getLang, csep, colon } from "../../i18n/index.js";
+import { t as tx, getLang, csep, colon, txn } from "../../i18n/index.js";
 import { shopIconURL } from "../../render/shopart.js";
 import { ACHIEVEMENTS, earnedAchievements, ACH_PROGRESS, nearAchievements } from "../../game/achievements.js";
 import { CLASSES } from "../../game/classes.js";
@@ -97,6 +97,7 @@ export class StatsTab {
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("trophy", 3)}" alt="">${tx("Records")}</span></h2><ul class="lines">
         ${line(tx("Plus gros coup"), fmt(st.maxHit || 0))}
         ${line(tx("Meilleure série de victoires"), fmt(+st.bestStreak || 0))}
+        ${+st.bestSurge >= 2 ? line(tx("Meilleur déferlement"), txn(+st.bestSurge, "{n} zone|{n} zones", { n: fmt(+st.bestSurge) })) : "" /* (it. 3490) */}
         ${killsHTML(+st.kills || 0) ? line(tx("Prochaine victoire ronde"), killsHTML(+st.kills || 0)) : "" /* (it. 3467) colonne Records : l'Aventure, pleine, défilait en russe (max, 1920 px) */}
         ${line(tx("Objets parfaits trouvés"), fmt(+st.perfects || 0))}
         ${line(tx("Meilleure zone (toutes courses)"), Math.max(S.best, P.bestRun || 0))}

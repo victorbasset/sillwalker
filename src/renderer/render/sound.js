@@ -617,6 +617,7 @@ export class Sound {
     game.on("hitRecord", () => this.play("level")); // (it. 3409) record de coup
     game.on("killStep", () => this.play("level")); // (it. 3464) victoire ronde
     game.on("streak", ({ n }) => this.play(n >= 100 ? "level" : "champion")); // (it. 3406) palier d'une série de victoires
+    game.on("surge", ({ n }) => this.play(n >= 25 ? "level" : "champion")); // (it. 3490) déferlement
     game.on("questDone", () => this.play("quest"));
   }
 }
