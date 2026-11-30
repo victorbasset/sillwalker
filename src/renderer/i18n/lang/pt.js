@@ -2524,4 +2524,5 @@ export default {
   3649: "Está enfraquecendo! Mais um esforço!",
   3650: "Quase caindo!",
   3651: "Só mais um golpe… ou dois!",
+  3652: "Um item perfeito! Os atributos estão no máximo, procure o ✦ na bolsa.",
 };

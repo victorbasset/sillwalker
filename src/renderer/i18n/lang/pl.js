@@ -2524,4 +2524,5 @@ export default {
   3649: "Słabnie! Jeszcze trochę!",
   3650: "Prawie leży!",
   3651: "Jeszcze jeden cios… albo dwa!",
+  3652: "Idealny przedmiot! Statystyki na maksimum, szukaj ✦ w torbie.",
 };

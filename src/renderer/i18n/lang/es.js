@@ -2524,4 +2524,5 @@ export default {
   3649: "¡Se debilita! ¡Un último esfuerzo!",
   3650: "¡Casi cae!",
   3651: "¡Un golpe más… o dos!",
+  3652: "¡Un objeto perfecto! Sus estadísticas están al máximo, busca la ✦ en la bolsa.",
 };

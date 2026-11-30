@@ -90,6 +90,8 @@ const SPEECH = {
   relentless: [tx("Plus je le frappe, plus il s’énerve… Finissons-en vite !")], // (it. 3200) premier Acharné
   hexer: [tx("Une aura maléfique… Gare à ses malédictions !")], // (it. 3343) premier Maléfique
   nuggetFirst: [tx("Une pépite d’or ! Clique dessus avant qu’elle s’éteigne !")],
+  // (it. 3483) premier objet parfait : ce que c'est (le compteur passe à 1 juste avant l'événement)
+  perfectFirst: [tx("Un objet parfait ! Ses statistiques sont au maximum, regarde le ✦ dans le sac.")],
   // (it. 3479) boss sous 15 % de ses PV : la victoire approche (anticipation), une fois par combat
   bossLow: [tx("Il faiblit ! Encore un effort !"), tx("Presque à terre !"), tx("Plus qu’un dernier coup… ou deux !")], // (it. 3448) tant qu'aucune n'est ramassée
   eliteNew: [tx("Une de plus pour ma collection !"), tx("Celle-là, je ne l’avais jamais battue !")],
@@ -460,6 +462,7 @@ export class StripRenderer {
 
     g.on("heroDown", () => this.float(this.heroX + 6, 40, "K.O.", "#ff7a6b", true));
     // (it. 3448) les premières pépites : le héros dit qu'il faut cliquer (tant qu'aucune n'a été ramassée)
+    g.on("perfectItem", () => { if ((+(g.S.stats || {}).perfects || 0) <= 1) this.say(SPEECH.perfectFirst, true); });
     g.on("nugget", () => { if (!(+(g.S.stats || {}).nuggets > 0)) this.say(SPEECH.nuggetFirst, true); });
     // (it. 3422) meilleur objet équipé : le gain de puissance monte au-dessus du héros
     g.on("powerUp", ({ pct }) => { const t = performance.now(); if (t - (this.powerUpAt || 0) < 1000) return; this.powerUpAt = t; this.float(this.heroX + 6, 30, `▲ ${tx("+{0} puissance", { 0: pct + unit("%") })}`, "#7fe08a", true); });

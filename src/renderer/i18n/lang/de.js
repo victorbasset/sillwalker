@@ -2524,4 +2524,5 @@ export default {
   3649: "Er wird schwächer! Noch ein bisschen!",
   3650: "Fast am Boden!",
   3651: "Nur noch ein Schlag … oder zwei!",
+  3652: "Ein perfekter Gegenstand! Seine Werte sind am Maximum, achte auf das ✦ in der Tasche.",
 };

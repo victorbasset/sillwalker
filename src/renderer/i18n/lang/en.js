@@ -2524,4 +2524,5 @@ export default {
   3649: "It's weakening! One more push!",
   3650: "Almost down!",
   3651: "Just one more hit… or two!",
+  3652: "A perfect item! Its stats are maxed out, look for the ✦ in the bag.",
 };

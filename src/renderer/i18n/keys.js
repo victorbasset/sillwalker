@@ -3653,5 +3653,6 @@ export const KEYS = [
   "Nouvelle sorte de quête : trouver un objet parfait (proposée dès ton premier), récompensée par trois coffres au trésor.",
   "Il faiblit ! Encore un effort !",
   "Presque à terre !",
-  "Plus qu’un dernier coup… ou deux !"
+  "Plus qu’un dernier coup… ou deux !",
+  "Un objet parfait ! Ses statistiques sont au maximum, regarde le ✦ dans le sac."
 ];
