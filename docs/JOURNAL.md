@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3520) simulate.js 168 warrior après les récompenses de la soirée (or des Déferlements, paliers du Bestiaire, quête, Sablier) : record
+  de la semaine 350 (6 158 éclats), comme à l'it. 3474 (palier de l'écho de la zone 350) ; aucune erreur. Jeu inchangé.
 - 2026-11-30 (it. 3519) « Quoi de neuf » 232 (or total fêté à chaque puissance de 10, prochain palier dans les Statistiques), 10 langues. Fenêtre en
   allemand à 1280 px : tient. npm test 443, autotest 351/351.
 - 2026-11-30 (it. 3518) Statistiques > Or et butin : « Prochain palier d'or 💰 1 T » sous l'or gagné au total (bulle : « encore 720,37 Md »), l'anticipation
