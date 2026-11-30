@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3527) Son : le Déferlement a son propre son (sound.js « surge » : un souffle filtré qui s'éclaircit puis trois notes rapides vers
+  l'aigu, une quatrième et un souffle plus long dès 25 zones), au lieu de réutiliser « champion » / « level » : on le reconnaît à l'oreille. Ajouté
+  au rendu hors ligne de l'autotest (« son : tous les sons », paliers 5 et 25) : ni erreur, ni NaN, ni saturation. npm test 444, autotest 351/351.
 - 2026-11-30 (it. 3526) Sortie 0.1.16 (1er décembre, 20 h) préparée d'avance : brouillon docs/devlog-0.1.16.md (titre, nouveautés candidates des
   éditions 228-233), steam/itch/intros-0.1.16.json (accroche dans les 10 langues), entrée update-0.1.16 de make.js (couverture à générer le jour
   même avec la liste finale). Demain : version, RELEASE_0116 (after: 227), devlog-html, couverture, tests, étiquette, itch-push.sh. Jeu inchangé.
