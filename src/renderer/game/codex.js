@@ -12,6 +12,8 @@ export const POWER_CODEX_BONUS = { atkPct: 1, hpPct: 1 };
 export const powersFound = (S) => POWERS.filter((p) => (S.powersSeen || {})[p.id]).length;
 
 export const CODEX_BONUS = { found: { drop: 0.5 }, epic: { gold: 1 }, legendary: { atkPct: 1 } };
+/** (it. 3472) chaque type d'objet trouvé PARFAIT (rules.js PERFECT) au moins une fois : +0,5 % de PV, conservé à l'ascension (S.codexPerfect). */
+export const CODEX_PERFECT_BONUS = { hpPct: 0.5 };
 
 /** Clé de collection d'un type d'objet. */
 export const codexKey = (slot, baseName) => slot + ":" + baseName;
@@ -36,8 +38,11 @@ export function codexRecord(S, it) {
   }
   const k = itemBaseKey(it);
   if (!k) return false;
+  // (it. 3472) collection parfaite : un ✦ par type trouvé parfait
+  let perf = false;
+  if (it.perfect) { const P = (S.codexPerfect && typeof S.codexPerfect === "object" ? S.codexPerfect : (S.codexPerfect = {})); if (!P[k]) { P[k] = 1; perf = true; } }
   const C = (S.codex ||= {});
-  if (C[k] != null && C[k] >= it.r) return false;
+  if (C[k] != null && C[k] >= it.r) return perf ? "perfect" : false;
   const isNew = C[k] == null;
   C[k] = it.r;
   return isNew ? "new" : "better";
@@ -54,8 +59,12 @@ export function codexEffects(S) {
   add(CODEX_BONUS.found, found); add(CODEX_BONUS.epic, epic); add(CODEX_BONUS.legendary, leg);
   add(POWER_CODEX_BONUS, powersFound(S));
   add(SET_CODEX_BONUS, Object.keys(S.setsDone || {}).length);
+  add(CODEX_PERFECT_BONUS, perfectFound(S));
   return out;
 }
+
+/** (it. 3472) types d'objets trouvés parfaits (seulement les types connus de la collection). */
+export const perfectFound = (S) => { const P = S.codexPerfect || {}; return CODEX_ENTRIES.filter((e) => P[e.key]).length; };
 
 export function codexCounts(S) {
   const C = S.codex || {};

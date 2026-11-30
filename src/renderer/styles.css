@@ -590,6 +590,10 @@ button.primary { background: var(--accent); color: var(--panel); border-color: v
 /* (it. 3458) objet parfait : étoile dorée en haut au centre (coins pris : ▲, +N, rareté, panoplie) */
 .slot .perfmark { position: absolute; left: 50%; transform: translateX(-50%); top: -1px; font-size: 12px; line-height: 1; color: var(--star); text-shadow: 0 0 2px var(--panel), 0 0 2px var(--panel); }
 .power.perfect b { color: var(--star); }
+/* (it. 3472) collection parfaite : ✦ en haut de la case du Bestiaire, compteur doré dans le titre */
+.codexcell { position: relative; }
+.codexcell .perfmark { position: absolute; right: 1px; top: -2px; font-size: 12px; line-height: 1; color: var(--star); text-shadow: 0 0 2px var(--panel), 0 0 2px var(--panel); }
+.perfcount { color: var(--star); }
 .affix.qmark { color: #9fd8ff; font-size: 12px; } /* (it. 1458) cible d'une quête de chasse */
 .affix.bossname { top: -40px; color: #ff9a7a; font-size: 12px; translate: calc(-100% + 40px) 0; } /* boss au bout de la bande : le nom s étend vers la gauche, loin de l or et du niveau */
 .bossmech .bname { color: var(--ink); }

@@ -14,6 +14,7 @@ const { RELIC_IDS } = await import(R + "relics.js");
 const s = JSON.parse(fs.readFileSync(new URL("./fixtures/endgame-save.json", import.meta.url), "utf8"));
 s.bestiary = Object.fromEntries(Object.keys(MONSTERS).map((k) => [k, 12345]));
 s.codex = Object.fromEntries(CODEX_ENTRIES.map((e) => [e.key, 4]));
+s.codexPerfect = Object.fromEntries(CODEX_ENTRIES.map((e) => [e.key, 1])); // (it. 3472) collection parfaite complète
 s.powersSeen = Object.fromEntries(Object.keys(POWERS).map((k) => [k, 1]));
 s.setsDone = Object.fromEntries(SET_KEYS.map((k) => [k, true]));
 s.achievements = ACHIEVEMENTS.map((a) => a.id);

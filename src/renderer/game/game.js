@@ -3300,7 +3300,7 @@ export class Game {
       autoSell: { ...old.autoSell }, autoAdvance: old.autoAdvance,
       // Commodités sans risque, gardées (sinon à recocher à chaque course) : rachat des potions.
       autoPotions: !!old.autoPotions,
-      stats: old.stats, bossDefeats: old.bossDefeats || {}, guild: old.guild, codex: old.codex, powersSeen: old.powersSeen, setsDone: old.setsDone || {}, tabsOpen: old.tabsOpen || {}, journey: old.journey || [], story: old.story || { intro: true, read: {} }, nextId: old.nextId, log: old.log, skills: old.skills, speed: old.speed, settings: old.settings, daily: old.daily,
+      stats: old.stats, bossDefeats: old.bossDefeats || {}, guild: old.guild, codex: old.codex, codexPerfect: old.codexPerfect || {}, powersSeen: old.powersSeen, setsDone: old.setsDone || {}, tabsOpen: old.tabsOpen || {}, journey: old.journey || [], story: old.story || { intro: true, read: {} }, nextId: old.nextId, log: old.log, skills: old.skills, speed: old.speed, settings: old.settings, daily: old.daily,
       // (it. 1122) choix des paliers de maîtrise : gardés (avant : perdus à chaque ascension, à refaire à chaque course)
       masteryPicks: old.masteryPicks || {},
       masteryChosen: old.masteryChosen || {},

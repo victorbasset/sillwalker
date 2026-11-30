@@ -9,7 +9,7 @@ import { DAY_MODS, BLESSING_SEEN_BONUS, blessingsSeenEffects, dayModFor } from "
 import { fmt, esc, dec, unit, uS } from "../../game/format.js";
 import { EVENTS, EVENT_SEEN_BONUS, eventsSeenEffects } from "../../game/events.js";
 import { monsterURL, itemIconURL } from "../../render/sprites.js";
-import { CODEX_ENTRIES, CODEX_BONUS, codexCounts, codexEffects, POWER_CODEX_BONUS, powersFound, SET_CODEX_BONUS } from "../../game/codex.js";
+import { CODEX_ENTRIES, CODEX_BONUS, codexCounts, codexEffects, POWER_CODEX_BONUS, powersFound, SET_CODEX_BONUS, CODEX_PERFECT_BONUS, perfectFound } from "../../game/codex.js";
 import { POWERS } from "../../game/powers.js";
 import { SETS, SET_KEYS, setCounts } from "../../game/sets.js";
 import { itemName } from "../../i18n/data.js";
@@ -115,12 +115,13 @@ export class BestiaryTab {
   codexHTML(S) {
     const C = S.codex || {}, c = codexCounts(S), eff = codexEffects(S), show = this.shown(S);
     const cells = CODEX_ENTRIES.map((e) => {
-      const r = C[e.key], known = r != null;
-      const title = known ? `${tr(e.name)} ${tx("({0}) · meilleur : {1}", { 0: SLOTS[e.slot].name, 1: RARITIES[r].name })}` : `??? (${SLOTS[e.slot].name})`;
+      const r = C[e.key], known = r != null, perf = known && !!(S.codexPerfect || {})[e.key]; // (it. 3472) ✦ : trouvé parfait
+      const title = known ? `${tr(e.name)} ${tx("({0}) · meilleur : {1}", { 0: SLOTS[e.slot].name, 1: RARITIES[r].name })}${perf ? " · ✦ " + tx("Objet parfait") : ""}` : `??? (${SLOTS[e.slot].name})`;
       return `<div class="codexcell${known ? "" : " unknown"}" title="${esc(title)}" style="--c:${known ? RARITIES[r].color : "transparent"}">
-        <img src="${itemIconURL({ icon: e.icon, slot: e.slot, r: known ? r : 0, color: known ? null : "#3a3650" })}" alt=""></div>`;
+        <img src="${itemIconURL({ icon: e.icon, slot: e.slot, r: known ? r : 0, color: known ? null : "#3a3650" })}" alt="">${perf ? `<span class="perfmark" aria-hidden="true">✦</span>` : ""}</div>`;
     }).join("");
-    return `<h2 class="codexh first" id="bj-codex">${tx("Collection d’objets")} <small>${c.found} ${tx("/ {0} types · {1} en épique · {2} en légendaire", { 0: c.total, 1: c.epic, 2: c.leg })}</small></h2>
+    const pf = perfectFound(S), pfTip = tx("Chaque type d’objet trouvé parfait (✦) donne {0}, pour toujours.", { 0: describeEffects(CODEX_PERFECT_BONUS) });
+    return `<h2 class="codexh first" id="bj-codex">${tx("Collection d’objets")} <small>${c.found} ${tx("/ {0} types · {1} en épique · {2} en légendaire", { 0: c.total, 1: c.epic, 2: c.leg })} · <span class="perfcount" title="${esc(pfTip)}">✦ ${pf} / ${c.total}</span></small></h2>
       <p class="note tabintro">${tx("Chaque type d’objet trouvé donne {0} ; trouvé en épique {1} ;\n      en légendaire {2}. Conservé à l’ascension.\n      Bonus actuel :", { 0: esc(describeEffects(CODEX_BONUS.found)), 1: esc(describeEffects(CODEX_BONUS.epic)), 2: esc(describeEffects(CODEX_BONUS.legendary)) })} <b class="delta-p">${Object.keys(eff).length ? esc(describeEffects(eff)) : tx("aucun")}</b>${cend()}</p>
       <div class="codexgrid">${cells}</div>
       ${show.powers ? `<h2 class="codexh" id="bj-powers">${tx("Pouvoirs légendaires")} <small>${powersFound(S)} ${tx("/ {0} découverts · chacun donne {1}", { 0: POWERS.length, 1: esc(describeEffects(POWER_CODEX_BONUS)) })}</small></h2>

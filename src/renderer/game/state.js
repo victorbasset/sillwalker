@@ -73,7 +73,8 @@ export function freshState(now = Date.now()) {
     statsFullSeen: false,   // (it. 1740) déblocage complet des Statistiques (zone 40) déjà annoncé
     story: { intro: false, read: { sky: true }, won: false }, // « sky » : c'est l'intro // histoire (story.js) : intro vue, chroniques annoncées
     journey: [],            // carnet de route : grandes étapes datées [{ t, k: lvl|zone|leg|cls|asc, v }] (game.milestone)           // onglets du panneau déjà ouverts { id: true | "new" } (tabs.js : déblocage progressif)
-    setsDone: {},           // panoplies complétées (4 pièces portées) au moins une fois { id: true }, voir codex.js
+    setsDone: {},
+    codexPerfect: {},       // (it. 3472) types d'objets trouvés parfaits { "slot:Type": 1 }, voir codex.js           // panoplies complétées (4 pièces portées) au moins une fois { id: true }, voir codex.js
   };
 }
 
@@ -184,6 +185,10 @@ export function migrate(raw) {
   for (const c of Object.keys(s.talents)) {
     if (!isObj(s.talents[c])) { delete s.talents[c]; continue; }
     for (const id of Object.keys(s.talents[c])) if (!Number.isFinite(s.talents[c][id])) delete s.talents[c][id];
+  }
+  if (!isObj(o.codexPerfect)) { // (it. 3472) collection parfaite : les objets parfaits déjà possédés y entrent
+    s.codexPerfect = {};
+    for (const it of [...(Array.isArray(s.bag) ? s.bag : []), ...Object.values(isObj(s.equip) ? s.equip : {})]) if (it && it.perfect) codexRecord(s, it);
   }
   if (!isObj(o.setsDone)) { // apparu après coup : une panoplie complète déjà portée compte
     s.setsDone = {};

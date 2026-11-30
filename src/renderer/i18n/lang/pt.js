@@ -2517,4 +2517,5 @@ export default {
   3642: "Pepita de ouro grande coletada: +{0} de ouro!",
   3643: "Pepita grande! +{0} de ouro",
   3644: "Pepitas grandes: uma em cada dez é duas vezes maior e dá 5 vezes mais ouro. As Estatísticas também mostram sua próxima vitória redonda.",
+  3645: "Cada tipo de item encontrado perfeito (✦) dá {0}, para sempre.",
 };

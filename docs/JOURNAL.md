@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3472) COLLECTION PARFAITE (codex.js CODEX_PERFECT_BONUS, S.codexPerfect) : chaque type d'objet trouvé parfait (it. 3458) au moins une
+  fois reçoit un ✦ doré dans Bestiaire > Collection d'objets et donne +0,5 % de PV pour toujours (gardé à l'ascension ; compteur « ✦ 9 / 44 » dans
+  le titre, bonus en bulle ; une ancienne sauvegarde y met ses objets parfaits possédés). Une collection de plus à remplir, sur la durée.
+  max-save la remplit. 10 langues. Test (bonus, doublon, migration) ; npm test 432, autotest 351/351, capture en allemand.
 - 2026-11-30 (it. 3471) REVUE GÉNÉRALE. Perf : bande 19,2 %, panneau 19,0 %, mini 5,4 %, icône 0,5 % (stable). Texte russe de la partie d'une
   semaine (--dump-text) : aucun mot non traduit (« attributs » = séparateur de l'outil ; Ud, Dc, Sp = suffixes des nombres). stall-check :
   120 parties, 0 figées.

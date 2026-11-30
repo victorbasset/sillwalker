@@ -995,6 +995,19 @@ test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinair
   assert.ok(n > 100 && n < 320, "≈ 1 sur " + NUGGET.bigOneIn + " : " + n);
 });
 
+test("collection parfaite (it. 3472) : un ✦ par type trouvé parfait, +0,5 % de PV chacun, gardé à l'ascension et à la migration", () => {
+  const { codexRecord, codexEffects, perfectFound, CODEX_ENTRIES } = M_codex_js;
+  const S = freshState(); S.codexPerfect = {};
+  const e = CODEX_ENTRIES[0], it = { slot: e.slot, base: e.key, r: 1, perfect: true, st: {} };
+  const hp0 = codexEffects(S).hpPct || 0;
+  assert.ok(codexRecord(S, it)); assert.equal(perfectFound(S), 1);
+  assert.ok(Math.abs((codexEffects(S).hpPct || 0) - hp0 - 0.5) < 1e-9);
+  assert.equal(codexRecord(S, it), false, "même type, déjà parfait : rien de neuf");
+  // ancienne sauvegarde sans codexPerfect : les objets parfaits possédés y entrent
+  const old = JSON.parse(JSON.stringify(S)); delete old.codexPerfect; old.bag = [{ ...it, id: 999 }];
+  const m = migrate(old); assert.ok(m && m.codexPerfect[e.key]);
+});
+
 test("gain de puissance à l'équipement (it. 3422) : annoncé dès +1 %, pas pour un objet moins bon", () => {
   const g = new Game(freshState()); const got = []; g.on("powerUp", ({ pct }) => got.push(pct));
   const slot = "weapon"; const cur = g.S.equip[slot];
