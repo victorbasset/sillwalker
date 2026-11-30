@@ -4,6 +4,15 @@ Tenu à jour par les itérations automatiques (it. 1386). Les décisions et les 
 détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 
+## Version 0.1.15 (préparée le 30/11 ; envoi prévu vers 19 h)
+
+- Récompenses (ta demande du 28/11) : objets parfaits (1 objet sur 50, statistiques au maximum, ✦, bannière) et leur collection dans le Bestiaire
+  (+0,5 % de PV par type, pour toujours) ; grosses pépites (1 sur 10, 5 fois l'or) ; victoires rondes (100e, 1 000e, 10 000e… : bannière et coffre),
+  la prochaine visible dans les Statistiques ; le héros encourage face à un boss affaibli.
+- Contenu : 28e déblocage, le Tamis d'orpailleur (zone 92 : ramasse les pépites oubliées) ; 24e sorte de quête (trouver un objet parfait) ; 80e succès,
+  Perfectionniste (10 objets parfaits).
+- Steam (si déjà saisi) : page du magasin à 28 automatismes et 24 sortes de quêtes ; créer le succès PERFECT_10 (80 succès) et téléverser son icône.
+
 ## Version 0.1.14 (envoyée le 29/11 vers 19 h, it. 3454, devlog https://victor-basset.itch.io/sillwalker/devlog/1817487)
 
 - Récompenses (ta demande du 28/11) : pépites d'or à cliquer sur la bande (touche F, aussi en mode mini) ; coffre aux paliers de séries dès 50
