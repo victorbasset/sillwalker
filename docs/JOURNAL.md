@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3509) Résumé d'absence : « 📖 Paliers du Bestiaire : N » (paliers franchis par les victoires de l'absence, autrefois comptés en
+  silence ; bonus recalculé aussitôt). Pire cas du résumé (lang-overflow, autotest) complété : lang-overflow all, aucun défaut. Test. Au passage,
+  autotest « Vendre ce qui ne m'améliore pas » vu en échec une fois (« améliorations 1 · vendus 2 ») : cause PROBABLE (non reproduite en 60
+  essais sur copie neuve) : une pièce « dusk »/« wind » restée équipée par un contrôle précédent, la pièce testée complétait un bonus de
+  panoplie ; le contrôle prend maintenant des panoplies absentes de l'équipement. À surveiller. npm test 440, autotest 351/351.
 - 2026-11-30 (it. 3508) « Quoi de neuf » 230 (paliers du Bestiaire fêtés et mis en avant, Déferlement en mode mini), 10 langues ; nombres « 1 000 /
   10 000 » insécables. Fenêtre en allemand et en polonais à 1280 px : tient. npm test 439, autotest 351/351.
 - 2026-11-30 (it. 3507) Bestiaire : les monstres à 90 % ou plus de leur prochain palier ressortent (bordure dorée, compteur en couleur d'accent ; bulle

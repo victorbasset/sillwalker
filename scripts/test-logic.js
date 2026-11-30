@@ -1053,6 +1053,13 @@ test("palier du Bestiaire (it. 3506) : la 10e victoire contre un monstre est fê
   kill(); assert.equal(got.length, 1, "11e : rien");
 });
 
+test("absence (it. 3509) : les paliers du Bestiaire franchis pendant l'absence sont comptés dans le résumé", () => {
+  const g = new Game(freshState()); g.S.zone = g.S.best = 3;
+  for (const t of g.zoneDef().monsters) g.S.bestiary[t] = 9;
+  const sum = g.applyOffline(3600);
+  assert.ok(sum.beastTiers >= g.zoneDef().monsters.length, "chaque monstre de la zone passe son palier de 10 : " + sum.beastTiers);
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

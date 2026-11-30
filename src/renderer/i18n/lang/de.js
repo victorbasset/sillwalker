@@ -2546,5 +2546,6 @@ export default {
   3671: "{0} × {1}!",
   3672: "Fast: noch {n} Sieg bis zur nächsten Stufe.|Fast: noch {n} Siege bis zur nächsten Stufe.",
   3673: "Bestiarium: Jede Stufe eines Monsters (10, 100, 1.000, 10.000 Siege) wird jetzt auf der Leiste gefeiert, und ihr dauerhafter Bonus zählt sofort. Monster kurz vor ihrer nächsten Stufe heben sich golden ab.",
-  3674: "Mini-Modus: Während eines Sturmlaufs wird die laufende Serie ebenfalls angezeigt („⚡ 7/10“)."
+  3674: "Mini-Modus: Während eines Sturmlaufs wird die laufende Serie ebenfalls angezeigt („⚡ 7/10“).",
+  3675: "Bestiarium-Stufen"
 };

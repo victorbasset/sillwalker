@@ -86,7 +86,7 @@ export const zoneCount = () => Math.max(ZONE_COUNT.min, Math.min(ZONE_COUNT.max,
   Math.round(KILLS_PER_ZONE + (rand() + rand() - 1) * (ZONE_COUNT.max - KILLS_PER_ZONE + 0.5))));
 import { freshState } from "./state.js";
 import { fmt, fmtFull, durText, uH, uMin, dec, unit } from "./format.js";
-import { BESTIARY_TIERS, BESTIARY_BONUS } from "./bestiary.js";
+import { BESTIARY_TIERS, BESTIARY_BONUS, bestiaryTiersTotal } from "./bestiary.js";
 import { SPELL_INDEX, SPELL_MAX, classSpells, spellPrice, spellRank, spellValue, spellCd, spellScale, PARTNER_SPELL, pierceTargets, PIERCE_FALLOFF } from "./spells.js";
 import { UNLOCK_INDEX, hasUnlock, unlockAvailable, nextUnlock, recordZone } from "./unlocks.js";
 
@@ -1597,9 +1597,10 @@ export class Game {
     const xp = Math.round((kills + eliteXp) * b.xp * earlyPace(S) * (1 + hs.xp / 100 + BUFF_EFFECTS.wisdom.xp / 100 * share("wisdom")));
     S.gold += gold;
     S.stats.kills += kills;
-    const types = zoneDef(S.zone).monsters;
+    const types = zoneDef(S.zone).monsters, tiers0 = bestiaryTiersTotal(S); // (it. 3509) paliers du Bestiaire franchis pendant l'absence
     // (it. 883) la quête « Chasser N … » avance avec les victoires du bon type (avant : figée pendant l'absence)
     types.forEach((t, i) => { const n = Math.floor(kills / types.length) + (i < kills % types.length ? 1 : 0); S.bestiary[t] = (S.bestiary[t] || 0) + n; if (n) this.questProgress("hunt", n, t); });
+    const beastTiers = bestiaryTiersTotal(S) - tiers0; if (beastTiers > 0) this.invalidateStats(); // bonus des paliers : compté tout de suite
     this.questProgress("kill", kills);
     this.questProgress("gold", gold);
     // (it. 882) Élites rencontrées pendant l'absence, aux mêmes chances qu'en jeu (bénédiction du jour, Appât des
@@ -1708,6 +1709,7 @@ export class Game {
     this._offline = false;
     const summary = {
       perfects: Math.max(0, (+S.stats.perfects || 0) - perfects0),
+      beastTiers, // (it. 3509)
       seconds: sec, duration: durText(sec), zone: zoneName(S.zone),
       // (it. 3257) l'absence a traversé minuit : le résumé annonce la bénédiction du nouveau jour
       newDay: new Date(Date.now() - sec * 1000).toDateString() !== new Date().toDateString(),
