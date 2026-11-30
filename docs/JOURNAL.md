@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3468) --crawl sur dev-data en français et en russe après les changements d'interface des deux derniers jours (familiers sur deux
+  rangées, Tamis, objets parfaits, Statistiques) : 532 et 526 clics, aucune erreur.
 - 2026-11-30 (it. 3467) Statistiques > Records : ligne « Prochaine victoire ronde 🏆 25 k », bulle « encore N, avec un coffre au trésor » (anticipation
   des victoires rondes, it. 3464). Trois essais : collée au total des victoires, la valeur passait sur l'étiquette en russe (1280 px) ; ligne à
   part dans l'Aventure, la colonne défilait (max, ru, 1920 px) ; dans les Records : lang-overflow all, aucun défaut. Un <small class="muted">
