@@ -2525,4 +2525,5 @@ export default {
   3650: "Prawie leży!",
   3651: "Jeszcze jeden cios… albo dwa!",
   3652: "Idealny przedmiot! Statystyki na maksimum, szukaj ✦ w torbie.",
+  3653: "Bohater dopinguje: gdy boss spada poniżej 15 % PŻ, zapowiada bliskie zwycięstwo; wyjaśnia też twój pierwszy idealny przedmiot.",
 };

@@ -2525,4 +2525,5 @@ export default {
   3650: "Quase caindo!",
   3651: "Só mais um golpe… ou dois!",
   3652: "Um item perfeito! Os atributos estão no máximo, procure o ✦ na bolsa.",
+  3653: "Seu herói incentiva: quando um chefe cai abaixo de 15 % de PV, ele anuncia que a vitória está perto; e explica seu primeiro item perfeito.",
 };

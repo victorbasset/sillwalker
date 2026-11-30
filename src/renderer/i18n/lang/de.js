@@ -2525,4 +2525,5 @@ export default {
   3650: "Fast am Boden!",
   3651: "Nur noch ein Schlag … oder zwei!",
   3652: "Ein perfekter Gegenstand! Seine Werte sind am Maximum, achte auf das ✦ in der Tasche.",
+  3653: "Dein Held feuert an: Fällt ein Boss unter 15 % LP, kündigt er den nahen Sieg an; und er erklärt dir deinen ersten perfekten Gegenstand.",
 };

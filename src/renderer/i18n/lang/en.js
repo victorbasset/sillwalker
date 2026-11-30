@@ -2525,4 +2525,5 @@ export default {
   3650: "Almost down!",
   3651: "Just one more hit… or two!",
   3652: "A perfect item! Its stats are maxed out, look for the ✦ in the bag.",
+  3653: "Your hero cheers you on: when a boss drops below 15% HP, they say victory is near; and they explain your first perfect item.",
 };

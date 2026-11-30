@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3484) « Quoi de neuf » 227 (le héros encourage face au boss affaibli, explique le premier objet parfait), 10 langues.
 - 2026-11-30 (it. 3483) Découverte : au premier objet parfait, le héros explique (« Un objet parfait ! Ses statistiques sont au maximum, regarde le ✦
   dans le sac. »). 10 langues. Contrôlé en jeu ; npm test 433, autotest 351/351.
 - 2026-11-30 (it. 3482) Suite de la revue : captures en japonais à 1280 px (Aventure, Quêtes, mode mini) : textes entiers, rien de coupé ni de recouvert.
