@@ -2566,5 +2566,6 @@ export default {
   3691: "more chance that an elite is a Lavish one",
   3692: "New legendary power, the “Lavish Horn”: Lavish elites become three times more common, and +10% gold.",
   3693: "New power: {0} ({1} / {2})!",
-  3694: "Guild: rank {0}, {1}!"
+  3694: "Guild: rank {0}, {1}!",
+  3695: "Celebrated moments: each new legendary power discovered (with your collection, “12 / 32”) and each new guild rank now get their own banner on the strip."
 };

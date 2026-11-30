@@ -2566,5 +2566,6 @@ export default {
   3691: "höhere Chance, dass eine Elite verschwenderisch ist",
   3692: "Neue legendäre Kraft, das „Horn des Verschwenderischen“: Verschwenderische Eliten werden dreimal häufiger, und +10 % Gold.",
   3693: "Neue Kraft: {0} ({1} / {2})!",
-  3694: "Gilde: Rang {0}, {1}!"
+  3694: "Gilde: Rang {0}, {1}!",
+  3695: "Gefeierte Momente: Jede neu entdeckte legendäre Kraft (mit deiner Sammlung, „12 / 32“) und jeder neue Gildenrang bekommen jetzt ihr eigenes Banner auf der Leiste."
 };
