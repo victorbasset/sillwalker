@@ -10,15 +10,24 @@ import { ACHIEVEMENTS, earnedAchievements, ACH_PROGRESS, nearAchievements } from
 import { CLASSES } from "../../game/classes.js";
 import { codexCounts } from "../../game/codex.js";
 import { SET_KEYS, SETS } from "../../game/sets.js";
-import { EVENTS, FEATHER, STAR, CHEST } from "../../game/events.js";
+import { EVENTS, FEATHER, STAR, CHEST, KILL_STEPS } from "../../game/events.js";
 import { GOBLIN, ELITE, CHAMPION, POUPOUCE } from "../../game/data.js";
 import { EGG_CHANCE } from "../../game/pets.js";
 import { activeDayMod, DAY_MODS, blessingsSeenEffects } from "../../game/daymods.js";
 import { describeEffects } from "../../game/talents.js";
 import { tabReady, statsFull, STATS_FULL_ZONE } from "../../game/tabs.js";
 
-import { fmt, fmtShort, esc, dec, unit, uH, uMin } from "../../game/format.js";
+import { fmt, fmtShort, fmtFull, esc, dec, unit, uH, uMin } from "../../game/format.js";
 import { journeyZoneStep } from "../../game/game.js";
+
+// (it. 3467) victoires : la prochaine victoire ronde (it. 3464, bannière et coffre) en vue, ce qu'il reste en bulle (anticipation)
+// (it. 3467) ligne à part : collée au total, la valeur passait sur l'étiquette en russe à 1280 px
+function killsHTML(kills) {
+  const next = KILL_STEPS.find((n) => n > kills);
+  if (!next) return "";
+  const tip = tx("Prochaine victoire ronde : {0} (encore {1}), avec un coffre au trésor.", { 0: fmtFull(next), 1: fmtFull(next - kills) });
+  return `<span title="${esc(tip)}">🏆 ${fmt(next)}</span>`;
+}
 const pct = (p) => dec(p * 100 >= 1 ? String(Math.round(p * 1000) / 10) : String(Math.round(p * 10000) / 100)) + unit("%");
 
 const dur = (s) => {
@@ -88,6 +97,7 @@ export class StatsTab {
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("trophy", 3)}" alt="">${tx("Records")}</span></h2><ul class="lines">
         ${line(tx("Plus gros coup"), fmt(st.maxHit || 0))}
         ${line(tx("Meilleure série de victoires"), fmt(+st.bestStreak || 0))}
+        ${killsHTML(+st.kills || 0) ? line(tx("Prochaine victoire ronde"), killsHTML(+st.kills || 0)) : "" /* (it. 3467) colonne Records : l'Aventure, pleine, défilait en russe (max, 1920 px) */}
         ${line(tx("Objets parfaits trouvés"), fmt(+st.perfects || 0))}
         ${line(tx("Meilleure zone (toutes courses)"), Math.max(S.best, P.bestRun || 0))}
         ${line(tx("Boss le plus lointain vaincu"), st.biggestBoss ? tx("zone {0}", { 0: st.biggestBoss }) : "—")}

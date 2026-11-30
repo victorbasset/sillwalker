@@ -2512,4 +2512,6 @@ export default {
   3637: "{n} victory!|{n} victories!",
   3638: "Round victories: your 100th, 1,000th, 10,000th victory… are celebrated with a big banner and a treasure chest.",
   3639: "New achievement: “Perfectionist (10 perfect items)”. The away summary also counts the perfect items found while you were gone.",
+  3640: "Next round victory: {0} ({1} to go), with a treasure chest.",
+  3641: "Next round victory",
 };

@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3467) Statistiques > Records : ligne « Prochaine victoire ronde 🏆 25 k », bulle « encore N, avec un coffre au trésor » (anticipation
+  des victoires rondes, it. 3464). Trois essais : collée au total des victoires, la valeur passait sur l'étiquette en russe (1280 px) ; ligne à
+  part dans l'Aventure, la colonne défilait (max, ru, 1920 px) ; dans les Records : lang-overflow all, aucun défaut. Un <small class="muted">
+  (12,5 px) refusé par l'autotest (polices fractionnaires) : span. 10 langues ; npm test 430, autotest 351/351.
 - 2026-11-30 (it. 3466) first-minutes après les victoires rondes : 10 min, zone 9-10, niveau 16-17 ; premier boss, objet et rare à 66-79 s, épique à
   79-153 s, premier déblocage (300 or) à 214-353 s : rythme du début intact (le coffre de la 100e victoire arrive vers 2-3 min).
 - 2026-11-30 (it. 3465) « Quoi de neuf » 223 (victoires rondes ; Perfectionniste et objets parfaits dans le résumé d'absence), 10 langues.

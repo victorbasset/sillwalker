@@ -2512,4 +2512,6 @@ export default {
   3637: "{n} vitória!|{n} vitórias!",
   3638: "Vitórias redondas: sua 100ª, 1.000ª, 10.000ª vitória… são comemoradas com uma grande faixa e um baú do tesouro.",
   3639: "Nova conquista: “Perfeccionista (10 itens perfeitos)”. O resumo da ausência também conta os itens perfeitos encontrados enquanto você não estava.",
+  3640: "Próxima vitória redonda: {0} (faltam {1}), com um baú do tesouro.",
+  3641: "Próxima vitória redonda",
 };

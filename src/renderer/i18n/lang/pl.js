@@ -2512,4 +2512,6 @@ export default {
   3637: "{n} zwycięstwo!|{n} zwycięstwa!|{n} zwycięstw!",
   3638: "Okrągłe zwycięstwa: 100., 1000., 10 000. zwycięstwo… świętuje wielki baner i skrzynia ze skarbem.",
   3639: "Nowe osiągnięcie: „Perfekcjonista (10 idealnych przedmiotów)”. Podsumowanie nieobecności liczy też idealne przedmioty znalezione pod twoją nieobecność.",
+  3640: "Następne okrągłe zwycięstwo: {0} (jeszcze {1}), ze skrzynią ze skarbem.",
+  3641: "Następne okrągłe zwycięstwo",
 };
