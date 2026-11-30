@@ -10517,6 +10517,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 ## Idées
 
 - P3 (it. 3481) Gardien des étoiles ≈ 70 en 12 h sur 7 graines, ≈ +5 zones sur la moyenne des héros (64,9) : le plus fort depuis l'it. 2609.
+  (it. 3487, lecture de classes.js) Piste : il cumule trois passifs (bouclier 15 % des PV, +30 % contre les affaiblis, +20 % contre les boss) sur
+  des multiplicateurs proches du guerrier (1,15 / 1,1 / 1,12) ; les records de 12 h butent sur des murs de BOSS, et +20 % contre les boss y
+  compte directement (déjà baissé à l'it. 585 : 69 contre 62). Essai à faire : bossDmg 20 → 10, 7 graines, worktree.
   Avant tout réglage : comprendre d'où vient l'écart (sorts, passif, constellations ?), 7 graines, comparer en worktree ; régler un héros = décision à
   peser (règle de Victor : chercher « demande de Victor » dans classes.js d'abord).
 - FAIT (it. 3437 ; ramassage automatique : Tamis d'orpailleur, it. 3456) P2 (it. 3432) Pépites d'or à cliquer sur la bande (récompense variable qu'on va chercher, comme les étoiles filantes : events.js STAR,
