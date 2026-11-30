@@ -3693,5 +3693,6 @@ export const KEYS = [
   "Oh, un Prodigue… Ça sent le beau butin !",
   "Prodigue : son étiquette porte « 💰 » dans la file, ton héros le remarque à son arrivée, et il tombe sous une pluie de pièces. Le Déferlement a aussi son propre son.",
   "Corne du Prodigue",
-  "de chances en plus qu’une élite soit un Prodigue"
+  "de chances en plus qu’une élite soit un Prodigue",
+  "Nouveau pouvoir légendaire, la « Corne du Prodigue » : les Prodigues deviennent trois fois plus fréquents parmi les élites, et +10 % d’or."
 ];

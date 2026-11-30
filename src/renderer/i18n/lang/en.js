@@ -2563,5 +2563,6 @@ export default {
   3688: "Oh, a Lavish one… I smell great loot!",
   3689: "Lavish: its label shows “💰” in the line, your hero notices it arriving, and it falls in a shower of coins. Surges also have their own sound.",
   3690: "Lavish Horn",
-  3691: "more chance that an elite is a Lavish one"
+  3691: "more chance that an elite is a Lavish one",
+  3692: "New legendary power, the “Lavish Horn”: Lavish elites become three times more common, and +10% gold."
 };

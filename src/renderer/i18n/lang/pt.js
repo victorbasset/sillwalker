@@ -2563,5 +2563,6 @@ export default {
   3688: "Ah, um Pródigo… Cheiro de bom espólio!",
   3689: "Pródigo: o rótulo dele mostra “💰” na fila, seu herói o percebe quando chega e ele cai sob uma chuva de moedas. As avalanches também têm seu próprio som.",
   3690: "Chifre do Pródigo",
-  3691: "mais chance de uma elite ser um Pródigo"
+  3691: "mais chance de uma elite ser um Pródigo",
+  3692: "Novo poder lendário, o “Chifre do Pródigo”: os Pródigos ficam três vezes mais frequentes entre as elites, e +10 % de ouro."
 };

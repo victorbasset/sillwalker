@@ -2563,5 +2563,6 @@ export default {
   3688: "Oh, un Pródigo… ¡Huele a buen botín!",
   3689: "Pródigo: su etiqueta lleva «💰» en la fila, tu héroe lo nota al llegar y cae bajo una lluvia de monedas. Las rachas arrolladoras también tienen su propio sonido.",
   3690: "Cuerno del Pródigo",
-  3691: "más probabilidad de que una élite sea un Pródigo"
+  3691: "más probabilidad de que una élite sea un Pródigo",
+  3692: "Nuevo poder legendario, el «Cuerno del Pródigo»: los Pródigos son tres veces más frecuentes entre las élites, y +10 % de oro."
 };

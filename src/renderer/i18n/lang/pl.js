@@ -2563,5 +2563,6 @@ export default {
   3688: "Och, Hojny… Pachnie dobrym łupem!",
   3689: "Hojny: jego etykieta ma „💰” w kolejce, bohater zauważa go, gdy nadchodzi, a pada w deszczu monet. Szarże mają też własny dźwięk.",
   3690: "Róg Hojnego",
-  3691: "większa szansa, że elita będzie Hojna"
+  3691: "większa szansa, że elita będzie Hojna",
+  3692: "Nowa legendarna moc, „Róg Hojnego”: Hojni stają się trzy razy częstsi wśród elit, i +10 % złota."
 };

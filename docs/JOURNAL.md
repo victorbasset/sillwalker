@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3536) « Quoi de neuf » 235 (la Corne du Prodigue), 10 langues ; lang-overflow all : aucun défaut. npm test 445, autotest 351/351.
 - 2026-12-01 (it. 3535) early-pace sur 10 graines après les ajouts de la soirée (Prodigue, or des Déferlements, quête, pouvoirs) : à 60 min niveau 39-43,
   zone 23-26, 6,6 déblocages, 128 objets (it. 3445 : 37-42 / 21-26) : la première heure n'a pas bougé. Jeu inchangé.
 - 2026-12-01 (it. 3534) 32e pouvoir légendaire, la « Corne du Prodigue » (powers.js p_lavish : effet `lavish` 200 %, +10 % d'or) : les Prodigues deviennent
