@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3518) Statistiques > Or et butin : « Prochain palier d'or 💰 1 T » sous l'or gagné au total (bulle : « encore 720,37 Md »), l'anticipation
+  des paliers fêtés depuis l'it. 3516. Captures de et ru à 1280 px ; 10 langues ; npm test 443, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-11-30 (it. 3517) Densité des annonces au début de partie, après les nouvelles bannières de la soirée (paliers du Bestiaire, or total) : 15 min, 3
   graines, guerrier : 1 à 9 événements annoncés par minute (niveaux, quêtes, records surtout), au plus 1 palier du Bestiaire par minute (les
   83 espèces étalent les paliers de 10) ; rien à regrouper ni à brider. Jeu inchangé.

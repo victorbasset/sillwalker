@@ -17,7 +17,7 @@ import { activeDayMod, DAY_MODS, blessingsSeenEffects } from "../../game/daymods
 import { describeEffects } from "../../game/talents.js";
 import { tabReady, statsFull, STATS_FULL_ZONE } from "../../game/tabs.js";
 
-import { fmt, fmtShort, fmtFull, esc, dec, unit, uH, uMin, durText } from "../../game/format.js";
+import { fmt, fmtShort, fmtFull, esc, dec, unit, uH, uMin, durText, fmtRound } from "../../game/format.js";
 import { journeyZoneStep } from "../../game/game.js";
 
 // (it. 3467) victoires : la prochaine victoire ronde (it. 3464, bannière et coffre) en vue, ce qu'il reste en bulle (anticipation)
@@ -27,6 +27,13 @@ function killsHTML(kills) {
   if (!next) return "";
   const tip = tx("Prochaine victoire ronde : {0} (encore {1}), avec un coffre au trésor.", { 0: fmtFull(next), 1: fmtFull(next - kills) });
   return `<span title="${esc(tip)}">🏆 ${fmt(next)}</span>`;
+}
+/** (it. 3518) Prochaine puissance de 10 de l'or gagné au total (fêtée sur la bande, it. 3516) : « 💰 1 T », l'écart en bulle. */
+function goldStepHTML(total) {
+  const next = 10 ** Math.max(3, Math.floor(Math.log10(Math.max(1, total)) + 1e-9) + 1);
+  if (!isFinite(next)) return "";
+  const tip = tx("Prochain palier d’or : {0} (encore {1}).", { 0: fmtRound(next), 1: fmt(next - total) });
+  return `<span title="${esc(tip)}">💰 ${fmtRound(next)}</span>`;
 }
 const pct = (p) => dec(p * 100 >= 1 ? String(Math.round(p * 1000) / 10) : String(Math.round(p * 10000) / 100)) + unit("%");
 
@@ -122,6 +129,7 @@ export class StatsTab {
       </ul></article>
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("ws_gold", 3)}" alt="">${tx("Richesse et butin")}</span></h2><ul class="lines">
         ${line(tx("Or gagné au total"), fmt(st.goldTotal || 0))}
+        ${goldStepHTML(+st.goldTotal || 0) ? line(tx("Prochain palier d’or"), goldStepHTML(+st.goldTotal || 0)) : "" /* (it. 3518) */}
         ${line(tx("Objets trouvés"), fmt(st.items || 0))}
         ${line(tx("Légendaires trouvés"), fmt(st.legendaries || 0))}
         ${/* (it. 2567) total des objets restés au sol faute de place (sac plein), pour qu'il pense à l'agrandir */ ""}${st.grounded > 0 ? line(tx("Laissés au sol (sac plein)"), fmt(st.grounded)) : ""}

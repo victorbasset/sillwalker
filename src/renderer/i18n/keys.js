@@ -3682,5 +3682,7 @@ export const KEYS = [
   "Franchir {n} palier du Bestiaire|Franchir {n} paliers du Bestiaire",
   "Nouvelle sorte de quête : franchir des paliers du Bestiaire (proposée dès ton premier palier).",
   "Nouveau succès : « Érudit (100 paliers du Bestiaire) ». Et le résumé d’absence compte aussi les paliers du Bestiaire franchis pendant que tu n’étais pas là.",
-  "{0} d’or gagnés au total !"
+  "{0} d’or gagnés au total !",
+  "Prochain palier d’or : {0} (encore {1}).",
+  "Prochain palier d’or"
 ];

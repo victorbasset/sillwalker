@@ -2552,5 +2552,7 @@ export default {
   3677: "{n} Bestiarium-Stufe erreichen|{n} Bestiarium-Stufen erreichen",
   3678: "Neue Questart: Bestiarium-Stufen erreichen (ab deiner ersten Stufe angeboten).",
   3679: "Neuer Erfolg: „Gelehrter (100 Bestiarium-Stufen)“. Und die Abwesenheitsübersicht zählt auch die Bestiarium-Stufen, die während deiner Abwesenheit erreicht wurden.",
-  3680: "{0} Gold insgesamt verdient!"
+  3680: "{0} Gold insgesamt verdient!",
+  3681: "Nächste Goldstufe: {0} (noch {1}).",
+  3682: "Nächste Goldstufe"
 };

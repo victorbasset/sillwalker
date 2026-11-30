@@ -2552,5 +2552,7 @@ export default {
   3677: "Alcanzar {n} hito del Bestiario|Alcanzar {n} hitos del Bestiario",
   3678: "Nuevo tipo de misión: alcanzar hitos del Bestiario (propuesta desde tu primer hito).",
   3679: "Nuevo logro: «Erudito (100 hitos del Bestiario)». Y el resumen de ausencia también cuenta los hitos del Bestiario alcanzados mientras no estabas.",
-  3680: "¡{0} de oro ganado en total!"
+  3680: "¡{0} de oro ganado en total!",
+  3681: "Próximo hito de oro: {0} (faltan {1}).",
+  3682: "Próximo hito de oro"
 };
