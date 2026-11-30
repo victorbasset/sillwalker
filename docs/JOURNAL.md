@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3474) simulate.js 168 warrior après objets parfaits, collection parfaite, Tamis, victoires rondes et grosses pépites : record de la
+  semaine 350 (6 158 éclats), comme avant (palier de l'écho de la zone 350) : rien ne saute, rien ne s'effondre.
 - 2026-11-30 (it. 3473) lang-overflow all après la collection parfaite : aucun défaut ; save-fuzz : ok (1274 corruptions). « Quoi de neuf » 225
   (collection parfaite), 10 langues (noms du Bestiaire repris tels qu'affichés en zh, ja, ko).
 - 2026-11-30 (it. 3472) COLLECTION PARFAITE (codex.js CODEX_PERFECT_BONUS, S.codexPerfect) : chaque type d'objet trouvé parfait (it. 3458) au moins une
