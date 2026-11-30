@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3528) Volume du son « surge » (it. 3527) comparé hors ligne (OfflineAudioContext, mise en scène temporaire) : pic 0,025 / RMS 0,0047
+  (palier 5) et 0,026 / 0,0051 (palier 25), contre « champion » 0,026 / 0,0058, « level » 0,029 / 0,0068, « jackpot » 0,024 / 0,0047 : même
+  niveau que les sons voisins, rien à régler. Jeu inchangé.
 - 2026-11-30 (it. 3527) Son : le Déferlement a son propre son (sound.js « surge » : un souffle filtré qui s'éclaircit puis trois notes rapides vers
   l'aigu, une quatrième et un souffle plus long dès 25 zones), au lieu de réutiliser « champion » / « level » : on le reconnaît à l'oreille. Ajouté
   au rendu hors ligne de l'autotest (« son : tous les sons », paliers 5 et 25) : ni erreur, ni NaN, ni saturation. npm test 444, autotest 351/351.
