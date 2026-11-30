@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3488) Gardien des étoiles : essai bossDmg 20 → 10 dans un worktree (7 graines) : 70,4 contre 70,3, sans effet ; piste écartée
+  (idée mise à jour). Jeu inchangé.
 - 2026-11-30 (it. 3485) fuzz 60 graines : 1200 parties, 0 bloquées. Notes 0.1.15 à 8 nouveautés (édition 227 ajoutée), devlog-0.1.15.md à jour.
 - 2026-11-30 (it. 3484) « Quoi de neuf » 227 (le héros encourage face au boss affaibli, explique le premier objet parfait), 10 langues.
 - 2026-11-30 (it. 3483) Découverte : au premier objet parfait, le héros explique (« Un objet parfait ! Ses statistiques sont au maximum, regarde le ✦
@@ -10519,7 +10521,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 - P3 (it. 3481) Gardien des étoiles ≈ 70 en 12 h sur 7 graines, ≈ +5 zones sur la moyenne des héros (64,9) : le plus fort depuis l'it. 2609.
   (it. 3487, lecture de classes.js) Piste : il cumule trois passifs (bouclier 15 % des PV, +30 % contre les affaiblis, +20 % contre les boss) sur
   des multiplicateurs proches du guerrier (1,15 / 1,1 / 1,12) ; les records de 12 h butent sur des murs de BOSS, et +20 % contre les boss y
-  compte directement (déjà baissé à l'it. 585 : 69 contre 62). Essai à faire : bossDmg 20 → 10, 7 graines, worktree.
+  compte directement (déjà baissé à l'it. 585 : 69 contre 62). (it. 3488) ESSAYÉ, worktree, 7 graines : bossDmg 10 → records 74 74 66 74 65
+  66 74, moyenne 70,4 contre 70,3 avec 20 : AUCUN effet, ce n'est pas la cause. Piste suivante : bouclier de début de combat (15 %) ou +30 %
+  contre les affaiblis. (Lecture de simulate.js : la dernière ligne « │ » est le tableau des COURSES, colonne 4 = record ; colonne 6 = éclats.)
   Avant tout réglage : comprendre d'où vient l'écart (sorts, passif, constellations ?), 7 graines, comparer en worktree ; régler un héros = décision à
   peser (règle de Victor : chercher « demande de Victor » dans classes.js d'abord).
 - FAIT (it. 3437 ; ramassage automatique : Tamis d'orpailleur, it. 3456) P2 (it. 3432) Pépites d'or à cliquer sur la bande (récompense variable qu'on va chercher, comme les étoiles filantes : events.js STAR,
