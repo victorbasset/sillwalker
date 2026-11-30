@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3511) REVUE GÉNÉRALE. Perf : bande 19,2 %, panneau 19,4 %, mini 5,6 %, icône 0,5 % (stable). simulate.js 12 h : samouraï 69, barde 70,
+  artificier 66 ; aucune erreur. Captures à 1280 px : Quêtes, Boutique, Carte en français, anglais, chinois : rien de coupé ni de recouvert. Texte
+  polonais de dev-data (avec course précédente et déferlement) : aucun mot français ou anglais resté (recherche de mots courants : la recherche
+  de lettres latines ne s'applique pas au polonais).
 - 2026-11-30 (it. 3510) --crawl sur dev-data (avec course précédente et meilleur déferlement) en français et en russe après les retouches d'interface
   de la soirée (Records, Bestiaire, mode mini, résumé d'absence) : 550 et 520 clics, aucune erreur. Jeu inchangé.
 - 2026-11-30 (it. 3509) Résumé d'absence : « 📖 Paliers du Bestiaire : N » (paliers franchis par les victoires de l'absence, autrefois comptés en
