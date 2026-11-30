@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3517) Densité des annonces au début de partie, après les nouvelles bannières de la soirée (paliers du Bestiaire, or total) : 15 min, 3
+  graines, guerrier : 1 à 9 événements annoncés par minute (niveaux, quêtes, records surtout), au plus 1 palier du Bestiaire par minute (les
+  83 espèces étalent les paliers de 10) ; rien à regrouper ni à brider. Jeu inchangé.
 - 2026-11-30 (it. 3516) OR TOTAL FÊTÉ : chaque puissance de 10 de l'or gagné au total (1 000, 10 k, 100 k, 1 M… 1 T…) donne une bannière « 💰 1 T d'or
   gagnés au total ! », une gerbe de pièces, un son, le Journal (et le mode mini dès 1 M). game.goldStepCheck à chaque pas de jeu, S.stats.goldStep
   (2 pour une partie neuve ; une ancienne sauvegarde n'a qu'une annonce, la plus haute ; plusieurs puissances d'un coup : une seule). format.js
