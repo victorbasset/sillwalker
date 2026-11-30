@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3521) REVUE GÉNÉRALE. Perf de la partie d'une SEMAINE (PERF_SAVE) : bande 25,8 %, panneau 26,4 %, mini 7,0 %, icône 0,8 % (comme à l'it.
+  3478 : 25,7 % ; les récompenses de la soirée n'alourdissent pas le rendu). simulate.js 12 h : lancier 62, prêtresse 62, cryomancien 65 ; aucune
+  erreur. Captures à 1280 px : Compétences, Statistiques, Bestiaire en français, anglais, japonais : rien de coupé ni de recouvert. Texte russe de
+  la partie d'une semaine (course précédente, déferlement) : aucun mot non traduit (suffixes Ud/Dd/Dc/Sp/Td, noms propres).
 - 2026-11-30 (it. 3520) simulate.js 168 warrior après les récompenses de la soirée (or des Déferlements, paliers du Bestiaire, quête, Sablier) : record
   de la semaine 350 (6 158 éclats), comme à l'it. 3474 (palier de l'écho de la zone 350) ; aucune erreur. Jeu inchangé.
 - 2026-11-30 (it. 3519) « Quoi de neuf » 232 (or total fêté à chaque puissance de 10, prochain palier dans les Statistiques), 10 langues. Fenêtre en
