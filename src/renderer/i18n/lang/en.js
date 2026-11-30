@@ -2561,5 +2561,7 @@ export default {
   3686: "New kind of elite, the “Lavish”: no extra danger, it always drops an epic item or better and twice the gold. A nice surprise in the line!",
   3687: "A Lavish one! This one will pay well.",
   3688: "Oh, a Lavish one… I smell great loot!",
-  3689: "Lavish: its label shows “💰” in the line, your hero notices it arriving, and it falls in a shower of coins. Surges also have their own sound."
+  3689: "Lavish: its label shows “💰” in the line, your hero notices it arriving, and it falls in a shower of coins. Surges also have their own sound.",
+  3690: "Lavish Horn",
+  3691: "more chance that an elite is a Lavish one"
 };

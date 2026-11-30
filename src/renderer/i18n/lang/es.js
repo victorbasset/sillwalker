@@ -2561,5 +2561,7 @@ export default {
   3686: "Nuevo tipo de élite, el «Pródigo»: sin peligro extra, siempre suelta un objeto épico o mejor y el doble de oro. ¡Una buena sorpresa en la fila!",
   3687: "¡Un Pródigo! Este va a pagar bien.",
   3688: "Oh, un Pródigo… ¡Huele a buen botín!",
-  3689: "Pródigo: su etiqueta lleva «💰» en la fila, tu héroe lo nota al llegar y cae bajo una lluvia de monedas. Las rachas arrolladoras también tienen su propio sonido."
+  3689: "Pródigo: su etiqueta lleva «💰» en la fila, tu héroe lo nota al llegar y cae bajo una lluvia de monedas. Las rachas arrolladoras también tienen su propio sonido.",
+  3690: "Cuerno del Pródigo",
+  3691: "más probabilidad de que una élite sea un Pródigo"
 };

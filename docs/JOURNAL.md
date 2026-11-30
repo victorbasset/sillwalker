@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3534) 32e pouvoir légendaire, la « Corne du Prodigue » (powers.js p_lavish : effet `lavish` 200 %, +10 % d'or) : les Prodigues deviennent
+  trois fois plus fréquents parmi les élites (game.pickAffix, tirage pondéré). Un objet qui change ce qu'on trouve dans la file. README (32 pouvoirs).
+  Test (fréquence 1 sur 14 sans, 3 sur 16 avec) ; fuzz 1200 parties, 0 bloquée ; 10 langues ; npm test 445, lang-overflow all : aucun défaut,
+  autotest 351/351.
 - 2026-11-30 (it. 3533) Druide et prêtresse, les plus bas du tableau de l'it. 3531 (62,0) : 4 graines de plus (21/31/41/51) : druide 65 65 62 65, prêtresse
   72 64 62 61 ; sur 7 graines 63,3 et 63,6, ≈ −2 sous la moyenne des héros (65,3) : le mur de la zone 62, pas une faiblesse à corriger. Jeu inchangé.
 - 2026-11-30 (it. 3532) « Quoi de neuf » 234 (le Prodigue repérable « 💰 », annoncé par le héros, sous une pluie de pièces ; le son du Déferlement),

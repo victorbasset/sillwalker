@@ -3691,5 +3691,7 @@ export const KEYS = [
   "Nouvelle sorte d’élite, le « Prodigue » : aucun danger de plus, il laisse toujours un objet épique ou mieux et deux fois plus d’or. Une bonne surprise dans la file !",
   "Un Prodigue ! Celui-là va bien payer.",
   "Oh, un Prodigue… Ça sent le beau butin !",
-  "Prodigue : son étiquette porte « 💰 » dans la file, ton héros le remarque à son arrivée, et il tombe sous une pluie de pièces. Le Déferlement a aussi son propre son."
+  "Prodigue : son étiquette porte « 💰 » dans la file, ton héros le remarque à son arrivée, et il tombe sous une pluie de pièces. Le Déferlement a aussi son propre son.",
+  "Corne du Prodigue",
+  "de chances en plus qu’une élite soit un Prodigue"
 ];

@@ -45,6 +45,7 @@ import * as M_classes_js from "../src/renderer/game/classes.js";
 import * as M_talents_js from "../src/renderer/game/talents.js";
 import * as M_shop_js from "../src/renderer/game/shop.js";
 import * as M_quests_js from "../src/renderer/game/quests.js";
+import * as M_data_js_3534 from "../src/renderer/game/data.js";
 import { makeQuest } from "../src/renderer/game/quests.js";
 import * as M_skilltree_js from "../src/renderer/game/skilltree.js";
 import { nextHint, markHint } from "../src/renderer/ui/hints.js";
@@ -1095,6 +1096,17 @@ test("élite Prodigue (it. 3522) : objet épique ou mieux garanti et deux fois p
     const got = []; const off = g.on("loot", (e) => got.push(e.item)); g.R.mon = m; g.R.mode = "fight"; g.killMonster(); off();
     assert.ok(got.length >= 1 && got[0].r >= 3, "objet épique ou mieux : " + (got[0] && got[0].r));
   }
+});
+
+test("Corne du Prodigue (it. 3534) : les Prodigues trois fois plus fréquents parmi les élites", () => {
+  const g = new Game(freshState()); let n0 = 0, n1 = 0; const N = 6000;
+  for (let i = 0; i < N; i++) if (g.pickAffix() === "lavish") n0++;
+  const it = g.newItem(4); it.power = "p_lavish"; g.S.equip[it.slot] = it; g.invalidateStats();
+  assert.equal(g.stats().lavish, 200);
+  for (let i = 0; i < N; i++) if (g.pickAffix() === "lavish") n1++;
+  const k = Object.keys(M_data_js_3534.ELITE_AFFIXES).length;
+  assert.ok(Math.abs(n0 / N - 1 / k) < 0.02, "sans : 1 sur " + k + " (" + n0 + ")");
+  assert.ok(Math.abs(n1 / N - 3 / (k + 2)) < 0.03, "avec : 3 sur " + (k + 2) + " (" + n1 + ")");
 });
 
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {

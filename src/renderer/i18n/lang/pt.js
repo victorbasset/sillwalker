@@ -2561,5 +2561,7 @@ export default {
   3686: "Novo tipo de elite, o “Pródigo”: sem perigo extra, sempre deixa um item épico ou melhor e o dobro de ouro. Uma boa surpresa na fila!",
   3687: "Um Pródigo! Esse vai pagar bem.",
   3688: "Ah, um Pródigo… Cheiro de bom espólio!",
-  3689: "Pródigo: o rótulo dele mostra “💰” na fila, seu herói o percebe quando chega e ele cai sob uma chuva de moedas. As avalanches também têm seu próprio som."
+  3689: "Pródigo: o rótulo dele mostra “💰” na fila, seu herói o percebe quando chega e ele cai sob uma chuva de moedas. As avalanches também têm seu próprio som.",
+  3690: "Chifre do Pródigo",
+  3691: "mais chance de uma elite ser um Pródigo"
 };

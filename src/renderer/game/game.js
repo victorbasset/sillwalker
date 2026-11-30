@@ -198,7 +198,7 @@ export class Game {
           const poupouce = !elite && this.S.zone >= POUPOUCE.minZone && rand() < POUPOUCE.chance * (dm?.poupouce || 1); // (it. 1586) Jour de Poupouce
           // (it. 1730, demande de Victor) Poupouce est un monstre à part : un chat blanc tacheté de noir (art.js)
           if (poupouce) return { type: "poupouce", elite: false, champion: false, affix: null, poupouce };
-          return { type: draw(), elite, champion, affix: elite ? pick(Object.keys(ELITE_AFFIXES)) : null };
+          return { type: draw(), elite, champion, affix: elite ? this.pickAffix() : null };
         })()));
       if ((R.events.bloodmoon || 0) > 0) this.bloodMoon(R.lineup, 0); // Lune de sang : la nouvelle série naît élite
       if ((R.events.goblinrush || 0) > 0) this.goblinRush(R.lineup, 0); // (it. 954) Ruée des gobelins
@@ -1157,6 +1157,15 @@ export class Game {
     if (wear) { mon.hp *= 1 - wear; mon.max = mon.hp; mon.worn = wear; } // usure : défaites précédentes contre ce boss
     this.applyAffix(mon);
     return mon;
+  }
+
+  /** (it. 3534) Sorte d'élite tirée au hasard ; la Corne du Prodigue (effet `lavish`, %) rend le Prodigue plus fréquent. */
+  pickAffix() {
+    const keys = Object.keys(ELITE_AFFIXES), w = 1 + Math.max(0, +this.stats().lavish || 0) / 100;
+    if (w <= 1) return pick(keys);
+    let r = rand() * (keys.length - 1 + w);
+    for (const k of keys) { r -= k === "lavish" ? w : 1; if (r < 0) return k; }
+    return keys[keys.length - 1];
   }
 
   /** Affixe d'élite : modifie les statistiques du monstre (le vampirisme agit au combat). */
@@ -2577,7 +2586,7 @@ export class Game {
   bloodMoon(line, from) {
     for (let k = from; k < line.length; k++) {
       const sl = line[k];
-      if (sl && !sl.goblin && !sl.elite) { sl.elite = true; sl.affix = pick(Object.keys(ELITE_AFFIXES)); }
+      if (sl && !sl.goblin && !sl.elite) { sl.elite = true; sl.affix = this.pickAffix(); }
     }
   }
 

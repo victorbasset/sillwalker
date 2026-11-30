@@ -34,6 +34,8 @@ export const POWERS = [
   { id: "p_lure",    name: "Appât des champions", eff: { elites: 60, gold: 10 } }, // plus d'élites : plus de risque, plus de butin
   // (it. 3502) Déferlement (events.js SURGE) : plus de temps pour prolonger la série, et un pas plus rapide pour la tenir
   { id: "p_torrent", name: "Sablier du torrent", eff: { surge: 50, moveSpd: 10 } },
+  // (it. 3534) Prodigue (élite généreuse, data.js) trois fois plus fréquent parmi les élites
+  { id: "p_lavish",  name: "Corne du Prodigue",  eff: { lavish: 200, gold: 10 } },
 ];
 export const POWER_INDEX = Object.fromEntries(POWERS.map((p) => [p.id, p]));
 

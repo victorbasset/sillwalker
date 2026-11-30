@@ -2561,5 +2561,7 @@ export default {
   3686: "Neue Eliteart, der „Verschwenderische“: keine zusätzliche Gefahr, lässt immer einen epischen Gegenstand oder besser und doppelt so viel Gold fallen. Eine schöne Überraschung!",
   3687: "Ein Verschwenderischer! Der zahlt gut.",
   3688: "Oh, ein Verschwenderischer … Das riecht nach guter Beute!",
-  3689: "Verschwenderisch: Sein Etikett trägt „💰“ in der Reihe, dein Held bemerkt ihn bei seiner Ankunft, und er fällt in einem Münzregen. Sturmläufe haben jetzt auch einen eigenen Klang."
+  3689: "Verschwenderisch: Sein Etikett trägt „💰“ in der Reihe, dein Held bemerkt ihn bei seiner Ankunft, und er fällt in einem Münzregen. Sturmläufe haben jetzt auch einen eigenen Klang.",
+  3690: "Horn des Verschwenderischen",
+  3691: "höhere Chance, dass eine Elite verschwenderisch ist"
 };
