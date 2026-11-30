@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3478) Performance de la partie d'une semaine (idée P3 de l'it. 2984), CAUSE TROUVÉE : bande 25,7 % contre 19,2 % (dev-data) ; GPU
+  10,6 contre 9,6 points, page 14,1 contre 8,7. Le JavaScript ne compte presque pas (sonde : dessin de la bande 1,35 % du temps, simulation 0,65 %) :
+  l'écart est le style et la mise en page des effets, deux fois plus nombreux (73 éléments créés par seconde contre 38 ; nombres flottants 14,3/s
+  contre 5,4, effets 21,9/s contre 5,1 : coups critiques et sorts d'un héros très rapide). Les petits nombres sont déjà plafonnés (MAX_DMG_FLOATS,
+  it. 997) ; brider les critiques et les sorts enlèverait le spectacle de la fin de partie (priorité dopamine de Victor) : laissé ainsi.
 - 2026-11-30 (it. 3477) lang-overflow all après la quête de l'objet parfait : aucun défaut. Sortie 0.1.15 préparée d'avance : docs/devlog-0.1.15.md,
   steam/itch/intros-0.1.15.json (10 langues), couverture steam/itch/cover-0.1.15.png (make.js update-0.1.15), notes RELEASE_0115 (7 nouveautés,
   brouillon hors dépôt) ; à 18 h : version, notes, tests, étiquette, itch-push.sh.
@@ -10531,7 +10536,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 - CLOS (it. 3009 : 7 graines, gardien des étoiles 67,7, assassin 63,0 : leurs niveaux habituels, it. 1584 et 2609) P3 (it. 3008) Écart entre héros revenu à 6,7 zones (hero-table 12 h, graines 7/3/11 ; it. 2609 : 5,0 ; it. 2452 : 4,0) : gardien des
   étoiles 68,7, samouraï et gladiateur 67,7 ; assassin 62,0, mage 62,3. Moyenne 64,8 (65,1). Avant de régler un héros : 7 graines
   (CLAUDE.md, paliers des murs 62/65/69), comparer à l'ancien réglage en worktree.
-- P3 (it. 2984) Performance d'une partie d'une semaine : bande ≈ 26 % (dev-data ≈ 20,5), panneau ≈ 28 % (19,3), mini 6,9 % (5,5), icône 0,9 %
+- CLOS (it. 3478 : cause trouvée, effets deux fois plus nombreux ; gardés) P3 (it. 2984) Performance d''une partie d'une semaine : bande ≈ 26 % (dev-data ≈ 20,5), panneau ≈ 28 % (19,3), mini 6,9 % (5,5), icône 0,9 %
   (0,5). Ni la simulation (58 ms pour 120 s de jeu), ni le panneau (aucun redessin complet en 20 s) : la bande a plus d'effets (en 20 s :
   120 attaques contre 72, 78 perçages, 22 sorts, 20 coups du compagnon, 20 du serviteur, 13 tirs du drone). Compagnon ≈ 2,5 points ; masquer
   les traînées de perçage ou les anneaux : dans le bruit (deux passages). Piste : regrouper les nombres flottants d'une même seconde, ou
