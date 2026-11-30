@@ -21,4 +21,4 @@ Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Repr
 
 Nouveautés retenues pour RELEASE_0115 (éditions, indice) : 222·0 objets parfaits, 225·0 collection parfaite, 223·0 victoires rondes,
 224·0 grosses pépites et prochaine victoire ronde, 221·0 Tamis d’orpailleur, 226·0 quête de l’objet parfait, 223·1 Perfectionniste et
-objets parfaits dans le résumé d’absence. Plus les éditions parues d'ici 18 h.
+objets parfaits dans le résumé d’absence, 227·0 le héros encourage. Plus les éditions parues d'ici 18 h.
