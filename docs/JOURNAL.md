@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3510) --crawl sur dev-data (avec course précédente et meilleur déferlement) en français et en russe après les retouches d'interface
+  de la soirée (Records, Bestiaire, mode mini, résumé d'absence) : 550 et 520 clics, aucune erreur. Jeu inchangé.
 - 2026-11-30 (it. 3509) Résumé d'absence : « 📖 Paliers du Bestiaire : N » (paliers franchis par les victoires de l'absence, autrefois comptés en
   silence ; bonus recalculé aussitôt). Pire cas du résumé (lang-overflow, autotest) complété : lang-overflow all, aucun défaut. Test. Au passage,
   autotest « Vendre ce qui ne m'améliore pas » vu en échec une fois (« améliorations 1 · vendus 2 ») : cause PROBABLE (non reproduite en 60
