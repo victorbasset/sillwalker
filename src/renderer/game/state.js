@@ -32,7 +32,7 @@ export function freshState(now = Date.now()) {
     autoPotions: false, // rachète des potions automatiquement sous AUTO_POTIONS
     last: now,
     nextId: 1,
-    stats: { kills: 0, deaths: 0, bosses: 0, legendaries: 0, elites: 0, purchases: 0, classes: ["warrior"] },
+    stats: { kills: 0, deaths: 0, bosses: 0, legendaries: 0, elites: 0, purchases: 0, classes: ["warrior"], goldStep: 2 }, // (it. 3516) goldStep : puissance de 10 de l'or total déjà fêtée
     achievements: [],   // identifiants déjà signalés à Steam
     log: [],
     logT: [],               // (it. 1800) heure de chaque ligne du journal (parallèle à log)

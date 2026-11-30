@@ -85,7 +85,7 @@ export function skillBalance(m, sk) {
 export const zoneCount = () => Math.max(ZONE_COUNT.min, Math.min(ZONE_COUNT.max,
   Math.round(KILLS_PER_ZONE + (rand() + rand() - 1) * (ZONE_COUNT.max - KILLS_PER_ZONE + 0.5))));
 import { freshState } from "./state.js";
-import { fmt, fmtFull, durText, uH, uMin, dec, unit } from "./format.js";
+import { fmt, fmtFull, durText, uH, uMin, dec, unit, fmtRound } from "./format.js";
 import { BESTIARY_TIERS, BESTIARY_BONUS, bestiaryTiersTotal } from "./bestiary.js";
 import { SPELL_INDEX, SPELL_MAX, classSpells, spellPrice, spellRank, spellValue, spellCd, spellScale, PARTNER_SPELL, pierceTargets, PIERCE_FALLOFF } from "./spells.js";
 import { UNLOCK_INDEX, hasUnlock, unlockAvailable, nextUnlock, recordZone } from "./unlocks.js";
@@ -322,6 +322,7 @@ export class Game {
       this.autoPets(); }
     this.S.stats.playTime = (this.S.stats.playTime || 0) + dt;
     if (typeof this.S.runTime === "number") this.S.runTime += dt; // (it. 3498) durée de la course
+    this.goldStepCheck();
     this.tickBuffs(dt);
     if (R.potionCd > 0) R.potionCd -= dt;
     if (R.corpse) {
@@ -1468,6 +1469,19 @@ export class Game {
     R.mode = "walk";
     this.startLeg(rnd(SPAWN_DELAY[0], SPAWN_DELAY[1]));
     this.changed();
+  }
+
+  /** (it. 3516) Or gagné au total (toutes sources, gardé à l'ascension) : chaque puissance de 10 (1 k, 10 k… 1 Md…) est fêtée une fois ;
+   *  plusieurs franchies d'un coup (retour d'absence, ancienne sauvegarde) : une seule annonce, la plus haute. */
+  goldStepCheck() {
+    const st = this.S.stats, gt = +st.goldTotal || 0;
+    if (!(gt >= 1000)) return;
+    const e = Math.min(300, Math.floor(Math.log10(gt) + 1e-9));
+    if (!(e > (+st.goldStep || 0))) return;
+    st.goldStep = e;
+    const n = 10 ** e;
+    this.log(tx("{0} d’or gagnés au total !", { 0: fmtRound(n) }));
+    this.emit("goldStep", { n });
   }
 
   /** (it. 3498) La course rejoint la zone record de la course précédente : fêté une fois, avec le temps mis et celui d'avant. */

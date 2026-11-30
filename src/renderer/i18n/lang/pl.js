@@ -2551,5 +2551,6 @@ export default {
   3676: "Erudyta (100 progów Bestiariusza)",
   3677: "Osiągnij {n} próg Bestiariusza|Osiągnij {n} progi Bestiariusza|Osiągnij {n} progów Bestiariusza",
   3678: "Nowy rodzaj zadania: osiągnij progi Bestiariusza (proponowane od twojego pierwszego progu).",
-  3679: "Nowe osiągnięcie: „Erudyta (100 progów Bestiariusza)”. A podsumowanie nieobecności liczy też progi Bestiariusza osiągnięte pod twoją nieobecność."
+  3679: "Nowe osiągnięcie: „Erudyta (100 progów Bestiariusza)”. A podsumowanie nieobecności liczy też progi Bestiariusza osiągnięte pod twoją nieobecność.",
+  3680: "{0} złota zdobyte łącznie!"
 };

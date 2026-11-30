@@ -1076,6 +1076,16 @@ test("quête « paliers du Bestiaire » (it. 3514) : proposée après un premier
   assert.equal(g.S.quests.slots[0].progress, 1, "palier de 100 franchi en jeu");
 });
 
+test("or total (it. 3516) : chaque puissance de 10 fêtée une fois ; plusieurs d'un coup : une seule annonce", () => {
+  const g = new Game(freshState()); const got = []; g.on("goldStep", (e) => got.push(e.n));
+  g.S.stats.goldTotal = 999; g.goldStepCheck(); assert.deepEqual(got, []);
+  g.S.stats.goldTotal = 1500; g.goldStepCheck(); g.goldStepCheck(); assert.deepEqual(got, [1000], "1 k, une fois");
+  g.S.stats.goldTotal = 2.5e9; g.goldStepCheck(); assert.deepEqual(got, [1000, 1e9], "saut de 1 k à 1 Md : une annonce");
+  // ancienne sauvegarde sans goldStep : une seule annonce (la plus haute), pas une rafale
+  const o = JSON.parse(JSON.stringify(freshState())); delete o.stats.goldStep; o.stats.goldTotal = 3e15;
+  const g2 = new Game(migrate(o)); let n = 0; g2.on("goldStep", () => n++); g2.goldStepCheck(); g2.goldStepCheck(); assert.equal(n, 1);
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

@@ -101,3 +101,6 @@ export const eventHudText = (name, secsText, measure, avail) => {
   const full = `${name} ${secsText}`;
   return measure(full) <= avail ? full : `⏳ ${secsText}`;
 };
+
+/** (it. 3516) Nombre rond (puissance de 10) sans décimales inutiles : « 1 T » et non « 1,00 T » (au-delà du million). */
+export const fmtRound = (n) => (n >= 1e6 ? fmt(n).replace(/[.,]0+(?=[^0-9]*$)/, "") : fmt(n));

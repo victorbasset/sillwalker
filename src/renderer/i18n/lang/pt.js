@@ -2551,5 +2551,6 @@ export default {
   3676: "Erudito (100 marcos do Bestiário)",
   3677: "Alcançar {n} marco do Bestiário|Alcançar {n} marcos do Bestiário",
   3678: "Novo tipo de missão: alcançar marcos do Bestiário (oferecida a partir do seu primeiro marco).",
-  3679: "Nova conquista: “Erudito (100 marcos do Bestiário)”. E o resumo da ausência também conta os marcos do Bestiário alcançados enquanto você estava fora."
+  3679: "Nova conquista: “Erudito (100 marcos do Bestiário)”. E o resumo da ausência também conta os marcos do Bestiário alcançados enquanto você estava fora.",
+  3680: "{0} de ouro ganho no total!"
 };

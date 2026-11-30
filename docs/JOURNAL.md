@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3516) OR TOTAL FÊTÉ : chaque puissance de 10 de l'or gagné au total (1 000, 10 k, 100 k, 1 M… 1 T…) donne une bannière « 💰 1 T d'or
+  gagnés au total ! », une gerbe de pièces, un son, le Journal (et le mode mini dès 1 M). game.goldStepCheck à chaque pas de jeu, S.stats.goldStep
+  (2 pour une partie neuve ; une ancienne sauvegarde n'a qu'une annonce, la plus haute ; plusieurs puissances d'un coup : une seule). format.js
+  fmtRound : « 1 T » et non « 1,00 T ». ≈ 40 annonces sur une semaine, serrées au début. 10 langues. Test ; save-fuzz ok (1288) ; npm test 443,
+  autotest 351/351, capture en allemand.
 - 2026-11-30 (it. 3515) « Quoi de neuf » 231 (quête et succès du Bestiaire, paliers comptés au retour d'absence), 10 langues. Fenêtre en allemand et
   en russe à 1280 px : tient. npm test 442, autotest 351/351.
 - 2026-11-30 (it. 3514) Contenu : 25e sorte de quête, « Franchir N paliers du Bestiaire » (1 ou 2 ; or, 2 potions, un œuf une fois sur cinq ; seulement

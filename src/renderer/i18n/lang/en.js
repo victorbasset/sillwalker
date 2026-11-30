@@ -2551,5 +2551,6 @@ export default {
   3676: "Scholar (100 Bestiary milestones)",
   3677: "Reach {n} Bestiary milestone|Reach {n} Bestiary milestones",
   3678: "New kind of quest: reach Bestiary milestones (offered from your first milestone).",
-  3679: "New achievement: “Scholar (100 Bestiary milestones)”. And the away summary also counts the Bestiary milestones reached while you were gone."
+  3679: "New achievement: “Scholar (100 Bestiary milestones)”. And the away summary also counts the Bestiary milestones reached while you were gone.",
+  3680: "{0} gold earned in total!"
 };

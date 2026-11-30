@@ -16,7 +16,7 @@ import { RARITIES, LEGENDARY, POUPOUCE } from "../game/data.js";
 import { EVENTS } from "../game/events.js";
 import { BOSS_MECHANICS, agreeDefeated } from "../game/bosses.js";
 import { UNLOCK_INDEX } from "../game/unlocks.js";
-import { fmt, fmtFull, durText } from "../game/format.js";
+import { fmt, fmtFull, durText, fmtRound } from "../game/format.js";
 import { itemIconURL, classPortraitURL, npcURL } from "./sprites.js";
 import { npcFor } from "../game/npcs.js";
 import { TAB_GATES } from "../game/tabs.js";
@@ -196,6 +196,8 @@ export class Juice {
     g.on("caughtUp", ({ zone, time, prev }) => { this.banner(`⏱ ${(prev > 0 ? tx("Course précédente rattrapée : zone {0} en {1} (avant : {2}) !", { 0: zone, 1: durText(time), 2: durText(prev) }) : tx("Course précédente rattrapée : zone {0} en {1} !", { 0: zone, 1: durText(time) }))}`, "#c9b8ff", this.s.heroX + 80, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#e0d8ff", 16); });
     // (it. 3506) palier du Bestiaire : la collection se remplit et rapporte (bonus permanent)
     g.on("bestiaryTier", ({ name, n }) => { const big = n >= 1000; this.banner(`📖 ${tx("{0} × {1} !", { 0: name, 1: fmtFull(n) })}`, big ? "#ffd34d" : "#e8d2a0", this.s.monX() - 30, big); this.sparkles(this.s.monX() + 8, this.ground() - 34, "#e8d2a0", big ? 14 : 6); });
+    // (it. 3516) puissance de 10 de l'or gagné au total : les chiffres qui grimpent, fêtés
+    g.on("goldStep", ({ n }) => { const big = n >= 1e9; this.banner(`💰 ${tx("{0} d’or gagnés au total !", { 0: fmtRound(n) })}`, "#ffd34d", this.s.heroX + 70, big); this.coins(this.s.heroX + 18, this.ground() - 20, big ? 28 : 14, false); });
     g.on("streakLost", ({ n }) => this.banner(txn(n, "Série terminée : {n} victoire|Série terminée : {n} victoires", { n: fmt(n) }), "#c9a37a", this.s.heroX + 60));
     // (it. 3404) Jackpot : bannière dorée, gerbe de pièces et éclair
     g.on("jackpot", ({ gold }) => { this.banner(`✦ ${tx("JACKPOT ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", this.s.monX() - 20, true); this.coins(this.s.monX() + 10, this.ground() - 20, 48, true); this.sparkles(this.s.monX() + 10, this.ground() - 34, "#ffd34d", 14); this.flash("#ffe9a8", 0.25); });
