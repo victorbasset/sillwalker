@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3541) REVUE GÉNÉRALE. Perf : bande 19,1 %, panneau 19,2 %, mini 5,3 %, icône 0,5 % (stable). simulate.js 12 h : gladiateur 65, moine 69,
+  danseuse de lames 65 ; aucune erreur. Captures à 1280 px : Boutique > Déblocages et Atelier en français, anglais, chinois : rien de coupé ni de
+  recouvert. Texte chinois de dev-data : aucun mot non traduit.
 - 2026-12-01 (it. 3540) « Quoi de neuf » 236 (nouveau pouvoir découvert et rang de guilde fêtés), 10 langues ; lang-overflow all : aucun défaut. npm test 447,
   autotest 351/351.
 - 2026-12-01 (it. 3539) Rang de guilde : fêté sur la bande (« 🛡 Gilde: Rang 8, Legende! », étincelles, son « legendary », mode mini) ; avant, seul le
