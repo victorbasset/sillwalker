@@ -2548,5 +2548,6 @@ export default {
   3673: "Bestiary: each monster milestone (10, 100, 1,000, 10,000 wins) is now celebrated on the strip, and its permanent bonus applies right away. Monsters close to their next milestone stand out in gold.",
   3674: "Mini mode: during a surge, the current streak is shown too (“⚡ 7/10”).",
   3675: "Bestiary milestones",
-  3676: "Scholar (100 Bestiary milestones)"
+  3676: "Scholar (100 Bestiary milestones)",
+  3677: "Reach {n} Bestiary milestone|Reach {n} Bestiary milestones"
 };

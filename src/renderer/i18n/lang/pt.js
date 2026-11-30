@@ -2548,5 +2548,6 @@ export default {
   3673: "Bestiário: cada marco de um monstro (10, 100, 1.000, 10.000 vitórias) agora é comemorado na faixa, e o bônus permanente vale na hora. Os monstros perto do próximo marco se destacam em dourado.",
   3674: "Modo mini: durante uma avalanche, a sequência atual também aparece (“⚡ 7/10”).",
   3675: "Marcos do Bestiário",
-  3676: "Erudito (100 marcos do Bestiário)"
+  3676: "Erudito (100 marcos do Bestiário)",
+  3677: "Alcançar {n} marco do Bestiário|Alcançar {n} marcos do Bestiário"
 };

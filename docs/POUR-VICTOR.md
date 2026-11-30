@@ -9,7 +9,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Récompenses : Déferlement (zones franchies d'affilée en moins de 40 s, après une ascension surtout : paliers 5, 10, 25, 50… fêtés, avec de l'or) ;
   81e succès, Raz-de-marée (25 zones d'affilée) ; course précédente rattrapée (après une ascension, bannière avec le temps mis contre celui d'avant) ;
   31e pouvoir légendaire, le Sablier du torrent (déferlements plus faciles à prolonger) ; paliers du Bestiaire fêtés (× 10, × 100…) ;
-  82e succès, Érudit (100 paliers du Bestiaire).
+  82e succès, Érudit (100 paliers du Bestiaire) ; 25e sorte de quête (franchir des paliers du Bestiaire).
+- Steam (si déjà saisi) : page du magasin à 25 sortes de quêtes.
 - Steam (si déjà saisi) : créer les succès SURGE_25 et BESTIARY_TIERS_100 (82 succès) et téléverser leurs icônes.
 
 ## Version 0.1.15 (envoyée le 30/11 vers 18 h 15, it. 3494, devlog https://victor-basset.itch.io/sillwalker/devlog/1820152)

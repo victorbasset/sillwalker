@@ -2548,5 +2548,6 @@ export default {
   3673: "Bestiariusz: każdy próg potwora (10, 100, 1000, 10 000 zwycięstw) jest teraz świętowany na pasku, a jego stała premia działa od razu. Potwory bliskie następnego progu wyróżniają się złotem.",
   3674: "Tryb mini: podczas szarży bieżąca seria też jest widoczna („⚡ 7/10”).",
   3675: "Progi Bestiariusza",
-  3676: "Erudyta (100 progów Bestiariusza)"
+  3676: "Erudyta (100 progów Bestiariusza)",
+  3677: "Osiągnij {n} próg Bestiariusza|Osiągnij {n} progi Bestiariusza|Osiągnij {n} progów Bestiariusza"
 };

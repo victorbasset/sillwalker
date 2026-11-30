@@ -1369,6 +1369,7 @@ export class Game {
     if (BESTIARY_TIERS.includes(S.bestiary[m.type]) && MONSTERS[m.type]) {
       const n = S.bestiary[m.type], name = MONSTERS[m.type].name;
       this.invalidateStats();
+      this.questProgress("beast", 1); // (it. 3514)
       if (n >= 100) this.log(tx("Bestiaire : {0} × {1} ! +{2} d’attaque et +{3} d’or pour toujours.", { 0: name, 1: fmt(n), 2: dec(String(BESTIARY_BONUS.atkPct)) + unit("%"), 3: dec(String(BESTIARY_BONUS.gold)) + unit("%") }));
       this.emit("bestiaryTier", { type: m.type, name, n });
     }
@@ -1600,7 +1601,7 @@ export class Game {
     const types = zoneDef(S.zone).monsters, tiers0 = bestiaryTiersTotal(S); // (it. 3509) paliers du Bestiaire franchis pendant l'absence
     // (it. 883) la quête « Chasser N … » avance avec les victoires du bon type (avant : figée pendant l'absence)
     types.forEach((t, i) => { const n = Math.floor(kills / types.length) + (i < kills % types.length ? 1 : 0); S.bestiary[t] = (S.bestiary[t] || 0) + n; if (n) this.questProgress("hunt", n, t); });
-    const beastTiers = bestiaryTiersTotal(S) - tiers0; if (beastTiers > 0) this.invalidateStats(); // bonus des paliers : compté tout de suite
+    const beastTiers = bestiaryTiersTotal(S) - tiers0; if (beastTiers > 0) { this.invalidateStats(); this.questProgress("beast", beastTiers); } // bonus des paliers : compté tout de suite ; quête (it. 3514)
     this.questProgress("kill", kills);
     this.questProgress("gold", gold);
     // (it. 882) Élites rencontrées pendant l'absence, aux mêmes chances qu'en jeu (bénédiction du jour, Appât des

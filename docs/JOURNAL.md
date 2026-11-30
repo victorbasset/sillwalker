@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3514) Contenu : 25e sorte de quête, « Franchir N paliers du Bestiaire » (1 ou 2 ; or, 2 potions, un œuf une fois sur cinq ; seulement
+  après un premier palier ; avance en jeu et pendant l'absence ; icône livre). quest-pace 4 h × 3 graines : 8 tirées, 7 accomplies en 9 min en
+  moyenne. Page Steam à 25 sortes de quêtes (10 langues), README, checklist. 10 langues (japonais : 個, pas つ après un nombre variable). Test ;
+  npm test 442, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-11-30 (it. 3513) mem-watch 10 min (vitesse ×10) après les nouveautés de la soirée (bannières du Bestiaire, compteur de Déferlement, course
   rattrapée) : réel 570-588 Mo, plat (retombée à 577 au passage du ramasse-miettes, 420 s), dans la plage habituelle. Jeu inchangé.
 - 2026-11-30 (it. 3512) 82e succès, « Érudit (100 paliers du Bestiaire) » : objectif à moyen terme pour les paliers fêtés depuis l'it. 3506 (simulation

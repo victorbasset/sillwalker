@@ -1067,6 +1067,15 @@ test("succès Érudit (it. 3512) : 100 paliers du Bestiaire, progression affich�
   S.bestiary[ks[0]] = 99; assert.ok(!reachedAchievements(S).includes("BESTIARY_TIERS_100")); assert.deepEqual(ACH_PROGRESS.BESTIARY_TIERS_100(S), [99, 100]);
 });
 
+test("quête « paliers du Bestiaire » (it. 3514) : proposée après un premier palier, avance au palier franchi (en jeu et pendant l'absence)", () => {
+  const QUEST_TYPES = M_quests_js.QUEST_TEMPLATES;
+  const S0 = freshState(); assert.ok(!QUEST_TYPES.beast.ok(S0), "aucun palier : pas proposée");
+  const g = new Game(freshState()); g.S.bestiary = { slime: 10 }; assert.ok(QUEST_TYPES.beast.ok(g.S));
+  g.S.quests.slots = [{ uid: 99, kind: "beast", goal: 2, progress: 0, reward: { gold: 1 } }];
+  g.S.bestiary.slime = 99; g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mon.elite = false; g.R.mon.type = "slime"; g.R.mode = "fight"; g.killMonster();
+  assert.equal(g.S.quests.slots[0].progress, 1, "palier de 100 franchi en jeu");
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));
