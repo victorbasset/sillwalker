@@ -2521,4 +2521,7 @@ export default {
   3646: "Idealna kolekcja: każdy typ przedmiotu znaleziony jako idealny dostaje ✦ w Kolekcji przedmiotów w Bestiariuszu i daje na zawsze +0,5 % PŻ.",
   3647: "Znajdź idealny przedmiot",
   3648: "Nowy rodzaj zadania: znajdź idealny przedmiot (od pierwszego), nagroda to trzy skrzynie ze skarbem.",
+  3649: "Słabnie! Jeszcze trochę!",
+  3650: "Prawie leży!",
+  3651: "Jeszcze jeden cios… albo dwa!",
 };

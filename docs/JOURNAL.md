@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3479) Combat de boss : sous 15 % de ses PV, le héros le dit (« Il faiblit ! Encore un effort ! », « Presque à terre ! », « Plus qu'un
+  dernier coup… ou deux ! »), une fois par combat, pas au boss final (anticipation de la victoire). 10 langues. Contrôlé en jeu (mise en scène :
+  boss à 10 %) ; npm test 433, autotest 351/351.
 - 2026-11-30 (it. 3478) Performance de la partie d'une semaine (idée P3 de l'it. 2984), CAUSE TROUVÉE : bande 25,7 % contre 19,2 % (dev-data) ; GPU
   10,6 contre 9,6 points, page 14,1 contre 8,7. Le JavaScript ne compte presque pas (sonde : dessin de la bande 1,35 % du temps, simulation 0,65 %) :
   l'écart est le style et la mise en page des effets, deux fois plus nombreux (73 éléments créés par seconde contre 38 ; nombres flottants 14,3/s

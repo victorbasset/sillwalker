@@ -2521,4 +2521,7 @@ export default {
   3646: "Perfect collection: each item type found perfect gets a ✦ in the Bestiary's Item collection and gives +0.5% HP forever.",
   3647: "Find a perfect item",
   3648: "New quest type: find a perfect item (offered once you've found your first), rewarded with three treasure chests.",
+  3649: "It's weakening! One more push!",
+  3650: "Almost down!",
+  3651: "Just one more hit… or two!",
 };

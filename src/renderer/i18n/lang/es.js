@@ -2521,4 +2521,7 @@ export default {
   3646: "Colección perfecta: cada tipo de objeto encontrado perfecto recibe un ✦ en la Colección de objetos del Bestiario y da +0,5 % de PV para siempre.",
   3647: "Encontrar un objeto perfecto",
   3648: "Nuevo tipo de misión: encontrar un objeto perfecto (se ofrece desde el primero), con tres cofres del tesoro de recompensa.",
+  3649: "¡Se debilita! ¡Un último esfuerzo!",
+  3650: "¡Casi cae!",
+  3651: "¡Un golpe más… o dos!",
 };

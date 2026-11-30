@@ -2521,4 +2521,7 @@ export default {
   3646: "Coleção perfeita: cada tipo de item encontrado perfeito ganha um ✦ na Coleção de itens do Bestiário e dá +0,5 % de PV para sempre.",
   3647: "Encontrar um item perfeito",
   3648: "Novo tipo de missão: encontrar um item perfeito (oferecida a partir do primeiro), com três baús do tesouro de recompensa.",
+  3649: "Está enfraquecendo! Mais um esforço!",
+  3650: "Quase caindo!",
+  3651: "Só mais um golpe… ou dois!",
 };

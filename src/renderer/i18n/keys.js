@@ -3650,5 +3650,8 @@ export const KEYS = [
   "Chaque type d’objet trouvé parfait (✦) donne {0}, pour toujours.",
   "Collection parfaite : chaque type d’objet trouvé parfait reçoit un ✦ dans la Collection d’objets du Bestiaire et donne +0,5 % de PV pour toujours.",
   "Trouver un objet parfait",
-  "Nouvelle sorte de quête : trouver un objet parfait (proposée dès ton premier), récompensée par trois coffres au trésor."
+  "Nouvelle sorte de quête : trouver un objet parfait (proposée dès ton premier), récompensée par trois coffres au trésor.",
+  "Il faiblit ! Encore un effort !",
+  "Presque à terre !",
+  "Plus qu’un dernier coup… ou deux !"
 ];

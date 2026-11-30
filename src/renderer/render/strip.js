@@ -89,7 +89,9 @@ const SPEECH = {
   colossal: [tx("Il est immense, celui-là…"), tx("Plus il est grand, plus il tombe de haut !")], // (it. 1625) premier Colossal
   relentless: [tx("Plus je le frappe, plus il s’énerve… Finissons-en vite !")], // (it. 3200) premier Acharné
   hexer: [tx("Une aura maléfique… Gare à ses malédictions !")], // (it. 3343) premier Maléfique
-  nuggetFirst: [tx("Une pépite d’or ! Clique dessus avant qu’elle s’éteigne !")], // (it. 3448) tant qu'aucune n'est ramassée
+  nuggetFirst: [tx("Une pépite d’or ! Clique dessus avant qu’elle s’éteigne !")],
+  // (it. 3479) boss sous 15 % de ses PV : la victoire approche (anticipation), une fois par combat
+  bossLow: [tx("Il faiblit ! Encore un effort !"), tx("Presque à terre !"), tx("Plus qu’un dernier coup… ou deux !")], // (it. 3448) tant qu'aucune n'est ramassée
   eliteNew: [tx("Une de plus pour ma collection !"), tx("Celle-là, je ne l’avais jamais battue !")],
   setFull: [tx("Panoplie au complet !"), tx("Tout est assorti, enfin !")], // (it. 1037) palier de 4 pièces
   // (it. 1038) ascension, héros libéré, œuf trouvé
@@ -1837,6 +1839,8 @@ export class StripRenderer {
     }
     // (it. 1536, demande de Victor) la barre du monstre reste affichée entre deux combats : le dernier monstre, vide
     const fight = R.mode === "fight" && R.mon;
+    // (it. 3479) boss à bout de forces : le héros le dit (une fois par combat ; pas le boss final, qui a ses cinématiques)
+    if (fight && R.mon.boss && R.mon !== this.bossLowMon && R.mon.max > 0 && R.mon.hp > 0 && R.mon.hp / R.mon.max < 0.15 && !isFinalZone(S.zone)) { this.bossLowMon = R.mon; this.say(SPEECH.bossLow); }
     this.hpHero.visible(fits); this.hpMon.visible(monFits);
     this.hpBars = fits ? [[hx, hx + BW]].concat(monFits ? [[mx, mx + BW]] : []) : null;
     // (it. 3212) la rangée du haut change (barres de vie qui apparaissent au début d'un combat) : les textes flottants déjà lancés
