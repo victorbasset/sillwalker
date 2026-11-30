@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3533) Druide et prêtresse, les plus bas du tableau de l'it. 3531 (62,0) : 4 graines de plus (21/31/41/51) : druide 65 65 62 65, prêtresse
+  72 64 62 61 ; sur 7 graines 63,3 et 63,6, ≈ −2 sous la moyenne des héros (65,3) : le mur de la zone 62, pas une faiblesse à corriger. Jeu inchangé.
 - 2026-11-30 (it. 3532) « Quoi de neuf » 234 (le Prodigue repérable « 💰 », annoncé par le héros, sous une pluie de pièces ; le son du Déferlement),
   10 langues ; lang-overflow all : aucun défaut. npm test 444, autotest 351/351.
 - 2026-11-30 (it. 3531) REVUE GÉNÉRALE. Perf : bande 19,2 %, panneau 18,8 %, mini 5,3 %, icône 0,6 % (stable). hero-table 12 h, 20 héros, graines 7/3/11 :
