@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3501) REVUE GÉNÉRALE. Perf : bande 19,4 %, panneau 19,1 %, mini 5,2 %, icône 0,5 % (stable après Déferlement, compteur et course
+  rattrapée). simulate.js 12 h : rôdeur 64, nécromancien 69, gardien des étoiles 74 (le plus fort, idée P3 connue) ; aucune erreur. Captures à
+  1280 px : Talents (ja), Familiers (fr), Ascension (en) : rien de coupé ni de recouvert. Texte japonais de la partie d'une semaine (--dump-text,
+  avec course précédente et déferlement) : aucun mot non traduit (HP, pt, Lv, suffixes Ud/Dc/Sp/Dd, noms propres). Remarque : en japonais,
+  « Élan furieux » (怒涛の勢い) et le Déferlement (怒涛の進撃) commencent par le même mot ; distincts, laissés ainsi.
 - 2026-11-30 (it. 3500) Vérification : lang-overflow ATTRAPE bien le défaut de l'it. 3499 (ancienne valeur remise le temps d'une mesure : « de max 1280 :
   stats-chevauche=1[Vorheriger Lauf (Zone 9.999 in 99 Std)] ») ; le journal de l'it. 3499 disait le contraire à tort (la mesure n'avait tourné
   qu'après la correction). Journal corrigé ; outils inchangés. Jeu inchangé.
