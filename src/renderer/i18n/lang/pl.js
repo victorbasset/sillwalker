@@ -2544,5 +2544,7 @@ export default {
   3669: "Nowa legendarna moc, „Klepsydra potoku”: o 50 % więcej czasu na przedłużenie szarży i szybszy krok.",
   3670: "Bestiariusz: {0} × {1}! +{2} ataku i +{3} złota na zawsze.",
   3671: "{0} × {1}!",
-  3672: "Prawie: jeszcze {n} zwycięstwo do następnego progu.|Prawie: jeszcze {n} zwycięstwa do następnego progu.|Prawie: jeszcze {n} zwycięstw do następnego progu."
+  3672: "Prawie: jeszcze {n} zwycięstwo do następnego progu.|Prawie: jeszcze {n} zwycięstwa do następnego progu.|Prawie: jeszcze {n} zwycięstw do następnego progu.",
+  3673: "Bestiariusz: każdy próg potwora (10, 100, 1000, 10 000 zwycięstw) jest teraz świętowany na pasku, a jego stała premia działa od razu. Potwory bliskie następnego progu wyróżniają się złotem.",
+  3674: "Tryb mini: podczas szarży bieżąca seria też jest widoczna („⚡ 7/10”)."
 };

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3508) « Quoi de neuf » 230 (paliers du Bestiaire fêtés et mis en avant, Déferlement en mode mini), 10 langues ; nombres « 1 000 /
+  10 000 » insécables. Fenêtre en allemand et en polonais à 1280 px : tient. npm test 439, autotest 351/351.
 - 2026-11-30 (it. 3507) Bestiaire : les monstres à 90 % ou plus de leur prochain palier ressortent (bordure dorée, compteur en couleur d'accent ; bulle
   « Presque : encore 2 victoires pour le prochain palier. »), en complément des paliers fêtés (it. 3506) : on voit ce qui va tomber. Captures
   thème sombre et clair ; 10 langues ; npm test 439, autotest 351/351.

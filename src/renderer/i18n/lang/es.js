@@ -2544,5 +2544,7 @@ export default {
   3669: "Nuevo poder legendario, el «Reloj del torrente»: un 50 % más de plazo para prolongar una racha arrolladora, y un paso más rápido.",
   3670: "Bestiario: ¡{0} × {1}! +{2} de ataque y +{3} de oro para siempre.",
   3671: "¡{0} × {1}!",
-  3672: "Casi: falta {n} victoria para el próximo hito.|Casi: faltan {n} victorias para el próximo hito."
+  3672: "Casi: falta {n} victoria para el próximo hito.|Casi: faltan {n} victorias para el próximo hito.",
+  3673: "Bestiario: cada hito de un monstruo (10, 100, 1000, 10 000 victorias) ahora se celebra en la franja, y su bonificación permanente cuenta al instante. Los monstruos cerca de su próximo hito resaltan en dorado.",
+  3674: "Modo mini: durante una racha arrolladora, la racha actual también aparece («⚡ 7/10»)."
 };

@@ -3674,5 +3674,7 @@ export const KEYS = [
   "Nouveau pouvoir légendaire, le « Sablier du torrent » : 50 % de délai en plus pour prolonger un déferlement, et un pas plus rapide.",
   "Bestiaire : {0} × {1} ! +{2} d’attaque et +{3} d’or pour toujours.",
   "{0} × {1} !",
-  "Presque : encore {n} victoire pour le prochain palier.|Presque : encore {n} victoires pour le prochain palier."
+  "Presque : encore {n} victoire pour le prochain palier.|Presque : encore {n} victoires pour le prochain palier.",
+  "Bestiaire : chaque palier d’un monstre (10, 100, 1 000, 10 000 victoires) est maintenant fêté sur la bande, et son bonus permanent compte tout de suite. Les monstres tout proches de leur prochain palier ressortent en doré.",
+  "Mode mini : pendant un déferlement, la série en cours s’affiche aussi (« ⚡ 7/10 »)."
 ];

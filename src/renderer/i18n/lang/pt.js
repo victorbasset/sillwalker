@@ -2544,5 +2544,7 @@ export default {
   3669: "Novo poder lendário, a “Ampulheta da torrente”: 50 % mais prazo para prolongar uma avalanche, e um passo mais rápido.",
   3670: "Bestiário: {0} × {1}! +{2} de ataque e +{3} de ouro para sempre.",
   3671: "{0} × {1}!",
-  3672: "Quase: falta {n} vitória para o próximo marco.|Quase: faltam {n} vitórias para o próximo marco."
+  3672: "Quase: falta {n} vitória para o próximo marco.|Quase: faltam {n} vitórias para o próximo marco.",
+  3673: "Bestiário: cada marco de um monstro (10, 100, 1.000, 10.000 vitórias) agora é comemorado na faixa, e o bônus permanente vale na hora. Os monstros perto do próximo marco se destacam em dourado.",
+  3674: "Modo mini: durante uma avalanche, a sequência atual também aparece (“⚡ 7/10”)."
 };
