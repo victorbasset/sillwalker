@@ -2530,5 +2530,8 @@ export default {
   3655: "Arrollador: ¡{n} zona seguida!|Arrollador: ¡{n} zonas seguidas!",
   3656: "Mejor racha arrolladora",
   3657: "{n} zona|{n} zonas",
-  3658: "Maremoto (25 zonas seguidas)"
+  3658: "Maremoto (25 zonas seguidas)",
+  3659: "Arrollador: cuando tu héroe supera zonas seguidas en menos de 40 s cada una (sobre todo tras una ascensión), los hitos 5, 10, 25, 50… se celebran y dan oro. La racha actual aparece en la franja («⚡ 7/10»).",
+  3660: "Nuevo logro: «Maremoto (25 zonas seguidas)». Tu mejor racha arrolladora queda anotada en Estadísticas.",
+  3661: "Franja: junto a un nombre de jefe muy largo, su barra de vida se estrecha en lugar de desaparecer."
 };

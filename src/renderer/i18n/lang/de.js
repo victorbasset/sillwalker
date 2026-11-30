@@ -2530,5 +2530,8 @@ export default {
   3655: "Sturmlauf: {n} Zone am Stück!|Sturmlauf: {n} Zonen am Stück!",
   3656: "Bester Sturmlauf",
   3657: "{n} Zone|{n} Zonen",
-  3658: "Flutwelle (25 Zonen am Stück)"
+  3658: "Flutwelle (25 Zonen am Stück)",
+  3659: "Sturmlauf: Schafft dein Held mehrere Zonen am Stück in je unter 40 s (vor allem nach einem Aufstieg), werden die Stufen 5, 10, 25, 50 … gefeiert und bringen Gold. Die laufende Serie steht auf der Leiste („⚡ 7/10“).",
+  3660: "Neuer Erfolg: „Flutwelle (25 Zonen am Stück)“. Dein bester Sturmlauf wird in den Statistiken festgehalten.",
+  3661: "Leiste: Neben einem sehr langen Bossnamen wird seine Lebensleiste schmaler, statt zu verschwinden."
 };

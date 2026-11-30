@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3496) « Quoi de neuf » 228 (Déferlement et son compteur sur la bande, succès Raz-de-marée, barre de boss étroite), 10 langues
+  (noms du succès et de l'onglet repris tels que traduits). Fenêtre en allemand et en russe à 1280 px : tient ; au passage, la barre étroite du
+  boss s'affiche aussi en russe à côté de « Пурпурная Шляпка Пробуждённая ». npm test 436, autotest 351/351.
 - 2026-11-30 (it. 3495) Déferlement en cours visible sur la bande : dès 3 zones d'affilée, la pastille de zone affiche « ⚡ 7/10 » (série et prochain
   palier, en bleu) à la place de « record N », tant que la zone suivante peut encore prolonger la série (events.js surgeHud ; un événement ou
   « bloqué » restent prioritaires). Anticipation du prochain palier. Captures fr et ru à 1280 px ; test ; npm test 436, autotest 351/351.

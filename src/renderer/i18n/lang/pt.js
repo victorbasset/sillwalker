@@ -2530,5 +2530,8 @@ export default {
   3655: "Avalanche: {n} zona seguida!|Avalanche: {n} zonas seguidas!",
   3656: "Melhor avalanche",
   3657: "{n} zona|{n} zonas",
-  3658: "Maremoto (25 zonas seguidas)"
+  3658: "Maremoto (25 zonas seguidas)",
+  3659: "Avalanche: quando seu herói passa por zonas seguidas em menos de 40 s cada (principalmente depois de uma ascensão), os marcos 5, 10, 25, 50… são comemorados e rendem ouro. A sequência atual aparece na faixa (“⚡ 7/10”).",
+  3660: "Nova conquista: “Maremoto (25 zonas seguidas)”. Sua melhor avalanche fica registrada em Estatísticas.",
+  3661: "Faixa: ao lado de um nome de chefe muito longo, a barra de vida dele fica mais estreita em vez de sumir."
 };

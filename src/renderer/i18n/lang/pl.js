@@ -2530,5 +2530,8 @@ export default {
   3655: "Szarża: {n} strefa z rzędu!|Szarża: {n} strefy z rzędu!|Szarża: {n} stref z rzędu!",
   3656: "Najlepsza szarża",
   3657: "{n} strefa|{n} strefy|{n} stref",
-  3658: "Fala przypływu (25 stref z rzędu)"
+  3658: "Fala przypływu (25 stref z rzędu)",
+  3659: "Szarża: gdy twój bohater przechodzi kolejne strefy, każdą w mniej niż 40 s (zwłaszcza po wniebowstąpieniu), progi 5, 10, 25, 50… są świętowane i dają złoto. Bieżąca seria widnieje na pasku („⚡ 7/10”).",
+  3660: "Nowe osiągnięcie: „Fala przypływu (25 stref z rzędu)”. Twoja najlepsza szarża jest zapisana w Statystykach.",
+  3661: "Pasek: obok bardzo długiej nazwy bossa jego pasek zdrowia zwęża się, zamiast znikać."
 };

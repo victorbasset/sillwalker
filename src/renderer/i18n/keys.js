@@ -3660,5 +3660,8 @@ export const KEYS = [
   "Déferlement : {n} zone d’affilée !|Déferlement : {n} zones d’affilée !",
   "Meilleur déferlement",
   "{n} zone|{n} zones",
-  "Raz-de-marée (25 zones d’affilée)"
+  "Raz-de-marée (25 zones d’affilée)",
+  "Déferlement : quand ton héros franchit des zones d’affilée en moins de 40 s chacune (après une ascension surtout), les paliers 5, 10, 25, 50… sont fêtés et rapportent de l’or. La série en cours s’affiche sur la bande (« ⚡ 7/10 »).",
+  "Nouveau succès : « Raz-de-marée (25 zones d’affilée) ». Ton meilleur déferlement est noté dans les Statistiques.",
+  "Bande : à côté d’un nom de boss très long, sa barre de vie se fait plus étroite au lieu de disparaître."
 ];
