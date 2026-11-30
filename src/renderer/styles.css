@@ -166,6 +166,7 @@ body.panel-open #toast { display: none; }
 #mini .mini-zone.ev { display: flex; gap: 4px; }
 #mini .mini-zone .mz-n { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 #mini .mini-zone .mz-t { flex: none; }
+#mini .mini-zone .mz-sg { color: #7fd8ff; } /* (it. 3504) déferlement en cours (bleu, comme sur la bande) */
 #mini .minihint { position: absolute; right: 52px; top: 5px; font-size: 13px; line-height: 1; filter: drop-shadow(0 0 3px #ffd34d); }
 #mini .mini-btns { position: absolute; right: 3px; top: 3px; display: flex; flex-direction: row; gap: 3px; z-index: 5; }
 #mini .mini-btns .sbtn { width: 22px; height: 18px; }

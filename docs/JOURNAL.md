@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3504) Mode mini : pendant un Déferlement, la ligne « Zone 57 · 12/13 » devient « Zone 57 · ⚡ 7/10 » (série et prochain palier, en bleu,
+  comme la pastille de la bande ; un événement reste prioritaire ; délai du Sablier compris). Captures fr et ru ; npm test 438, autotest 351/351.
 - 2026-11-30 (it. 3503) « Quoi de neuf » 229 (course précédente rattrapée et son temps dans Statistiques > Records, Sablier du torrent), 10 langues ;
   temps cités avec espaces insécables (« 1 ч / 18 » coupé en fin de ligne en russe). Fenêtre en allemand et en russe à 1280 px : tient.
   npm test 438, autotest 351/351.
