@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3466) first-minutes après les victoires rondes : 10 min, zone 9-10, niveau 16-17 ; premier boss, objet et rare à 66-79 s, épique à
+  79-153 s, premier déblocage (300 or) à 214-353 s : rythme du début intact (le coffre de la 100e victoire arrive vers 2-3 min).
 - 2026-11-30 (it. 3465) « Quoi de neuf » 223 (victoires rondes ; Perfectionniste et objets parfaits dans le résumé d'absence), 10 langues.
 - 2026-11-30 (it. 3464) VICTOIRES RONDES (events.js KILL_STEPS : 100, 500, 1 000, 2 500, 5 000, 10 000… jusqu'à 10 millions, total de la partie) :
   grande bannière « 🏆 25 000 victoires ! » (nombre entier, fmtFull), étincelles, son, moment en mode mini, ligne au journal, et un coffre au
