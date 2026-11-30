@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3525) Bande : la mort d'un Prodigue fait jaillir une gerbe de 30 pièces (dont des grosses) et des étincelles dorées, et un son de pièces
+  plus riche (37 éléments créés contre 12 pour une élite ordinaire, mesuré en jeu). Au passage, autotest « retour d'absence : pièce qui complète
+  une panoplie » vu en échec une fois (« pas de ligne ») : la pièce tirée au hasard était parfois aussi une amélioration pure, et « À faire »
+  proposait une autre ligne ; pièce figée (sans statistiques ni pouvoir). npm test 444, autotest 351/351 deux fois de suite.
 - 2026-11-30 (it. 3524) Bande : quand un Prodigue entre en combat, le héros le remarque (« Un Prodigue ! Celui-là va bien payer. », « Oh, un Prodigue… Ça
   sent le beau butin ! ») : le premier en grand, les suivants comme une réplique ordinaire (au plus une toutes les 45 s). Vérifié en jeu (mise en
   scène, console : bulle affichée « Ein Verschwenderischer! Der zahlt gut. ») ; la capture ne la montre pas pendant le combat de boss permanent de
