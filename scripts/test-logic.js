@@ -1014,6 +1014,23 @@ test("déferlement dans la pastille de zone (it. 3495) : « ⚡ 7/10 » pendant 
   assert.equal(surgeHud(null), "");
 });
 
+test("course précédente rattrapée (it. 3498) : fêtée une fois avec les deux temps ; course d'avant la mise à jour : pas de comparaison", () => {
+  const g = new Game(freshState()); const got = []; g.on("caughtUp", (e) => got.push(e));
+  g.S.zone = g.S.best = 40; g.S.runTime = 7000; g.S.bestTime = 5400; assert.ok(g.ascend());
+  assert.deepEqual(g.S.prestige.lastRun, { best: 40, time: 5400 }); assert.equal(g.S.runTime, 0);
+  g.S.zone = g.S.best = Math.min(g.S.zone, 30); g.S.caughtUp = false; g.S.runTime = 1200; g.S.autoAdvance = true;
+  g.S.zone = 39; g.caughtUpCheck(); assert.equal(got.length, 0, "zone 39 : pas encore");
+  g.S.zone = 40; g.caughtUpCheck(); assert.deepEqual(got, [{ zone: 40, time: 1200, prev: 5400 }]);
+  g.S.zone = 41; g.caughtUpCheck(); assert.equal(got.length, 1, "une seule fois par course");
+  // sauvegarde d'avant (sans runTime) : durée inconnue, jamais comptée ni comparée
+  const o = JSON.parse(JSON.stringify(g.S)); delete o.runTime; delete o.caughtUp; o.zone = 40;
+  const m = migrate(o); assert.equal(m.runTime, null);
+  const g2 = new Game(m); let n = 0; g2.on("caughtUp", () => n++); g2.caughtUpCheck(); assert.equal(n, 0);
+  g2.S.best = 45; g2.S.zone = 45; assert.ok(g2.ascend()); assert.equal(g2.S.prestige.lastRun.time, 0, "temps inconnu");
+  // lastRun abîmé : écarté
+  const o2 = JSON.parse(JSON.stringify(g.S)); o2.prestige.lastRun = "x"; assert.equal(migrate(o2).prestige.lastRun, undefined);
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

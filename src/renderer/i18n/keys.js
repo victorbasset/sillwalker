@@ -3663,5 +3663,7 @@ export const KEYS = [
   "Raz-de-marée (25 zones d’affilée)",
   "Déferlement : quand ton héros franchit des zones d’affilée en moins de 40 s chacune (après une ascension surtout), les paliers 5, 10, 25, 50… sont fêtés et rapportent de l’or. La série en cours s’affiche sur la bande (« ⚡ 7/10 »).",
   "Nouveau succès : « Raz-de-marée (25 zones d’affilée) ». Ton meilleur déferlement est noté dans les Statistiques.",
-  "Bande : à côté d’un nom de boss très long, sa barre de vie se fait plus étroite au lieu de disparaître."
+  "Bande : à côté d’un nom de boss très long, sa barre de vie se fait plus étroite au lieu de disparaître.",
+  "Course précédente rattrapée : zone {0} en {1} (avant : {2}) !",
+  "Course précédente rattrapée : zone {0} en {1} !"
 ];

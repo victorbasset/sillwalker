@@ -2533,5 +2533,7 @@ export default {
   3658: "Tidal Wave (25 zones in a row)",
   3659: "Surge: when your hero clears zones in a row in under 40 s each (mostly after an ascension), milestones 5, 10, 25, 50… are celebrated and pay out gold. The current streak shows on the strip (“⚡ 7/10”).",
   3660: "New achievement: “Tidal Wave (25 zones in a row)”. Your best surge is recorded in Statistics.",
-  3661: "Strip: next to a very long boss name, its health bar gets narrower instead of disappearing."
+  3661: "Strip: next to a very long boss name, its health bar gets narrower instead of disappearing.",
+  3662: "Previous run caught up: zone {0} in {1} (before: {2})!",
+  3663: "Previous run caught up: zone {0} in {1}!"
 };

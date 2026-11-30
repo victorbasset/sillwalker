@@ -618,6 +618,7 @@ export class Sound {
     game.on("killStep", () => this.play("level")); // (it. 3464) victoire ronde
     game.on("streak", ({ n }) => this.play(n >= 100 ? "level" : "champion")); // (it. 3406) palier d'une série de victoires
     game.on("surge", ({ n }) => this.play(n >= 25 ? "level" : "champion")); // (it. 3490) déferlement
+    game.on("caughtUp", () => this.play("level")); // (it. 3498) course précédente rattrapée
     game.on("questDone", () => this.play("quest"));
   }
 }

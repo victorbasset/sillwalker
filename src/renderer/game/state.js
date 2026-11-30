@@ -48,6 +48,7 @@ export function freshState(now = Date.now()) {
     masteryPicks: {},   // (it. 1107) option choisie à chaque palier de maîtrise : { "ms_power:10": "b" } ("a" par défaut)
     buffs: {},          // { elixir: secondes restantes, ... }
     potions: 3,
+    runTime: 0,         // (it. 3498) durée de la course (s) ; absente d'une course commencée avant : pas de comparaison
     bagSize: BAG_SIZE,
     upgrades: {},       // améliorations achetées { bag: 2 }
     unlocks: {},        // déblocages achetés (game/unlocks.js), conservés à l'ascension
@@ -294,6 +295,12 @@ export function migrate(raw) {
   if (!isObj(o.settings) || o.settings.soundOn2 !== true) { s.settings.sound = true; s.settings.soundOn2 = true; }
   // Carnet apparu après coup, partie déjà entamée : une première entrée situe le point de départ.
   if (!Array.isArray(o.journey) && (s.best > 1 || s.lvl > 1)) s.journey.push({ t: Date.now(), k: "start", v: s.best, l: s.lvl });
+  // (it. 3498) durée de la course : inconnue pour une course commencée avant (null, jamais comptée : sinon un temps partiel serait
+  // comparé à la course suivante) ; course précédente à rattraper (zone et temps) : écartée si illisible
+  if (!(typeof o.runTime === "number" && Number.isFinite(o.runTime) && o.runTime >= 0)) { s.runTime = null; delete s.bestTime; }
+  if (s.bestTime != null && !(Number.isFinite(+s.bestTime) && +s.bestTime >= 0)) delete s.bestTime;
+  if (s.prestige.lastRun != null && !(isObj(s.prestige.lastRun) && Number.isFinite(+s.prestige.lastRun.best) && Number.isFinite(+s.prestige.lastRun.time))) delete s.prestige.lastRun;
+  s.caughtUp = s.caughtUp === true;
   const ref = freshState(); // def a été fusionné dans s : référence intacte à part
   for (const k of ["stats", "prestige", "guild", "pets", "skills", "daily"]) {
     for (const f in ref[k]) if (typeof ref[k][f] === "number" && !Number.isFinite(s[k][f])) s[k][f] = ref[k][f];

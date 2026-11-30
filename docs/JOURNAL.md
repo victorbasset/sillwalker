@@ -5,6 +5,13 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3498) COURSE PRÉCÉDENTE RATTRAPÉE : après une ascension, quand la nouvelle course atteint la zone record de la précédente, bannière
+  « ⏱ Course précédente rattrapée : zone 62 en 46 min (avant : 1 h 18) ! », étincelles, son, mode mini et Journal (game.caughtUpCheck). Données :
+  S.runTime (durée de la course ; null pour une course commencée avant la mise à jour, jamais comparée), S.bestTime (moment où la course atteint
+  sa zone record : « avant » compare le même trajet, pas le temps passé ensuite au mur), P.lastRun { best, time } noté à l'ascension, S.caughtUp
+  (une fois par course ; départ déjà au-delà : rien). Simulation 12 h guerrier : 7 rattrapages, 33 min contre 57, 46 contre 78, 35 contre 46…
+  La montée en puissance d'une ascension se mesure. 10 langues. Test (une fois, deux temps, ancienne sauvegarde, lastRun abîmé) ; save-fuzz ok
+  (1281 corruptions) ; npm test 437, autotest 351/351, captures de et ru à 1280 px.
 - 2026-11-30 (it. 3497) Équilibrage du Déferlement (or des paliers, it. 3490) : balance.mjs 12 h contre la 0.1.15 (2fb66483), graines 7 / 3 / 11 :
   +2,8, +0,2, +0,4 zone, soit +1,1 en moyenne : dans le bruit (±1,5), aucune compensation. Jeu inchangé.
 - 2026-11-30 (it. 3496) « Quoi de neuf » 228 (Déferlement et son compteur sur la bande, succès Raz-de-marée, barre de boss étroite), 10 langues

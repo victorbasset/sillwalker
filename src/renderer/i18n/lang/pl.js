@@ -2533,5 +2533,7 @@ export default {
   3658: "Fala przypływu (25 stref z rzędu)",
   3659: "Szarża: gdy twój bohater przechodzi kolejne strefy, każdą w mniej niż 40 s (zwłaszcza po wniebowstąpieniu), progi 5, 10, 25, 50… są świętowane i dają złoto. Bieżąca seria widnieje na pasku („⚡ 7/10”).",
   3660: "Nowe osiągnięcie: „Fala przypływu (25 stref z rzędu)”. Twoja najlepsza szarża jest zapisana w Statystykach.",
-  3661: "Pasek: obok bardzo długiej nazwy bossa jego pasek zdrowia zwęża się, zamiast znikać."
+  3661: "Pasek: obok bardzo długiej nazwy bossa jego pasek zdrowia zwęża się, zamiast znikać.",
+  3662: "Poprzedni bieg dogoniony: strefa {0} w {1} (wcześniej: {2})!",
+  3663: "Poprzedni bieg dogoniony: strefa {0} w {1}!"
 };

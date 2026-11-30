@@ -320,6 +320,7 @@ export class Game {
       // expéditions finies attendaient tant que le héros restait bloqué) ; il garde son propre délai de 5 s.
       this.autoPets(); }
     this.S.stats.playTime = (this.S.stats.playTime || 0) + dt;
+    if (typeof this.S.runTime === "number") this.S.runTime += dt; // (it. 3498) durée de la course
     this.tickBuffs(dt);
     if (R.potionCd > 0) R.potionCd -= dt;
     if (R.corpse) {
@@ -1425,10 +1426,12 @@ export class Game {
         // sinon chaque boss d'une course après ascension annonçait « Nouveau record ! »).
         const record = S.zone + 1 > recordZone(S);
         S.zone++;
+        if (S.zone > S.best && typeof S.runTime === "number") S.bestTime = Math.round(S.runTime); // (it. 3498) moment où la course atteint sa zone record
         if (S.zone > S.best) R.wallDeaths = []; // il avance : plus bloqué (fin de l'alerte, demande 22)
         S.best = Math.max(S.best, S.zone);
         this.emit("zoneUp", { zone: S.zone, record });
         this.surgeStep(gold);
+        this.caughtUpCheck();
         // Carnet : record tous les 5 zones jusqu'à 50, puis tous les 10 (sinon 40 entrées d'ici la zone 200).
         if (record && journeyZoneStep(S.zone)) this.milestone("zone", S.zone);
         this.questProgress("zone", 0);
@@ -1456,6 +1459,16 @@ export class Game {
     R.mode = "walk";
     this.startLeg(rnd(SPAWN_DELAY[0], SPAWN_DELAY[1]));
     this.changed();
+  }
+
+  /** (it. 3498) La course rejoint la zone record de la course précédente : fêté une fois, avec le temps mis et celui d'avant. */
+  caughtUpCheck() {
+    const S = this.S, L = S.prestige && S.prestige.lastRun;
+    if (!L || S.caughtUp || !(+L.best > 1) || S.zone < L.best || typeof S.runTime !== "number") return;
+    S.caughtUp = true;
+    const time = Math.round(S.runTime), prev = +L.time || 0;
+    this.log(prev > 0 ? tx("Course précédente rattrapée : zone {0} en {1} (avant : {2}) !", { 0: L.best, 1: durText(time), 2: durText(prev) }) : tx("Course précédente rattrapée : zone {0} en {1} !", { 0: L.best, 1: durText(time) }));
+    this.emit("caughtUp", { zone: L.best, time, prev });
   }
 
   /** (it. 3490) Déferlement : une zone franchie moins de SURGE.gap s après la précédente prolonge la série ; paliers fêtés et payés. */
@@ -3301,6 +3314,8 @@ export class Game {
     const P = old.prestige, skillGain = ascensionSkillPoints(old.best);
     P.shards += gain; P.total += gain; P.count++;
     P.bestRun = Math.max(P.bestRun || 0, old.best);
+    // (it. 3498) la course qui s'achève : sa zone record et le temps mis (si connu), à rattraper par la suivante
+    P.lastRun = { best: old.best, time: typeof old.runTime === "number" && +old.bestTime > 0 ? Math.round(+old.bestTime) : 0 };
     P.skillPts = (P.skillPts || 0) + skillGain;
     // Ce qui est conservé
     Object.assign(f, {
@@ -3327,6 +3342,7 @@ export class Game {
     f.partner = pick && canPartner(f, f.cls, pick) ? pick : null;
     const eff = prestigeEffects(f);
     f.zone = f.best = ascendStartZone(eff, old.best);
+    if (f.zone >= P.lastRun.best) f.caughtUp = true; // (it. 3498) départ déjà au-delà : rien à rattraper
     f.potions += eff.potions || 0;
     if (!(f.stats.classes ||= []).includes(f.cls)) f.stats.classes.push(f.cls);
     this.load(f);
