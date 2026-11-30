@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3481) REVUE GÉNÉRALE. hero-table 12 h (graines 7/3/11) : moyenne 64,9, gardien des étoiles 73,0 (+8,1). Vérifié contre les versions
+  (git worktree, simulate.js 12 starwarden) : 0.1.13 66/70/71, 0.1.14 69/65/71 puis 74/72/66/71 (graines 21-51), actuel 74/71/74 puis 68/62/69/74 :
+  sur 7 graines 69,7 (0.1.14) contre 70,3 : bruit, pas un effet des nouveautés. Le gardien reste le héros le plus fort (≈ +5 sur la moyenne,
+  déjà en tête à l'it. 2609) : idée P3 ci-dessous.
 - 2026-11-30 (it. 3480) hud-probe à 1280 px en russe après les ajouts de la bande (grosses pépites, victoires rondes, objets parfaits, réplique du
   boss affaibli) : partie neuve 0 / 22, dev-data 0 / 85, partie d'une semaine 0 / 230.
 - 2026-11-30 (it. 3479) Combat de boss : sous 15 % de ses PV, le héros le dit (« Il faiblit ! Encore un effort ! », « Presque à terre ! », « Plus qu'un
@@ -10507,6 +10511,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3481) Gardien des étoiles ≈ 70 en 12 h sur 7 graines, ≈ +5 zones sur la moyenne des héros (64,9) : le plus fort depuis l'it. 2609.
+  Avant tout réglage : comprendre d'où vient l'écart (sorts, passif, constellations ?), 7 graines, comparer en worktree ; régler un héros = décision à
+  peser (règle de Victor : chercher « demande de Victor » dans classes.js d'abord).
 - FAIT (it. 3437 ; ramassage automatique : Tamis d'orpailleur, it. 3456) P2 (it. 3432) Pépites d'or à cliquer sur la bande (récompense variable qu'on va chercher, comme les étoiles filantes : events.js STAR,
   game.catchStar, juice.spawnStar « star hit ») : toutes les 3 à 6 min, une pépite brille au sol 8 s ; un clic = ≈ 30 fois l'or d'un monstre,
   son et pièces. À faire hors jour de sortie : élément .hit (clickthrough), mode mini, autotest, déblocage pour l'attraper tout seul ?
