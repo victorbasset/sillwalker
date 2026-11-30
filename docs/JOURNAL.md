@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3537) Lisibilité du Prodigue (couleur jaune pâle #ffe27a) dans Bestiaire > Élites : captures thèmes sombre et clair ; contraste mesuré
+  sur l'image en thème clair 4,8:1 (Givré 4,8, Rapide 5,3 ; seuil AA 4,5) : la teinte automatique (.tint) suffit, rien à corriger. Jeu inchangé.
 - 2026-12-01 (it. 3536) « Quoi de neuf » 235 (la Corne du Prodigue), 10 langues ; lang-overflow all : aucun défaut. npm test 445, autotest 351/351.
 - 2026-12-01 (it. 3535) early-pace sur 10 graines après les ajouts de la soirée (Prodigue, or des Déferlements, quête, pouvoirs) : à 60 min niveau 39-43,
   zone 23-26, 6,6 déblocages, 128 objets (it. 3445 : 37-42 / 21-26) : la première heure n'a pas bougé. Jeu inchangé.
