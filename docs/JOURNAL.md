@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3477) lang-overflow all après la quête de l'objet parfait : aucun défaut. Sortie 0.1.15 préparée d'avance : docs/devlog-0.1.15.md,
+  steam/itch/intros-0.1.15.json (10 langues), couverture steam/itch/cover-0.1.15.png (make.js update-0.1.15), notes RELEASE_0115 (7 nouveautés,
+  brouillon hors dépôt) ; à 18 h : version, notes, tests, étiquette, itch-push.sh.
 - 2026-11-30 (it. 3476) « Quoi de neuf » 226 (quête de l'objet parfait), 10 langues.
 - 2026-11-30 (it. 3475) Contenu : 24e sorte de quête, « Trouver un objet parfait » (3 coffres et de l'or ; seulement après un premier objet parfait) :
   un objectif de patience (quest-pace, 2 h : accomplie en 20 min). Page Steam à 24 sortes de quêtes (10 langues), README, checklist. 10 langues.
