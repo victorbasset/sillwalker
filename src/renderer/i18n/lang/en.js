@@ -2519,4 +2519,5 @@ export default {
   3644: "Big nuggets: one nugget in ten is twice as large and gives 5 times more gold. Statistics also show your next round victory.",
   3645: "Each item type found perfect (✦) gives {0}, forever.",
   3646: "Perfect collection: each item type found perfect gets a ✦ in the Bestiary's Item collection and gives +0.5% HP forever.",
+  3647: "Find a perfect item",
 };

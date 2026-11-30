@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3475) Contenu : 24e sorte de quête, « Trouver un objet parfait » (3 coffres et de l'or ; seulement après un premier objet parfait) :
+  un objectif de patience (quest-pace, 2 h : accomplie en 20 min). Page Steam à 24 sortes de quêtes (10 langues), README, checklist. 10 langues.
+  Test ; npm test 433, autotest 351/351.
 - 2026-11-30 (it. 3474) simulate.js 168 warrior après objets parfaits, collection parfaite, Tamis, victoires rondes et grosses pépites : record de la
   semaine 350 (6 158 éclats), comme avant (palier de l'écho de la zone 350) : rien ne saute, rien ne s'effondre.
 - 2026-11-30 (it. 3473) lang-overflow all après la collection parfaite : aucun défaut ; save-fuzz : ok (1274 corruptions). « Quoi de neuf » 225

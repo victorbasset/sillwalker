@@ -1008,6 +1008,14 @@ test("collection parfaite (it. 3472) : un ✦ par type trouvé parfait, +0,5 % d
   const m = migrate(old); assert.ok(m && m.codexPerfect[e.key]);
 });
 
+test("quête « Trouver un objet parfait » (it. 3475) : avance quand un objet parfait tombe, proposée seulement après un premier", () => {
+  const { QUEST_TEMPLATES } = M_quests_js; const g = new Game(freshState());
+  g.S.stats.perfects = 0; assert.ok(!QUEST_TEMPLATES.perfect.ok(g.S));
+  const q = { kind: "perfect", goal: 1, progress: 0, reward: { gold: 1 } }; g.S.quests.slots = [q];
+  for (let i = 0; i < 2000 && !q.progress; i++) g.newItem(0);
+  assert.equal(q.progress, 1); assert.ok(QUEST_TEMPLATES.perfect.ok(g.S));
+});
+
 test("gain de puissance à l'équipement (it. 3422) : annoncé dès +1 %, pas pour un objet moins bon", () => {
   const g = new Game(freshState()); const got = []; g.on("powerUp", ({ pct }) => got.push(pct));
   const slot = "weapon"; const cur = g.S.equip[slot];

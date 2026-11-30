@@ -2519,4 +2519,5 @@ export default {
   3644: "Duże samorodki: co dziesiąty jest dwa razy większy i daje 5 razy więcej złota. Statystyki pokazują też następne okrągłe zwycięstwo.",
   3645: "Każdy typ przedmiotu znaleziony jako idealny (✦) daje {0} na zawsze.",
   3646: "Idealna kolekcja: każdy typ przedmiotu znaleziony jako idealny dostaje ✦ w Kolekcji przedmiotów w Bestiariuszu i daje na zawsze +0,5 % PŻ.",
+  3647: "Znajdź idealny przedmiot",
 };

@@ -137,6 +137,12 @@ export const QUEST_TEMPLATES = {
     text: (q) => txn(q.goal, "Ramasser {n} pépite d’or|Ramasser {n} pépites d’or"),
     make: (S) => ({ goal: randInt(3, 5), reward: { gold: Math.round(goldScale(S) * 150), potions: 2 } }),
   },
+  // (it. 3475) objet parfait (rules.js PERFECT, ≈ 1 objet sur 50) : un objectif de patience, seulement après un premier objet parfait
+  perfect: {
+    ok: (S) => (+S.stats.perfects || 0) > 0,
+    text: () => tx("Trouver un objet parfait"),
+    make: (S) => ({ goal: 1, reward: { chest: 3, gold: Math.round(goldScale(S) * 150) } }),
+  },
   tap: { // jeu actif : coups au clic sur le monstre combattu (jamais obligatoire, rare)
     ok: (S) => (S.stats.taps || 0) > 0, // seulement pour qui a déjà frappé au clic (sinon elle traînerait)
     text: (q) => txn(q.goal, "Frapper {n} fois au clic|Frapper {n} fois au clic"),
@@ -172,7 +178,7 @@ export const QUEST_TEMPLATES = {
     make: (S) => ({ goal: S.best + randInt(2, 3), reward: { chest: 3, egg: rand() < 0.4, shards: S.prestige.count > 0 ? 3 : 0 } }),
   },
 };
-const WEIGHTS = { kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1 };
+const WEIGHTS = { kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1 };
 
 /**
  * Difficulté : 1 à 3 étoiles. Objectif et récompenses multipliés ; les quêtes

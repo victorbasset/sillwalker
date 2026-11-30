@@ -3648,5 +3648,6 @@ export const KEYS = [
   "Grosse pépite ! +{0} or",
   "Grosses pépites : une pépite sur dix est deux fois plus grande et rapporte 5 fois plus d’or. Les Statistiques montrent aussi ta prochaine victoire ronde.",
   "Chaque type d’objet trouvé parfait (✦) donne {0}, pour toujours.",
-  "Collection parfaite : chaque type d’objet trouvé parfait reçoit un ✦ dans la Collection d’objets du Bestiaire et donne +0,5 % de PV pour toujours."
+  "Collection parfaite : chaque type d’objet trouvé parfait reçoit un ✦ dans la Collection d’objets du Bestiaire et donne +0,5 % de PV pour toujours.",
+  "Trouver un objet parfait"
 ];

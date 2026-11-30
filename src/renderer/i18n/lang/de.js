@@ -2519,4 +2519,5 @@ export default {
   3644: "Große Nuggets: Jedes zehnte Nugget ist doppelt so groß und bringt 5-mal mehr Gold. Die Statistiken zeigen auch deinen nächsten runden Sieg.",
   3645: "Jeder perfekt gefundene Gegenstandstyp (✦) gibt {0}, für immer.",
   3646: "Perfekte Sammlung: Jeder perfekt gefundene Gegenstandstyp erhält ein ✦ in der Gegenstandssammlung des Bestiariums und gibt für immer +0,5 % LP.",
+  3647: "Einen perfekten Gegenstand finden",
 };
