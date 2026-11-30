@@ -19,7 +19,7 @@ const JOURNEY_MAX = 120, JOURNEY_LEVELS = [10, 25, 50, 100, 250, 500, 1000, 2000
 /** Record de zone noté au carnet : tous les 5 jusqu'à la zone 50, puis tous les 10. */
 export const journeyZoneStep = (z) => z % (z <= 50 ? 5 : 10) === 0;
 import { t as tx, txn, tr, fsp, colon, lc, csep, cend, wsp } from "../i18n/index.js";
-import { codexRecord, SET_CODEX_BONUS } from "./codex.js";
+import { codexRecord, SET_CODEX_BONUS, powersFound } from "./codex.js";
 import { activeDayMod, dayModFor, DAY_MODS, DAY_MOD_KEYS, BLESSING_SEEN_BONUS } from "./daymods.js";
 import {
   RARITIES, LEGENDARY, DROP_CHANCE, KILLS_PER_ZONE, ZONE_COUNT, MAX_PLUS, OFFLINE_CAP_S, LOG_SIZE, LOG_MERGE, ELITE, ELITE_AFFIXES, relentlessMul, affixWins, AFFIX_SEEN_BONUS, GOBLIN, POUPOUCE, MONSTERS,
@@ -1207,7 +1207,11 @@ export class Game {
     if (it.perfect) { this.S.stats.perfects = (+this.S.stats.perfects || 0) + 1; this.questProgress("perfect", 1); if (!this._offline) this.emit("perfectItem", { item: it }); }
     const newPower = it.power && !(this.S.powersSeen || {})[it.power];
     const fresh = codexRecord(this.S, it);
-    if (newPower) this.log(`${tx("Nouveau pouvoir légendaire découvert : {0} !", { 0: POWER_INDEX[it.power]?.name || it.power })}`);
+    if (newPower) {
+      this.log(`${tx("Nouveau pouvoir légendaire découvert : {0} !", { 0: POWER_INDEX[it.power]?.name || it.power })}`);
+      // (it. 3538) fêté sur la bande (la collection des pouvoirs se remplit : +1 % d'attaque et de PV chacun)
+      if (!this._offline && POWER_INDEX[it.power]) this.emit("powerNew", { id: it.power, name: POWER_INDEX[it.power].name, n: powersFound(this.S), total: POWERS.length });
+    }
     if (fresh) {
       this.invalidateStats();
       if (fresh === "new") {

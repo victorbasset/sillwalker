@@ -46,6 +46,7 @@ import * as M_talents_js from "../src/renderer/game/talents.js";
 import * as M_shop_js from "../src/renderer/game/shop.js";
 import * as M_quests_js from "../src/renderer/game/quests.js";
 import * as M_data_js_3534 from "../src/renderer/game/data.js";
+import * as M_powers_3538 from "../src/renderer/game/powers.js";
 import { makeQuest } from "../src/renderer/game/quests.js";
 import * as M_skilltree_js from "../src/renderer/game/skilltree.js";
 import { nextHint, markHint } from "../src/renderer/ui/hints.js";
@@ -1107,6 +1108,19 @@ test("Corne du Prodigue (it. 3534) : les Prodigues trois fois plus fréquents pa
   const k = Object.keys(M_data_js_3534.ELITE_AFFIXES).length;
   assert.ok(Math.abs(n0 / N - 1 / k) < 0.02, "sans : 1 sur " + k + " (" + n0 + ")");
   assert.ok(Math.abs(n1 / N - 3 / (k + 2)) < 0.03, "avec : 3 sur " + (k + 2) + " (" + n1 + ")");
+});
+
+test("nouveau pouvoir légendaire (it. 3538) : fêté une fois, avec le compte de la collection", () => {
+  const g = new Game(freshState()); const got = []; g.on("powerNew", (e) => got.push(e));
+  const all = M_powers_3538.POWERS.map((x) => x.id);
+  g.S.powersSeen = Object.fromEntries(all.map((id) => [id, true]));
+  for (let i = 0; i < 30; i++) g.newItem(4);
+  assert.equal(got.length, 0, "tous déjà découverts : rien");
+  delete g.S.powersSeen.p_sage;
+  for (let i = 0; i < 2000 && !got.length; i++) g.newItem(4);
+  assert.equal(got.length, 1); assert.equal(got[0].id, "p_sage"); assert.equal(got[0].n, all.length); assert.equal(got[0].total, all.length);
+  for (let i = 0; i < 200; i++) g.newItem(4);
+  assert.equal(got.length, 1, "une seule fois");
 });
 
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {

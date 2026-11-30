@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3538) Nouveau pouvoir légendaire découvert : fêté sur la bande (« ★ Neue Kraft: Horn des Verschwenderischen (31 / 32)! », étincelles, son de
+  collection, mode mini) ; avant, seul le Journal le disait, alors que chaque pouvoir découvert donne +1 % d'attaque et de PV pour toujours. Pas
+  pendant l'absence. Test (une seule fois, compte de la collection) ; 10 langues ; npm test 446, autotest 351/351, capture en allemand.
 - 2026-12-01 (it. 3537) Lisibilité du Prodigue (couleur jaune pâle #ffe27a) dans Bestiaire > Élites : captures thèmes sombre et clair ; contraste mesuré
   sur l'image en thème clair 4,8:1 (Givré 4,8, Rapide 5,3 ; seuil AA 4,5) : la teinte automatique (.tint) suffit, rien à corriger. Jeu inchangé.
 - 2026-12-01 (it. 3536) « Quoi de neuf » 235 (la Corne du Prodigue), 10 langues ; lang-overflow all : aucun défaut. npm test 445, autotest 351/351.

@@ -200,6 +200,8 @@ export class Juice {
     g.on("bestiaryTier", ({ name, n }) => { const big = n >= 1000; this.banner(`📖 ${tx("{0} × {1} !", { 0: name, 1: fmtFull(n) })}`, big ? "#ffd34d" : "#e8d2a0", this.s.monX() - 30, big); this.sparkles(this.s.monX() + 8, this.ground() - 34, "#e8d2a0", big ? 14 : 6); });
     // (it. 3516) puissance de 10 de l'or gagné au total : les chiffres qui grimpent, fêtés
     g.on("goldStep", ({ n }) => { const big = n >= 1e9; this.banner(`💰 ${tx("{0} d’or gagnés au total !", { 0: fmtRound(n) })}`, "#ffd34d", this.s.heroX + 70, big); this.coins(this.s.heroX + 18, this.ground() - 20, big ? 28 : 14, false); });
+    // (it. 3538) nouveau pouvoir légendaire découvert : sa collection se remplit
+    g.on("powerNew", ({ name, n, total }) => { this.banner(`★ ${tx("Nouveau pouvoir : {0} ({1} / {2}) !", { 0: name, 1: n, 2: total })}`, "#ffb733", this.s.monX() - 30, true); this.sparkles(this.s.monX() + 8, this.ground() - 34, "#ffb733", 14); });
     g.on("streakLost", ({ n }) => this.banner(txn(n, "Série terminée : {n} victoire|Série terminée : {n} victoires", { n: fmt(n) }), "#c9a37a", this.s.heroX + 60));
     // (it. 3404) Jackpot : bannière dorée, gerbe de pièces et éclair
     g.on("jackpot", ({ gold }) => { this.banner(`✦ ${tx("JACKPOT ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", this.s.monX() - 20, true); this.coins(this.s.monX() + 10, this.ground() - 20, 48, true); this.sparkles(this.s.monX() + 10, this.ground() - 34, "#ffd34d", 14); this.flash("#ffe9a8", 0.25); });

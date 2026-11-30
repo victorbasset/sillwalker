@@ -2564,5 +2564,6 @@ export default {
   3689: "Verschwenderisch: Sein Etikett trägt „💰“ in der Reihe, dein Held bemerkt ihn bei seiner Ankunft, und er fällt in einem Münzregen. Sturmläufe haben jetzt auch einen eigenen Klang.",
   3690: "Horn des Verschwenderischen",
   3691: "höhere Chance, dass eine Elite verschwenderisch ist",
-  3692: "Neue legendäre Kraft, das „Horn des Verschwenderischen“: Verschwenderische Eliten werden dreimal häufiger, und +10 % Gold."
+  3692: "Neue legendäre Kraft, das „Horn des Verschwenderischen“: Verschwenderische Eliten werden dreimal häufiger, und +10 % Gold.",
+  3693: "Neue Kraft: {0} ({1} / {2})!"
 };

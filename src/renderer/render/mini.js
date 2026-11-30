@@ -86,6 +86,7 @@ export class MiniRenderer {
     game.on("bestiaryTier", ({ name, n }) => { if (n >= 100) this.showMoment("📖 " + tx("{0} × {1} !", { 0: name, 1: fmtFull(n) })); }); // (it. 3506)
     game.on("goldStep", ({ n }) => { if (n >= 1e6) this.showMoment("💰 " + tx("{0} d’or gagnés au total !", { 0: fmtRound(n) })); }); // (it. 3516)
     game.on("kill", ({ mon }) => { if (mon && mon.affix === "lavish" && ELITE_AFFIXES.lavish) this.showMoment("💰 " + ELITE_AFFIXES.lavish.name + fsp() + "!"); }); // (it. 3530) Prodigue vaincu
+    game.on("powerNew", ({ name, n, total }) => this.showMoment("★ " + tx("Nouveau pouvoir : {0} ({1} / {2}) !", { 0: name, 1: n, 2: total }))); // (it. 3538)
     game.on("hitRecord", ({ dmg }) => this.showMoment("💥 " + tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })));
     game.on("levelUp", ({ lvl }) => { if (lvl % 50 === 0) this.showMoment("✦ " + tx("Niveau {0} !", { 0: lvl })); }); // (it. 3430) niveaux ronds
     game.on("graphOpen", () => this.showMoment("✦ " + tx("Le grand graphe s’ouvre !"))); // (it. 1106)
