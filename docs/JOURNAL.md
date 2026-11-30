@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3480) hud-probe à 1280 px en russe après les ajouts de la bande (grosses pépites, victoires rondes, objets parfaits, réplique du
+  boss affaibli) : partie neuve 0 / 22, dev-data 0 / 85, partie d'une semaine 0 / 230.
 - 2026-11-30 (it. 3479) Combat de boss : sous 15 % de ses PV, le héros le dit (« Il faiblit ! Encore un effort ! », « Presque à terre ! », « Plus qu'un
   dernier coup… ou deux ! »), une fois par combat, pas au boss final (anticipation de la victoire). 10 langues. Contrôlé en jeu (mise en scène :
   boss à 10 %) ; npm test 433, autotest 351/351.
