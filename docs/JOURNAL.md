@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3530) hud-probe en allemand à 1280 px après l'étiquette « 💰 » du Prodigue : partie neuve 0 / 79, dev-data 0 / 33, semaine 0 / 249. Mode
+  mini : un Prodigue vaincu s'annonce (« 💰 Prodigue ! », capture). npm test 444, autotest 351/351.
 - 2026-11-30 (it. 3529) Bande : l'étiquette d'un Prodigue dans la file porte « 💰 » (« 💰 Verschwenderisch ✦ ») : on repère d'un coup d'œil le monstre qui
   va bien payer, avant même son combat (anticipation). Capture en allemand à 1280 px (file mise en scène) ; npm test 444, autotest 351/351.
 - 2026-11-30 (it. 3528) Volume du son « surge » (it. 3527) comparé hors ligne (OfflineAudioContext, mise en scène temporaire) : pic 0,025 / RMS 0,0047
