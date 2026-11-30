@@ -25,6 +25,7 @@ const SIZES = [
   ["update-0.1.13", 1920, 1080, "update", { ver: "0.1.13", tags: "Jackpot!|Winning streaks|New unlock: Foreman|Fireproof bosses" }], // (it. 3380, 3396, 3405, 3407)
   ["update-0.1.14", 1920, 1080, "update", { ver: "0.1.14", tags: "Gold nuggets|Streak chests|Power gains shown|Round levels" }], // (it. 3429, 3433, 3438)
   ["update-0.1.15", 1920, 1080, "update", { ver: "0.1.15", tags: "Perfect items|Big nuggets|Round victories|Prospector's Sieve" }], // (it. 3477)
+  ["update-0.1.16", 1920, 1080, "update", { ver: "0.1.16", tags: "Surges|Bestiary milestones|The Lavish elite|Race your last run" }], // (it. 3526) brouillon
 ].filter(([name]) => !process.env.ONLY || name === process.env.ONLY); // ONLY=<nom> : une seule image
 app.whenReady().then(async () => {
   fs.mkdirSync(OUT, { recursive: true });

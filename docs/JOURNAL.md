@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3526) Sortie 0.1.16 (1er décembre, 20 h) préparée d'avance : brouillon docs/devlog-0.1.16.md (titre, nouveautés candidates des
+  éditions 228-233), steam/itch/intros-0.1.16.json (accroche dans les 10 langues), entrée update-0.1.16 de make.js (couverture à générer le jour
+  même avec la liste finale). Demain : version, RELEASE_0116 (after: 227), devlog-html, couverture, tests, étiquette, itch-push.sh. Jeu inchangé.
 - 2026-11-30 (it. 3525) Bande : la mort d'un Prodigue fait jaillir une gerbe de 30 pièces (dont des grosses) et des étincelles dorées, et un son de pièces
   plus riche (37 éléments créés contre 12 pour une élite ordinaire, mesuré en jeu). Au passage, autotest « retour d'absence : pièce qui complète
   une panoplie » vu en échec une fois (« pas de ligne ») : la pièce tirée au hasard était parfois aussi une amélioration pure, et « À faire »
