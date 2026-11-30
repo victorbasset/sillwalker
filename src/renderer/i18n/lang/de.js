@@ -2549,5 +2549,7 @@ export default {
   3674: "Mini-Modus: Während eines Sturmlaufs wird die laufende Serie ebenfalls angezeigt („⚡ 7/10“).",
   3675: "Bestiarium-Stufen",
   3676: "Gelehrter (100 Bestiarium-Stufen)",
-  3677: "{n} Bestiarium-Stufe erreichen|{n} Bestiarium-Stufen erreichen"
+  3677: "{n} Bestiarium-Stufe erreichen|{n} Bestiarium-Stufen erreichen",
+  3678: "Neue Questart: Bestiarium-Stufen erreichen (ab deiner ersten Stufe angeboten).",
+  3679: "Neuer Erfolg: „Gelehrter (100 Bestiarium-Stufen)“. Und die Abwesenheitsübersicht zählt auch die Bestiarium-Stufen, die während deiner Abwesenheit erreicht wurden."
 };

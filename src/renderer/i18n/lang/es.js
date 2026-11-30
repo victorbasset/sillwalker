@@ -2549,5 +2549,7 @@ export default {
   3674: "Modo mini: durante una racha arrolladora, la racha actual también aparece («⚡ 7/10»).",
   3675: "Hitos del Bestiario",
   3676: "Erudito (100 hitos del Bestiario)",
-  3677: "Alcanzar {n} hito del Bestiario|Alcanzar {n} hitos del Bestiario"
+  3677: "Alcanzar {n} hito del Bestiario|Alcanzar {n} hitos del Bestiario",
+  3678: "Nuevo tipo de misión: alcanzar hitos del Bestiario (propuesta desde tu primer hito).",
+  3679: "Nuevo logro: «Erudito (100 hitos del Bestiario)». Y el resumen de ausencia también cuenta los hitos del Bestiario alcanzados mientras no estabas."
 };

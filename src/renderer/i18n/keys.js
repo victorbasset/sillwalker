@@ -3679,5 +3679,7 @@ export const KEYS = [
   "Mode mini : pendant un déferlement, la série en cours s’affiche aussi (« ⚡ 7/10 »).",
   "Paliers du Bestiaire",
   "Érudit (100 paliers du Bestiaire)",
-  "Franchir {n} palier du Bestiaire|Franchir {n} paliers du Bestiaire"
+  "Franchir {n} palier du Bestiaire|Franchir {n} paliers du Bestiaire",
+  "Nouvelle sorte de quête : franchir des paliers du Bestiaire (proposée dès ton premier palier).",
+  "Nouveau succès : « Érudit (100 paliers du Bestiaire) ». Et le résumé d’absence compte aussi les paliers du Bestiaire franchis pendant que tu n’étais pas là."
 ];

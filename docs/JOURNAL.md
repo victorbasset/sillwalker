@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3515) « Quoi de neuf » 231 (quête et succès du Bestiaire, paliers comptés au retour d'absence), 10 langues. Fenêtre en allemand et
+  en russe à 1280 px : tient. npm test 442, autotest 351/351.
 - 2026-11-30 (it. 3514) Contenu : 25e sorte de quête, « Franchir N paliers du Bestiaire » (1 ou 2 ; or, 2 potions, un œuf une fois sur cinq ; seulement
   après un premier palier ; avance en jeu et pendant l'absence ; icône livre). quest-pace 4 h × 3 graines : 8 tirées, 7 accomplies en 9 min en
   moyenne. Page Steam à 25 sortes de quêtes (10 langues), README, checklist. 10 langues (japonais : 個, pas つ après un nombre variable). Test ;
