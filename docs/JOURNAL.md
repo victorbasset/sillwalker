@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3535) early-pace sur 10 graines après les ajouts de la soirée (Prodigue, or des Déferlements, quête, pouvoirs) : à 60 min niveau 39-43,
+  zone 23-26, 6,6 déblocages, 128 objets (it. 3445 : 37-42 / 21-26) : la première heure n'a pas bougé. Jeu inchangé.
 - 2026-12-01 (it. 3534) 32e pouvoir légendaire, la « Corne du Prodigue » (powers.js p_lavish : effet `lavish` 200 %, +10 % d'or) : les Prodigues deviennent
   trois fois plus fréquents parmi les élites (game.pickAffix, tirage pondéré). Un objet qui change ce qu'on trouve dans la file. README (32 pouvoirs).
   Test (fréquence 1 sur 14 sans, 3 sur 16 avec) ; fuzz 1200 parties, 0 bloquée ; 10 langues ; npm test 445, lang-overflow all : aucun défaut,
