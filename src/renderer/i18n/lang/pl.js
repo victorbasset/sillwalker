@@ -2529,5 +2529,6 @@ export default {
   3654: "Szarża: {n} strefa z rzędu! +{0} złota|Szarża: {n} strefy z rzędu! +{0} złota|Szarża: {n} stref z rzędu! +{0} złota",
   3655: "Szarża: {n} strefa z rzędu!|Szarża: {n} strefy z rzędu!|Szarża: {n} stref z rzędu!",
   3656: "Najlepsza szarża",
-  3657: "{n} strefa|{n} strefy|{n} stref"
+  3657: "{n} strefa|{n} strefy|{n} stref",
+  3658: "Fala przypływu (25 stref z rzędu)"
 };

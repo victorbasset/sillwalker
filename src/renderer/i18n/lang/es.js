@@ -2529,5 +2529,6 @@ export default {
   3654: "Arrollador: ¡{n} zona seguida! +{0} de oro|Arrollador: ¡{n} zonas seguidas! +{0} de oro",
   3655: "Arrollador: ¡{n} zona seguida!|Arrollador: ¡{n} zonas seguidas!",
   3656: "Mejor racha arrolladora",
-  3657: "{n} zona|{n} zonas"
+  3657: "{n} zona|{n} zonas",
+  3658: "Maremoto (25 zonas seguidas)"
 };

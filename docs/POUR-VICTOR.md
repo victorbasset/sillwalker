@@ -4,6 +4,12 @@ Tenu à jour par les itérations automatiques (it. 1386). Les décisions et les 
 détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 
+## Version 0.1.16 (en préparation)
+
+- Récompenses : Déferlement (zones franchies d'affilée en moins de 40 s, après une ascension surtout : paliers 5, 10, 25, 50… fêtés, avec de l'or) ;
+  81e succès, Raz-de-marée (25 zones d'affilée).
+- Steam (si déjà saisi) : créer le succès SURGE_25 (81 succès) et téléverser son icône.
+
 ## Version 0.1.15 (préparée le 30/11, it. 3489 ; envoi prévu vers 19 h)
 
 - Récompenses (ta demande du 28/11) : objets parfaits (1 objet sur 50, statistiques au maximum, ✦, bannière) et leur collection dans le Bestiaire
@@ -505,7 +511,7 @@ Détail : `docs/MONSTRES-VIVANTS.md`. Vidéo envoyée le 17/11 vers 4 h 30 (zone
   11 sortes d'élites (le Colossal, it. 1617) et 19 sortes de quêtes (it. 1375, 1382, 1406, 1452 et 1617).
 - **Succès** : déclarer `CHAMPIONS_25` « Fléau des champions » (it. 1266) et `EXPLOSIVE_25` « Démineur (25 explosifs) »
   (it. 1395), `CHESTS_50` « Pilleur de coffres (50 coffres) » (it. 1430), `POUPOUCE` « Poupouce ?! » (it. 1576), `COLOSSAL_25` « Tombeur de colosses (25 colossaux) » (it. 1622), chacun avec ses deux icônes (`steam/achievement-icons/`) ; renommer `BLESSINGS_ALL` en « Toutes les bénédictions du jour » (était « Dix jours bénis », it. 1293).
-  Liste complète : `steam/achievements.md` (80 succès).
+  Liste complète : `steam/achievements.md` (81 succès).
 
 ## Version 0.1.4 (sortie le 15/11)
 

@@ -2529,5 +2529,6 @@ export default {
   3654: "Sturmlauf: {n} Zone am Stück! +{0} Gold|Sturmlauf: {n} Zonen am Stück! +{0} Gold",
   3655: "Sturmlauf: {n} Zone am Stück!|Sturmlauf: {n} Zonen am Stück!",
   3656: "Bester Sturmlauf",
-  3657: "{n} Zone|{n} Zonen"
+  3657: "{n} Zone|{n} Zonen",
+  3658: "Flutwelle (25 Zonen am Stück)"
 };

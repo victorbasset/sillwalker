@@ -2529,5 +2529,6 @@ export default {
   3654: "Avalanche: {n} zona seguida! +{0} de ouro|Avalanche: {n} zonas seguidas! +{0} de ouro",
   3655: "Avalanche: {n} zona seguida!|Avalanche: {n} zonas seguidas!",
   3656: "Melhor avalanche",
-  3657: "{n} zona|{n} zonas"
+  3657: "{n} zona|{n} zonas",
+  3658: "Maremoto (25 zonas seguidas)"
 };

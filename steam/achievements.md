@@ -1,6 +1,6 @@
 # Succès Steam : noms dans les 10 langues
 
-Généré par `scripts/steam-achievements.mjs` (80 succès). À recopier dans Steamworks → Stats & Achievements.
+Généré par `scripts/steam-achievements.mjs` (81 succès). À recopier dans Steamworks → Stats & Achievements.
 
 | Identifiant | fr | en | es | pt | de | pl | ru | zh | ja | ko |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -50,6 +50,7 @@ Généré par `scripts/steam-achievements.mjs` (80 succès). À recopier dans St
 | `NUGGETS_25` | Chercheur d’or (25 pépites) | Gold Digger (25 nuggets) | Buscador de oro (25 pepitas) | Garimpeiro (25 pepitas) | Goldsucher (25 Nuggets) | Poszukiwacz złota (25 samorodków) | Золотоискатель (25 самородков) | 淘金者（25 块金块） | 金鉱掘り（金塊 25 個） | 금 찾는 사람 (금덩이 25개) |
 | `PERFECT_10` | Perfectionniste (10 objets parfaits) | Perfectionist (10 perfect items) | Perfeccionista (10 objetos perfectos) | Perfeccionista (10 itens perfeitos) | Perfektionist (10 perfekte Gegenstände) | Perfekcjonista (10 idealnych przedmiotów) | Перфекционист (10 идеальных предметов) | 完美主义者（10 件完美物品） | 完璧主義者（完璧なアイテム 10 個） | 완벽주의자 (완벽한 아이템 10개) |
 | `STREAK_100` | Inarrêtable (100 victoires d’affilée) | Unstoppable (100 wins in a row) | Imparable (100 victorias seguidas) | Imparável (100 vitórias seguidas) | Unaufhaltsam (100 Siege in Folge) | Nie do zatrzymania (100 zwycięstw z rzędu) | Неудержимый (100 побед подряд) | 势不可挡（100 连胜） | 止められない（100 連勝） | 멈출 수 없어 (100연승) |
+| `SURGE_25` | Raz-de-marée (25 zones d’affilée) | Tidal Wave (25 zones in a row) | Maremoto (25 zonas seguidas) | Maremoto (25 zonas seguidas) | Flutwelle (25 Zonen am Stück) | Fala przypływu (25 stref z rzędu) | Цунами (25 зон подряд) | 排山倒海（连续 25 个区域） | 大津波（25 エリア連続） | 해일 (25개 지역 연속) |
 | `JACKPOT_10` | Main en or (10 jackpots) | Golden Touch (10 jackpots) | Mano de oro (10 premios gordos) | Mão de ouro (10 jackpots) | Goldhändchen (10 Jackpots) | Złota ręka (10 jackpotów) | Золотая рука (10 джекпотов) | 点石成金（10 次头奖） | 黄金の手（ジャックポット 10 回） | 황금 손 (잭팟 10회) |
 | `SPEND_1B` | Grand dépensier (1 milliard d’or dépensé) | Big Spender (1 billion gold spent) | Gran derrochador (1000 millones de oro gastados) | Grande gastador (1 bilhão de ouro gasto) | Großer Verschwender (1 Milliarde Gold ausgegeben) | Wielki rozrzutnik (wydany 1 mld złota) | Транжира (потрачен 1 млрд золота) | 挥金如土（花费 10 亿金币） | 大散財（ゴールドを 10 億使う） | 큰손 (골드 10억 소비) |
 | `SPELLS_1000` | Mage de bataille (1 000 sorts lancés) | Battle Mage (1,000 spells cast) | Mago de batalla (1000 hechizos lanzados) | Mago de batalha (1000 feitiços lançados) | Kampfmagier (1.000 gewirkte Zauber) | Mag bitewny (1000 rzuconych zaklęć) | Боевой маг (1000 заклинаний) | 战斗法师（施放 1000 次法术） | 戦闘魔導士（呪文 1,000 回発動） | 전투 마법사 (주문 1,000회 시전) |

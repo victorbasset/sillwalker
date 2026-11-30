@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3493) 81e succès, « Raz-de-marée (25 zones d'affilée) » (meilleur déferlement, it. 3490) : objectif pour la nouveauté d'hier,
+  atteint en quelques heures (simulation 12 h : palier 25 franchi 5 à 8 fois). Icône éclair (achicons s:c_bolt), steam/achievements.md régénéré,
+  checklist et Pour Victor (section 0.1.16 ouverte). 10 langues. Test ; npm test 435, autotest 351/351, lang-overflow all : aucun défaut.
+  RAPPEL : la 0.1.15 est étiquetée mais pas encore envoyée sur itch.io (prévu vers 19 h, it. 3489).
 - 2026-11-30 (it. 3492) Bande à 1280 px : à côté d'un nom de boss long (« Chapeau-Pourpre l'Éveillé »), la barre de vie du monstre ne disparaît
   plus : elle passe en version étroite (144 px, jauge de 106 px ; dom.js HudBar.narrow, strip.js HUD_BAR_PILL_SLIM), cachée seulement si même
   celle-ci ne tient pas. Capture en français : « 57,6 M » visible, nom du boss intact. hud-probe en français : partie neuve 0 / 80, dev-data

@@ -3659,5 +3659,6 @@ export const KEYS = [
   "Déferlement : {n} zone d’affilée ! +{0} or|Déferlement : {n} zones d’affilée ! +{0} or",
   "Déferlement : {n} zone d’affilée !|Déferlement : {n} zones d’affilée !",
   "Meilleur déferlement",
-  "{n} zone|{n} zones"
+  "{n} zone|{n} zones",
+  "Raz-de-marée (25 zones d’affilée)"
 ];

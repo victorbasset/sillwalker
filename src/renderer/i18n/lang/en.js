@@ -2529,5 +2529,6 @@ export default {
   3654: "Surge: {n} zone in a row! +{0} gold|Surge: {n} zones in a row! +{0} gold",
   3655: "Surge: {n} zone in a row!|Surge: {n} zones in a row!",
   3656: "Best surge",
-  3657: "{n} zone|{n} zones"
+  3657: "{n} zone|{n} zones",
+  3658: "Tidal Wave (25 zones in a row)"
 };

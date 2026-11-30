@@ -999,6 +999,12 @@ test("déferlement (it. 3490) : zones franchies vite d'affilée, paliers fêtés
   assert.equal(g2.R.surge, 5); assert.equal(n, 1);
 });
 
+test("succès Raz-de-marée (it. 3493) : obtenu à 25 zones de déferlement, progression affichée avant", () => {
+  const S = freshState(); S.stats.bestSurge = 24;
+  assert.ok(!reachedAchievements(S).includes("SURGE_25")); assert.deepEqual(ACH_PROGRESS.SURGE_25(S), [24, 25]);
+  S.stats.bestSurge = 25; assert.ok(reachedAchievements(S).includes("SURGE_25"));
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

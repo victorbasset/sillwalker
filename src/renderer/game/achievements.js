@@ -83,6 +83,7 @@ export const ACHIEVEMENTS = [
   { id: "NUGGETS_25",      name: "Chercheur d’or (25 pépites)", test: (S) => (+S.stats.nuggets || 0) >= 25 }, // (it. 3442)
   { id: "PERFECT_10",      name: "Perfectionniste (10 objets parfaits)", test: (S) => (+S.stats.perfects || 0) >= 10 }, // (it. 3460)
   { id: "STREAK_100",      name: "Inarrêtable (100 victoires d’affilée)", test: (S) => (+S.stats.bestStreak || 0) >= 100 }, // (it. 3432)
+  { id: "SURGE_25",        name: "Raz-de-marée (25 zones d’affilée)", test: (S) => (+S.stats.bestSurge || 0) >= 25 }, // (it. 3493) déferlement (events.js SURGE)
   { id: "JACKPOT_10",      name: "Main en or (10 jackpots)", test: (S) => (+S.stats.jackpots || 0) >= 10 }, // (it. 3412)
   { id: "SPEND_1B",        name: "Grand dépensier (1 milliard d’or dépensé)", test: (S) => (+S.stats.spent || 0) >= 1e9 }, // (it. 3393)
   { id: "SPELLS_1000",     name: "Mage de bataille (1 000 sorts lancés)", test: (S) => (+S.stats.spells || 0) >= 1000 },
@@ -170,6 +171,7 @@ export const ACH_PROGRESS = {
   NUGGETS_25: (S) => [Math.min(25, +S.stats.nuggets || 0), 25],
   PERFECT_10: (S) => [Math.min(10, +S.stats.perfects || 0), 10],
   STREAK_100: (S) => [Math.min(100, +S.stats.bestStreak || 0), 100],
+  SURGE_25: (S) => [Math.min(25, +S.stats.bestSurge || 0), 25],
   JACKPOT_10: (S) => [Math.min(10, +S.stats.jackpots || 0), 10],
   SPEND_1B: (S) => [Math.min(1e9, Math.floor(+S.stats.spent || 0)), 1e9],
   SPELLS_1000: (S) => [Math.floor(+S.stats.spells || 0), 1000],
