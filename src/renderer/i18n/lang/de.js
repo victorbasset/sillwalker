@@ -2520,4 +2520,5 @@ export default {
   3645: "Jeder perfekt gefundene Gegenstandstyp (✦) gibt {0}, für immer.",
   3646: "Perfekte Sammlung: Jeder perfekt gefundene Gegenstandstyp erhält ein ✦ in der Gegenstandssammlung des Bestiariums und gibt für immer +0,5 % LP.",
   3647: "Einen perfekten Gegenstand finden",
+  3648: "Neue Questart: einen perfekten Gegenstand finden (ab deinem ersten angeboten), belohnt mit drei Schatztruhen.",
 };

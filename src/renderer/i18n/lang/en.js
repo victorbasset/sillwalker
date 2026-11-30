@@ -2520,4 +2520,5 @@ export default {
   3645: "Each item type found perfect (✦) gives {0}, forever.",
   3646: "Perfect collection: each item type found perfect gets a ✦ in the Bestiary's Item collection and gives +0.5% HP forever.",
   3647: "Find a perfect item",
+  3648: "New quest type: find a perfect item (offered once you've found your first), rewarded with three treasure chests.",
 };

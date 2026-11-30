@@ -2520,4 +2520,5 @@ export default {
   3645: "Każdy typ przedmiotu znaleziony jako idealny (✦) daje {0} na zawsze.",
   3646: "Idealna kolekcja: każdy typ przedmiotu znaleziony jako idealny dostaje ✦ w Kolekcji przedmiotów w Bestiariuszu i daje na zawsze +0,5 % PŻ.",
   3647: "Znajdź idealny przedmiot",
+  3648: "Nowy rodzaj zadania: znajdź idealny przedmiot (od pierwszego), nagroda to trzy skrzynie ze skarbem.",
 };
