@@ -89,7 +89,15 @@ export const streakGold = (n) => Math.min(STREAK.cap, Math.floor((n || 0) / 10) 
 export const JACKPOT = { oneIn: 250, mul: 20 };
 /** (it. 3490) Déferlement : zones franchies d'affilée, chacune moins de `gap` s après la précédente ; paliers fêtés, avec `goldMul` fois l'or
  *  du boss par tranche de 5 zones (après une ascension, le héros traverse ses anciennes zones : la montée en puissance se voit). */
-export const SURGE = { gap: 40, steps: [5, 10, 25, 50, 100, 200], goldMul: 3 };
+export const SURGE = { gap: 40, steps: [5, 10, 25, 50, 100, 200], goldMul: 3, show: 3 };
+/** (it. 3495) Texte de la pastille de zone pendant un déferlement (au moins `show` zones, la suivante encore à temps) : « ⚡ 7/10 »
+ *  (série / prochain palier), « ⚡ 230 » au-delà du dernier ; "" sinon. */
+export function surgeHud(R) {
+  const n = (R && +R.surge) || 0;
+  if (n < SURGE.show || R.surgeT == null || R.time - R.surgeT > SURGE.gap) return "";
+  const next = SURGE.steps.find((s) => s > n);
+  return next ? `⚡ ${n}/${next}` : `⚡ ${n}`;
+}
 /** (it. 3361) Forge céleste : niveau de forge minimal des objets trouvés au combat. */
 export const SKYFORGE_PLUS = 2;
 /** (it. 3318) Fête des familiers : multiplicateur de l'expérience du familier. */

@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3495) Déferlement en cours visible sur la bande : dès 3 zones d'affilée, la pastille de zone affiche « ⚡ 7/10 » (série et prochain
+  palier, en bleu) à la place de « record N », tant que la zone suivante peut encore prolonger la série (events.js surgeHud ; un événement ou
+  « bloqué » restent prioritaires). Anticipation du prochain palier. Captures fr et ru à 1280 px ; test ; npm test 436, autotest 351/351.
 - 2026-11-30 (it. 3494) 0.1.15 ENVOYÉE : REF=v0.1.15 itch-push.sh (essai à blanc d'abord ; essai de l'AppImage : 2 monstres en 30 s), windows,
   linux et mac en 0.1.15, Médias/dist-itch (SHA256-0.1.15.txt). Devlog : premier essai refusé (couverture non envoyée en 60 s, puis
   ERR_NETWORK_CHANGED : réseau passager), publié au troisième, 1820152.

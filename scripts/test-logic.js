@@ -1005,6 +1005,15 @@ test("succès Raz-de-marée (it. 3493) : obtenu à 25 zones de déferlement, pro
   S.stats.bestSurge = 25; assert.ok(reachedAchievements(S).includes("SURGE_25"));
 });
 
+test("déferlement dans la pastille de zone (it. 3495) : « ⚡ 7/10 » pendant la série, rien sous 3 zones ni une fois la série rompue", () => {
+  const { surgeHud, SURGE } = M_events_js;
+  assert.equal(surgeHud({ surge: 2, surgeT: 0, time: 1 }), "");
+  assert.equal(surgeHud({ surge: 7, surgeT: 0, time: 10 }), "⚡ 7/10");
+  assert.equal(surgeHud({ surge: 7, surgeT: 0, time: SURGE.gap + 1 }), "", "trop tard : la série est rompue");
+  assert.equal(surgeHud({ surge: 230, surgeT: 5, time: 6 }), "⚡ 230");
+  assert.equal(surgeHud(null), "");
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));
