@@ -2537,5 +2537,7 @@ export default {
   3662: "Corrida anterior alcançada: zona {0} em {1} (antes: {2})!",
   3663: "Corrida anterior alcançada: zona {0} em {1}!",
   3664: "Corrida anterior",
-  3665: "Corrida anterior até a zona {0}"
+  3665: "Corrida anterior até a zona {0}",
+  3666: "Ampulheta da torrente",
+  3667: "mais prazo para prolongar uma avalanche"
 };

@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3502) 31e pouvoir légendaire, « Sablier du torrent » : +50 % de délai pour prolonger un Déferlement (40 → 60 s entre deux zones),
+  +10 % de vitesse de déplacement (powers.js p_torrent, effet `surge`, events.js surgeGap ; compteur de la bande compris). Un objet qui change
+  la chasse aux paliers. README (31 pouvoirs ; il en annonçait 29 pour 30). Test « vente… légendaires » rendu indépendant du tirage (il
+  cassait dès que la liste des pouvoirs changeait : emplacement vide ou pouvoir actif) ; test du Sablier. 10 langues. npm test 438,
+  lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-11-30 (it. 3501) REVUE GÉNÉRALE. Perf : bande 19,4 %, panneau 19,1 %, mini 5,2 %, icône 0,5 % (stable après Déferlement, compteur et course
   rattrapée). simulate.js 12 h : rôdeur 64, nécromancien 69, gardien des étoiles 74 (le plus fort, idée P3 connue) ; aucune erreur. Captures à
   1280 px : Talents (ja), Familiers (fr), Ascension (en) : rien de coupé ni de recouvert. Texte japonais de la partie d'une semaine (--dump-text,

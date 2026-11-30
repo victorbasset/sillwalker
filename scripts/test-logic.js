@@ -1031,6 +1031,18 @@ test("course précédente rattrapée (it. 3498) : fêtée une fois avec les deux
   const o2 = JSON.parse(JSON.stringify(g.S)); o2.prestige.lastRun = "x"; assert.equal(migrate(o2).prestige.lastRun, undefined);
 });
 
+test("Sablier du torrent (it. 3502) : +50 % de délai pour prolonger un déferlement (40 → 60 s)", () => {
+  const { surgeGap, SURGE } = M_events_js;
+  assert.equal(surgeGap(0), SURGE.gap); assert.equal(surgeGap(50), SURGE.gap * 1.5);
+  const g = new Game(freshState());
+  const it = g.newItem(4); it.power = "p_torrent"; g.S.equip[it.slot] = it; g.invalidateStats();
+  assert.equal(g.stats().surge, 50);
+  g.R.time = 0; g.surgeStep(10); g.R.time += SURGE.gap + 10; g.surgeStep(10);
+  assert.equal(g.R.surge, 2, "55 s plus tard : la série continue avec le Sablier");
+  g.S.equip[it.slot] = null; g.invalidateStats(); g.R.time += SURGE.gap + 10; g.surgeStep(10);
+  assert.equal(g.R.surge, 1, "sans lui : rompue");
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));
@@ -1542,7 +1554,10 @@ test("vente : le bouton vend tout ce qui n'améliore pas, légendaires et pièce
   const g = new Game(freshState());
   for (let i = 0; i < 20; i++) g.addToBag(g.newItem(i % 5 === 0 ? 4 : 0));
   g.autoEquip();
-  const leg = g.newItem(4); leg.st = {}; const set = g.newItem(3); set.st = {}; set.set = "dusk"; delete (g.S.setsDone ||= {}).dusk;
+  // (it. 3502) indépendant du tirage (la liste des pouvoirs a changé) : emplacements déjà équipés, pouvoirs sans effet sur la puissance
+  const full = Object.keys(g.S.equip).filter((k) => g.S.equip[k]);
+  const leg = g.newItem(4); leg.st = {}; leg.power = "p_sage"; leg.slot = full[0];
+  const set = g.newItem(3); set.st = {}; set.power = null; set.slot = full[1]; set.set = "dusk"; delete (g.S.setsDone ||= {}).dusk;
   g.addToBag(leg); g.addToBag(set); g.invalidateStats();
   assert(!g.isUpgrade(leg) && !g.isUpgrade(set));
   g.sellUseless(); // automatismes : le légendaire reste

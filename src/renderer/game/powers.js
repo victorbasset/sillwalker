@@ -32,6 +32,8 @@ export const POWERS = [
   // Parade à la Malédiction (capacité de boss) : un choix d'équipement contre ces boss.
   { id: "p_pure",    name: "Talisman de pureté", eff: { purity: 100, hpPct: 10 } },
   { id: "p_lure",    name: "Appât des champions", eff: { elites: 60, gold: 10 } }, // plus d'élites : plus de risque, plus de butin
+  // (it. 3502) Déferlement (events.js SURGE) : plus de temps pour prolonger la série, et un pas plus rapide pour la tenir
+  { id: "p_torrent", name: "Sablier du torrent", eff: { surge: 50, moveSpd: 10 } },
 ];
 export const POWER_INDEX = Object.fromEntries(POWERS.map((p) => [p.id, p]));
 

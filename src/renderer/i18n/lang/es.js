@@ -2537,5 +2537,7 @@ export default {
   3662: "¡Partida anterior alcanzada: zona {0} en {1} (antes: {2})!",
   3663: "¡Partida anterior alcanzada: zona {0} en {1}!",
   3664: "Partida anterior",
-  3665: "Partida anterior hasta la zona {0}"
+  3665: "Partida anterior hasta la zona {0}",
+  3666: "Reloj del torrente",
+  3667: "más plazo para prolongar una racha arrolladora"
 };

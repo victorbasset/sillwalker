@@ -8,7 +8,7 @@
 // les personnages sont des éléments DOM déplacés par transform : voir dom.js.
 // Ce module lit l'état de la simulation sans jamais le modifier.
 import { CLASSES, CLASS_UNLOCK_ZONE, isRanged } from "../game/classes.js";
-import { EVENTS, surgeHud } from "../game/events.js";
+import { EVENTS, surgeHud, surgeGap } from "../game/events.js";
 import { t as tx, fsp, tr } from "../i18n/index.js";
 import { attackTier, ATTACK_TIERS, CLASS_FX } from "../game/classes.js";
 import { completedSectors, skillPointsTotal, SECTORS } from "../game/skilltree.js";
@@ -1788,7 +1788,7 @@ export class StripRenderer {
     const stuck = this.game.stuckInfo();
     const rec = recordZone(S);
     // (it. 3495) Déferlement en cours (3 zones ou plus, la suivante encore à temps) : « ⚡ 7/10 », série et prochain palier (anticipation)
-    const surge = surgeHud(this.game.R);
+    const surge = surgeHud(this.game.R, surgeGap(this.game.stats().surge));
     let recTxt = ev ? `${EVENTS[ev[0]].name} ${uS(Math.ceil(ev[1]))}` : stuck ? "⚠ " + tx("bloqué") : surge ? surge : S.zone < rec ? tx("record {0}", { 0: rec }) : "";
     const recCol = ev ? EVENTS[ev[0]].color : stuck ? "#ff6b5a" : surge ? "#7fd8ff" : "#a29ec2";
     const key = label + "|" + S.kills + "/" + this.game.lineup().length + "|" + recTxt; // (it. 1852) longueur de la série

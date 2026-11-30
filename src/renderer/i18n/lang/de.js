@@ -2537,5 +2537,7 @@ export default {
   3662: "Vorheriger Lauf eingeholt: Zone {0} in {1} (vorher: {2})!",
   3663: "Vorheriger Lauf eingeholt: Zone {0} in {1}!",
   3664: "Vorheriger Lauf",
-  3665: "Vorheriger Lauf bis Zone {0}"
+  3665: "Vorheriger Lauf bis Zone {0}",
+  3666: "Sanduhr des Sturzbachs",
+  3667: "mehr Zeit, um einen Sturmlauf zu verlängern"
 };

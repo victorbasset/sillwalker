@@ -3667,5 +3667,7 @@ export const KEYS = [
   "Course précédente rattrapée : zone {0} en {1} (avant : {2}) !",
   "Course précédente rattrapée : zone {0} en {1} !",
   "Course précédente",
-  "Course précédente jusqu’à la zone {0}"
+  "Course précédente jusqu’à la zone {0}",
+  "Sablier du torrent",
+  "de délai en plus pour prolonger un déferlement"
 ];

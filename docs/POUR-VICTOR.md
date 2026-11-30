@@ -7,7 +7,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 ## Version 0.1.16 (en préparation)
 
 - Récompenses : Déferlement (zones franchies d'affilée en moins de 40 s, après une ascension surtout : paliers 5, 10, 25, 50… fêtés, avec de l'or) ;
-  81e succès, Raz-de-marée (25 zones d'affilée) ; course précédente rattrapée (après une ascension, bannière avec le temps mis contre celui d'avant).
+  81e succès, Raz-de-marée (25 zones d'affilée) ; course précédente rattrapée (après une ascension, bannière avec le temps mis contre celui d'avant) ;
+  31e pouvoir légendaire, le Sablier du torrent (déferlements plus faciles à prolonger).
 - Steam (si déjà saisi) : créer le succès SURGE_25 (81 succès) et téléverser son icône.
 
 ## Version 0.1.15 (envoyée le 30/11 vers 18 h 15, it. 3494, devlog https://victor-basset.itch.io/sillwalker/devlog/1820152)

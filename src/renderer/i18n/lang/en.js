@@ -2537,5 +2537,7 @@ export default {
   3662: "Previous run caught up: zone {0} in {1} (before: {2})!",
   3663: "Previous run caught up: zone {0} in {1}!",
   3664: "Previous run",
-  3665: "Previous run up to zone {0}"
+  3665: "Previous run up to zone {0}",
+  3666: "Torrent Hourglass",
+  3667: "more time to extend a surge"
 };

@@ -2537,5 +2537,7 @@ export default {
   3662: "Poprzedni bieg dogoniony: strefa {0} w {1} (wcześniej: {2})!",
   3663: "Poprzedni bieg dogoniony: strefa {0} w {1}!",
   3664: "Poprzedni bieg",
-  3665: "Poprzedni bieg do strefy {0}"
+  3665: "Poprzedni bieg do strefy {0}",
+  3666: "Klepsydra potoku",
+  3667: "więcej czasu na przedłużenie szarży"
 };
