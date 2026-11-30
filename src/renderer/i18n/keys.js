@@ -3639,5 +3639,7 @@ export const KEYS = [
   "Perfectionniste (10 objets parfaits)",
   "Objets parfaits",
   "{n} victoire au total : un coffre au trésor en récompense !|{n} victoires au total : un coffre au trésor en récompense !",
-  "{n} victoire !|{n} victoires !"
+  "{n} victoire !|{n} victoires !",
+  "Victoires rondes : la 100e, la 1 000e, la 10 000e victoire… sont fêtées par une grande bannière et un coffre au trésor.",
+  "Nouveau succès : « Perfectionniste (10 objets parfaits) ». Le résumé d’absence compte aussi les objets parfaits trouvés pendant que tu n’étais pas là."
 ];

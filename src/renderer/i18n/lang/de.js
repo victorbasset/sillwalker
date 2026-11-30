@@ -2510,4 +2510,6 @@ export default {
   3635: "Perfekte Gegenstände",
   3636: "{n} Sieg insgesamt: eine Schatztruhe als Belohnung!|{n} Siege insgesamt: eine Schatztruhe als Belohnung!",
   3637: "{n} Sieg!|{n} Siege!",
+  3638: "Runde Siege: Dein 100., 1.000., 10.000. Sieg … wird mit einem großen Banner und einer Schatztruhe gefeiert.",
+  3639: "Neuer Erfolg: „Perfektionist (10 perfekte Gegenstände)“. Die Abwesenheitsübersicht zählt auch die perfekten Gegenstände, die während deiner Abwesenheit gefunden wurden.",
 };

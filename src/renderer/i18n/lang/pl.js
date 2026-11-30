@@ -2510,4 +2510,6 @@ export default {
   3635: "Przedmioty idealne",
   3636: "{n} zwycięstwo łącznie: skrzynia ze skarbem w nagrodę!|{n} zwycięstwa łącznie: skrzynia ze skarbem w nagrodę!|{n} zwycięstw łącznie: skrzynia ze skarbem w nagrodę!",
   3637: "{n} zwycięstwo!|{n} zwycięstwa!|{n} zwycięstw!",
+  3638: "Okrągłe zwycięstwa: 100., 1000., 10 000. zwycięstwo… świętuje wielki baner i skrzynia ze skarbem.",
+  3639: "Nowe osiągnięcie: „Perfekcjonista (10 idealnych przedmiotów)”. Podsumowanie nieobecności liczy też idealne przedmioty znalezione pod twoją nieobecność.",
 };

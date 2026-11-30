@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3465) « Quoi de neuf » 223 (victoires rondes ; Perfectionniste et objets parfaits dans le résumé d'absence), 10 langues.
 - 2026-11-30 (it. 3464) VICTOIRES RONDES (events.js KILL_STEPS : 100, 500, 1 000, 2 500, 5 000, 10 000… jusqu'à 10 millions, total de la partie) :
   grande bannière « 🏆 25 000 victoires ! » (nombre entier, fmtFull), étincelles, son, moment en mode mini, ligne au journal, et un coffre au
   trésor. Une 100e victoire en quelques minutes, puis des jalons de plus en plus espacés (jours en fin de partie). En jeu seulement (pas pendant

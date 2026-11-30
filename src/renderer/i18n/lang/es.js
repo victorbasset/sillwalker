@@ -2510,4 +2510,6 @@ export default {
   3635: "Objetos perfectos",
   3636: "{n} victoria en total: ¡un cofre del tesoro de recompensa!|{n} victorias en total: ¡un cofre del tesoro de recompensa!",
   3637: "¡{n} victoria!|¡{n} victorias!",
+  3638: "Victorias redondas: tu victoria 100, 1000, 10 000… se celebra con una gran pancarta y un cofre del tesoro.",
+  3639: "Nuevo logro: «Perfeccionista (10 objetos perfectos)». El resumen de ausencia también cuenta los objetos perfectos encontrados mientras no estabas.",
 };
