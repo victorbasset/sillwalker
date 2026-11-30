@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3491) REVUE GÉNÉRALE. Perf : bande 19,8 %, panneau 19,5 %, mini 5,1 %, icône 0,7 % (stable). simulate.js 12 h : guerrier 62,
+  mage 65, druide 66 (records habituels ; aucune erreur). Captures à 1280 px (Aventure, Héros, Quêtes, mode mini) en français, anglais, coréen :
+  rien de coupé ni de recouvert ; en français, la barre de vie du boss s'efface dans la rangée de la bande (nom « Chapeau-Pourpre l'Éveillé » trop
+  proche, voulu depuis l'it. 2633) : idée P3 ci-dessous. Texte coréen de dev-data (--dump-text) : aucun mot non traduit (HP, Lv, noms propres).
 - 2026-11-30 (it. 3490) DÉFERLEMENT (events.js SURGE, game.surgeStep) : quand le héros franchit des zones d'affilée en moins de 40 s chacune (après
   une ascension, il traverse ses anciennes zones), les paliers 5, 10, 25, 50, 100, 200 sont fêtés : bannière « ⚡ Déferlement : 10 zones d'affilée ! +N or »,
   étincelles, pièces, son, aussi en mode mini ; récompense : 3 fois l'or du boss par tranche de 5 zones (≈ 20 % de l'or en main). Une défaite ou un voyage
@@ -10527,6 +10531,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
+  entière (strip.js updateHudBars, monFits) alors qu'il manque ≈ 40 px. Piste : une barre du monstre plus étroite (texte seul, 140 px au plus bas)
+  avant de la cacher ; vérifier avec hud-probe (partie neuve, dev-data, semaine) et les captures dans les 10 langues.
 - P3 (it. 3481) Gardien des étoiles ≈ 70 en 12 h sur 7 graines, ≈ +5 zones sur la moyenne des héros (64,9) : le plus fort depuis l'it. 2609.
   (it. 3487, lecture de classes.js) Piste : il cumule trois passifs (bouclier 15 % des PV, +30 % contre les affaiblis, +20 % contre les boss) sur
   des multiplicateurs proches du guerrier (1,15 / 1,1 / 1,12) ; les records de 12 h butent sur des murs de BOSS, et +20 % contre les boss y
