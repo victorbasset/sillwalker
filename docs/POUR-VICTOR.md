@@ -10,7 +10,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   81e succès, Raz-de-marée (25 zones d'affilée).
 - Steam (si déjà saisi) : créer le succès SURGE_25 (81 succès) et téléverser son icône.
 
-## Version 0.1.15 (préparée le 30/11, it. 3489 ; envoi prévu vers 19 h)
+## Version 0.1.15 (envoyée le 30/11 vers 18 h 15, it. 3494, devlog https://victor-basset.itch.io/sillwalker/devlog/1820152)
 
 - Récompenses (ta demande du 28/11) : objets parfaits (1 objet sur 50, statistiques au maximum, ✦, bannière) et leur collection dans le Bestiaire
   (+0,5 % de PV par type, pour toujours) ; grosses pépites (1 sur 10, 5 fois l'or) ; victoires rondes (100e, 1 000e, 10 000e… : bannière et coffre),

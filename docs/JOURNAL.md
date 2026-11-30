@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-11-30 (it. 3494) 0.1.15 ENVOYÉE : REF=v0.1.15 itch-push.sh (essai à blanc d'abord ; essai de l'AppImage : 2 monstres en 30 s), windows,
+  linux et mac en 0.1.15, Médias/dist-itch (SHA256-0.1.15.txt). Devlog : premier essai refusé (couverture non envoyée en 60 s, puis
+  ERR_NETWORK_CHANGED : réseau passager), publié au troisième, 1820152.
 - 2026-11-30 (it. 3493) 81e succès, « Raz-de-marée (25 zones d'affilée) » (meilleur déferlement, it. 3490) : objectif pour la nouveauté d'hier,
   atteint en quelques heures (simulation 12 h : palier 25 franchi 5 à 8 fois). Icône éclair (achicons s:c_bolt), steam/achievements.md régénéré,
   checklist et Pour Victor (section 0.1.16 ouverte). 10 langues. Test ; npm test 435, autotest 351/351, lang-overflow all : aucun défaut.
