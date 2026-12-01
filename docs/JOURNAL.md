@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3591) REVUE GÉNÉRALE. Perf (copie neuve de dev-data) : bande 19,5 %, panneau 19,1 %, mini 5,4 %, icône 0,5 % (stable). simulate.js 12 h :
+  prêtresse 71, gladiateur 65, danseur de lames 71 ; aucune erreur. Captures du Bestiaire à 1280 px en français, coréen, russe : rien de coupé. --crawl sur une copie : 570 clics en 22 s, aucune erreur.
 - 2026-12-01 (it. 3590) Robustesse après stats.forgeMax (nouvelle donnée sauvegardée) et le Jour du torrent : save-fuzz : ok balayage (1288 corruptions) ;
   FUZZ_DAYMOD=torrent fuzz.mjs 40 : 800 parties, 0 bloquée ; STALL_DAYMOD=all stall-check : 120 parties, 0 figée. Jeu inchangé.
 - 2026-12-01 (it. 3589) Équilibrage après le Marteau du maître, la Battue, le Jour du torrent : balance.mjs 12 h contre la 0.1.15, graines 7 et 3 : +1,6 et
