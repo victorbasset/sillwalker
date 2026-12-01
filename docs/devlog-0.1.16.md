@@ -26,3 +26,12 @@ d'absence, 232·0 or total fêté, 233·0 le Prodigue, 234·0 Prodigue repérabl
 Prodigue, 236·0 nouveau pouvoir et rang de guilde fêtés, 237·0 emplacement complet de la collection, 238·0 Chasseur de Prodigues et première
 victoire. Trop pour dix lignes : garder les majeures (Déferlement, course rattrapée, paliers du Bestiaire, or total, Prodigue, Corne, pouvoirs et
 collection fêtés, succès) ; regrouper les petites. Plus les éditions parues d'ici 18 h le 1er décembre.
+
+Éditions de la nuit du 1er décembre (it. 3560-3585) : 239·0 fin du déferlement annoncée, 240·0 quête du déferlement, 241·0 le Lévrier (29e familier),
+242·0 record de déferlement fêté, 243·0 ascension : Lueur stellaire chiffrée (survol, bannière), 244·0 la Battue (23e événement rare), 245·0 forge à
++10 fêtée, 246·0 Maître de l'enclume (84e succès) et compteur, 247·0 Marteau du maître (33e pouvoir).
+Proposition de sélection (≤ 10 lignes) : 1 Déferlement (228·0, avec record 242·0 et quête 240·0 en un mot), 2 course précédente rattrapée (229·0),
+3 paliers du Bestiaire (230·0), 4 le Prodigue (233·0), 5 or total fêté (232·0), 6 la Battue (244·0), 7 le Lévrier (241·0), 8 le Marteau du maître
+(247·0), 9 forge à +10 fêtée (245·0), 10 Lueur stellaire de l'ascension (243·0). Les succès (Raz-de-marée, Érudit, Chasseur de Prodigues, Maître
+de l'enclume) : une phrase dans l'accroche plutôt qu'une ligne.
+Titre possible (en) : « Sillwalker 0.1.16 – surges, a generous elite, a new rare event and a master's hammer ».
