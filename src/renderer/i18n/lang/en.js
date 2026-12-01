@@ -2581,5 +2581,6 @@ export default {
   3706: "New kind of quest, after a first ascension: chain a surge of 5 to 8 zones, rewarded with two chests.",
   3707: "Greyhound",
   3708: "It runs and never tires: your surges last longer.",
-  3709: "New pet, the “Greyhound”: each level gives more time to extend a surge and speeds up your hero’s step."
+  3709: "New pet, the “Greyhound”: each level gives more time to extend a surge and speeds up your hero’s step.",
+  3710: "Surge record: {n} zone in a row!|Surge record: {n} zones in a row!"
 };

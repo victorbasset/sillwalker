@@ -2581,5 +2581,6 @@ export default {
   3706: "Nowy rodzaj zadania po pierwszym wniebowstąpieniu: osiągnij szarżę przez 5–8 stref, nagrodą są dwie skrzynie.",
   3707: "Chart",
   3708: "Biegnie i nigdy się nie męczy: twoje szarże trwają dłużej.",
-  3709: "Nowy pupil: „Chart”: każdy poziom daje więcej czasu na przedłużenie szarży i przyspiesza krok bohatera."
+  3709: "Nowy pupil: „Chart”: każdy poziom daje więcej czasu na przedłużenie szarży i przyspiesza krok bohatera.",
+  3710: "Rekord szarży: {n} strefa z rzędu!|Rekord szarży: {n} strefy z rzędu!|Rekord szarży: {n} stref z rzędu!"
 };

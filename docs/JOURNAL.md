@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3567) Déferlement : battre son RECORD est fêté (game.js : R.surgeBest0 = record d'avant la série, R.surgeRec ; surgeEnd émet record ;
+  juice.js : bannière dorée « 🏆 Record de déferlement : N zones d'affilée ! » et étincelles, au lieu de la fin sobre ; seulement si un record de 2 zones ou plus
+  existait et la série en compte 10 ou plus). Test (12, 11, 15 : seule la 3e est un record). 10 langues. Captures fr et ru à 1280 px.
+  npm test 456, autotest 351/351.
 - 2026-12-01 (it. 3566) Berserker, cause de +4,3 zones (12 h, it. 3565) : dichotomie (graines 7/3/11) : la hausse commence dès le 1er commit après v0.1.15, le
   Déferlement (ab2ecac5 : 68 65 71 contre 66 65 66). Sur 7 graines, version actuelle : or du Déferlement à 0 → 67,7 ; ×1,5 → 69,7 ; plafonné à 25 zones → 69,7 ;
   ×3 (actuel) → 70,4 ; 0.1.15 → 66,1. L'or des paliers vaut donc ≈ +2,5 zones au berserker (le plus rapide, il atteint les paliers 5/10/25 à chaque course) ;

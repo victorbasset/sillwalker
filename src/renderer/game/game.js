@@ -1518,7 +1518,12 @@ export class Game {
   }
 
   /** (it. 3555) Fin d'un beau déferlement (10 zones ou plus) : dite sobrement, comme une série de victoires perdue. */
-  surgeEnd() { const n = this.R.surge || 0; if (n >= 10) this.emit("surgeEnd", { n }); }
+  surgeEnd() {
+    const n = this.R.surge || 0;
+    // (it. 3567) record personnel battu pendant cette série : fêté à sa fin (une fois, pas à chaque zone)
+    if (n >= 10) this.emit("surgeEnd", { n, record: !!this.R.surgeRec });
+    this.R.surgeRec = false;
+  }
 
   /** (it. 3490) Déferlement : une zone franchie moins de SURGE.gap s après la précédente prolonge la série ; paliers fêtés et payés. */
   surgeStep(bossGold) {
@@ -1527,6 +1532,9 @@ export class Game {
     if (!keep) this.surgeEnd();
     R.surge = keep ? (R.surge || 1) + 1 : 1;
     R.surgeT = t;
+    // (it. 3567) record d'avant la série : le battre (si on en avait un) sera fêté à la fin
+    if (R.surge === 1) { R.surgeRec = false; R.surgeBest0 = +S.stats.bestSurge || 0; }
+    if (R.surge > (+R.surgeBest0 || 0) && (+R.surgeBest0 || 0) >= 2) R.surgeRec = true;
     if (R.surge > (+S.stats.bestSurge || 0)) S.stats.bestSurge = R.surge;
     this.questProgress("surge", R.surge); // (it. 3557)
     if (!SURGE.steps.includes(R.surge)) return;

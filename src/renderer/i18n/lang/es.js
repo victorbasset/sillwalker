@@ -2581,5 +2581,6 @@ export default {
   3706: "Nuevo tipo de misión, tras una primera ascensión: encadenar una racha arrolladora de 5 a 8 zonas, con dos cofres de recompensa.",
   3707: "Galgo",
   3708: "Corre sin cansarse nunca: tus rachas arrolladoras duran más.",
-  3709: "Nueva mascota, el «Galgo»: cada nivel da más plazo para prolongar una racha arrolladora y acelera el paso de tu héroe."
+  3709: "Nueva mascota, el «Galgo»: cada nivel da más plazo para prolongar una racha arrolladora y acelera el paso de tu héroe.",
+  3710: "¡Récord de racha arrolladora: {n} zona seguida!|¡Récord de racha arrolladora: {n} zonas seguidas!"
 };

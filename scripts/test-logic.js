@@ -1190,6 +1190,14 @@ test("fin d'un déferlement échu (it. 3559) : annoncée dès que le délai est 
   assert.deepEqual(got, [12]); assert.equal(g.R.surge, 0);
 });
 
+test("record de déferlement (it. 3567) : fêté à la fin de la série qui le bat, pas la première fois ni sans le battre", () => {
+  const g = new Game(freshState()); const got = []; g.on("surgeEnd", (e) => got.push([e.n, e.record]));
+  const run = (n) => { g.R.time += 1000; for (let i = 0; i < n; i++) { g.R.time += 1; g.surgeStep(10); } };
+  run(12); run(11); run(15); g.surgeEnd();
+  assert.deepEqual(got, [[12, false], [11, false], [15, true]]);
+  assert.equal(g.S.stats.bestSurge, 15);
+});
+
 test("Lévrier (it. 3562) : au niveau 10, +30 % de délai de déferlement et +10 % de vitesse de déplacement", () => {
   const g = new Game(freshState());
   g.S.pets.owned.greyhound = { lvl: 10, xp: 0 }; g.S.pets.active = "greyhound"; g.invalidateStats();
