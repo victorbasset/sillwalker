@@ -4,7 +4,13 @@ Tenu à jour par les itérations automatiques (it. 1386). Les décisions et les 
 détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 
-## Version 0.1.16 (en préparation)
+## Prochaine version 0.1.17 (en préparation)
+
+- Rien pour l'instant.
+
+## Version 0.1.16 (envoyée le 01/12 vers 17 h 48, it. 3648, devlog https://victor-basset.itch.io/sillwalker/devlog/1823057)
+
+- Fichiers dans Médias/dist-itch (SHA256-0.1.16.txt) ; les trois canaux itch.io en 0.1.16.
 
 - Récompenses : Déferlement (zones franchies d'affilée en moins de 40 s, après une ascension surtout : paliers 5, 10, 25, 50… fêtés, avec de l'or) ;
   81e succès, Raz-de-marée (25 zones d'affilée) ; course précédente rattrapée (après une ascension, bannière avec le temps mis contre celui d'avant) ;

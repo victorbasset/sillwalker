@@ -2,7 +2,7 @@
 
 Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Reprend les éditions « Quoi de neuf » parues depuis la
 0.1.15 (228 et suivantes), réduites aux nouveautés majeures (NEWS_RELEASES, news.js : RELEASE_0116, after: 227).
-BROUILLON préparé le 30/11 (it. 3526) : à compléter le 1er décembre avec les éditions parues dans la journée.
+Publié le 1er décembre 2026 vers 17 h 48 (it. 3648) : https://victor-basset.itch.io/sillwalker/devlog/1823057 (billet 1823057).
 
 ## Publication sur itch.io
 

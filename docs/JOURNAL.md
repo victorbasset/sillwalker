@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3648, suite) 0.1.16 ENVOYÉE (17 h 48) : construction à blanc (REF=v0.1.16, essai de l'AppImage : 2 monstres en 30 s), puis
+  itch-push.sh : canaux windows, linux, mac en 0.1.16 (butler status), fichiers et SHA256-0.1.16.txt dans Médias/dist-itch, devlog publié
+  (billet 1823057, couverture envoyée). Titre pris dans docs/devlog-0.1.16.md, celui du brouillon du 30/11 (« surges, Bestiary milestones and a
+  generous new elite ») : exact, laissé tel quel ; à l'avenir, relire le titre du devlog le jour de la sortie.
 - 2026-12-01 (it. 3648) Sortie 0.1.16 : package.json 0.1.16, RELEASE_0116 (9 nouveautés, 10 langues, after: 227 ; la 0.1.17 prendra after: 258),
   test-logic mis à jour, devlog-0.1.16.html (9 × 10 langues). Fenêtre de version capturée en fr et ru : « 1 000 » coupé en fin de ligne en français
   → espace insécable. npm test 465, lang-overflow all : aucun défaut, autotest 351/351.
