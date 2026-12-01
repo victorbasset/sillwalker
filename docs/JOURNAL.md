@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3550) Sortie 0.1.16 : brouillon docs/devlog-0.1.16.md complété des éditions 234-238 (Prodigue, Corne, pouvoirs, guilde et collection fêtés,
+  Chasseur de Prodigues, première victoire), avec une consigne de tri pour RELEASE_0116 (dix nouveautés majeures au plus). Jeu inchangé.
 - 2026-12-01 (it. 3549) « Quoi de neuf » 238 (Chasseur de Prodigues, première victoire saluée), 10 langues ; lang-overflow all : aucun défaut. npm test 451,
   autotest 351/351.
 - 2026-12-01 (it. 3548) Dix premières minutes : la toute première victoire d'une partie est saluée (bannière « ✦ Première victoire ! », pièces, son ;

@@ -22,4 +22,7 @@ BROUILLON préparé le 30/11 (it. 3526) : à compléter le 1er décembre avec le
 
 Nouveautés candidates pour RELEASE_0116 (éditions, indice) : 228·0 Déferlement et son compteur, 228·1 Raz-de-marée, 229·0 course précédente
 rattrapée, 229·1 Sablier du torrent, 230·0 paliers du Bestiaire fêtés et mis en avant, 231·0 quête des paliers, 231·1 Érudit et résumé
-d'absence, 232·0 or total fêté, 233·0 le Prodigue. Plus les éditions parues d'ici 18 h le 1er décembre.
+d'absence, 232·0 or total fêté, 233·0 le Prodigue, 234·0 Prodigue repérable / annoncé / pluie de pièces et son du Déferlement, 235·0 Corne du
+Prodigue, 236·0 nouveau pouvoir et rang de guilde fêtés, 237·0 emplacement complet de la collection, 238·0 Chasseur de Prodigues et première
+victoire. Trop pour dix lignes : garder les majeures (Déferlement, course rattrapée, paliers du Bestiaire, or total, Prodigue, Corne, pouvoirs et
+collection fêtés, succès) ; regrouper les petites. Plus les éditions parues d'ici 18 h le 1er décembre.
