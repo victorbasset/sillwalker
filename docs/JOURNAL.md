@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3637) mem-watch 10 min, panneau OUVERT : réel 624-642 Mo, plat (fin à 636) : pas de fuite. Au-dessus du repère de l'it. 2258 (580-610) ;
+  la mesure est bimodale (≈ +55 Mo d'une exécution à l'autre, CLAUDE.md) : à remesurer après la sortie contre l'ancien commit si le niveau inquiète. Jeu inchangé.
 - 2026-12-01 (it. 3636) Avant la sortie : --crawl en RUSSE sur la partie d'une SEMAINE : 970 clics en 35 s, aucune erreur. Jeu inchangé.
 - 2026-12-01 (it. 3635) Fugitif : jamais champion. Un champion (long à abattre : 52 % de défaites) aurait filé presque toujours avec son butin épique.
   game.js : la file retire l'affixe Fugitif d'un champion ; le Défi des champions le change en Furieux en promouvant une élite ; un champion n'a pas de
