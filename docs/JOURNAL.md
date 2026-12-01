@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3625) Sortie 0.1.16 : couverture du devlog faite d'avance (make.js update-0.1.16, étiquettes « Surges · A runaway elite · A new rare event ·
+  The Master's Hammer ») → steam/itch/cover-0.1.16.png. Reste pour 18 h 30 : version, RELEASE_0116, texte HTML du devlog, étiquette, envoi.
 - 2026-12-01 (it. 3624) Tour de sûreté avant la sortie : --crawl sur la partie de FIN de partie : 695 clics en 29 s, aucune erreur ; FUZZ_BASE=fin save-fuzz :
   ok balayage (1246 corruptions). Jeu inchangé.
 - 2026-12-01 (it. 3623) « Quoi de neuf » 254 (retour d'expédition fêté ; réplique du héros face au Fugitif), 10 langues ; lang-overflow all : aucun défaut.
