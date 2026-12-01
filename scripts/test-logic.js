@@ -45,6 +45,7 @@ import * as M_classes_js from "../src/renderer/game/classes.js";
 import * as M_talents_js from "../src/renderer/game/talents.js";
 import * as M_shop_js from "../src/renderer/game/shop.js";
 import * as M_quests_js from "../src/renderer/game/quests.js";
+import * as M_quests_js_3599 from "../src/renderer/game/quests.js";
 import * as M_data_js_3534 from "../src/renderer/game/data.js";
 import * as M_powers_3538 from "../src/renderer/game/powers.js";
 import * as M_codex_3543 from "../src/renderer/game/codex.js";
@@ -1371,6 +1372,20 @@ test("Marteau du maître (it. 3584) : un objet trouvé sur quatre environ arrive
   for (let i = 0; i < 400; i++) { g.S.bag = []; g.R.mon = g.makeMonster(false); g.R.events.bounty = 30; g.killMonster(); }
   const up = got.filter((p) => p >= 1).length / got.length;
   assert.ok(got.length > 300 && up > 0.15 && up < 0.4, "part forgée : " + up.toFixed(2) + " sur " + got.length);
+});
+
+test("quête « forger jusqu’à +10 » (it. 3599) : après un premier +10 ; avancée par la forge et par la forge automatique", () => {
+  const { QUEST_TEMPLATES: QUEST_KINDS } = M_quests_js_3599;
+  const g = new Game(freshState()); g.S.gold = 1e30;
+  assert.ok(!QUEST_KINDS.forgemax.ok(g.S)); g.S.stats.forgeMax = 1; assert.ok(QUEST_KINDS.forgemax.ok(g.S));
+  g.S.quests.slots = [{ kind: "forgemax", goal: 1, progress: 0, reward: { gold: 1 } }];
+  const it = { ...g.newItem(0, "weapon"), plus: 9 }; g.S.bag = [it]; assert.ok(g.forge(it));
+  assert.equal(g.S.quests.slots[0].progress, 1); assert.equal(g.S.stats.forgeMax, 2);
+  // forge automatique (Maître de forge) : comptée et fêtée aussi
+  const h = new Game(freshState()); h.S.gold = 1e30; h.S.unlocks.masterForge = true; h.S.settings.autoForge = true; let got = 0; h.on("forgeMax", () => got++);
+  for (const k of Object.keys(h.S.equip)) h.S.equip[k] = null;
+  const w = { ...h.newItem(0), plus: 9 }; h.S.equip[w.slot] = w; h.invalidateStats();
+  h.autoForge(); assert.equal(w.plus, 10); assert.equal(got, 1); assert.equal(h.S.stats.forgeMax, 1);
 });
 
 test("Fête des familiers (it. 3318) : expérience du familier ×10, seulement avec un familier qui peut encore monter", () => {

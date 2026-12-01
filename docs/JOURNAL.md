@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3599) Contenu : 27e sorte de quête, « Forger un objet jusqu'à +10 » (quests.js forgemax : après un premier +10 ; 2 coffres et de l'or ; icône
+  enclume étoilée). game.js forgeMaxCheck commun à la forge et à la FORGE AUTOMATIQUE (Maître de forge) : avant, un +10 de la forge automatique n'était ni
+  fêté, ni compté (succès Maître de l'enclume, it. 3582). Page du magasin (27 quêtes, 10 langues), checklist, README, Pour Victor. Test (les deux forges).
+  10 langues. npm test 462, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3598) « Quoi de neuf » 249 (familier qui se réjouit ; sons de la forge +10 et du record de déferlement), 10 langues ; lang-overflow all :
   aucun défaut. npm test 461, autotest 351/351.
 - 2026-12-01 (it. 3597) Bande : le familier se réjouit des grands moments (strip.js petJoy : trois bonds de 6 px en 1,2 s) : jackpot, coffre, pépite attrapée,

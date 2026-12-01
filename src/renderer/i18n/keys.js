@@ -3735,5 +3735,6 @@ export const KEYS = [
   "Jour du torrent : on ne s’arrête plus, zone après zone !",
   "Nouvelle bénédiction du jour, le « Jour du torrent » : délai des déferlements +100 %, et leurs paliers rapportent deux fois plus d’or.",
   "Ton familier se réjouit des grands moments : trois petits bonds pour un coffre, un jackpot, un record, un palier…",
-  "Un objet forgé à +10 et un record de déferlement ont maintenant leur son."
+  "Un objet forgé à +10 et un record de déferlement ont maintenant leur son.",
+  "Forger un objet jusqu’à +10"
 ];

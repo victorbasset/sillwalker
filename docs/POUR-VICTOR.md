@@ -16,7 +16,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   Maître de l'enclume ; 33e pouvoir légendaire, le Marteau du maître (objets trouvés parfois déjà forgés) ; 23e bénédiction du jour, le
   Jour du torrent (premier le 07/12).
 - Steam (si déjà saisi) : page du magasin à 14 sortes d'élites.
-- Steam (si déjà saisi) : page du magasin à 26 sortes de quêtes (avec la quête du déferlement).
+- Steam (si déjà saisi) : page du magasin à 27 sortes de quêtes (avec la quête du déferlement et celle de la forge à +10).
 - Steam (si déjà saisi) : page du magasin à 23 événements rares (avec la Battue).
 - Steam (si déjà saisi) : créer les succès SURGE_25, BESTIARY_TIERS_100, LAVISH_25 et FORGE_MAX_10 (84 succès) et téléverser leurs icônes.
 

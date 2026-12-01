@@ -2605,5 +2605,6 @@ export default {
   3730: "Dia da torrente: agora não paramos mais, zona após zona!",
   3731: "Nova bênção do dia, o “Dia da torrente”: avalanches com +100 % de prazo, e seus marcos rendem o dobro de ouro.",
   3732: "Seu mascote comemora os grandes momentos: três pulinhos por um baú, um jackpot, um recorde, um marco…",
-  3733: "Um item forjado até +10 e um recorde de avalanche agora têm seu som."
+  3733: "Um item forjado até +10 e um recorde de avalanche agora têm seu som.",
+  3734: "Forjar um item até +10"
 };

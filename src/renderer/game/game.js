@@ -1879,9 +1879,17 @@ export class Game {
     this.invalidateStats();
     this.questProgress("forge", 1);
     this.log(tx("Forge : ") + itemName(it) + tx(" passe à +") + it.plus + cend());
-    if (it.plus >= MAX_PLUS) { this.S.stats.forgeMax = (+this.S.stats.forgeMax || 0) + 1; this.emit("forgeMax", { name: itemName(it) }); } // (it. 3579) objet au maximum : fêté ; (it. 3582) compté
+    this.forgeMaxCheck(it);
     this.changed();
     return true;
+  }
+
+  /** (it. 3579) objet arrivé à +10 par la forge : fêté ; (it. 3582) compté (succès) ; (it. 3599) quête, et aussi par la forge automatique. */
+  forgeMaxCheck(it) {
+    if (!it || it.plus < MAX_PLUS) return;
+    this.S.stats.forgeMax = (+this.S.stats.forgeMax || 0) + 1;
+    this.questProgress("forgemax", 1);
+    this.emit("forgeMax", { name: itemName(it) });
   }
 
   /** Objets du sac qui n'améliorent pas le héros (les légendaires sont toujours gardés). */
@@ -2257,6 +2265,7 @@ export class Game {
     best.plus++;
     this.invalidateStats();
     this.questProgress("forge", 1);
+    this.forgeMaxCheck(best); // (it. 3599) la forge automatique aussi : comptée, fêtée
     if (!this._quiet) this.log(tx("Maître de forge : {0} passe à +{1}.", { 0: itemName(best), 1: best.plus }));
     this.changed();
     return best;
