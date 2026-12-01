@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3560) « Quoi de neuf » 240 (quête du déferlement), 10 langues ; lang-overflow all : aucun défaut. npm test 454, autotest 351/351.
 - 2026-12-01 (it. 3559) Fin du Déferlement : annoncée dès que le délai est dépassé (vérifié à chaque pas de jeu), au lieu d'attendre le passage de zone
   suivant quand le héros piétine sans être vaincu (limite notée à l'it. 3555). Test ; npm test 454, autotest 351/351, simulate.js 8 h normale.
 - 2026-12-01 (it. 3558) Capture de la carte de la quête « déferlement » (it. 3557, absente de dev-data donc des mesures automatiques) en allemand et en

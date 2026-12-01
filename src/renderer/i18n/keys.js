@@ -3707,5 +3707,6 @@ export const KEYS = [
   "Nouveau succès : « Chasseur de Prodigues (25 prodigues) ». Et pour les nouveaux venus, la toute première victoire est saluée sur la bande.",
   "Fin du déferlement : {n} zone d’affilée|Fin du déferlement : {n} zones d’affilée",
   "Déferlement : dès 10 zones d’affilée, ton héros s’entoure d’un halo bleu, et la fin d’une belle série est annoncée (« Fin du déferlement : 32 zones d’affilée »).",
-  "Enchaîner un déferlement de {0} zones"
+  "Enchaîner un déferlement de {0} zones",
+  "Nouvelle sorte de quête, après une première ascension : enchaîner un déferlement de 5 à 8 zones, récompensé par deux coffres."
 ];
