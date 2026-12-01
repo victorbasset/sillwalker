@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3545) Résumé d'absence : « ★ Nouveaux pouvoirs légendaires : N » (découverts pendant l'absence, fêtés en jeu depuis l'it. 3538 mais
+  muets hors ligne). Pire cas du résumé complété (lang-overflow, autotest) : lang-overflow all, aucun défaut. Test ; 10 langues ; npm test 449,
+  autotest 351/351.
 - 2026-12-01 (it. 3544) Contrôle après les nouveautés depuis l'it. 3510 (Prodigue, Corne, Statistiques, Bestiaire, collection) : --crawl en russe et en
   japonais, 532 et 518 clics, aucune erreur ; save-fuzz sur la partie de fin de partie : ok (1246 corruptions). Jeu inchangé.
 - 2026-12-01 (it. 3543) Collection d'objets : quand tous les types d'un emplacement sont trouvés (12 armes, 8 casques, 7 armures, 5 bottes, 4 gants,

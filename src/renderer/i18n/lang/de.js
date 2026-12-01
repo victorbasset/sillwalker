@@ -2568,5 +2568,6 @@ export default {
   3693: "Neue Kraft: {0} ({1} / {2})!",
   3694: "Gilde: Rang {0}, {1}!",
   3695: "Gefeierte Momente: Jede neu entdeckte legendäre Kraft (mit deiner Sammlung, „12 / 32“) und jeder neue Gildenrang bekommen jetzt ihr eigenes Banner auf der Leiste.",
-  3696: "Gegenstandssammlung: {0} komplett!"
+  3696: "Gegenstandssammlung: {0} komplett!",
+  3697: "Neue legendäre Kräfte"
 };

@@ -1671,7 +1671,7 @@ export class Game {
     const dropsRaw = kills * DROP_CHANCE * earlyPace(S) * (1 + (hs.drop + BUFF_EFFECTS.luck.drop * share("luck")) / 100) * 0.3;
     const drops = Math.min(30, Math.floor(dropsRaw) + (rand() < dropsRaw % 1 ? 1 : 0));
     // (it. 3463) objets parfaits trouvés pendant l'absence : comptés pour le résumé, sans bannière ni son au retour (_offline)
-    const perfects0 = +S.stats.perfects || 0; this._offline = true;
+    const perfects0 = +S.stats.perfects || 0, powers0 = powersFound(S); this._offline = true; // (it. 3545) pouvoirs découverts pendant l'absence
     const grounded0 = +S.stats.grounded || 0; // (it. 2567) tout ce qui reste au sol pendant l'absence (coffres compris), pas seulement le butin des combats
     let best = -1, bestItem = null, onGround = 0, bestLost = null; // (it. 2523) bestLost : le plus rare ni gardé (sol, vente auto)
     // (it. 1730) chaque Poupouce vaincu pendant l'absence laisse aussi son objet légendaire
@@ -1745,6 +1745,7 @@ export class Game {
     const summary = {
       perfects: Math.max(0, (+S.stats.perfects || 0) - perfects0),
       beastTiers, // (it. 3509)
+      powers: Math.max(0, powersFound(S) - powers0), // (it. 3545)
       seconds: sec, duration: durText(sec), zone: zoneName(S.zone),
       // (it. 3257) l'absence a traversé minuit : le résumé annonce la bénédiction du nouveau jour
       newDay: new Date(Date.now() - sec * 1000).toDateString() !== new Date().toDateString(),

@@ -3698,5 +3698,6 @@ export const KEYS = [
   "Nouveau pouvoir : {0} ({1} / {2}) !",
   "Guilde : rang {0}, {1} !",
   "Moments fêtés : chaque nouveau pouvoir légendaire découvert (avec ta collection, « 12 / 32 ») et chaque nouveau rang de la guilde ont maintenant leur bannière sur la bande.",
-  "Collection d’objets : {0} au complet !"
+  "Collection d’objets : {0} au complet !",
+  "Nouveaux pouvoirs légendaires"
 ];

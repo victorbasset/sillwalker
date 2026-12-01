@@ -1142,6 +1142,13 @@ test("collection d'objets (it. 3543) : le dernier type d'un emplacement trouvé 
   assert.equal(got.filter((x) => x === "weapon").length, 1, "une seule fois");
 });
 
+test("absence (it. 3545) : les pouvoirs légendaires découverts pendant l'absence sont comptés dans le résumé", () => {
+  const g = new Game(freshState()); g.S.zone = g.S.best = 30; g.S.powersSeen = {};
+  const sum = g.applyOffline(8 * 3600);
+  assert.equal(sum.powers, M_codex_3543.powersFound(g.S), "tous ceux trouvés pendant l'absence : " + sum.powers);
+  assert.ok(typeof sum.powers === "number");
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));
