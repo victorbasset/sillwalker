@@ -2573,5 +2573,6 @@ export default {
   3698: "Coleção de itens: encontrar todos os tipos de um espaço (todas as armas, todos os elmos…) é comemorado na faixa. O resumo da ausência também conta os poderes lendários descobertos.",
   3699: "Caçador de Pródigos (25 pródigos)",
   3700: "Primeira vitória!",
-  3701: "Menos um! O ouro e o espólio caem sozinhos."
+  3701: "Menos um! O ouro e o espólio caem sozinhos.",
+  3702: "Nova conquista: “Caçador de Pródigos (25 pródigos)”. E para quem está começando, a primeira vitória é comemorada na faixa."
 };

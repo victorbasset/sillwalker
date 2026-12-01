@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3549) « Quoi de neuf » 238 (Chasseur de Prodigues, première victoire saluée), 10 langues ; lang-overflow all : aucun défaut. npm test 451,
+  autotest 351/351.
 - 2026-12-01 (it. 3548) Dix premières minutes : la toute première victoire d'une partie est saluée (bannière « ✦ Première victoire ! », pièces, son ;
   4 s plus tard le héros : « Et d'un ! L'or et le butin tombent tout seuls. »). Vérifié sur une partie neuve en français : victoire à 4-6 s, bannière
   affichée ; la réplique s'affiche à 1920 px, à 1280 px la règle de l'it. 2797 la tait (pas de place à côté des barres de vie au tout début), la

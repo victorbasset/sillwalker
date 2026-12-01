@@ -2573,5 +2573,6 @@ export default {
   3698: "Colección de objetos: encontrar todos los tipos de una ranura (todas las armas, todos los cascos…) se celebra en la franja. El resumen de ausencia también cuenta los poderes legendarios descubiertos.",
   3699: "Cazador de Pródigos (25 pródigos)",
   3700: "¡Primera victoria!",
-  3701: "¡Uno menos! El oro y el botín caen solos."
+  3701: "¡Uno menos! El oro y el botín caen solos.",
+  3702: "Nuevo logro: «Cazador de Pródigos (25 pródigos)». Y para los recién llegados, la primerísima victoria se celebra en la franja."
 };

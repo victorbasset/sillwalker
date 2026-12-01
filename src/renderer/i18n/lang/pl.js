@@ -2573,5 +2573,6 @@ export default {
   3698: "Kolekcja przedmiotów: znalezienie wszystkich typów danego miejsca (wszystkie bronie, wszystkie hełmy…) jest świętowane na pasku. Podsumowanie nieobecności liczy też odkryte legendarne moce.",
   3699: "Łowca Hojnych (25 hojnych)",
   3700: "Pierwsze zwycięstwo!",
-  3701: "Jeden z głowy! Złoto i łupy spadają same."
+  3701: "Jeden z głowy! Złoto i łupy spadają same.",
+  3702: "Nowe osiągnięcie: „Łowca Hojnych (25 hojnych)”. A dla nowicjuszy pierwsze zwycięstwo jest świętowane na pasku."
 };
