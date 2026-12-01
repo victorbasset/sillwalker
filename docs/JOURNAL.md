@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3612) Mage 12 h sur 4 graines (7/3/11/21) : 59 60 65 63, moyenne 61,8 : sa plage habituelle (le plus bas des héros, 61-65). Pas de réglage.
 - 2026-12-01 (it. 3611) REVUE GÉNÉRALE. Perf (copie neuve de dev-data) : bande 19,3 %, panneau 19,1 %, mini 5,3 %, icône 0,5 % (stable). simulate.js 12 h :
   guerrier 65, mage 59, rôdeur 65 ; aucune erreur (mage 59 : une graine, bruit ±4 ; hero-table it. 3578 : mage 65,3). Captures de l'Ascension de la fin de
   partie à 1280 px (es, zh, ru) : rien de coupé, pluriels justes. Texte espagnol de la partie d'une semaine : aucun mot français (« Se une » = espagnol).
