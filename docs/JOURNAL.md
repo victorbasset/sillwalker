@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3638) Mémoire panneau ouvert : la 0.1.15 (worktree, même dev-data) mesure 614-626 Mo, plate ; la version du jour 624-642 Mo (it. 3637) :
+  ≈ +12 Mo, dans le bruit (bimodale ±55 Mo). Le niveau au-dessus du repère de l'it. 2258 vient de l'état de la machine, pas des ajouts. Jeu inchangé.
 - 2026-12-01 (it. 3637) mem-watch 10 min, panneau OUVERT : réel 624-642 Mo, plat (fin à 636) : pas de fuite. Au-dessus du repère de l'it. 2258 (580-610) ;
   la mesure est bimodale (≈ +55 Mo d'une exécution à l'autre, CLAUDE.md) : à remesurer après la sortie contre l'ancien commit si le niveau inquiète. Jeu inchangé.
 - 2026-12-01 (it. 3636) Avant la sortie : --crawl en RUSSE sur la partie d'une SEMAINE : 970 clics en 35 s, aucune erreur. Jeu inchangé.
