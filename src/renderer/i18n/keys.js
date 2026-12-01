@@ -3745,5 +3745,6 @@ export const KEYS = [
   "Nouvelle élite, le « Fugitif » : il s’enfuit au bout de 15 secondes de combat (prévenu 5 secondes avant) ; vaincu à temps, il laisse un objet rare ou mieux et trois fois plus d’or.",
   "Attrapé !",
   "Rattrapeur (25 fugitifs attrapés)",
-  "Le Fugitif attrapé à temps : « Attrapé ! » sur la bande et en mode mini ; et un nouveau succès, « Rattrapeur (25 fugitifs attrapés) »."
+  "Le Fugitif attrapé à temps : « Attrapé ! » sur la bande et en mode mini ; et un nouveau succès, « Rattrapeur (25 fugitifs attrapés) ».",
+  "Un gobelin doré ou un Fugitif qui s’enfuit détale vraiment, dos tourné vers la droite, au lieu de tomber comme un vaincu (bande et mode mini)."
 ];

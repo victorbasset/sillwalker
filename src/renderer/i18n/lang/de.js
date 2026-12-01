@@ -2615,5 +2615,6 @@ export default {
   3740: "Neue Elite, „Flüchtig“: Sie flieht nach 15 Sekunden Kampf (5 Sekunden vorher gewarnt); rechtzeitig besiegt, hinterlässt sie einen seltenen oder besseren Gegenstand und dreimal so viel Gold.",
   3741: "Erwischt!",
   3742: "Fänger (25 Flüchtige erwischt)",
-  3743: "Der Flüchtige rechtzeitig erwischt: „Erwischt!“ auf der Leiste und im Mini-Modus; und ein neuer Erfolg, „Fänger (25 Flüchtige erwischt)“."
+  3743: "Der Flüchtige rechtzeitig erwischt: „Erwischt!“ auf der Leiste und im Mini-Modus; und ein neuer Erfolg, „Fänger (25 Flüchtige erwischt)“.",
+  3744: "Ein fliehender Goldkobold oder Flüchtiger rennt jetzt wirklich davon, mit dem Rücken zu dir nach rechts, statt wie ein Besiegter umzufallen (Leiste und Mini-Modus)."
 };

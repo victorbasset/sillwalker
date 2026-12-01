@@ -2615,5 +2615,6 @@ export default {
   3740: "New elite, the “Runaway”: it flees after 15 seconds of combat (with a 5-second warning); beaten in time, it leaves a rare or better item and three times the gold.",
   3741: "Caught!",
   3742: "Catcher (25 Runaways caught)",
-  3743: "The Runaway caught in time: “Caught!” on the strip and in mini mode; and a new achievement, “Catcher (25 Runaways caught)”."
+  3743: "The Runaway caught in time: “Caught!” on the strip and in mini mode; and a new achievement, “Catcher (25 Runaways caught)”.",
+  3744: "A fleeing Golden Goblin or Runaway now really runs off, back turned, to the right, instead of falling like a beaten foe (strip and mini mode)."
 };
