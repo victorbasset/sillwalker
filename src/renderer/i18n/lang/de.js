@@ -2646,5 +2646,8 @@ export default {
   3771: "Neuer Erfolg, „Abrissbirne (1.000 zermalmte Monster)“; zermalmte und ausgelöschte Monster werden in der Statistik gezählt.",
   3772: "Auslöschungsrekord: ×{0}!",
   3773: "Größter übermäßiger Schlag",
-  3774: "{n} Monster zermalmen|{n} Monster zermalmen"
+  3774: "{n} Monster zermalmen|{n} Monster zermalmen",
+  3775: "Ein ausgelöschtes Monster zeigt, um wie viel der Schlag seine LP übertraf (×312 …); der größte Schlag wird zum Rekord und gefeiert, wenn er übertroffen wird.",
+  3776: "Neue Quest: Monster zermalmen, angeboten, wenn dein Held seine Zone überrollt.",
+  3777: "Fairere Quests: Bestiarium-Stufen und Sturmlauf werden nur angeboten, wenn sie machbar sind (sie hingen manchmal stundenlang fest)."
 };

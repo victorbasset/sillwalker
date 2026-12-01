@@ -2646,5 +2646,8 @@ export default {
   3771: "Nuevo logro, «Demoledor (1000 pulverizados)»; los monstruos pulverizados y aniquilados se cuentan en las Estadísticas.",
   3772: "¡Récord de aniquilación: ×{0}!",
   3773: "Mayor golpe desmesurado",
-  3774: "Pulverizar {n} monstruo|Pulverizar {n} monstruos"
+  3774: "Pulverizar {n} monstruo|Pulverizar {n} monstruos",
+  3775: "Un monstruo aniquilado muestra cuánto superó el golpe sus PV (×312…); el golpe más grande se convierte en un récord, celebrado cuando se supera.",
+  3776: "Nueva misión: pulverizar monstruos, propuesta cuando tu héroe arrasa su zona.",
+  3777: "Misiones más justas: los hitos del Bestiario y las rachas arrolladoras solo se proponen cuando se pueden cumplir (a veces se quedaban atascadas horas)."
 };

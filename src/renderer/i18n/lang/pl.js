@@ -2646,5 +2646,8 @@ export default {
   3771: "Nowe osiągnięcie, „Burzyciel (1000 zmiażdżonych potworów)”; zmiażdżone i unicestwione potwory są liczone w Statystykach.",
   3772: "Rekord unicestwienia: ×{0}!",
   3773: "Największy miażdżący cios",
-  3774: "Zmiażdż {n} potwora|Zmiażdż {n} potwory|Zmiażdż {n} potworów"
+  3774: "Zmiażdż {n} potwora|Zmiażdż {n} potwory|Zmiażdż {n} potworów",
+  3775: "Unicestwiony potwór pokazuje, ile razy cios przekroczył jego PŻ (×312…); największy cios staje się rekordem, świętowanym, gdy zostanie pobity.",
+  3776: "Nowe zadanie: miażdżenie potworów, proponowane, gdy twój bohater rozgramia swoją strefę.",
+  3777: "Uczciwsze zadania: progi Bestiariusza i szarże są proponowane tylko wtedy, gdy da się je wykonać (czasem utykały na wiele godzin)."
 };

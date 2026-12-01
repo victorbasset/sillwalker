@@ -2646,5 +2646,8 @@ export default {
   3771: "Nova conquista, “Demolidor (1000 monstros pulverizados)”; os monstros pulverizados e aniquilados são contados nas Estatísticas.",
   3772: "Recorde de aniquilação: ×{0}!",
   3773: "Maior golpe descomunal",
-  3774: "Pulverizar {n} monstro|Pulverizar {n} monstros"
+  3774: "Pulverizar {n} monstro|Pulverizar {n} monstros",
+  3775: "Um monstro aniquilado mostra quanto o golpe superou seus PV (×312…); o maior golpe vira um recorde, comemorado quando é batido.",
+  3776: "Nova missão: pulverizar monstros, proposta quando seu herói está esmagando a zona.",
+  3777: "Missões mais justas: os marcos do Bestiário e as avalanches só são propostos quando dá para cumpri-los (às vezes ficavam travados por horas)."
 };

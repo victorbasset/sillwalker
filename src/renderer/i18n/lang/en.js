@@ -2646,5 +2646,8 @@ export default {
   3771: "New achievement, “Wrecker (1,000 monsters smashed)”; smashed and annihilated monsters are counted in the Statistics.",
   3772: "Annihilation record: ×{0}!",
   3773: "Biggest overwhelming blow",
-  3774: "Smash {n} monster|Smash {n} monsters"
+  3774: "Smash {n} monster|Smash {n} monsters",
+  3775: "An annihilated monster shows how far the blow exceeded its HP (×312…); the biggest blow becomes a record, celebrated when it's beaten.",
+  3776: "New quest: smash monsters, offered when your hero is crushing their zone.",
+  3777: "Fairer quests: Bestiary milestones and surges are only offered when they can be done (they sometimes stayed stuck for hours)."
 };

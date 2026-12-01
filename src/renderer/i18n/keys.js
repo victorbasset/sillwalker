@@ -3776,5 +3776,8 @@ export const KEYS = [
   "Nouveau succès, « Démolisseur (1 000 monstres pulvérisés) » ; les monstres pulvérisés et anéantis sont comptés dans les Statistiques.",
   "Record d’anéantissement : ×{0} !",
   "Plus gros coup démesuré",
-  "Pulvériser {n} monstre|Pulvériser {n} monstres"
+  "Pulvériser {n} monstre|Pulvériser {n} monstres",
+  "Un monstre anéanti montre de combien le coup a dépassé ses PV (×312…) ; le plus gros coup devient un record, fêté quand il est battu.",
+  "Nouvelle quête : pulvériser des monstres, proposée quand ton héros écrase sa zone.",
+  "Quêtes plus justes : les paliers du Bestiaire et le déferlement ne sont proposés que lorsqu’ils sont faisables (ils restaient parfois bloqués des heures)."
 ];

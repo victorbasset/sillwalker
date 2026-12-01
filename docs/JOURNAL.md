@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3662) « Quoi de neuf » 260 (multiplicateur et record d'anéantissement, quête Pulvériser, quêtes proposées seulement quand faisables),
+  10 langues ; termes « déferlement » et « paliers du Bestiaire » alignés sur ceux du jeu dans 8 langues (es racha arrolladora, de Sturmlauf, ja 快進撃…).
+  Chasses (idée P3 de l'it. 2869) laissées : « à proposer à Victor avant de changer ». lang-overflow all : aucun défaut ; npm test 468, autotest 351/351.
 - 2026-12-01 (it. 3661) REVUE GÉNÉRALE : perf:linux bande 19,4 %, panneau 19,1 %, mini 5,3 %, icône 0,5 % (inchangés) ; balance.mjs 12 v0.1.16 : 64,7 /
   64,8, écart +0,1 (par héros, trajectoires changées par les tirages de quêtes : bruit) ; capture Quêtes ru et de à 1366 px avec la quête « Pulvériser »
   (pluriel russe « 15 монстров », icône marteau). Jeu inchangé.
