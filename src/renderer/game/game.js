@@ -2604,7 +2604,7 @@ export class Game {
       if (R.events[id] <= 0) continue;
       R.events[id] -= dt;
       if (R.events[id] <= 0) {
-        R.events[id] = 0; this.eventReport(id); this.emit("eventEnd", { id }); this.changed();
+        R.events[id] = 0; const report = this.eventReport(id); this.emit("eventEnd", { id, report }); this.changed(); // (it. 3643) le bilan aussi sur la bande
         if (id === "starfall") R.starT = STAR.minS + rand() * (STAR.maxS - STAR.minS); // retour au rythme habituel
       }
     }
