@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3609) Autotest « une proie en meute s'écarte du prédateur voisin » (échecs isolés le 28/11 et à l'it. 3603) : rejoué 15 fois par mise en
+  scène, le second rat se posait à −3 px (positions par pas de 3 px), pile au seuil de −2,5 ; le comportement est bien là (le premier rat, collé à l'ours
+  de gauche, s'écarte de +13 px). Mesure changée : écart ENTRE les deux rats (chacun fuit l'ours de son côté), seuil −6 : −22 aux deux passages (marge
+  16 px). Jeu inchangé. npm test 463, autotest 351/351 (deux fois).
 - 2026-12-01 (it. 3608) Fugitif vaincu à temps : « Attrapé ! » sur la bande (strip.js, événement kill) et « 🎯 Attrapé ! » en mode mini. 10 langues.
   npm test 463, autotest 351/351.
 - 2026-12-01 (it. 3607) Mode mini : l'avertissement du Fugitif aussi (« 💨 Il va filer ! », mini.js fleeSoon). Capture en allemand. npm test 463, autotest 351/351.
