@@ -1257,6 +1257,8 @@ async function runSelfTest(strip) {
     for (const id of ["coin", "loot", "legendary", "level", "boss", "champion", "chest", "star", "quest", "ascend", "jackpot"]) await render("play-" + id, (s) => s.play(id));
     for (const n of [5, 25]) await render("play-surge-" + n, (s) => s.play("surge", n)); // (it. 3527)
     await render("play-forgeMax", (s) => s.play("forgeMax")); // (it. 3592)
+    await render("play-smash", (s) => s.play("smash")); // (it. 3652) coup démesuré
+    await render("play-annihilate", (s) => s.play("annihilate"));
     return out.join(" ") || "ok";
   } catch (e) { return "erreur " + e.message; } })()`);
   // (it. 1541) Musique : les 4 morceaux (assets/music/*.opus) se décodent, sans NaN ni saturation, à des volumes proches

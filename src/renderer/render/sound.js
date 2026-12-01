@@ -446,6 +446,10 @@ export class Sound {
       case "surge": { const big = extra >= 25; this.noise(0, big ? 0.5 : 0.35, 0.12, 900, 0.8); this.noise(0.12, big ? 0.4 : 0.25, 0.1, 2400, 0.8);
         [NOTES.E5, NOTES.A5, NOTES.E6].concat(big ? [NOTES.G6] : []).forEach((f, i) => this.tone(f, 0.18 + i * 0.06, 0.16, "triangle", 0.24, 0.15)); break; }
       case "boss": this.tone(110, 0, 0.35, "sawtooth", 0.35, 0.4); this.noise(0, 0.2, 0.3); break;
+      // (it. 3652) coup démesuré : choc sourd et souffle qui part (pulvérisé) ; anéanti : choc plus grave, souffle plus long, trois notes qui descendent
+      case "smash": this.tone(70, 0, 0.12, "sine", 0.32, 0.25); this.noise(0, 0.05, 0.22, 700); this.whoosh(0.03, 0.22, 2600, 500, 0.16, 1.2); break;
+      case "annihilate": this.tone(55, 0, 0.22, "sine", 0.36, 0.3); this.noise(0, 0.12, 0.26, 500); this.whoosh(0.04, 0.4, 3200, 300, 0.18, 1.2);
+        [NOTES.G5, NOTES.D5, 392].forEach((f, i) => this.tone(f, 0.12 + i * 0.07, 0.14, "square", 0.1, 0.2)); break;
       // (it. 3592) objet forgé à +10 : deux coups d'enclume clairs, puis un accord qui monte
       case "forgeMax": [0, 0.16].forEach((t) => { this.noise(t, 0.06, 0.18, 3500, 0.6); this.tone(NOTES.C6, t, 0.12, "square", 0.12, 0.3); });
         [NOTES.C5, NOTES.E5, NOTES.G5, NOTES.C6].forEach((f, i) => this.tone(f, 0.34 + i * 0.07, 0.22, "triangle", 0.22, 0.2)); break;
@@ -629,6 +633,8 @@ export class Sound {
     game.on("killStep", () => this.play("level")); // (it. 3464) victoire ronde
     game.on("streak", ({ n }) => this.play(n >= 100 ? "level" : "champion")); // (it. 3406) palier d'une série de victoires
     game.on("forgeMax", () => this.play("forgeMax")); // (it. 3592)
+    // (it. 3652) coup démesuré : « pulvérisé » 0,6 s au plus souvent (un déferlement en enchaîne), « anéanti » toujours
+    game.on("kill", ({ smash }) => { if (smash === 2) this.play("annihilate"); else if (smash && this.throttle("smash", 600)) this.play("smash"); });
     game.on("surgeEnd", ({ record }) => { if (record) this.play("surge", 25); }); // (it. 3593) record de déferlement battu : le son des grands paliers
     game.on("surge", ({ n }) => this.play("surge", n)); // (it. 3490) déferlement ; (it. 3527) son propre
     game.on("caughtUp", () => this.play("level")); // (it. 3498) course précédente rattrapée

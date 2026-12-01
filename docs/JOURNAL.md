@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3652) Son du coup démesuré (sound.js) : « pulvérisé » = choc sourd et souffle (0,6 s au plus souvent), « anéanti » = choc plus grave,
+  souffle long, trois notes qui descendent ; rendus par l'autotest (« son : tous les sons »). Il a attrapé NOTES.G4 inexistant (valeur non finie) :
+  392 Hz écrit en clair. npm test 466, autotest 351/351.
 - 2026-12-01 (it. 3651) REVUE GÉNÉRALE : perf:linux bande 19,3 %, panneau 19,1 %, mini 5,4 %, icône 0,5 % (normal) ; balance.mjs 12 v0.1.16 :
   64,7 / 64,7, écart +0,0 (le coup démesuré ne touche pas l'équilibre) ; --dump-text ru (dev-data et fin de partie) : rien de non traduit
   (« attributs » = repère de l'outil, Qa / Qi = abréviations des grands nombres) ; capture Statistiques en thème clair à 1366 px : lignes
