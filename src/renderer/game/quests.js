@@ -8,7 +8,7 @@ import { rand, pick } from "./util.js";
 import { eggsAllowed, fixQuestEgg } from "./tabs.js";
 import { classSpells, spellRank } from "./spells.js";
 import { PET_MAX_LVL } from "./pets.js";
-import { bestiaryTiersTotal } from "./bestiary.js";
+import { bestiaryTiersTotal, BESTIARY_TIERS } from "./bestiary.js";
 
 export const QUEST_SLOTS = 3;
 export const goldScale = (S) => 3 * Math.pow(1.25, Math.max(1, S.best) - 1); // or d'un monstre normal
@@ -146,8 +146,11 @@ export const QUEST_TEMPLATES = {
   },
   // (it. 3514) paliers du Bestiaire (10, 100, 1 000, 10 000 victoires d'un monstre, fêtés depuis l'it. 3506) : fréquents au début, plus
   // rares ensuite (≈ 4 par heure après 4 h) ; seulement après un premier palier
+  // (it. 3660) …et seulement si un palier est proche : au moins deux espèces des zones toutes proches (la zone et les 3 suivantes) à 100
+  // victoires au plus de leur prochain palier. En fin de partie, tous les monstres ont passé 1 000 ou 10 000 : la quête restait bloquée
+  // (quest-pace BASE=endgame ASCEND=1 : 0 sur 4 accomplies, non finies depuis 4 h 50)
   beast: {
-    ok: (S) => bestiaryTiersTotal(S) > 0,
+    ok: (S) => bestiaryTiersTotal(S) > 0 && beastTiersNear(S) >= 2,
     text: (q) => txn(q.goal, "Franchir {n} palier du Bestiaire|Franchir {n} paliers du Bestiaire"),
     make: (S) => ({ goal: randInt(1, 2), reward: { gold: Math.round(goldScale(S) * 120), potions: 2, egg: rand() < 0.2 } }),
   },
@@ -211,6 +214,16 @@ export const QUEST_TEMPLATES = {
     make: (S) => ({ goal: S.best + randInt(2, 3), reward: { chest: 3, egg: rand() < 0.4, shards: S.prestige.count > 0 ? 3 : 0 } }),
   },
 };
+/** (it. 3660) Espèces des zones proches (la zone et les 3 suivantes) à 100 victoires au plus de leur prochain palier du Bestiaire. */
+export function beastTiersNear(S, within = 100) {
+  const seen = new Set(); let n = 0;
+  for (let z = Math.max(1, S.zone || 1); z <= (S.zone || 1) + 3; z++) for (const k of zoneDef(z).monsters) {
+    if (seen.has(k)) continue; seen.add(k);
+    const kills = +((S.bestiary || {})[k]) || 0, next = BESTIARY_TIERS.find((t) => kills < t);
+    if (next != null && next - kills <= within) n++;
+  }
+  return n;
+}
 const WEIGHTS = { kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1, beast: 1, surge: 1, forgemax: 1, smash: 1 };
 
 /**

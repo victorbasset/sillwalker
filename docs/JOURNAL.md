@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3660) Quêtes bloquées, recherche systématique (quest-pace BASE=endgame / week ASCEND=1, 6 graines × 6 h ; le joueur simulé ne fait
+  qu'équiper et réclamer : transmuter, forger, +10, expédition, dépenser non jugeables). Paliers du Bestiaire : 0 sur 4 en fin de partie (non finies
+  depuis 4 h 50 : tous les monstres ont passé 1 000 ou 10 000) → proposée seulement si deux espèces des zones proches (zone et 3 suivantes) sont à
+  100 victoires au plus d'un palier (quests.js beastTiersNear). Après : fin de partie et semaine plus tirée ; partie neuve 12 h inchangée (6 sur 6,
+  21 min). Test. Restent : chasses (4/6 et 5/9, idée P3 de l'it. 2869), un objet parfait et un déferlement isolés. npm test 468.
 - 2026-12-01 (it. 3659) quest-pace.mjs : BASE=<sauvegarde> et ASCEND=1 (son joueur ne faisait jamais d'ascension : déferlement et pulvériser jamais
   mesurés), et « non finies depuis N min ». Il a montré deux quêtes BLOQUÉES (BASE=sixh ASCEND=1, 6 graines × 6 h) : déferlement 4 sur 6 non finies
   depuis 4 h 30, pulvériser 3 sur 5 depuis 4 h 20, tirées une fois la remontée finie. Déferlement : seulement si le record de la course est à 25 zones

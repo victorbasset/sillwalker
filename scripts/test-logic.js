@@ -1422,6 +1422,15 @@ test("coup démesuré (it. 3650) : pulvérisé à ≥ 10 fois les PV max, anéan
   assert.equal(bs, 0, "un boss n'est jamais pulvérisé"); assert.ok(!b.S.stats.smashes);
 });
 
+test("quête « paliers du Bestiaire » (it. 3660) : seulement si deux espèces des zones proches sont près d'un palier", () => {
+  const QT = M_quests_js.QUEST_TEMPLATES, { beastTiersNear } = M_quests_js;
+  const S = freshState(); S.zone = 5; const near = [...new Set([5, 6, 7, 8].flatMap((z) => zoneDef(z).monsters))];
+  S.bestiary = {}; for (const k of near) S.bestiary[k] = 10000; // tous les paliers franchis près d'ici
+  assert.equal(beastTiersNear(S), 0); assert.ok(!QT.beast.ok(S), "tous les paliers finis : pas proposée");
+  S.bestiary[near[1]] = 950; assert.ok(!QT.beast.ok(S), "une seule espèce proche : pas encore");
+  S.bestiary[near[2]] = 60; assert.equal(beastTiersNear(S), 2); assert.ok(QT.beast.ok(S), "deux espèces à 100 au plus d'un palier");
+});
+
 test("succès Démolisseur (it. 3653) : 1 000 monstres pulvérisés", () => {
   const S = freshState(); S.stats.smashes = 999;
   assert.ok(!reachedAchievements(S).includes("SMASH_1000")); assert.deepEqual(ACH_PROGRESS.SMASH_1000(S), [999, 1000]);
