@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3610) Pourquoi le second rat ne s'écartait que de −3 px dans la mise en scène de l'it. 3609 (le code annonce −8) : la copie gardait le record
+  de dev-data (57) en zone 30, et la règle « héros bien au-dessus de la zone » (it. 1976 : craintifs à +12 px, dos tourné) s'ajoutait à la fuite devant
+  l'ours (dx × 0,5 − 9) : 12 × 0,5 − 9 = −3. Pas un défaut ; l'autotest fixe le record à 30. La nouvelle mesure (écart entre les deux rats) reste plus sûre.
+  Jeu inchangé.
 - 2026-12-01 (it. 3609) Autotest « une proie en meute s'écarte du prédateur voisin » (échecs isolés le 28/11 et à l'it. 3603) : rejoué 15 fois par mise en
   scène, le second rat se posait à −3 px (positions par pas de 3 px), pile au seuil de −2,5 ; le comportement est bien là (le premier rat, collé à l'ours
   de gauche, s'écarte de +13 px). Mesure changée : écart ENTRE les deux rats (chacun fuit l'ours de son côté), seuil −6 : −22 aux deux passages (marge
