@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3572) Ascension : au survol du nombre d'éclats de « Ascension maintenant », ce qu'ils ajouteront à la Lueur stellaire (« Lueur stellaire en
+  plus : +4 758 % attaque, +4 758 % points de vie, +1 586 % or trouvé. ») : l'ascension promise en puissance, pas seulement en éclats. D'abord en ligne
+  visible : lang-overflow faisait défiler l'Ascension à 1280 px (fr, es, pt… ascension=18) ; passée en bulle. 10 langues ; captures fr, ru, ja et de la bulle.
+  npm test 456, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3571) REVUE GÉNÉRALE. Perf : bande 19,2 %, panneau 19,0 %, mini 5,4 %, icône 0,5 % (stable). simulate.js 12 h : paladin 65, nécromancien 62,
   moine 65 ; aucune erreur. Captures des Statistiques à 1280 px en allemand, coréen, portugais (record de déferlement, course précédente) : rien de coupé.
   Texte coréen de la fin de partie : aucun mot non traduit (« attributs » = repère de section de --dump-text ; HP, Qa, Lv voulus).

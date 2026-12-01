@@ -3713,5 +3713,6 @@ export const KEYS = [
   "Il file sans jamais s’essouffler : tes déferlements durent plus longtemps.",
   "Nouveau familier, le « Lévrier » : chaque niveau allonge le délai pour prolonger un déferlement et accélère le pas de ton héros.",
   "Record de déferlement : {n} zone d’affilée !|Record de déferlement : {n} zones d’affilée !",
-  "Battre ton record de déferlement est fêté : bannière dorée à la fin de la série, ligne au Journal et moment en mode mini."
+  "Battre ton record de déferlement est fêté : bannière dorée à la fin de la série, ligne au Journal et moment en mode mini.",
+  "Lueur stellaire en plus :"
 ];

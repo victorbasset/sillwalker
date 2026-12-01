@@ -2583,5 +2583,6 @@ export default {
   3708: "Corre sin cansarse nunca: tus rachas arrolladoras duran más.",
   3709: "Nueva mascota, el «Galgo»: cada nivel da más plazo para prolongar una racha arrolladora y acelera el paso de tu héroe.",
   3710: "¡Récord de racha arrolladora: {n} zona seguida!|¡Récord de racha arrolladora: {n} zonas seguidas!",
-  3711: "Batir tu récord de racha arrolladora se celebra: estandarte dorado al final de la serie, línea en el Diario y momento en el modo mini."
+  3711: "Batir tu récord de racha arrolladora se celebra: estandarte dorado al final de la serie, línea en el Diario y momento en el modo mini.",
+  3712: "Brillo estelar extra:"
 };

@@ -1,6 +1,6 @@
 // Onglet Ascension : recommencer plus fort (éclats d'étoile -> constellations).
 import { npcHTML } from "../npc.js";
-import { t as tx, txn, fsp, csep, colon } from "../../i18n/index.js";
+import { t as tx, txn, fsp, csep, colon, cend } from "../../i18n/index.js";
 import { CLASSES, canPartner, duoSynergy } from "../../game/classes.js";
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, SPECIAL_EFFECTS, constellationCost, shardsFor, glowEffects, GLOW_PER_SHARD } from "../../game/prestige.js";
 import { describeEffects } from "../../game/talents.js";
@@ -55,7 +55,8 @@ export class AscensionTab {
           const syn = duoSynergy(next, pick);
           return `<br>${tx("Compagnon de la prochaine aventure :")} <b>${esc(CLASSES[pick].name)}</b>${syn ? ` <span class="synergy-on">✦ ${esc(tx(syn.name))}</span>` : ""}`; })()}</p>
       ${can
-        ? `<p>${tx("Ascension maintenant :")} <b class="gold">${txn(gain, "+{n} éclat|+{n} éclats")}</b>${starDay ? ` <span class="starday" title="${esc(starDay.name + colon() + starDay.desc)}">${starDay.icon}</span>` : ""} ${tx(recordZone(S) > S.best ? "(zone {0} atteinte pendant cette course). En zone {1} : +{2}." : "(record zone {0}). En zone {1} : +{2}.", { 0: S.best, 1: nextZone + 4, 2: fmtFull(g.shardsAt(nextZone + 4)) })}</p>
+        ? `<p>${tx("Ascension maintenant :")} <b class="gold"${gain > 0 ? ` title="${esc(tx("Lueur stellaire en plus :") + " " + describeEffects(Object.fromEntries(Object.entries(GLOW_PER_SHARD).map(([k, v]) => [k, v * gain]))) + cend())}"` /* (it. 3572) ce que l'ascension rapporte en puissance, au survol */ : ""}>${txn(gain, "+{n} éclat|+{n} éclats")}</b>${starDay ? ` <span class="starday" title="${esc(starDay.name + colon() + starDay.desc)}">${starDay.icon}</span>` : ""} ${tx(recordZone(S) > S.best ? "(zone {0} atteinte pendant cette course). En zone {1} : +{2}." : "(record zone {0}). En zone {1} : +{2}.", { 0: S.best, 1: nextZone + 4, 2: fmtFull(g.shardsAt(nextZone + 4)) })}
+</p>
            <div class="row"><button data-action="a-ascend" class="primary">${ico("star") + " " + tx("Monter vers les étoiles")}</button>${autos ? `<span class="autorow">${autos}</span>` : ""}</div>`
         : `<p class="note">${tx("Disponible à partir de la zone {0} (record actuel : {1}). Rapportera alors {2} éclats, et plus en allant plus loin.", { 0: ASCEND_MIN_ZONE, 1: S.best, 2: shardsFor(ASCEND_MIN_ZONE) })}</p>${autos ? `<div class="row autorow">${autos}</div>` : ""}`}
     </article>`;
