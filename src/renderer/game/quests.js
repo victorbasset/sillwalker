@@ -153,8 +153,10 @@ export const QUEST_TEMPLATES = {
   },
   // (it. 3557) déferlement (zones franchies d'affilée en moins de 40 s chacune, events.js SURGE) : seulement après une première ascension, où le
   // héros traverse ses anciennes zones ; la progression est la plus longue série atteinte depuis le tirage
+  // (it. 3659) seulement PENDANT la remontée (record de la course à 25 zones au moins sous celui de toutes les courses : un objectif
+  // à 3 étoiles va jusqu'à 24 zones) ; tirée au record, elle restait bloquée (quest-pace BASE=sixh ASCEND=1 : non finies depuis 4 h 30)
   surge: {
-    ok: (S) => (S.prestige && S.prestige.count) > 0,
+    ok: (S) => (S.prestige && S.prestige.count) > 0 && S.best <= (+S.prestige.bestRun || 0) - 25,
     text: (q) => tx("Enchaîner un déferlement de {0} zones", { 0: q.goal }),
     make: (S) => ({ goal: randInt(5, 8), reward: { chest: 2, gold: Math.round(goldScale(S) * 120) } }),
   },
@@ -166,8 +168,11 @@ export const QUEST_TEMPLATES = {
   },
   // (it. 3658) coups démesurés (dernier coup ≥ 10 fois les PV max, it. 3650) : surtout en remontant après une ascension (≈ 10 % des
   // victoires) ; seulement après une première ascension, comme le déferlement
+  // (it. 3659) seulement quand le héros écrase sa zone : attaque ≥ 30 % des PV d'un monstre de la zone (sonde sur 2 × 48 h : 10 à 53 % de
+  // coups démesurés au-dessus, 0 % au-dessous, c'est-à-dire au record). La distance au record ne suffisait pas : après une petite
+  // ascension, le héros remonte sans écraser (quest-pace BASE=sixh ASCEND=1 : 3 quêtes sur 3 bloquées depuis 4 h 45)
   smash: {
-    ok: (S) => (S.prestige && S.prestige.count) > 0,
+    ok: (S) => (S.prestige && S.prestige.count) > 0 && heroStats(S, S.equip, { buffs: false }).atk >= monsterBase(S.zone, false).hp * 0.3,
     text: (q) => txn(q.goal, "Pulvériser {n} monstre|Pulvériser {n} monstres"),
     make: (S) => ({ goal: randInt(2, 4) * 5, reward: { gold: Math.round(goldScale(S) * 90), potions: 2, egg: rand() < 0.15 } }),
   },

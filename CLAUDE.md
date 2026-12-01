@@ -95,7 +95,9 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
 - Rythme des quêtes : `node --experimental-default-type=module scripts/quest-pace.mjs [heures=12] [graines=1,2,3]` (par sorte :
   tirées, accomplies, durée moyenne ; ≈ 3 min pour 12 h × 3 graines ; repère it. 2869 : tuer 11 min, chasses 69 min, champions 159 min,
   150 accomplies ; it. 2892, après les it. 2873-2874 : champions 59 min, 226 accomplies ; son joueur n'achète AUCUN déblocage : jamais la
-  Carte du voyageur, donc plus aucune chasse depuis l'it. 2873).
+  Carte du voyageur, donc plus aucune chasse depuis l'it. 2873). Il ne fait pas non plus d'ascension : les quêtes réservées aux joueurs ascensionnés
+  (déferlement, pulvériser) se mesurent avec `BASE=scripts/fixtures/sixh-save.json ASCEND=1` (ou endgame-save.json), qui part de cette partie et
+  fait une ascension d'emblée ; « non finies depuis N min » repère une quête bloquée (it. 3659).
 - Combats : `node --experimental-default-type=module scripts/fight-odds.mjs [heures=12] [graines=1,2,3] [classe]` (taux de défaite contre
   normaux, élites par sorte, champions, boss ; repère it. 2874 : 0 / 31 / 46 / 57 % ; les champions perdaient 94 % avant, plus forts
   que le boss de leur zone, ce qu'aucune simulation de record ne montrait). À relancer après un changement des monstres ou des élites.

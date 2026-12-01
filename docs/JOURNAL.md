@@ -5,6 +5,13 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3659) quest-pace.mjs : BASE=<sauvegarde> et ASCEND=1 (son joueur ne faisait jamais d'ascension : déferlement et pulvériser jamais
+  mesurés), et « non finies depuis N min ». Il a montré deux quêtes BLOQUÉES (BASE=sixh ASCEND=1, 6 graines × 6 h) : déferlement 4 sur 6 non finies
+  depuis 4 h 30, pulvériser 3 sur 5 depuis 4 h 20, tirées une fois la remontée finie. Déferlement : seulement si le record de la course est à 25 zones
+  au moins sous celui de toutes les courses (objectif 3 étoiles ≤ 24) → 3 sur 3 en 5 min. Pulvériser : la distance au record ne suffisait pas (0 sur 3) ;
+  sonde 2 × 48 h du taux de coups démesurés selon attaque / PV d'un monstre de la zone : 0 % sous 0,1, 10 à 53 % au-dessus de 0,3 → proposée
+  seulement si attaque ≥ 0,3 × PV ; sixh : plus tirée (le héros n'y écrase jamais), fin de partie : 1 sur 1 en 1 min. Reste : un déferlement non fini
+  sur 4 graines de fin de partie (1 échantillon). Tests ; npm test 467. CLAUDE.md (quest-pace).
 - 2026-12-01 (it. 3658) 28e sorte de quête, « Pulvériser N monstres » (smash : 10-20, après une première ascension comme le déferlement ; icône
   marteau ; game.js questProgress). Page du magasin à 28 sortes de quêtes (10 langues), checklist, Pour Victor. quest-pace 12 h et 48 h ne la tirent
   jamais : son joueur ne fait aucune ascension (ni « surge » non plus) ; estimation par la mesure de l'it. 3650 (≈ 1 pulvérisé par minute en

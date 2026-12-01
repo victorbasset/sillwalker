@@ -1184,7 +1184,12 @@ test("fin d'un déferlement (it. 3555) : dite quand une série de 10 zones ou pl
 test("quête « déferlement » (it. 3557) : après une ascension seulement, la progression est la plus longue série", () => {
   const QT = M_quests_js.QUEST_TEMPLATES;
   const S0 = freshState(); assert.ok(!QT.surge.ok(S0), "sans ascension : pas proposée");
-  const g = new Game(freshState()); g.S.prestige.count = 1; assert.ok(QT.surge.ok(g.S));
+  const g = new Game(freshState()); g.S.prestige.count = 1; g.S.prestige.bestRun = 80; g.S.best = 30; assert.ok(QT.surge.ok(g.S));
+  // (it. 3659) pendant la remontée seulement : au record de toutes les courses, ni déferlement ni pulvérisation (elles restaient bloquées)
+  g.S.best = 60; assert.ok(!QT.surge.ok(g.S), "à 20 zones du record : plus de déferlement"); g.S.best = 30;
+  // pulvériser : seulement quand le héros écrase sa zone (attaque ≥ 30 % des PV d'un monstre)
+  const h = new Game(freshState()); h.S.prestige.count = 1; h.S.zone = 1; assert.ok(QT.smash.ok(h.S), "zone 1 : le héros écrase");
+  h.S.zone = 80; assert.ok(!QT.smash.ok(h.S), "zone 80 avec un héros neuf : pas proposée");
   g.S.quests.slots = [{ uid: 7, kind: "surge", goal: 5, progress: 0, reward: { gold: 1 } }];
   const zone = (dt) => { g.R.time += dt; g.surgeStep(10); };
   for (let i = 0; i < 3; i++) zone(1); assert.equal(g.S.quests.slots[0].progress, 3);
