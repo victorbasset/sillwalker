@@ -2611,5 +2611,6 @@ export default {
   3736: "Zbiegły",
   3737: "Ucieka po 15 s walki; pokonany na czas zostawia przedmiot rzadki lub lepszy i trzy razy więcej złota.",
   3738: "Zbiegły uciekł…",
-  3739: "Zaraz ucieknie!"
+  3739: "Zaraz ucieknie!",
+  3740: "Nowa elita, „Zbiegły”: ucieka po 15 sekundach walki (ostrzeżenie 5 sekund wcześniej); pokonany na czas zostawia przedmiot rzadki lub lepszy i trzy razy więcej złota."
 };

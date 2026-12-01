@@ -2611,5 +2611,6 @@ export default {
   3736: "Flüchtig",
   3737: "Flieht nach 15 s Kampf; rechtzeitig besiegt, hinterlässt er einen seltenen oder besseren Gegenstand und dreimal so viel Gold.",
   3738: "Der Flüchtige ist entkommen …",
-  3739: "Gleich haut er ab!"
+  3739: "Gleich haut er ab!",
+  3740: "Neue Elite, „Flüchtig“: Sie flieht nach 15 Sekunden Kampf (5 Sekunden vorher gewarnt); rechtzeitig besiegt, hinterlässt sie einen seltenen oder besseren Gegenstand und dreimal so viel Gold."
 };

@@ -2611,5 +2611,6 @@ export default {
   3736: "Runaway",
   3737: "Flees after 15 s of combat; beaten in time, it leaves a rare or better item and three times the gold.",
   3738: "The Runaway got away…",
-  3739: "It's about to bolt!"
+  3739: "It's about to bolt!",
+  3740: "New elite, the “Runaway”: it flees after 15 seconds of combat (with a 5-second warning); beaten in time, it leaves a rare or better item and three times the gold."
 };

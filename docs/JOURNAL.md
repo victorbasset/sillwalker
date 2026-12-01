@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3606) « Quoi de neuf » 251 (le Fugitif), 10 langues ; Pour Victor (27e quête, 15e élite). lang-overflow all : aucun défaut.
+  npm test 463, autotest 351/351.
 - 2026-12-01 (it. 3605) Fugitif : prévenu 5 s avant sa fuite (game.js émet fleeSoon ; strip.js : « Il va filer ! » au-dessus de lui). Test étendu (une fois).
   Capture : « Fugitif ✦ » bien repérable dans la file. fight-odds 12 h (guerrier, graines 1-3) : élites 27 % de défaites (repère it. 2874 : 31 %),
   Fugitif 13 % (sa fuite ne compte pas comme défaite). 10 langues. npm test 463, autotest 351/351.
