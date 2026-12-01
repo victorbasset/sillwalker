@@ -10,7 +10,7 @@ import { ACHIEVEMENTS, earnedAchievements, ACH_PROGRESS, nearAchievements } from
 import { CLASSES } from "../../game/classes.js";
 import { codexCounts } from "../../game/codex.js";
 import { SET_KEYS, SETS } from "../../game/sets.js";
-import { EVENTS, FEATHER, STAR, CHEST, KILL_STEPS } from "../../game/events.js";
+import { EVENTS, FEATHER, STAR, CHEST, KILL_STEPS, goldenChestIn } from "../../game/events.js";
 import { GOBLIN, ELITE, CHAMPION, POUPOUCE, affixWins } from "../../game/data.js";
 import { EGG_CHANCE } from "../../game/pets.js";
 import { activeDayMod, DAY_MODS, blessingsSeenEffects } from "../../game/daymods.js";
@@ -168,6 +168,7 @@ export class StatsTab {
         ${line(tx("Plume du vent (+1 % de vitesse)"), segs(`${pct(FEATHER.normal)} ${tx("· élite {0} · boss {1}", { 0: pct(FEATHER.elite), 1: pct(FEATHER.boss) })}`))}
         ${line(tx("Étoile filante (+2 % de vitesse)"), segs(`${tx("toutes les {0}–{1} min", { 0: STAR.minS / 60, 1: STAR.maxS / 60 })}`))}
         ${line(tx("Coffre au trésor"), segs(`${pct(CHEST.normal)} ${tx("· élite {0} · boss {1}", { 0: pct(CHEST.elite), 1: pct(CHEST.boss) })}${today(CHEST.normal, chestMul)}`))}
+        ${+st.chests > 0 ? line(tx("Coffre doré garanti"), txn(goldenChestIn(S), "≤ {n} coffre|≤ {n} coffres", { n: fmt(goldenChestIn(S)) })) : "" /* (it. 3676) garanti ; dans les Probabilités (it. 3676 : « Moments rares » défilait en pl et ru, état max, 1920 px) */}
         ${(() => { // les événements en une ligne (sinon la liste fait défiler l'onglet) : le détail au survol
           // ✓ : déjà vu (succès « Chasseur d'événements ») ; (vus / total)
           const ent = Object.entries(EVENTS), ev = ent.map(([, e]) => e), cs = ev.map((e) => e.chance), seen = st.eventsSeen || {};

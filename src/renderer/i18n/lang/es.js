@@ -2658,5 +2658,7 @@ export default {
   3783: "Fortuna del corsario",
   3784: "de la Fortuna del corsario",
   3785: "Nuevo conjunto, «Fortuna del corsario»: más cofres del tesoro (y por tanto más cofres dorados) y más oro.",
-  3786: "Nuevo logro, «Tesoro dorado (un cofre dorado)»."
+  3786: "Nuevo logro, «Tesoro dorado (un cofre dorado)».",
+  3787: "Cofre dorado garantizado",
+  3788: "≤ {n} cofre|≤ {n} cofres"
 };

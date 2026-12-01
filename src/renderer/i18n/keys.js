@@ -3788,5 +3788,7 @@ export const KEYS = [
   "Fortune du corsaire",
   "de la Fortune du corsaire",
   "Nouvelle panoplie, « Fortune du corsaire » : plus de coffres au trésor (donc de coffres dorés) et plus d’or.",
-  "Nouveau succès, « Trésor doré (un coffre doré) »."
+  "Nouveau succès, « Trésor doré (un coffre doré) ».",
+  "Coffre doré garanti",
+  "≤ {n} coffre|≤ {n} coffres"
 ];

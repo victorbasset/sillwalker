@@ -2658,5 +2658,7 @@ export default {
   3783: "Korsarenglück",
   3784: "des Korsarenglücks",
   3785: "Neues Set, „Korsarenglück“: mehr Schatztruhen (also mehr goldene Truhen) und mehr Gold.",
-  3786: "Neuer Erfolg, „Goldschatz (eine goldene Truhe)“."
+  3786: "Neuer Erfolg, „Goldschatz (eine goldene Truhe)“.",
+  3787: "Goldene Truhe garantiert",
+  3788: "≤ {n} Truhe|≤ {n} Truhen"
 };

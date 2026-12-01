@@ -8,7 +8,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 - Combat : coup démesuré (« Pulvérisé ! » à 10 fois les PV max, « Anéanti ! » à 100 fois : le monstre est projeté, avec son choc) ;
   86e succès, Démolisseur (1 000 monstres pulvérisés) ; record du plus gros coup fêté ; 28e sorte de quête (pulvériser N monstres).
-- Butin : coffre doré (un coffre au trésor sur 15 : cinq fois l'or, trois potions, objet épique ou mieux) ; 87e succès, Trésor doré (un coffre doré) ; 11e panoplie, la Fortune du corsaire (plus de coffres).
+- Butin : coffre doré (un coffre au trésor sur 15 : cinq fois l'or, trois potions, objet épique ou mieux) ; 87e succès, Trésor doré (un coffre doré) ; 11e panoplie, la Fortune du corsaire (plus de coffres) ; le premier coffre d'une partie est doré, puis un coffre doré est garanti au plus
+  tard au 25e (échéance dans les Statistiques).
 - Quêtes plus justes : paliers du Bestiaire, déferlement et pulvériser ne sont proposés que lorsqu'ils sont faisables (ils restaient parfois
   bloqués des heures, it. 3659-3660).
 - Steam (si déjà saisi) : page du magasin à 28 sortes de quêtes.

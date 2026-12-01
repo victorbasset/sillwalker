@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3676) Coffre doré garanti au 25e coffre sans coffre doré (GOLDEN_CHEST.pity, stats.chestsSinceGolden, goldenChestIn) ; échéance
+  dans les Statistiques (« Coffre doré garanti : ≤ N coffres »). lang-overflow : 47 chevauchements (libellé + « au plus tard dans N coffres » trop
+  longs) → textes raccourcis (clés jamais publiées) ; puis « Moments rares » défilait de 12 px (pl, ru, état max, 1920 px) → ligne déplacée dans
+  « Probabilités ». Test. 10 langues ; max-save. lang-overflow all : aucun défaut ; npm test 473, autotest 351/351.
 - 2026-12-02 (it. 3675) Moment du premier coffre d'une partie neuve (10 graines, joueur minimal qui équipe et réclame ses quêtes) : 2, 6, 5, 6, 6, 6, 6, 5, 6,
   5 min. Le premier coffre doré (it. 3674) tombe donc dans les premières minutes. Jeu inchangé.
 - 2026-12-02 (it. 3674) Le tout premier coffre d'une partie est toujours doré (stats.chests à 0) : un moment « wow » qui fait découvrir la nouveauté au

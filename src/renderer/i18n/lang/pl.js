@@ -2658,5 +2658,7 @@ export default {
   3783: "Fortuna korsarza",
   3784: "Fortuny korsarza",
   3785: "Nowy zestaw, „Fortuna korsarza”: więcej skrzyń ze skarbem (a więc złotych skrzyń) i więcej złota.",
-  3786: "Nowe osiągnięcie, „Złoty skarb (złota skrzynia)”."
+  3786: "Nowe osiągnięcie, „Złoty skarb (złota skrzynia)”.",
+  3787: "Złota skrzynia gwarantowana",
+  3788: "≤ {n} skrzynia|≤ {n} skrzynie|≤ {n} skrzyń"
 };

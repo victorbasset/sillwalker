@@ -2770,7 +2770,9 @@ export class Game {
     const S = this.S, hs = this.stats();
     // (it. 3664) coffre doré, une surprise : un sur 15
     // (it. 3674) le tout premier coffre est toujours doré : un moment « wow » qui fait découvrir la nouveauté au nouveau joueur
-    const golden = rand() < GOLDEN_CHEST.chance || !(+S.stats.chests > 0);
+    // (it. 3676) et garanti au 25e coffre sans coffre doré (affiché dans les Statistiques : de l'anticipation)
+    const golden = rand() < GOLDEN_CHEST.chance || !(+S.stats.chests > 0) || (+S.stats.chestsSinceGolden || 0) >= GOLDEN_CHEST.pity - 1;
+    S.stats.chestsSinceGolden = golden ? 0 : (+S.stats.chestsSinceGolden || 0) + 1;
     const gold = Math.round(3 * Math.pow(1.25, S.best - 1) * CHEST.gold * (1 + hs.gold / 100) * (golden ? GOLDEN_CHEST.gold : 1));
     S.gold += gold;
     S.stats.goldTotal = (S.stats.goldTotal || 0) + gold;
