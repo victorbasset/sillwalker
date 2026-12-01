@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3622) Familiers : le retour d'une expédition est fêté sur la bande (juice.js : « 🐾 <familier> revient d'expédition : +X or ! » et pièces ; une
+  bannière toutes les 2 s au plus, le Nid douillet en ramène plusieurs d'un coup ; avant : Journal et son seulement). Russe tourné sans accord
+  (« Борзая » est féminin). Capture fr et ru. 10 langues. npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3621) REVUE GÉNÉRALE. Perf de la partie d'une SEMAINE : bande 25,2 %, panneau 26,3 %, mini 6,9 %, icône 1,0 % (it. 3581 : 25,4 / 27,2 / 6,9 /
   0,8). simulate.js 12 h : paladin 71, samouraï 62, moine 62 ; aucune erreur. Capture à 1280 px (fr, de) d'une fuite de Fugitif : « Il s'enfuit ! »
   et le monstre qui détale, rien ne se recouvre. Texte russe de dev-data : aucun mot non traduit.

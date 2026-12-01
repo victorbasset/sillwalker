@@ -2619,5 +2619,6 @@ export default {
   3744: "Un Goblin dorado o un Fugitivo que huye ahora sale corriendo de verdad hacia la derecha, de espaldas, en lugar de caer como un vencido (franja y modo mini).",
   3745: "¡Vuelve aquí, cobarde!",
   3746: "Se me escapó entre los dedos…",
-  3747: "La próxima vez, golpearé más rápido."
+  3747: "La próxima vez, golpearé más rápido.",
+  3748: "¡{0} vuelve de una expedición: +{1} de oro!"
 };

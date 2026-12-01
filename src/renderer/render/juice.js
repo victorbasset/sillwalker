@@ -245,6 +245,13 @@ export class Juice {
       this.banner(`◆ ${tx("{0} : bonus {1} pièces !", { 0: st.name, 1: n })}`, st.color, this.s.heroX + 60, n >= 4);
       this.sparkles(this.s.heroX + 18, this.ground() - 40, st.color, n >= 4 ? 18 : 10);
     });
+    // (it. 3622) retour d'expédition d'un familier : bannière et pièces (une toutes les 2 s : le Nid douillet en ramène plusieurs d'un coup)
+    g.on("expedition", (o) => {
+      if (!o || !o.pet) return;
+      const now = performance.now(); if (now - (this.expBannerT || 0) < 2000) return; this.expBannerT = now;
+      this.banner(`🐾 ${tx("{0} revient d’expédition : +{1} or !", { 0: o.pet.name, 1: fmt(o.gold) })}`, "#f0c987", this.s.heroX + 70, false);
+      this.coins(this.s.heroX + 18, this.ground() - 20, 10, false);
+    });
     // (it. 3579) objet forgé au maximum (+10)
     g.on("forgeMax", ({ name }) => { this.banner(`🔨 ${tx("Forge au maximum : {0} +10 !", { 0: name })}`, "#ffb347", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffb347", 16); });
     g.on("ascend", ({ count, gain } = {}) => { // nouvelle course : moment marquant, mais bref

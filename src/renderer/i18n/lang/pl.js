@@ -2619,5 +2619,6 @@ export default {
   3744: "Uciekający Złoty goblin lub Zbiegły naprawdę ucieka teraz w prawo, odwrócony plecami, zamiast padać jak pokonany (pasek i tryb mini).",
   3745: "Wracaj tu, tchórzu!",
   3746: "Prześlizgnął mi się między palcami…",
-  3747: "Następnym razem uderzę szybciej."
+  3747: "Następnym razem uderzę szybciej.",
+  3748: "{0} wraca z wyprawy: +{1} złota!"
 };

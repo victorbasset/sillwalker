@@ -3749,5 +3749,6 @@ export const KEYS = [
   "Un gobelin doré ou un Fugitif qui s’enfuit détale vraiment, dos tourné vers la droite, au lieu de tomber comme un vaincu (bande et mode mini).",
   "Reviens ici, lâche !",
   "Il m’a filé entre les doigts…",
-  "La prochaine fois, je frappe plus vite."
+  "La prochaine fois, je frappe plus vite.",
+  "{0} revient d’expédition : +{1} or !"
 ];

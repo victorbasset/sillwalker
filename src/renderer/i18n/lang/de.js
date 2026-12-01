@@ -2619,5 +2619,6 @@ export default {
   3744: "Ein fliehender Goldkobold oder Flüchtiger rennt jetzt wirklich davon, mit dem Rücken zu dir nach rechts, statt wie ein Besiegter umzufallen (Leiste und Mini-Modus).",
   3745: "Komm zurück, du Feigling!",
   3746: "Er ist mir durch die Finger geschlüpft …",
-  3747: "Nächstes Mal schlage ich schneller zu."
+  3747: "Nächstes Mal schlage ich schneller zu.",
+  3748: "{0} ist von einer Expedition zurück: +{1} Gold!"
 };
