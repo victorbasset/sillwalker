@@ -469,6 +469,8 @@ export class Game {
       }
       // (it. 3604) Fugitif : il se bat, mais s'enfuit s'il tient assez longtemps
       if (m.affix === "fugitive" && m.fleeT > 0 && !m.goblin) {
+        // (it. 3605) prévenu 5 s avant : il reste un instant pour l'achever
+        if (m.fleeT > 5 && m.fleeT - dt <= 5) this.emit("fleeSoon", { mon: m });
         m.fleeT -= dt;
         if (m.fleeT <= 0) { this.monsterFlees(); return; }
       }

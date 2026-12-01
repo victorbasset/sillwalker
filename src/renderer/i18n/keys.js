@@ -3740,5 +3740,6 @@ export const KEYS = [
   "Nouvelle sorte de quête : forger un objet jusqu’à +10. Et les +10 du « Maître de forge » sont maintenant fêtés et comptés pour le succès.",
   "Fugitif",
   "S’enfuit au bout de 15 s de combat ; vaincu à temps, il laisse un objet rare ou mieux et trois fois plus d’or.",
-  "Le Fugitif s’est échappé…"
+  "Le Fugitif s’est échappé…",
+  "Il va filer !"
 ];

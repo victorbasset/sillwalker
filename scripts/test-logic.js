@@ -1393,8 +1393,9 @@ test("Fugitif (it. 3604) : s’enfuit après 15 s de combat sans butin ; vaincu 
   g.R.lineup = [{ type: "slime", elite: true, champion: false, affix: "fugitive" }]; g.R.lineupZone = g.S.zone; g.S.kills = 0;
   const m = g.makeMonster(false); assert.equal(m.affix, "fugitive"); assert.ok(m.fleeT > 14 && m.fleeT <= 15, "fleeT " + m.fleeT);
   m.hp = m.max = 1e30; g.R.mon = m; g.R.mode = "fight";
+  let soon = 0; g.on("fleeSoon", () => soon++);
   for (let i = 0; i < 170 && fled === 0; i++) g.advance(0.1);
-  assert.equal(fled, 1, "enfui"); assert.equal(g.R.mon, null);
+  assert.equal(fled, 1, "enfui"); assert.equal(soon, 1, "prévenu une fois (it. 3605)"); assert.equal(g.R.mon, null);
   const h = new Game(freshState()); h.S.autoSell = {}; h.S.bag = []; const got = []; h.on("loot", ({ item, mon }) => { if (mon) got.push(item.r); });
   const k = h.makeMonster(false); Object.assign(k, { elite: true, affix: "fugitive", fleeT: 15 }); h.R.mon = k; h.killMonster();
   assert.ok(got.length === 1 && got[0] >= 2, "butin : " + got.join(","));

@@ -2610,5 +2610,6 @@ export default {
   3735: "Nuevo tipo de misión: forjar un objeto hasta +10. Y los +10 del «Maestro herrero» ahora se celebran y cuentan para el logro.",
   3736: "Fugitivo",
   3737: "Huye tras 15 s de combate; vencido a tiempo, deja un objeto raro o mejor y el triple de oro.",
-  3738: "El Fugitivo se ha escapado…"
+  3738: "El Fugitivo se ha escapado…",
+  3739: "¡Se va a escapar!"
 };

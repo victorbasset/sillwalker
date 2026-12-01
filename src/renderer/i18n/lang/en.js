@@ -2610,5 +2610,6 @@ export default {
   3735: "New kind of quest: forge an item up to +10. And the +10s of the “Master Smith” are now celebrated and count toward the achievement.",
   3736: "Runaway",
   3737: "Flees after 15 s of combat; beaten in time, it leaves a rare or better item and three times the gold.",
-  3738: "The Runaway got away…"
+  3738: "The Runaway got away…",
+  3739: "It's about to bolt!"
 };

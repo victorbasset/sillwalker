@@ -2610,5 +2610,6 @@ export default {
   3735: "Novo tipo de missão: forjar um item até +10. E os +10 do “Mestre ferreiro” agora são comemorados e contam para a conquista.",
   3736: "Fugitivo",
   3737: "Foge após 15 s de combate; vencido a tempo, deixa um item raro ou melhor e o triplo de ouro.",
-  3738: "O Fugitivo escapou…"
+  3738: "O Fugitivo escapou…",
+  3739: "Ele vai fugir!"
 };

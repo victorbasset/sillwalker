@@ -2610,5 +2610,6 @@ export default {
   3735: "Nowy rodzaj zadania: wykuć przedmiot do +10. A +10 od „Mistrz kowalski” są teraz świętowane i liczą się do osiągnięcia.",
   3736: "Zbiegły",
   3737: "Ucieka po 15 s walki; pokonany na czas zostawia przedmiot rzadki lub lepszy i trzy razy więcej złota.",
-  3738: "Zbiegły uciekł…"
+  3738: "Zbiegły uciekł…",
+  3739: "Zaraz ucieknie!"
 };

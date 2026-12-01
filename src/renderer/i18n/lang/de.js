@@ -2610,5 +2610,6 @@ export default {
   3735: "Neue Questart: einen Gegenstand auf +10 schmieden. Und die +10 des „Schmiedemeister“ werden jetzt gefeiert und zählen für den Erfolg.",
   3736: "Flüchtig",
   3737: "Flieht nach 15 s Kampf; rechtzeitig besiegt, hinterlässt er einen seltenen oder besseren Gegenstand und dreimal so viel Gold.",
-  3738: "Der Flüchtige ist entkommen …"
+  3738: "Der Flüchtige ist entkommen …",
+  3739: "Gleich haut er ab!"
 };
