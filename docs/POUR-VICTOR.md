@@ -16,7 +16,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Steam (si déjà saisi) : page du magasin à 14 sortes d'élites.
 - Steam (si déjà saisi) : page du magasin à 26 sortes de quêtes (avec la quête du déferlement).
 - Steam (si déjà saisi) : page du magasin à 23 événements rares (avec la Battue).
-- Steam (si déjà saisi) : créer les succès SURGE_25, BESTIARY_TIERS_100 et LAVISH_25 (83 succès) et téléverser leurs icônes.
+- Steam (si déjà saisi) : créer les succès SURGE_25, BESTIARY_TIERS_100, LAVISH_25 et FORGE_MAX_10 (84 succès) et téléverser leurs icônes.
 
 ## Version 0.1.15 (envoyée le 30/11 vers 18 h 15, it. 3494, devlog https://victor-basset.itch.io/sillwalker/devlog/1820152)
 
@@ -519,7 +519,7 @@ Détail : `docs/MONSTRES-VIVANTS.md`. Vidéo envoyée le 17/11 vers 4 h 30 (zone
   11 sortes d'élites (le Colossal, it. 1617) et 19 sortes de quêtes (it. 1375, 1382, 1406, 1452 et 1617).
 - **Succès** : déclarer `CHAMPIONS_25` « Fléau des champions » (it. 1266) et `EXPLOSIVE_25` « Démineur (25 explosifs) »
   (it. 1395), `CHESTS_50` « Pilleur de coffres (50 coffres) » (it. 1430), `POUPOUCE` « Poupouce ?! » (it. 1576), `COLOSSAL_25` « Tombeur de colosses (25 colossaux) » (it. 1622), chacun avec ses deux icônes (`steam/achievement-icons/`) ; renommer `BLESSINGS_ALL` en « Toutes les bénédictions du jour » (était « Dix jours bénis », it. 1293).
-  Liste complète : `steam/achievements.md` (83 succès).
+  Liste complète : `steam/achievements.md` (84 succès).
 
 ## Version 0.1.4 (sortie le 15/11)
 

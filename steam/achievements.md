@@ -1,6 +1,6 @@
 # Succès Steam : noms dans les 10 langues
 
-Généré par `scripts/steam-achievements.mjs` (83 succès). À recopier dans Steamworks → Stats & Achievements.
+Généré par `scripts/steam-achievements.mjs` (84 succès). À recopier dans Steamworks → Stats & Achievements.
 
 | Identifiant | fr | en | es | pt | de | pl | ru | zh | ja | ko |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -62,6 +62,7 @@ Généré par `scripts/steam-achievements.mjs` (83 succès). À recopier dans St
 | `DAILY_7` | Fidèle : 7 jours d’affilée | Faithful: 7 days in a row | Fiel: 7 días seguidos | Fiel: 7 dias seguidos | Treu: 7 Tage in Folge | Wierny: 7 dni z rzędu | Верный: 7 дней подряд | 忠诚：连续 7 天 | 忠実：7 日連続 | 충실: 7일 연속 |
 | `PLAY_10H` | Compagnon de route (10 h de jeu) | Travel Companion (10 h of play) | Compañero de viaje (10 h de juego) | Companheiro de estrada (10 h de jogo) | Weggefährte (10 Std. Spielzeit) | Towarzysz drogi (10 godz. gry) | Спутник в пути (10 ч игры) | 旅途伙伴（游戏 10 小时） | 旅の相棒（プレイ 10 時間） | 길동무 (플레이 10시간) |
 | `REFORGE_10` | Forgeron (10 reforges) | Blacksmith (10 reforges) | Herrero (10 reforjas) | Ferreiro (10 reforjas) | Schmied (10 Umschmiedungen) | Kowal (10 przekuć) | Кузнец (10 перековок) | 铁匠（10 次重铸） | 鍛冶師（再鍛造 10 回） | 대장장이 (재단조 10회) |
+| `FORGE_MAX_10` | Maître de l’enclume (10 objets forgés à +10) | Master of the Anvil (10 items forged to +10) | Maestro del yunque (10 objetos forjados a +10) | Mestre da bigorna (10 itens forjados até +10) | Meister des Ambosses (10 Gegenstände auf +10 geschmiedet) | Mistrz kowadła (10 przedmiotów wykutych do +10) | Мастер наковальни (10 предметов на +10) | 铁砧大师（10 件物品锻造到 +10） | 金床の達人（+10 まで鍛えたアイテム 10 個） | 모루의 달인 (+10까지 강화한 아이템 10개) |
 | `EVENTS_10` | Chanceux (10 événements rares) | Lucky (10 rare events) | Afortunado (10 eventos raros) | Sortudo (10 eventos raros) | Glückspilz (10 seltene Ereignisse) | Szczęściarz (10 rzadkich zdarzeń) | Везунчик (10 редких событий) | 幸运儿（10 次稀有事件） | 幸運児（レアイベント 10 回） | 행운아 (희귀 이벤트 10회) |
 | `EVENTS_100` | Témoin des prodiges (100 événements rares) | Witness of Wonders (100 rare events) | Testigo de prodigios (100 eventos raros) | Testemunha de prodígios (100 eventos raros) | Zeuge der Wunder (100 seltene Ereignisse) | Świadek cudów (100 rzadkich zdarzeń) | Свидетель чудес (100 редких событий) | 奇迹见证者（100 次稀有事件） | 奇跡の目撃者（レアイベント 100 回） | 기적의 목격자 (희귀 이벤트 100회) |
 | `CHEST` | Chasseur de trésors (un coffre) | Treasure Hunter (a chest) | Cazatesoros (un cofre) | Caçador de tesouros (um baú) | Schatzjäger (eine Truhe) | Łowca skarbów (skrzynia) | Охотник за сокровищами (сундук) | 寻宝者（宝箱） | トレジャーハンター（宝箱） | 보물 사냥꾼 (상자) |

@@ -96,6 +96,7 @@ export const ACHIEVEMENTS = [
   { id: "DAILY_7",         name: "Fidèle : 7 jours d’affilée", test: (S) => (S.daily?.streak || 0) >= 7 },
   { id: "PLAY_10H",        name: "Compagnon de route (10 h de jeu)", test: (S) => (S.stats.playTime || 0) >= 36000 },
   { id: "REFORGE_10",      name: "Forgeron (10 reforges)", test: (S) => (S.stats.reforges || 0) >= 10 },
+  { id: "FORGE_MAX_10",    name: "Maître de l’enclume (10 objets forgés à +10)", test: (S) => (+S.stats.forgeMax || 0) >= 10 }, // (it. 3582)
   { id: "EVENTS_10",       name: "Chanceux (10 événements rares)", test: (S) => (S.stats.events || 0) >= 10 },
   { id: "EVENTS_100",      name: "Témoin des prodiges (100 événements rares)", test: (S) => (S.stats.events || 0) >= 100 }, // (it. 3300)
   { id: "CHEST",           name: "Chasseur de trésors (un coffre)", test: (S) => (S.stats.chests || 0) >= 1 },
@@ -186,6 +187,7 @@ export const ACH_PROGRESS = {
   DAILY_7: (S) => [(S.daily && S.daily.streak) || 0, 7],
   PLAY_10H: (S) => [Math.floor((S.stats.playTime || 0) / 3600), 10],
   REFORGE_10: (S) => [S.stats.reforges || 0, 10],
+  FORGE_MAX_10: (S) => [Math.min(10, +S.stats.forgeMax || 0), 10],
   EVENTS_10: (S) => [S.stats.events || 0, 10],
   EVENTS_100: (S) => [Math.min(100, S.stats.events || 0), 100],
   CODEX_HALF: (S) => { const c = codexCounts(S); return [c.found, Math.ceil(c.total / 2)]; },

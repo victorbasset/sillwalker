@@ -1876,7 +1876,7 @@ export class Game {
     this.invalidateStats();
     this.questProgress("forge", 1);
     this.log(tx("Forge : ") + itemName(it) + tx(" passe à +") + it.plus + cend());
-    if (it.plus >= MAX_PLUS) this.emit("forgeMax", { name: itemName(it) }); // (it. 3579) objet au maximum : fêté
+    if (it.plus >= MAX_PLUS) { this.S.stats.forgeMax = (+this.S.stats.forgeMax || 0) + 1; this.emit("forgeMax", { name: itemName(it) }); } // (it. 3579) objet au maximum : fêté ; (it. 3582) compté
     this.changed();
     return true;
   }

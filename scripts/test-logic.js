@@ -1346,6 +1346,13 @@ test("forge au maximum (it. 3579) : fêtée une fois, au passage à +10", () => 
   assert.ok(!g.forge(it)); assert.equal(got.length, 1);
 });
 
+test("succès Maître de l’enclume (it. 3582) : 10 objets forgés jusqu’à +10, comptés par la forge", () => {
+  const g = new Game(freshState()); g.S.gold = 1e30;
+  for (let i = 0; i < 10; i++) { const it = { ...g.newItem(0, "weapon"), plus: 9 }; g.S.bag = [it]; assert.ok(g.forge(it)); }
+  assert.equal(g.S.stats.forgeMax, 10); assert.ok(reachedAchievements(g.S).includes("FORGE_MAX_10"));
+  g.S.stats.forgeMax = 9; assert.deepEqual(ACH_PROGRESS.FORGE_MAX_10(g.S), [9, 10]); assert.ok(!reachedAchievements(g.S).includes("FORGE_MAX_10"));
+});
+
 test("Fête des familiers (it. 3318) : expérience du familier ×10, seulement avec un familier qui peut encore monter", () => {
   const g = new Game(freshState()); const { EVENTS } = M_events_js;
   g.S.pets.owned.cat = { lvl: 1, xp: 0 }; g.S.pets.active = "cat";

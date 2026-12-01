@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3582) Succès : 84e, « Maître de l'enclume (10 objets forgés à +10) » (FORGE_MAX_10 ; nouveau compteur stats.forgeMax, tenu par la forge
+  au passage à +10 ; progression affichée). Icône enclume étoilée (achicons s:staranvil), steam/achievements.md, checklist, README, Pour Victor. Test ;
+  10 langues. lang-overflow all : « ru 1920 : succès=19 » (nom russe sur deux lignes) → raccourci (« Мастер наковальни (10 предметов на +10) ») : ru aucun
+  défaut. npm test 459, autotest 351/351.
 - 2026-12-01 (it. 3581) REVUE GÉNÉRALE. Perf de la partie d'une SEMAINE (PERF_SAVE) : bande 25,4 %, panneau 27,2 %, mini 6,9 %, icône 0,8 % (repère it. 2984 :
   bande ≈ 26 %). simulate.js 12 h : lancier 65, artificier 65, cryomancienne 62 ; aucune erreur. Captures des Familiers à 1280 px en espagnol, chinois,
   polonais : rien de coupé (comptes « trouvés » différents d'une copie à l'autre : expéditions revenues au lancement, aucun familier perdu, vérifié).
