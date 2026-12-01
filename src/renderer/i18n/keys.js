@@ -3754,5 +3754,6 @@ export const KEYS = [
   "Le retour d’un familier d’expédition est fêté sur la bande, avec son or en pluie de pièces.",
   "Ton héros a son mot à dire quand un Fugitif lui file entre les doigts.",
   "Contre un Fugitif, une fine jauge au-dessus de sa vie montre le temps qu’il te reste avant qu’il ne file.",
-  "Fugitifs attrapés"
+  "Fugitifs attrapés",
+  "Attraper un Fugitif à temps joue une fanfare, et les Statistiques comptent les Fugitifs attrapés."
 ];

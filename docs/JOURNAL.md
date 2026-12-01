@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3634) « Quoi de neuf » 256 (fanfare et compteur des Fugitifs attrapés), 10 langues ; lang-overflow all : aucun défaut. npm test 464,
+  autotest 351/351.
 - 2026-12-01 (it. 3633) Son : un Fugitif attrapé à temps joue la fanfare des champions et la grosse pluie de pièces (sound.js, kill). npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3632) Sortie 0.1.16 : notes de version (RELEASE_0116, 9 nouveautés majeures) rédigées d'avance dans docs/release-0116.json, en 10 langues, noms
   repris tels que traduits (élites, pouvoirs, événement, bénédiction, familier). À 18 h 30 : clés i18n-append, traductions, entrée NEWS_RELEASES (after: 227).

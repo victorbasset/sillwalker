@@ -2624,5 +2624,6 @@ export default {
   3749: "Powrót pupila z wyprawy jest świętowany na pasku, a jego złoto sypie się deszczem monet.",
   3750: "Twój bohater ma coś do powiedzenia, gdy Zbiegły prześlizgnie mu się przez palce.",
   3751: "Przy Zbiegłym cienki pasek nad jego zdrowiem pokazuje, ile czasu zostało, zanim ucieknie.",
-  3752: "Złapani zbiegowie"
+  3752: "Złapani zbiegowie",
+  3753: "Złapanie Zbiegłego na czas gra fanfarę, a Statystyki liczą złapanych zbiegów."
 };

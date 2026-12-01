@@ -2624,5 +2624,6 @@ export default {
   3749: "A volta de um mascote de expedição é comemorada na tira, com seu ouro em chuva de moedas.",
   3750: "Seu herói tem algo a dizer quando um Fugitivo escapa por entre os dedos.",
   3751: "Contra um Fugitivo, uma barra fina acima da vida mostra quanto tempo resta antes que ele fuja.",
-  3752: "Fugitivos pegos"
+  3752: "Fugitivos pegos",
+  3753: "Pegar um Fugitivo a tempo toca uma fanfarra, e as Estatísticas contam os fugitivos pegos."
 };
