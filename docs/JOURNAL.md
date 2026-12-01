@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3645) Avant la sortie, après le tirage de la file modifié (it. 3635) : FUZZ_DAYMOD=all fuzz.mjs 30 : 600 parties, 0 bloquée ; stall-check :
+  120 parties, 0 figée. Jeu inchangé.
 - 2026-12-01 (it. 3644) « Quoi de neuf » 258 (bilan des événements rares sur la bande), 10 langues ; lang-overflow all : aucun défaut. npm test 465,
   autotest 351/351.
 - 2026-12-01 (it. 3643) Événements rares : à leur fin, le bilan (avant : Journal seulement) s'affiche aussi en petite bannière de leur couleur (game.js eventEnd
