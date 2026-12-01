@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3667) mem-watch 10 min (bande, son et musique) après les effets du jour (corps projetés, bannières, coffre doré) : 576-587 Mo,
+  plat (repère 565-625). Jeu inchangé.
 - 2026-12-01 (it. 3666) Équilibre après le coffre doré : balance.mjs 12 4ea44dad : 64,8 → 66,2 (+1,4, bruit) ; assassin 65 → 74 sur une graine, mais sur
   4 autres (3/11/21/31) 67 → 67,75 : bruit. « Quoi de neuf » 261 (coffre doré, compté au retour), 10 langues. lang-overflow all : aucun défaut ; npm test 470,
   autotest 351/351.
