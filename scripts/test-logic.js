@@ -1190,6 +1190,13 @@ test("fin d'un déferlement échu (it. 3559) : annoncée dès que le délai est 
   assert.deepEqual(got, [12]); assert.equal(g.R.surge, 0);
 });
 
+test("Lévrier (it. 3562) : au niveau 10, +30 % de délai de déferlement et +10 % de vitesse de déplacement", () => {
+  const g = new Game(freshState());
+  g.S.pets.owned.greyhound = { lvl: 10, xp: 0 }; g.S.pets.active = "greyhound"; g.invalidateStats();
+  assert.equal(g.stats().surge, 30);
+  const base = new Game(freshState()); assert.ok(g.stats().moveSpd >= base.stats().moveSpd + 10);
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

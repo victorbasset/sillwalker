@@ -350,6 +350,10 @@ export const PET_ART = {
     [".........", "..GK.....", "..GGG....", ".D.GG....", "D..GGG...", "....GGGG.", "...D..D.."],
     [".........", "..GK.....", "..GGG....", "..DGG....", "..DGGG...", "....GGGG.", "...D..D.."]] },
   // (it. 3366) Pieuvre : tête ronde violette, grands yeux, tentacules qui ondulent (deux images)
+  // (it. 3562) Lévrier : fin et gris, long museau, oreille repliée (deuxième image : foulée allongée)
+  greyhound: { pal: { G: "#b8b4c0", D: "#7a7684", E: "#1a1a1a", N: "#2a2a2a" }, frames: [
+    [".......GG", "......GEG", "D....GGGN", ".GGGGGGG.", "..DGGGD..", ".G.G..G.G"],
+    [".......GG", "......GEG", "D....GGGN", ".GGGGGGG.", "..DGGGD..", "G......G."]] },
   octopus: { pal: { P: "#a05ad0", L: "#c88af0", K: "#1a1a1a", W: "#f2f2ee" }, frames: [
     [".........", "...PPP...", "..PLLLP..", "..PWKWP..", "..PPPPP..", ".P.P.P.P.", "P.P...P.P"],
     [".........", "...PPP...", "..PLLLP..", "..PWKWP..", "..PPPPP..", "..PP.PP..", ".P.P.P.P."]] },

@@ -2578,5 +2578,7 @@ export default {
   3703: "Fim da avalanche: {n} zona seguida|Fim da avalanche: {n} zonas seguidas",
   3704: "Avalanche: a partir de 10 zonas seguidas, seu herói fica envolto num halo azul, e o fim de uma grande sequência é anunciado (“Fim da avalanche: 32 zonas seguidas”).",
   3705: "Encadear uma avalanche de {0} zonas",
-  3706: "Novo tipo de missão, depois de uma primeira ascensão: encadear uma avalanche de 5 a 8 zonas, com dois baús de recompensa."
+  3706: "Novo tipo de missão, depois de uma primeira ascensão: encadear uma avalanche de 5 a 8 zonas, com dois baús de recompensa.",
+  3707: "Galgo",
+  3708: "Corre sem nunca se cansar: suas avalanches duram mais."
 };

@@ -2578,5 +2578,7 @@ export default {
   3703: "Sturmlauf vorbei: {n} Zone am Stück|Sturmlauf vorbei: {n} Zonen am Stück",
   3704: "Sturmlauf: Ab 10 Zonen am Stück umgibt deinen Helden ein blauer Schein, und das Ende einer großen Serie wird angekündigt („Sturmlauf vorbei: 32 Zonen am Stück“).",
   3705: "Einen Sturmlauf über {0} Zonen schaffen",
-  3706: "Neue Questart nach dem ersten Aufstieg: einen Sturmlauf über 5 bis 8 Zonen schaffen, belohnt mit zwei Truhen."
+  3706: "Neue Questart nach dem ersten Aufstieg: einen Sturmlauf über 5 bis 8 Zonen schaffen, belohnt mit zwei Truhen.",
+  3707: "Windhund",
+  3708: "Er rennt und wird nie müde: Deine Sturmläufe halten länger."
 };

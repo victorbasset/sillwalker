@@ -2578,5 +2578,7 @@ export default {
   3703: "Fin de la racha arrolladora: {n} zona seguida|Fin de la racha arrolladora: {n} zonas seguidas",
   3704: "Racha arrolladora: desde 10 zonas seguidas, tu héroe se envuelve en un halo azul, y se anuncia el fin de una gran racha («Fin de la racha arrolladora: 32 zonas seguidas»).",
   3705: "Encadenar una racha arrolladora de {0} zonas",
-  3706: "Nuevo tipo de misión, tras una primera ascensión: encadenar una racha arrolladora de 5 a 8 zonas, con dos cofres de recompensa."
+  3706: "Nuevo tipo de misión, tras una primera ascensión: encadenar una racha arrolladora de 5 a 8 zonas, con dos cofres de recompensa.",
+  3707: "Galgo",
+  3708: "Corre sin cansarse nunca: tus rachas arrolladoras duran más."
 };

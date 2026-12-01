@@ -2578,5 +2578,7 @@ export default {
   3703: "Surge over: {n} zone in a row|Surge over: {n} zones in a row",
   3704: "Surge: from 10 zones in a row, your hero is wrapped in a blue glow, and the end of a great streak is announced (“Surge over: 32 zones in a row”).",
   3705: "Chain a surge of {0} zones",
-  3706: "New kind of quest, after a first ascension: chain a surge of 5 to 8 zones, rewarded with two chests."
+  3706: "New kind of quest, after a first ascension: chain a surge of 5 to 8 zones, rewarded with two chests.",
+  3707: "Greyhound",
+  3708: "It runs and never tires: your surges last longer."
 };

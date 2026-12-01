@@ -51,6 +51,8 @@ export const PETS = [
   { id: "mantis", name: "Mante", desc: "Patiente puis foudroyante : elle t’apprend à frapper plus vite.", eff: { spd: 0.5 } },
   // (it. 3366) Pieuvre : chances de frappe double (+0,5 % par niveau, +5 % au niveau 10 ; aucun familier ne les donnait)
   { id: "octopus", name: "Pieuvre", desc: "Huit bras valent mieux que deux : tes coups frappent parfois deux fois.", eff: { doubleShot: 0.5 } },
+  // (it. 3562) Lévrier : délai d'un déferlement (+3 % par niveau, +30 % au niveau 10) et pas plus rapide (+1 % par niveau)
+  { id: "greyhound", name: "Lévrier", desc: "Il file sans jamais s’essouffler : tes déferlements durent plus longtemps.", eff: { surge: 3, moveSpd: 1 } },
 ];
 /** Tirage d'un familier selon sa rareté (weight, 1 par défaut). */
 export function rollPet(rand) {

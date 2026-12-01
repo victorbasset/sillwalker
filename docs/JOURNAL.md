@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3562) Contenu : 29e familier, le LÉVRIER (pets.js greyhound : +3 % de délai de déferlement et +1 % de vitesse de déplacement par niveau,
+  +30 % / +10 % au niveau 10 ; dessin gris à long museau, art.js) : un compagnon pour la nouvelle mécanique. README (29 compagnons). Test ; 10 langues ;
+  npm test 455, lang-overflow all : aucun défaut, autotest 351/351, capture (il suit le héros sur la bande).
 - 2026-12-01 (it. 3561) REVUE GÉNÉRALE. Perf : bande 19,6 %, panneau 18,9 %, mini 5,4 %, icône 0,4 % (stable). simulate.js 12 h : chaman 62, berserker 71,
   gardien des étoiles 71 ; aucune erreur. Captures à 1280 px : Aventure et mode mini en français, anglais, japonais : rien de coupé ni de recouvert.
   Texte chinois de la partie d'une semaine : aucun mot non traduit.

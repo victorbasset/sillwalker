@@ -2578,5 +2578,7 @@ export default {
   3703: "Koniec szarży: {n} strefa z rzędu|Koniec szarży: {n} strefy z rzędu|Koniec szarży: {n} stref z rzędu",
   3704: "Szarża: od 10 stref z rzędu bohatera otacza niebieska poświata, a koniec dobrej serii zostaje ogłoszony („Koniec szarży: 32 strefy z rzędu”).",
   3705: "Osiągnij szarżę przez {0} stref",
-  3706: "Nowy rodzaj zadania po pierwszym wniebowstąpieniu: osiągnij szarżę przez 5–8 stref, nagrodą są dwie skrzynie."
+  3706: "Nowy rodzaj zadania po pierwszym wniebowstąpieniu: osiągnij szarżę przez 5–8 stref, nagrodą są dwie skrzynie.",
+  3707: "Chart",
+  3708: "Biegnie i nigdy się nie męczy: twoje szarże trwają dłużej."
 };
