@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3671) REVUE GÉNÉRALE : perf:linux bande 19,2 %, panneau 19,5 %, mini 5,3 %, icône 0,6 % (inchangés). balance.mjs 12 v0.1.16 après coffre
+  doré, panoplie du corsaire, quête Pulvériser : graine 7 +1,7, graine 3 −0,5, graine 11 −3,2 (moyenne −0,7 : sauts de paliers, pas de dérive).
+  --dump-text ru, fin de partie avec coffres dorés et pulvérisés : rien de non traduit (Qa / Qi, repères de l'outil) ; panoplie, coffres dorés et
+  pulvérisés bien en russe. Jeu inchangé.
 - 2026-12-01 (it. 3670) 11e panoplie, « Fortune du corsaire » (sets.js corsair : 2 pièces +30 % coffres, +15 % or ; 4 pièces +60 % coffres, +15 % butin ;
   plus de coffres = plus de coffres dorés), nom et suffixe en 10 langues. lang-overflow : Bestiaire > Panoplies défilait (42 mesures, jusqu'à 60 px :
   une 3e rangée) → colonnes de 196 px comme les événements (.setgrid.setsgrid). Premier essai sans effet : sous 1467 px, la règle du Bestiaire
