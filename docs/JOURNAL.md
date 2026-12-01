@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3573) Ascension : 1,1 s après la bannière « Ascension n° N ! +X éclats », une seconde bannière dorée chiffre la puissance gagnée pour
+  toujours : « ✦ Lueur stellaire : +4 758 % attaque et points de vie ! » (juice.js, GLOW_PER_SHARD). 10 langues ; capture fr et de (les deux bannières
+  s'empilent). npm test 456, autotest 351/351.
 - 2026-12-01 (it. 3572) Ascension : au survol du nombre d'éclats de « Ascension maintenant », ce qu'ils ajouteront à la Lueur stellaire (« Lueur stellaire en
   plus : +4 758 % attaque, +4 758 % points de vie, +1 586 % or trouvé. ») : l'ascension promise en puissance, pas seulement en éclats. D'abord en ligne
   visible : lang-overflow faisait défiler l'Ascension à 1280 px (fr, es, pt… ascension=18) ; passée en bulle. 10 langues ; captures fr, ru, ja et de la bulle.

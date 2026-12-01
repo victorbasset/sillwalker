@@ -2584,5 +2584,6 @@ export default {
   3709: "Nowy pupil: „Chart”: każdy poziom daje więcej czasu na przedłużenie szarży i przyspiesza krok bohatera.",
   3710: "Rekord szarży: {n} strefa z rzędu!|Rekord szarży: {n} strefy z rzędu!|Rekord szarży: {n} stref z rzędu!",
   3711: "Pobicie rekordu szarży jest świętowane: złoty baner na końcu serii, wpis w Dzienniku i chwila w trybie mini.",
-  3712: "Dodatkowy Gwiezdny blask:"
+  3712: "Dodatkowy Gwiezdny blask:",
+  3713: "Gwiezdny blask: +{0} % ataku i punktów zdrowia!"
 };

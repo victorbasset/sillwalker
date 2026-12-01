@@ -17,6 +17,7 @@ import { EVENTS } from "../game/events.js";
 import { BOSS_MECHANICS, agreeDefeated } from "../game/bosses.js";
 import { UNLOCK_INDEX } from "../game/unlocks.js";
 import { fmt, fmtFull, durText, fmtRound } from "../game/format.js";
+import { GLOW_PER_SHARD } from "../game/prestige.js";
 import { itemIconURL, classPortraitURL, npcURL } from "./sprites.js";
 import { npcFor } from "../game/npcs.js";
 import { TAB_GATES } from "../game/tabs.js";
@@ -247,6 +248,11 @@ export class Juice {
     g.on("ascend", ({ count, gain } = {}) => { // nouvelle course : moment marquant, mais bref
       this.banner(`✦ ${txn(gain || 0, "Ascension n° {0} ! +{n} éclat d’étoile|Ascension n° {0} ! +{n} éclats d’étoile", { 0: count })}`, "#c9b8ff", this.s.heroX + 40, true);
       this.sparkles(this.s.heroX + 18, this.ground() - 40, "#e0d8ff", 20);
+      // (it. 3573) puis la puissance gagnée pour toujours (Lueur stellaire), chiffrée : la montée en puissance de l'ascension
+      if (gain > 0) setTimeout(() => {
+        this.banner(`✦ ${tx("Lueur stellaire : +{0} % attaque et points de vie !", { 0: fmt(gain * GLOW_PER_SHARD.atkPct) })}`, "#ffd34d", this.s.heroX + 40, true);
+        this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffd34d", 14);
+      }, 1100);
     });
     g.on("event", ({ id }) => { const ev = EVENTS[id]; this.banner(`${ev.name}${fsp()}! ${ev.text}`, ev.color, this.s.heroX + 60, true); this.flash(ev.color, 0.2); });
     g.on("unlock", ({ id }) => {
