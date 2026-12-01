@@ -1353,6 +1353,16 @@ test("succès Maître de l’enclume (it. 3582) : 10 objets forgés jusqu’à +
   g.S.stats.forgeMax = 9; assert.deepEqual(ACH_PROGRESS.FORGE_MAX_10(g.S), [9, 10]); assert.ok(!reachedAchievements(g.S).includes("FORGE_MAX_10"));
 });
 
+test("Marteau du maître (it. 3584) : un objet trouvé sur quatre environ arrive forgé d’un cran de plus", () => {
+  const g = new Game(freshState()); g.S.autoSell = {};
+  const it = g.newItem(4); it.power = "p_anvil"; g.S.equip[it.slot] = it; g.invalidateStats();
+  assert.equal(g.stats().preforge, 25);
+  const got = []; g.on("loot", ({ item, mon }) => { if (mon) got.push(item.plus || 0); });
+  for (let i = 0; i < 400; i++) { g.S.bag = []; g.R.mon = g.makeMonster(false); g.R.events.bounty = 30; g.killMonster(); }
+  const up = got.filter((p) => p >= 1).length / got.length;
+  assert.ok(got.length > 300 && up > 0.15 && up < 0.4, "part forgée : " + up.toFixed(2) + " sur " + got.length);
+});
+
 test("Fête des familiers (it. 3318) : expérience du familier ×10, seulement avec un familier qui peut encore monter", () => {
   const g = new Game(freshState()); const { EVENTS } = M_events_js;
   g.S.pets.owned.cat = { lvl: 1, xp: 0 }; g.S.pets.active = "cat";

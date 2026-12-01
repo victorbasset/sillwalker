@@ -45,6 +45,7 @@ export const EFFECTS = {
   chests:      { label: "coffres au trésor trouvés", unit: "%" }, // (it. 1427) la Pie
   events:      { label: "événements rares", unit: "%" }, // (it. 1485) le Grillon
   lavish:      { label: "de chances en plus qu’une élite soit un Prodigue", unit: "%" }, // (it. 3534) Corne du Prodigue
+  preforge:    { label: "de chances qu’un objet trouvé arrive forgé d’un cran", unit: "%" }, // (it. 3584) Marteau du maître
   surge:       { label: "de délai en plus pour prolonger un déferlement", unit: "%" }, // (it. 3502) Sablier du torrent
   purity:      { label: "de résistance à la Malédiction et au venin des boss (durée réduite)", unit: "%" },
   // (it. 1077) synergies du grand graphe (skillgraph.js) : un axe qui compte dans un autre

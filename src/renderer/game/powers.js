@@ -36,6 +36,8 @@ export const POWERS = [
   { id: "p_torrent", name: "Sablier du torrent", eff: { surge: 50, moveSpd: 10 } },
   // (it. 3534) Prodigue (élite généreuse, data.js) trois fois plus fréquent parmi les élites
   { id: "p_lavish",  name: "Corne du Prodigue",  eff: { lavish: 200, gold: 10 } },
+  // (it. 3584) Forge : les objets trouvés au combat arrivent parfois déjà forgés d'un cran (+1 au-dessus de ce qu'ils auraient eu)
+  { id: "p_anvil",   name: "Marteau du maître",  eff: { preforge: 25, atkPct: 10 } },
 ];
 export const POWER_INDEX = Object.fromEntries(POWERS.map((p) => [p.id, p]));
 

@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3584) Contenu : 33e pouvoir légendaire, le MARTEAU DU MAÎTRE (powers.js p_anvil : preforge 25, atkPct 10 ; rules.js preforge plafonné à
+  100 ; game.js : un objet trouvé au combat sur quatre arrive forgé d'un cran de plus). Effet décrit (talents.js), README (33 pouvoirs), Pour Victor. Test
+  (400 objets : part forgée entre 15 et 40 %). 10 langues. npm test 460, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3583) Statistiques > Or et butin : ligne « Objets forgés à +10 » (dès le premier ; max-save : 99 999 pour le pire cas) ; « Quoi de neuf » 246
   (succès Maître de l'enclume), 10 langues. lang-overflow all : aucun défaut. npm test 459, autotest 351/351.
 - 2026-12-01 (it. 3582) Succès : 84e, « Maître de l'enclume (10 objets forgés à +10) » (FORGE_MAX_10 ; nouveau compteur stats.forgeMax, tenu par la forge

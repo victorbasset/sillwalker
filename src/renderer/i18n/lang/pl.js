@@ -2596,5 +2596,7 @@ export default {
   3721: "Wykucie przedmiotu do +10 jest świętowane: baner na pasku i chwila w trybie mini.",
   3722: "Mistrz kowadła (10 przedmiotów wykutych do +10)",
   3723: "Przedmioty wykute do +10",
-  3724: "Nowe osiągnięcie, „Mistrz kowadła (10 przedmiotów wykutych do +10)”, i ich liczba w zakładce Statystyki."
+  3724: "Nowe osiągnięcie, „Mistrz kowadła (10 przedmiotów wykutych do +10)”, i ich liczba w zakładce Statystyki.",
+  3725: "Młot mistrza",
+  3726: "szansy, że znaleziony przedmiot będzie już wykuty o poziom"
 };

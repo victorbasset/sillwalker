@@ -2596,5 +2596,7 @@ export default {
   3721: "Einen Gegenstand auf +10 zu schmieden wird gefeiert: Banner auf der Leiste, Moment im Mini-Modus.",
   3722: "Meister des Ambosses (10 Gegenstände auf +10 geschmiedet)",
   3723: "Auf +10 geschmiedet",
-  3724: "Neuer Erfolg, „Meister des Ambosses (10 Gegenstände auf +10 geschmiedet)“, und ihre Zahl in Statistiken."
+  3724: "Neuer Erfolg, „Meister des Ambosses (10 Gegenstände auf +10 geschmiedet)“, und ihre Zahl in Statistiken.",
+  3725: "Hammer des Meisters",
+  3726: "Chance, dass ein gefundener Gegenstand um eine Stufe geschmiedet ankommt"
 };

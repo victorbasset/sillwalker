@@ -1431,6 +1431,9 @@ export class Game {
       if (regal) this.R.regalGot = (this.R.regalGot || 0) + 1;
       // (it. 3361) Forge céleste : l'objet arrive déjà forgé
       if ((R.events.skyforge || 0) > 0 && (it.plus || 0) < SKYFORGE_PLUS) { it.plus = SKYFORGE_PLUS; this.R.skyforgeGot = (this.R.skyforgeGot || 0) + 1; }
+      // (it. 3584) Marteau du maître : un cran de forge en plus, parfois
+      const pf = +hs.preforge || 0;
+      if (pf > 0 && (it.plus || 0) < MAX_PLUS && rand() * 100 < pf) it.plus = (it.plus || 0) + 1;
       if (it.r >= 2) this.questProgress("loot", 1);
       this.addToBag(it);
       this.emit("loot", { item: it, mon: m, ground: this.R.grounded === it.id }); // ground : resté au sol (sac plein)

@@ -81,7 +81,7 @@ Trois affichages (bouton sur la bande / l'encart, panneau, ou menu de l'icône d
 - **Familiers** : 29 compagnons (dont le lapin et le phénix, rares ; la Belette donne esquive et riposte, le Colibri des coups au clic plus forts, la Pie-grièche achève les blessés, la Guêpe renforce le premier coup, le Pivert les coups d’affilée, la Mante la vitesse d’attaque, la Pieuvre la frappe double, le Lévrier les déferlements) qui suivent le héros (ceux à découvrir montrent déjà leur bonus), sortent d'œufs (boss, élites, quêtes)
   et montent jusqu'au niveau 10. Les autres partent en **expédition** (30 min, 2 h, 8 h, même jeu fermé) et rapportent
   or, expérience, œufs et objets.
-- **Pouvoirs légendaires** : chaque objet légendaire reçoit l'un des 32 pouvoirs uniques (dont l'Appât des champions, qui attire les élites, le Sablier du torrent, qui prolonge les déferlements, et la Corne du Prodigue, qui attire les Prodigues).
+- **Pouvoirs légendaires** : chaque objet légendaire reçoit l'un des 33 pouvoirs uniques (dont l'Appât des champions, qui attire les élites, le Sablier du torrent, qui prolonge les déferlements, la Corne du Prodigue, qui attire les Prodigues, et le Marteau du maître, qui fait trouver des objets déjà forgés).
 - **Bestiaire** : paliers de 10 / 100 / 1 000 / 10 000 victoires par monstre, bonus permanents.
 - **Sorts** (Héros > Sorts et attaque) : trois sorts propres à chacun des 20 héros (zones 10, 22, 50), appris et améliorés
   avec de l'or (rangs 1 à 50), lancés tout seuls en combat en plus de l'attaque de base, avec animation, son et icône ;

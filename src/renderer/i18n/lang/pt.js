@@ -2596,5 +2596,7 @@ export default {
   3721: "Forjar um item até +10 é celebrado: faixa na tira e momento no modo mini.",
   3722: "Mestre da bigorna (10 itens forjados até +10)",
   3723: "Itens forjados até +10",
-  3724: "Nova conquista, “Mestre da bigorna (10 itens forjados até +10)”, e a contagem em Estatísticas."
+  3724: "Nova conquista, “Mestre da bigorna (10 itens forjados até +10)”, e a contagem em Estatísticas.",
+  3725: "Martelo do mestre",
+  3726: "de chance de um item encontrado vir forjado um nível"
 };

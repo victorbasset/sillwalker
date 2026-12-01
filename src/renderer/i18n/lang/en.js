@@ -2596,5 +2596,7 @@ export default {
   3721: "Forging an item up to +10 is celebrated: a banner on the strip, a moment in mini mode.",
   3722: "Master of the Anvil (10 items forged to +10)",
   3723: "Items forged to +10",
-  3724: "New achievement, “Master of the Anvil (10 items forged to +10)”, and their count in Statistics."
+  3724: "New achievement, “Master of the Anvil (10 items forged to +10)”, and their count in Statistics.",
+  3725: "Master’s Hammer",
+  3726: "chance that a found item arrives forged one step"
 };

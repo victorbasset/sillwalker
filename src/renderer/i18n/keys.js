@@ -3726,5 +3726,7 @@ export const KEYS = [
   "Forger un objet jusqu'à +10 est fêté : bannière sur la bande, moment en mode mini.",
   "Maître de l’enclume (10 objets forgés à +10)",
   "Objets forgés à +10",
-  "Nouveau succès, « Maître de l’enclume (10 objets forgés à +10) », et leur compte dans Statistiques."
+  "Nouveau succès, « Maître de l’enclume (10 objets forgés à +10) », et leur compte dans Statistiques.",
+  "Marteau du maître",
+  "de chances qu’un objet trouvé arrive forgé d’un cran"
 ];
