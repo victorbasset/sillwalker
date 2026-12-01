@@ -2569,5 +2569,6 @@ export default {
   3694: "Guild: rank {0}, {1}!",
   3695: "Celebrated moments: each new legendary power discovered (with your collection, “12 / 32”) and each new guild rank now get their own banner on the strip.",
   3696: "Item collection: all {0} types found!",
-  3697: "New legendary powers"
+  3697: "New legendary powers",
+  3698: "Item collection: finding every type for a slot (all weapons, all helmets…) is celebrated on the strip. The away summary also counts the legendary powers discovered."
 };

@@ -2569,5 +2569,6 @@ export default {
   3694: "Gildia: ranga {0}, {1}!",
   3695: "Świętowane chwile: każda nowo odkryta legendarna moc (z twoją kolekcją, „12 / 32”) i każda nowa ranga gildii mają teraz własny baner na pasku.",
   3696: "Kolekcja przedmiotów: {0} — komplet!",
-  3697: "Nowe legendarne moce"
+  3697: "Nowe legendarne moce",
+  3698: "Kolekcja przedmiotów: znalezienie wszystkich typów danego miejsca (wszystkie bronie, wszystkie hełmy…) jest świętowane na pasku. Podsumowanie nieobecności liczy też odkryte legendarne moce."
 };

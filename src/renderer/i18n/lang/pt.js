@@ -2569,5 +2569,6 @@ export default {
   3694: "Guilda: posto {0}, {1}!",
   3695: "Momentos comemorados: cada novo poder lendário descoberto (com sua coleção, “12 / 32”) e cada novo posto da guilda agora têm seu próprio anúncio na faixa.",
   3696: "Coleção de itens: {0} completo!",
-  3697: "Novos poderes lendários"
+  3697: "Novos poderes lendários",
+  3698: "Coleção de itens: encontrar todos os tipos de um espaço (todas as armas, todos os elmos…) é comemorado na faixa. O resumo da ausência também conta os poderes lendários descobertos."
 };
