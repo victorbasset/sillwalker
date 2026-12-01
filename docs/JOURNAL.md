@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3575) Tour de la Carte, de la Boutique et des Talents d'une partie de fin de partie (1280 px) : rien de cassé. Constat : les objets du
+  Marchand coûtent 6 × sellValue (linéaire en niveau d'objet), quand potions et coffres suivent zoneScale : 43 k d'or contre 6,57 Qi en poche (zone 150),
+  20 k contre 447 Md en zone 57. Pas changé (le Marchand attitré et l'équilibrage en dépendent ; un prix qui gêne ne donne pas de plaisir) : idée P3 ci-dessous.
 - 2026-12-01 (it. 3574) « Quoi de neuf » 243 (ascension : Lueur stellaire au survol et bannière dorée), 10 langues ; lang-overflow all : aucun défaut.
   npm test 456, autotest 351/351.
 - 2026-12-01 (it. 3573) Ascension : 1,1 s après la bannière « Ascension n° N ! +X éclats », une seconde bannière dorée chiffre la puissance gagnée pour
@@ -10774,6 +10777,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3575) Prix des objets du Marchand dérisoires dès le milieu de partie (linéaires en niveau, l'or est exponentiel) : le choix d'acheter n'en est
+  plus un. Piste douce : afficher le prix en « gratuit / x % de ton or » plutôt que de le rendre cher ; ou un étal « de prestige » plus cher et meilleur.
+  Mesurer d'abord (balance.mjs, Marchand attitré) avant tout changement de prix.
 - P3 (it. 3566 : cause = or des paliers du Déferlement ≈ +2,5, jeu inchangé ; au prochain hero-table, agir s'il dépasse les autres de plus de 5 zones) (it. 3565 : 7 graines 66,1 → 70,4) (it. 3564) Berserker +5 et +9 zones en 12 h contre la 0.1.15 (graines 7 et 3), les autres héros ±3 : vérifier sur 7 graines et contre l'ancien commit
   (worktree) ; si confirmé, chercher ce qui le favorise (Prodigue et objets épiques ? or des déferlements ? Corne ?). Déjà signalé à l'it. 3275 (bruit alors).
 - FAIT (it. 3492, barre étroite) P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
