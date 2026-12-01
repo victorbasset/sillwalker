@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3655) Mode mini : un monstre anéanti (≥ 100 fois ses PV) s'annonce aussi par un moment « 💥 Anéanti ! » (file des moments).
+  Capture mini fr, de, ru (ru : la file montrait un autre moment au même instant). npm test 467, autotest 351/351.
 - 2026-12-01 (it. 3654) « Quoi de neuf » 259 (coup démesuré, succès Démolisseur), 10 langues, libellés cités tels que traduits ; lang-overflow all :
   aucun défaut. npm test 467, autotest 351/351.
 - 2026-12-01 (it. 3653) 86e succès, « Démolisseur (1 000 monstres pulvérisés) » (SMASH_1000, stats.smashes ; ≈ une journée de jeu), progression,
