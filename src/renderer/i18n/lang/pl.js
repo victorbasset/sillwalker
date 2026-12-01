@@ -2645,5 +2645,6 @@ export default {
   3770: "Miażdżący cios: potwór dobity ciosem 10 razy większym niż jego PŻ jest „Zmiażdżony!” i odlatuje z hukiem; przy 100 razy jest „Unicestwiony!”.",
   3771: "Nowe osiągnięcie, „Burzyciel (1000 zmiażdżonych potworów)”; zmiażdżone i unicestwione potwory są liczone w Statystykach.",
   3772: "Rekord unicestwienia: ×{0}!",
-  3773: "Największy miażdżący cios"
+  3773: "Największy miażdżący cios",
+  3774: "Zmiażdż {n} potwora|Zmiażdż {n} potwory|Zmiażdż {n} potworów"
 };

@@ -2645,5 +2645,6 @@ export default {
   3770: "Golpe desmesurado: un monstruo rematado con un golpe de 10 veces sus PV queda «¡Pulverizado!» y sale volando, con un impacto; a 100 veces, queda «¡Aniquilado!».",
   3771: "Nuevo logro, «Demoledor (1000 pulverizados)»; los monstruos pulverizados y aniquilados se cuentan en las Estadísticas.",
   3772: "¡Récord de aniquilación: ×{0}!",
-  3773: "Mayor golpe desmesurado"
+  3773: "Mayor golpe desmesurado",
+  3774: "Pulverizar {n} monstruo|Pulverizar {n} monstruos"
 };

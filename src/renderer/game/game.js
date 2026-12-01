@@ -1427,6 +1427,7 @@ export class Game {
     // ≥ 100 fois : anéanti). Mesure sur 12 h : 6 à 13 % des victoires, 0,5 à 0,9 % ; surtout en remontant après une ascension
     const over = !m.boss && m.max > 0 ? -m.hp / m.max : 0;
     const smash = over >= OVERKILL.annihilate ? 2 : over >= OVERKILL.smash ? 1 : 0;
+    if (smash) this.questProgress("smash", 1); // (it. 3658) quête « Pulvériser N monstres »
     if (smash) { S.stats.smashes = (+S.stats.smashes || 0) + 1; if (smash === 2) S.stats.annihilations = (+S.stats.annihilations || 0) + 1; }
     // (it. 3657) plus gros dépassement : record fêté quand un anéantissement le bat (pas le tout premier ; mesure 48 h : 7 à 13 records, max ×1 862 à ×4 179)
     if (smash && over > (+S.stats.bestOverkill || 0)) {

@@ -2645,5 +2645,6 @@ export default {
   3770: "Overwhelming blow: a monster finished off by a hit worth 10 times its HP is “Smashed!” and sent flying, with a thud; at 100 times, it is “Annihilated!”.",
   3771: "New achievement, “Wrecker (1,000 monsters smashed)”; smashed and annihilated monsters are counted in the Statistics.",
   3772: "Annihilation record: ×{0}!",
-  3773: "Biggest overwhelming blow"
+  3773: "Biggest overwhelming blow",
+  3774: "Smash {n} monster|Smash {n} monsters"
 };

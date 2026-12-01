@@ -7,7 +7,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 ## Prochaine version 0.1.17 (en préparation)
 
 - Combat : coup démesuré (« Pulvérisé ! » à 10 fois les PV max, « Anéanti ! » à 100 fois : le monstre est projeté, avec son choc) ;
-  86e succès, Démolisseur (1 000 monstres pulvérisés).
+  86e succès, Démolisseur (1 000 monstres pulvérisés) ; record du plus gros coup fêté ; 28e sorte de quête (pulvériser N monstres).
+- Steam (si déjà saisi) : page du magasin à 28 sortes de quêtes.
 - Steam (si déjà saisi) : créer le succès SMASH_1000 (86 succès) et téléverser son icône.
 
 ## Version 0.1.16 (envoyée le 01/12 vers 17 h 48, it. 3648, devlog https://victor-basset.itch.io/sillwalker/devlog/1823057)

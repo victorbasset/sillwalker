@@ -2645,5 +2645,6 @@ export default {
   3770: "Übermäßiger Schlag: Ein Monster, das mit dem 10-Fachen seiner LP erledigt wird, ist „Zermalmt!“ und fliegt mit einem Wumms davon; beim 100-Fachen ist es „Ausgelöscht!“.",
   3771: "Neuer Erfolg, „Abrissbirne (1.000 zermalmte Monster)“; zermalmte und ausgelöschte Monster werden in der Statistik gezählt.",
   3772: "Auslöschungsrekord: ×{0}!",
-  3773: "Größter übermäßiger Schlag"
+  3773: "Größter übermäßiger Schlag",
+  3774: "{n} Monster zermalmen|{n} Monster zermalmen"
 };

@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3658) 28e sorte de quête, « Pulvériser N monstres » (smash : 10-20, après une première ascension comme le déferlement ; icône
+  marteau ; game.js questProgress). Page du magasin à 28 sortes de quêtes (10 langues), checklist, Pour Victor. quest-pace 12 h et 48 h ne la tirent
+  jamais : son joueur ne fait aucune ascension (ni « surge » non plus) ; estimation par la mesure de l'it. 3650 (≈ 1 pulvérisé par minute en
+  remontant) : 3 étoiles (60) ≈ 1 à 2 h, comme les champions. Idée P3 de l'it. 2211 (vide des cartes de familiers) : réglée depuis la refonte des
+  cartes (capture 1920). lang-overflow all : aucun défaut ; npm test 467, autotest 351/351.
 - 2026-12-01 (it. 3657) Coup démesuré, gros chiffres : « Anéanti ! ×312 » (bande et mode mini) ; record stats.bestOverkill (Statistiques > Records,
   « Plus gros coup démesuré ») ; bannière « 💥 Record d'anéantissement : ×N ! » quand un anéantissement bat un record d'au moins ×100 (pas le tout
   premier). Mesure 48 h (sonde temporaire) : 122-185 anéantis, médiane ×129-195, max ×1 862-4 179, 7 à 13 records. Test ; 10 langues ; max-save.
@@ -11101,7 +11106,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
   l'ascension », « Beim Aufstieg / spielen ») et les sous-titres se coupaient davantage. Piste restante : libellés plus courts.
   MESURE it. 2230 (boutons sur une ligne forcée, 1280 px) : 13 px → 6/12 trop larges en fr et de ; 12 px et 11 px → encore 3/12 (fr, de,
   ru, pl) : la police ne suffit pas, seuls des libellés plus courts régleraient (à décider avec Victor).
-- P3 (revue it. 2211) Familiers : cartes hautes avec un grand vide entre le bonus et le cadre d'expédition (hauteur fixée par la
+- FAIT (vu it. 3658 : cartes compactes) P3 (revue it. 2211) Familiers : cartes hautes avec un grand vide entre le bonus et le cadre d'expédition (hauteur fixée par la
   carte la plus longue de la rangée) : une mise en page plus dense ? À juger avec Victor, ce n'est pas un défaut.
 - P3 (it. 2188, mesuré it. 2198) Autotest à 125 s : les plus lents sont la bulle du morceau de musique (7 s), la meute (3,5 s), le
   décodage des 4 morceaux (3,2 s), l'arrivée d'une série (2,7 s) ; les contrôles de la nuit ne pèsent que 0,1-0,3 s chacun.
