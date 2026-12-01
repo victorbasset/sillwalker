@@ -2585,5 +2585,6 @@ export default {
   3710: "Surge record: {n} zone in a row!|Surge record: {n} zones in a row!",
   3711: "Beating your surge record is celebrated: a golden banner when the run ends, a line in the Log and a moment in mini mode.",
   3712: "Extra Stellar Glow:",
-  3713: "Stellar Glow: +{0}% attack and health!"
+  3713: "Stellar Glow: +{0}% attack and health!",
+  3714: "Ascension: hover the promised shards to see the Stellar Glow they will add; and when you rise to the stars, a golden banner shows the power gained for good."
 };

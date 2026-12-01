@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3574) « Quoi de neuf » 243 (ascension : Lueur stellaire au survol et bannière dorée), 10 langues ; lang-overflow all : aucun défaut.
+  npm test 456, autotest 351/351.
 - 2026-12-01 (it. 3573) Ascension : 1,1 s après la bannière « Ascension n° N ! +X éclats », une seconde bannière dorée chiffre la puissance gagnée pour
   toujours : « ✦ Lueur stellaire : +4 758 % attaque et points de vie ! » (juice.js, GLOW_PER_SHARD). 10 langues ; capture fr et de (les deux bannières
   s'empilent). npm test 456, autotest 351/351.

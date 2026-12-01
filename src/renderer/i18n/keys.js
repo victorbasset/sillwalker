@@ -3715,5 +3715,6 @@ export const KEYS = [
   "Record de déferlement : {n} zone d’affilée !|Record de déferlement : {n} zones d’affilée !",
   "Battre ton record de déferlement est fêté : bannière dorée à la fin de la série, ligne au Journal et moment en mode mini.",
   "Lueur stellaire en plus :",
-  "Lueur stellaire : +{0} % attaque et points de vie !"
+  "Lueur stellaire : +{0} % attaque et points de vie !",
+  "Ascension : au survol des éclats promis, la Lueur stellaire qu'ils ajouteront ; et à la montée vers les étoiles, une bannière dorée chiffre la puissance gagnée pour toujours."
 ];

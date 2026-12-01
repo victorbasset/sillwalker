@@ -2585,5 +2585,6 @@ export default {
   3710: "Sturmlauf-Rekord: {n} Zone am Stück!|Sturmlauf-Rekord: {n} Zonen am Stück!",
   3711: "Deinen Sturmlauf-Rekord zu brechen wird gefeiert: goldenes Banner am Ende der Serie, Zeile im Protokoll und Moment im Mini-Modus.",
   3712: "Zusätzlicher Sternenglanz:",
-  3713: "Sternenglanz: +{0} % Angriff und Lebenspunkte!"
+  3713: "Sternenglanz: +{0} % Angriff und Lebenspunkte!",
+  3714: "Aufstieg: Beim Überfahren der versprochenen Splitter siehst du den Sternenglanz, den sie bringen; und beim Aufstieg zu den Sternen zeigt ein goldenes Banner die dauerhaft gewonnene Kraft."
 };

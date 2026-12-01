@@ -2585,5 +2585,6 @@ export default {
   3710: "Recorde de avalanche: {n} zona seguida!|Recorde de avalanche: {n} zonas seguidas!",
   3711: "Bater seu recorde de avalanche é celebrado: faixa dourada no fim da série, linha no Diário e momento no modo mini.",
   3712: "Brilho estelar a mais:",
-  3713: "Brilho estelar: +{0} % de ataque e pontos de vida!"
+  3713: "Brilho estelar: +{0} % de ataque e pontos de vida!",
+  3714: "Ascensão: ao passar o mouse sobre os fragmentos prometidos, o Brilho estelar que vão somar; e ao subir às estrelas, uma faixa dourada mostra o poder ganho para sempre."
 };
