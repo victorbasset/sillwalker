@@ -5,6 +5,12 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3670) 11e panoplie, « Fortune du corsaire » (sets.js corsair : 2 pièces +30 % coffres, +15 % or ; 4 pièces +60 % coffres, +15 % butin ;
+  plus de coffres = plus de coffres dorés), nom et suffixe en 10 langues. lang-overflow : Bestiaire > Panoplies défilait (42 mesures, jusqu'à 60 px :
+  une 3e rangée) → colonnes de 196 px comme les événements (.setgrid.setsgrid). Premier essai sans effet : sous 1467 px, la règle du Bestiaire
+  ([data-pane="bestiary"] .setgrid, 230 px, plus loin et plus spécifique) l'emportait ; la sonde, qui injectait sa règle en dernier, ne le voyait
+  pas → règle ajoutée dans la même requête de conteneur. Vérifié dans la page (6 colonnes, 0 px). lang-overflow all : aucun défaut ; npm test 471,
+  autotest 351/351.
 - 2026-12-01 (it. 3669) --crawl après les changements d'interface du jour (copie de dev-data avec coffres dorés, pulvérisés, record d'anéantissement) :
   fr 509 clics, ru 520 clics, aucune erreur. Jeu inchangé.
 - 2026-12-01 (it. 3668) 87e succès, « Trésor doré (un coffre doré) » (GOLDEN_CHEST ; un coffre doré ≈ toutes les 9-10 h de jeu : 10 aurait pris ≈ 100 h),

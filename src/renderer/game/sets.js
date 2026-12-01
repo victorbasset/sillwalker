@@ -22,6 +22,9 @@ export const SETS = {
               two: { elites: 30, gold: 15 }, four: { elites: 50, bossDmg: 25, drop: 15 } },
   phoenix:  { name: "Plumage du phénix",   suffix: "du Plumage du phénix",   color: "#ff9a3a", // survie : se relever une fois par combat
               two: { regen: 3, lifesteal: 2 }, four: { secondWind: 1, hpPct: 20 } },
+  // (it. 3670) trésors : des coffres plus souvent (le coffre doré, it. 3664, en est un sur 15), et de l'or
+  corsair:  { name: "Fortune du corsaire", suffix: "de la Fortune du corsaire", color: "#e0b070",
+              two: { chests: 30, gold: 15 }, four: { chests: 60, drop: 15 } },
 };
 export const SET_KEYS = Object.keys(SETS);
 export const SET_CHANCE = { 3: 0.3, 4: 0.2 }; // par rareté (épique, légendaire)
