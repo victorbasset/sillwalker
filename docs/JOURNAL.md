@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3621) REVUE GÉNÉRALE. Perf de la partie d'une SEMAINE : bande 25,2 %, panneau 26,3 %, mini 6,9 %, icône 1,0 % (it. 3581 : 25,4 / 27,2 / 6,9 /
+  0,8). simulate.js 12 h : paladin 71, samouraï 62, moine 62 ; aucune erreur. Capture à 1280 px (fr, de) d'une fuite de Fugitif : « Il s'enfuit ! »
+  et le monstre qui détale, rien ne se recouvre. Texte russe de dev-data : aucun mot non traduit.
 - 2026-12-01 (it. 3620) Bande : le héros réagit quand un Fugitif lui échappe (SPEECH.fugitiveLost, trois répliques, 0,6 s après la fuite). 10 langues.
   npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3619) Fin de partie après les ajouts de la journée : simulate.js 168 h guerrier : record 350 (dernières courses 350 / 349 / 350, 6 158 éclats),
