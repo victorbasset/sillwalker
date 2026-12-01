@@ -2620,5 +2620,7 @@ export default {
   3745: "Volte aqui, covarde!",
   3746: "Escapou por entre meus dedos…",
   3747: "Da próxima vez, eu bato mais rápido.",
-  3748: "{0} voltou de uma expedição: +{1} de ouro!"
+  3748: "{0} voltou de uma expedição: +{1} de ouro!",
+  3749: "A volta de um mascote de expedição é comemorada na tira, com seu ouro em chuva de moedas.",
+  3750: "Seu herói tem algo a dizer quando um Fugitivo escapa por entre os dedos."
 };

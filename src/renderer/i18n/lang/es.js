@@ -2620,5 +2620,7 @@ export default {
   3745: "¡Vuelve aquí, cobarde!",
   3746: "Se me escapó entre los dedos…",
   3747: "La próxima vez, golpearé más rápido.",
-  3748: "¡{0} vuelve de una expedición: +{1} de oro!"
+  3748: "¡{0} vuelve de una expedición: +{1} de oro!",
+  3749: "El regreso de una mascota de expedición se celebra en la franja, con su oro en lluvia de monedas.",
+  3750: "Tu héroe tiene algo que decir cuando un Fugitivo se le escapa entre los dedos."
 };

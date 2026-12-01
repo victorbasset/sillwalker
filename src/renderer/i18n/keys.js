@@ -3750,5 +3750,7 @@ export const KEYS = [
   "Reviens ici, lâche !",
   "Il m’a filé entre les doigts…",
   "La prochaine fois, je frappe plus vite.",
-  "{0} revient d’expédition : +{1} or !"
+  "{0} revient d’expédition : +{1} or !",
+  "Le retour d’un familier d’expédition est fêté sur la bande, avec son or en pluie de pièces.",
+  "Ton héros a son mot à dire quand un Fugitif lui file entre les doigts."
 ];

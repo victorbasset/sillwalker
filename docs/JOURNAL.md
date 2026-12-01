@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3623) « Quoi de neuf » 254 (retour d'expédition fêté ; réplique du héros face au Fugitif), 10 langues ; lang-overflow all : aucun défaut.
+  npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3622) Familiers : le retour d'une expédition est fêté sur la bande (juice.js : « 🐾 <familier> revient d'expédition : +X or ! » et pièces ; une
   bannière toutes les 2 s au plus, le Nid douillet en ramène plusieurs d'un coup ; avant : Journal et son seulement). Russe tourné sans accord
   (« Борзая » est féminin). Capture fr et ru. 10 langues. npm test 464, autotest 351/351.

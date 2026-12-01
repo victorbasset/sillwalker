@@ -2620,5 +2620,7 @@ export default {
   3745: "Wracaj tu, tchórzu!",
   3746: "Prześlizgnął mi się między palcami…",
   3747: "Następnym razem uderzę szybciej.",
-  3748: "{0} wraca z wyprawy: +{1} złota!"
+  3748: "{0} wraca z wyprawy: +{1} złota!",
+  3749: "Powrót pupila z wyprawy jest świętowany na pasku, a jego złoto sypie się deszczem monet.",
+  3750: "Twój bohater ma coś do powiedzenia, gdy Zbiegły prześlizgnie mu się przez palce."
 };
