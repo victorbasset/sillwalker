@@ -2769,7 +2769,8 @@ export class Game {
   openChest() {
     const S = this.S, hs = this.stats();
     // (it. 3664) coffre doré, une surprise : un sur 15
-    const golden = rand() < GOLDEN_CHEST.chance;
+    // (it. 3674) le tout premier coffre est toujours doré : un moment « wow » qui fait découvrir la nouveauté au nouveau joueur
+    const golden = rand() < GOLDEN_CHEST.chance || !(+S.stats.chests > 0);
     const gold = Math.round(3 * Math.pow(1.25, S.best - 1) * CHEST.gold * (1 + hs.gold / 100) * (golden ? GOLDEN_CHEST.gold : 1));
     S.gold += gold;
     S.stats.goldTotal = (S.stats.goldTotal || 0) + gold;

@@ -1442,6 +1442,10 @@ test("coffre doré (it. 3664) : un coffre sur 15, cinq fois l'or, trois potions,
   assert.ok(Math.abs(gG / gP - 5) < 0.01, "cinq fois l'or : " + gG / gP);
 });
 
+test("coffre doré (it. 3674) : le tout premier coffre d'une partie est toujours doré", () => {
+  for (let i = 0; i < 5; i++) { const g = new Game(freshState()); g.S.autoSell = {}; const r = g.openChest(); assert.equal(g.S.stats.goldenChests, 1, "premier coffre doré"); assert.ok(r.item.r >= 3); }
+});
+
 test("coffre doré (it. 3665) : ceux trouvés pendant l'absence sont comptés dans le résumé", () => {
   const keep = GOLDEN_CHEST.chance; GOLDEN_CHEST.chance = 1;
   try {
