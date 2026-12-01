@@ -3728,5 +3728,6 @@ export const KEYS = [
   "Objets forgés à +10",
   "Nouveau succès, « Maître de l’enclume (10 objets forgés à +10) », et leur compte dans Statistiques.",
   "Marteau du maître",
-  "de chances qu’un objet trouvé arrive forgé d’un cran"
+  "de chances qu’un objet trouvé arrive forgé d’un cran",
+  "Nouveau pouvoir légendaire, le « Marteau du maître » : un objet trouvé sur quatre arrive déjà forgé d’un cran de plus, et +10 % d’attaque."
 ];

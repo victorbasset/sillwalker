@@ -2598,5 +2598,6 @@ export default {
   3723: "Items forged to +10",
   3724: "New achievement, “Master of the Anvil (10 items forged to +10)”, and their count in Statistics.",
   3725: "Master’s Hammer",
-  3726: "chance that a found item arrives forged one step"
+  3726: "chance that a found item arrives forged one step",
+  3727: "New legendary power, the “Master’s Hammer”: one found item in four arrives already forged one step higher, plus +10% attack."
 };

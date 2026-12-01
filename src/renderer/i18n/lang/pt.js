@@ -2598,5 +2598,6 @@ export default {
   3723: "Itens forjados até +10",
   3724: "Nova conquista, “Mestre da bigorna (10 itens forjados até +10)”, e a contagem em Estatísticas.",
   3725: "Martelo do mestre",
-  3726: "de chance de um item encontrado vir forjado um nível"
+  3726: "de chance de um item encontrado vir forjado um nível",
+  3727: "Novo poder lendário, o “Martelo do mestre”: um em cada quatro itens encontrados já vem forjado um nível acima, e +10 % de ataque."
 };

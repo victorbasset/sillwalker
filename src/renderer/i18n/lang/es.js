@@ -2598,5 +2598,6 @@ export default {
   3723: "Objetos forjados a +10",
   3724: "Nuevo logro, «Maestro del yunque (10 objetos forjados a +10)», y su cuenta en Estadísticas.",
   3725: "Martillo del maestro",
-  3726: "de probabilidad de que un objeto encontrado llegue forjado un nivel"
+  3726: "de probabilidad de que un objeto encontrado llegue forjado un nivel",
+  3727: "Nuevo poder legendario, el «Martillo del maestro»: uno de cada cuatro objetos encontrados llega ya forjado un nivel más, y +10 % de ataque."
 };

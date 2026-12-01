@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3585) « Quoi de neuf » 247 (le Marteau du maître), 10 langues ; lang-overflow all : aucun défaut. npm test 460, autotest 351/351.
 - 2026-12-01 (it. 3584) Contenu : 33e pouvoir légendaire, le MARTEAU DU MAÎTRE (powers.js p_anvil : preforge 25, atkPct 10 ; rules.js preforge plafonné à
   100 ; game.js : un objet trouvé au combat sur quatre arrive forgé d'un cran de plus). Effet décrit (talents.js), README (33 pouvoirs), Pour Victor. Test
   (400 objets : part forgée entre 15 et 40 %). 10 langues. npm test 460, lang-overflow all : aucun défaut, autotest 351/351.

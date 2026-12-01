@@ -2598,5 +2598,6 @@ export default {
   3723: "Auf +10 geschmiedet",
   3724: "Neuer Erfolg, „Meister des Ambosses (10 Gegenstände auf +10 geschmiedet)“, und ihre Zahl in Statistiken.",
   3725: "Hammer des Meisters",
-  3726: "Chance, dass ein gefundener Gegenstand um eine Stufe geschmiedet ankommt"
+  3726: "Chance, dass ein gefundener Gegenstand um eine Stufe geschmiedet ankommt",
+  3727: "Neue legendäre Kraft, der „Hammer des Meisters“: Jeder vierte gefundene Gegenstand ist schon eine Stufe höher geschmiedet, dazu +10 % Angriff."
 };

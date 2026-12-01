@@ -2598,5 +2598,6 @@ export default {
   3723: "Przedmioty wykute do +10",
   3724: "Nowe osiągnięcie, „Mistrz kowadła (10 przedmiotów wykutych do +10)”, i ich liczba w zakładce Statystyki.",
   3725: "Młot mistrza",
-  3726: "szansy, że znaleziony przedmiot będzie już wykuty o poziom"
+  3726: "szansy, że znaleziony przedmiot będzie już wykuty o poziom",
+  3727: "Nowa legendarna moc, „Młot mistrza”: co czwarty znaleziony przedmiot jest już wykuty o poziom wyżej, do tego +10 % ataku."
 };
