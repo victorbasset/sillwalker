@@ -1500,7 +1500,7 @@ export class Game {
     this.emit("flee", { mon: m });
     this.log(m.affix === "fugitive" ? tx("Le Fugitif s’est échappé…") : tx("Le gobelin doré s’est enfui avec son or…")); // (it. 3604)
     S.kills++;
-    R.corpse = { mon: m, t: 0.45 };
+    R.corpse = { mon: m, t: 0.45, fled: true }; // (it. 3617) fuite : le mode mini le fait partir vers la droite
     R.mon = null;
     R.mode = "walk";
     this.startLeg(rnd(SPAWN_DELAY[0], SPAWN_DELAY[1]));

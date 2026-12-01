@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3617) Mode mini : une fuite file aussi vers la droite en s'effaçant (game.js monsterFlees : R.corpse.fled ; mini.js +50 px). Vérifié par mise
+  en scène (54 → 90 px, opacité 1 → 0,25). npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3616) Bande : une FUITE (gobelin doré, Fugitif) n'est plus dessinée comme une mort. Avant, makeCorpse jouait la chute du vaincu ; maintenant
   le monstre se retourne (classe flip) et détale vers la droite à petits bonds en s'effaçant (strip.js corpseFall « flee » : +140 px). Vérifié par mise en
   scène (1662 → 1752 px en 0,3 s, retourné). npm test 464, autotest 351/351.

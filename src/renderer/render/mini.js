@@ -277,7 +277,9 @@ export class MiniRenderer {
       const k = Math.max(0, Math.min(1, dist / SPAWN_DIST)), x0 = HERO_X + CONTACT + SPAWN_DIST * 0.55;
       const edge = !fn && alive && this.game.S.settings.fullEffects !== false;
       const from = fn && alive ? (fn.x - x0) * k : edge ? (SCENE_W + 2 - x0) * k : 0;
-      a.move(HERO_X + CONTACT + dist * 0.55 + from + (this.monHit > 0 ? 3 : 0) + px, y + py);
+      // (it. 3617) fuite (gobelin, Fugitif) : il file vers la droite en s'effaçant, au lieu de s'éteindre sur place
+      const fleeDx = !alive && R.corpse && R.corpse.fled ? (1 - Math.max(0, R.corpse.t / 0.45)) * 50 : 0;
+      a.move(HERO_X + CONTACT + dist * 0.55 + from + (this.monHit > 0 ? 3 : 0) + px + fleeDx, y + py);
       a.alpha(alive ? Math.min(1, fn ? 0.5 + m.age / 0.8 : edge ? 1 : m.age / 0.4) * (m.phaseT > 0 ? 0.375 : 1) : Math.max(0, R.corpse.t / 0.45));
       if (a.bar.el.style.opacity !== String(a.alphaV)) a.bar.el.style.opacity = a.alphaV;
       a.bar.visible(alive);
