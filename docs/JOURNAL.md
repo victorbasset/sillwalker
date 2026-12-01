@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3563) « Quoi de neuf » 241 (le Lévrier), 10 langues (nom de l'onglet repris tel que traduit : Begleiter, mascote) ; lang-overflow all :
+  aucun défaut. npm test 455, autotest 351/351.
 - 2026-12-01 (it. 3562) Contenu : 29e familier, le LÉVRIER (pets.js greyhound : +3 % de délai de déferlement et +1 % de vitesse de déplacement par niveau,
   +30 % / +10 % au niveau 10 ; dessin gris à long museau, art.js) : un compagnon pour la nouvelle mécanique. README (29 compagnons). Test ; 10 langues ;
   npm test 455, lang-overflow all : aucun défaut, autotest 351/351, capture (il suit le héros sur la bande).

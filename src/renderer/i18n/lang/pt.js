@@ -2580,5 +2580,6 @@ export default {
   3705: "Encadear uma avalanche de {0} zonas",
   3706: "Novo tipo de missão, depois de uma primeira ascensão: encadear uma avalanche de 5 a 8 zonas, com dois baús de recompensa.",
   3707: "Galgo",
-  3708: "Corre sem nunca se cansar: suas avalanches duram mais."
+  3708: "Corre sem nunca se cansar: suas avalanches duram mais.",
+  3709: "Novo mascote, o “Galgo”: cada nível dá mais prazo para prolongar uma avalanche e acelera o passo do seu herói."
 };

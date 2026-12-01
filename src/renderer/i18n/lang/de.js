@@ -2580,5 +2580,6 @@ export default {
   3705: "Einen Sturmlauf über {0} Zonen schaffen",
   3706: "Neue Questart nach dem ersten Aufstieg: einen Sturmlauf über 5 bis 8 Zonen schaffen, belohnt mit zwei Truhen.",
   3707: "Windhund",
-  3708: "Er rennt und wird nie müde: Deine Sturmläufe halten länger."
+  3708: "Er rennt und wird nie müde: Deine Sturmläufe halten länger.",
+  3709: "Neuer Begleiter, der „Windhund“: Jede Stufe gibt mehr Zeit, einen Sturmlauf zu verlängern, und beschleunigt den Schritt deines Helden."
 };

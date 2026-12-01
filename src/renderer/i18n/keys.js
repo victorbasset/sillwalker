@@ -3710,5 +3710,6 @@ export const KEYS = [
   "Enchaîner un déferlement de {0} zones",
   "Nouvelle sorte de quête, après une première ascension : enchaîner un déferlement de 5 à 8 zones, récompensé par deux coffres.",
   "Lévrier",
-  "Il file sans jamais s’essouffler : tes déferlements durent plus longtemps."
+  "Il file sans jamais s’essouffler : tes déferlements durent plus longtemps.",
+  "Nouveau familier, le « Lévrier » : chaque niveau allonge le délai pour prolonger un déferlement et accélère le pas de ton héros."
 ];
