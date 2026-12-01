@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3561) REVUE GÉNÉRALE. Perf : bande 19,6 %, panneau 18,9 %, mini 5,4 %, icône 0,4 % (stable). simulate.js 12 h : chaman 62, berserker 71,
+  gardien des étoiles 71 ; aucune erreur. Captures à 1280 px : Aventure et mode mini en français, anglais, japonais : rien de coupé ni de recouvert.
+  Texte chinois de la partie d'une semaine : aucun mot non traduit.
 - 2026-12-01 (it. 3560) « Quoi de neuf » 240 (quête du déferlement), 10 langues ; lang-overflow all : aucun défaut. npm test 454, autotest 351/351.
 - 2026-12-01 (it. 3559) Fin du Déferlement : annoncée dès que le délai est dépassé (vérifié à chaque pas de jeu), au lieu d'attendre le passage de zone
   suivant quand le héros piétine sans être vaincu (limite notée à l'it. 3555). Test ; npm test 454, autotest 351/351, simulate.js 8 h normale.
