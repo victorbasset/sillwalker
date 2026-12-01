@@ -2592,5 +2592,6 @@ export default {
   3717: "{n} Sieg mehr im Bestiarium|{n} Siege mehr im Bestiarium",
   3718: "Halali! Jede Beute zählt dreifach!",
   3719: "Neues seltenes Ereignis, die „Treibjagd“: 30 Sekunden lang zählt jeder Sieg dreifach im Bestiarium, und seine Stufen kommen viel schneller.",
-  3720: "Schmiede am Maximum: {0} +10!"
+  3720: "Schmiede am Maximum: {0} +10!",
+  3721: "Einen Gegenstand auf +10 zu schmieden wird gefeiert: Banner auf der Leiste, Moment im Mini-Modus."
 };

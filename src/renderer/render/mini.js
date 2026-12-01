@@ -81,6 +81,7 @@ export class MiniRenderer {
     game.on("killStep", ({ n }) => this.showMoment("🏆 " + txn(n, "{n} victoire !|{n} victoires !", { n: fmtFull(n) }))); // (it. 3464)
     game.on("streak", ({ n }) => { if (n >= 25) this.showMoment("🔥 " + txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })); });
     game.on("perfectItem", () => this.showMoment("✦ " + tx("Objet parfait !"))); // (it. 3458)
+    game.on("forgeMax", ({ name }) => this.showMoment("🔨 " + tx("Forge au maximum : {0} +10 !", { 0: name }))); // (it. 3580)
     // (it. 3568) record de déferlement battu : aussi en mode mini
     game.on("surgeEnd", ({ n, record }) => { if (record) this.showMoment("🏆 " + txn(n, "Record de déferlement : {n} zone d’affilée !|Record de déferlement : {n} zones d’affilée !", { n: fmt(n) })); });
     game.on("surge", ({ n }) => this.showMoment("⚡ " + txn(n, "Déferlement : {n} zone d’affilée !|Déferlement : {n} zones d’affilée !", { n: fmt(n) }))); // (it. 3490)

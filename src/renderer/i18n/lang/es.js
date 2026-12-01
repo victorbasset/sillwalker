@@ -2592,5 +2592,6 @@ export default {
   3717: "{n} victoria más en el Bestiario|{n} victorias más en el Bestiario",
   3718: "¡A por ellos! ¡Cada presa cuenta triple!",
   3719: "Nuevo evento raro, la «Batida»: durante 30 segundos, cada victoria cuenta tres veces en el Bestiario y sus hitos llegan mucho antes.",
-  3720: "Forja al máximo: ¡{0} +10!"
+  3720: "Forja al máximo: ¡{0} +10!",
+  3721: "Forjar un objeto hasta +10 se celebra: estandarte en la franja y momento en el modo mini."
 };

@@ -2592,5 +2592,6 @@ export default {
   3717: "{n} zwycięstwo więcej w Bestiariuszu|{n} zwycięstwa więcej w Bestiariuszu|{n} zwycięstw więcej w Bestiariuszu",
   3718: "Hej, na łowy! Każda zdobycz liczy się potrójnie!",
   3719: "Nowe rzadkie wydarzenie, „Obława”: przez 30 sekund każde zwycięstwo liczy się potrójnie w Bestiariuszu, a jego progi przychodzą dużo szybciej.",
-  3720: "Kuźnia na maksimum: {0} +10!"
+  3720: "Kuźnia na maksimum: {0} +10!",
+  3721: "Wykucie przedmiotu do +10 jest świętowane: baner na pasku i chwila w trybie mini."
 };

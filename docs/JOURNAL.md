@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3580) Forge au maximum aussi en mode mini (mini.js, « 🔨 … ») ; « Quoi de neuf » 245 (forge +10 fêtée), 10 langues. Capture du mode mini
+  fr et ru (deux lignes). lang-overflow all : aucun défaut (une 1re mesure coupée par le délai de 590 s : relancée avec 1000 s). npm test 458.
+  Autotest : 350/351 une fois (« un volant au plus haut ne touche pas la rangée d'informations », 24 / 26 px), puis 351/351 : contrôle instable, première
+  occurrence relevée depuis sa création (it. 1939) ; à surveiller (idée P3).
 - 2026-12-01 (it. 3579) Forge : un objet qui atteint +10 est fêté (game.js forge émet forgeMax ; juice.js : bannière orangée « 🔨 Forge au maximum : <objet>
   +10 ! » et étincelles ; avant, une ligne de Journal seulement). Formulation sans accord (« forgé » ne s'accordait pas aux objets féminins). Test (une fois,
   au passage à +10). 10 langues ; capture fr et de avec le nom d'objet le plus long : tient à 1280 px. npm test 458, autotest 351/351.
@@ -10789,6 +10793,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3580) Autotest « un volant au plus haut ne touche pas la rangée d'informations » : échoué une fois (24 / 26 px), réussi au passage suivant.
+  S'il revient : rejouer le contrôle 30 fois par --stage (SELFTEST_TIMES) et relever ce qui fait monter la chauve-souris de 2 px (climat de la zone, arrivée ?).
 - P3 (it. 3575) Prix des objets du Marchand dérisoires dès le milieu de partie (linéaires en niveau, l'or est exponentiel) : le choix d'acheter n'en est
   plus un. Piste douce : afficher le prix en « gratuit / x % de ton or » plutôt que de le rendre cher ; ou un étal « de prestige » plus cher et meilleur.
   Mesurer d'abord (balance.mjs, Marchand attitré) avant tout changement de prix.

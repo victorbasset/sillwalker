@@ -3723,4 +3723,5 @@ export const KEYS = [
   "Taïaut ! Chaque proie compte triple !",
   "Nouvel événement rare, la « Battue » : pendant 30 secondes, chaque victoire compte trois fois au Bestiaire, et ses paliers arrivent bien plus vite.",
   "Forge au maximum : {0} +10 !",
+  "Forger un objet jusqu'à +10 est fêté : bannière sur la bande, moment en mode mini."
 ];
