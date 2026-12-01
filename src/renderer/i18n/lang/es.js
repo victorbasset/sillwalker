@@ -2606,5 +2606,6 @@ export default {
   3731: "Nueva bendición del día, el «Día del torrente»: las rachas arrolladoras tienen +100 % de plazo y sus hitos dan el doble de oro.",
   3732: "Tu mascota celebra los grandes momentos: tres saltitos por un cofre, un premio gordo, un récord, un hito…",
   3733: "Un objeto forjado a +10 y un récord de racha arrolladora ahora tienen su sonido.",
-  3734: "Forjar un objeto hasta +10"
+  3734: "Forjar un objeto hasta +10",
+  3735: "Nuevo tipo de misión: forjar un objeto hasta +10. Y los +10 del «Maestro herrero» ahora se celebran y cuentan para el logro."
 };

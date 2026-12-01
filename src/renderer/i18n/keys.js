@@ -3736,5 +3736,6 @@ export const KEYS = [
   "Nouvelle bénédiction du jour, le « Jour du torrent » : délai des déferlements +100 %, et leurs paliers rapportent deux fois plus d’or.",
   "Ton familier se réjouit des grands moments : trois petits bonds pour un coffre, un jackpot, un record, un palier…",
   "Un objet forgé à +10 et un record de déferlement ont maintenant leur son.",
-  "Forger un objet jusqu’à +10"
+  "Forger un objet jusqu’à +10",
+  "Nouvelle sorte de quête : forger un objet jusqu’à +10. Et les +10 du « Maître de forge » sont maintenant fêtés et comptés pour le succès."
 ];

@@ -2606,5 +2606,6 @@ export default {
   3731: "Nowe błogosławieństwo dnia, „Dzień potoku”: szarże mają +100 % czasu, a ich progi dają dwa razy więcej złota.",
   3732: "Twój pupil cieszy się z wielkich chwil: trzy podskoki za skrzynię, jackpot, rekord, próg…",
   3733: "Przedmiot wykuty do +10 i rekord szarży mają teraz własny dźwięk.",
-  3734: "Wykuć przedmiot do +10"
+  3734: "Wykuć przedmiot do +10",
+  3735: "Nowy rodzaj zadania: wykuć przedmiot do +10. A +10 od „Mistrz kowalski” są teraz świętowane i liczą się do osiągnięcia."
 };

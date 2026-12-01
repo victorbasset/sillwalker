@@ -2606,5 +2606,6 @@ export default {
   3731: "Nova bênção do dia, o “Dia da torrente”: avalanches com +100 % de prazo, e seus marcos rendem o dobro de ouro.",
   3732: "Seu mascote comemora os grandes momentos: três pulinhos por um baú, um jackpot, um recorde, um marco…",
   3733: "Um item forjado até +10 e um recorde de avalanche agora têm seu som.",
-  3734: "Forjar um item até +10"
+  3734: "Forjar um item até +10",
+  3735: "Novo tipo de missão: forjar um item até +10. E os +10 do “Mestre ferreiro” agora são comemorados e contam para a conquista."
 };

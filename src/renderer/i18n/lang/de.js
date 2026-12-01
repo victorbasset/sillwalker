@@ -2606,5 +2606,6 @@ export default {
   3731: "Neuer Segen des Tages, der „Sturzbachtag“: Sturmläufe haben +100 % Zeit, und ihre Stufen bringen doppelt so viel Gold.",
   3732: "Dein Begleiter freut sich über große Momente: drei kleine Hüpfer für eine Truhe, einen Jackpot, einen Rekord, eine Stufe …",
   3733: "Ein auf +10 geschmiedeter Gegenstand und ein Sturmlauf-Rekord haben jetzt ihren eigenen Klang.",
-  3734: "Einen Gegenstand auf +10 schmieden"
+  3734: "Einen Gegenstand auf +10 schmieden",
+  3735: "Neue Questart: einen Gegenstand auf +10 schmieden. Und die +10 des „Schmiedemeister“ werden jetzt gefeiert und zählen für den Erfolg."
 };
