@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3611) REVUE GÉNÉRALE. Perf (copie neuve de dev-data) : bande 19,3 %, panneau 19,1 %, mini 5,3 %, icône 0,5 % (stable). simulate.js 12 h :
+  guerrier 65, mage 59, rôdeur 65 ; aucune erreur (mage 59 : une graine, bruit ±4 ; hero-table it. 3578 : mage 65,3). Captures de l'Ascension de la fin de
+  partie à 1280 px (es, zh, ru) : rien de coupé, pluriels justes. Texte espagnol de la partie d'une semaine : aucun mot français (« Se une » = espagnol).
 - 2026-12-01 (it. 3610) Pourquoi le second rat ne s'écartait que de −3 px dans la mise en scène de l'it. 3609 (le code annonce −8) : la copie gardait le record
   de dev-data (57) en zone 30, et la règle « héros bien au-dessus de la zone » (it. 1976 : craintifs à +12 px, dos tourné) s'ajoutait à la fuite devant
   l'ours (dx × 0,5 − 9) : 12 × 0,5 − 9 = −3. Pas un défaut ; l'autotest fixe le record à 30. La nouvelle mesure (écart entre les deux rats) reste plus sûre.
