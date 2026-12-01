@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3607) Mode mini : l'avertissement du Fugitif aussi (« 💨 Il va filer ! », mini.js fleeSoon). Capture en allemand. npm test 463, autotest 351/351.
 - 2026-12-01 (it. 3606) « Quoi de neuf » 251 (le Fugitif), 10 langues ; Pour Victor (27e quête, 15e élite). lang-overflow all : aucun défaut.
   npm test 463, autotest 351/351.
 - 2026-12-01 (it. 3605) Fugitif : prévenu 5 s avant sa fuite (game.js émet fleeSoon ; strip.js : « Il va filer ! » au-dessus de lui). Test étendu (une fois).
