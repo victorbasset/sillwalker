@@ -1431,6 +1431,17 @@ test("quête « paliers du Bestiaire » (it. 3660) : seulement si deux espèces 
   S.bestiary[near[2]] = 60; assert.equal(beastTiersNear(S), 2); assert.ok(QT.beast.ok(S), "deux espèces à 100 au plus d'un palier");
 });
 
+test("coffre doré (it. 3664) : un coffre sur 15, cinq fois l'or, trois potions, objet épique ou mieux", () => {
+  const g = new Game(freshState()); g.S.autoSell = {}; let golden = 0, plain = 0, gG = 0, gP = 0, bad = 0, ev = 0;
+  g.on("chest", (e) => { if (e.golden) ev++; });
+  for (let i = 0; i < 600; i++) {
+    g.S.bag = []; g.S.potions = 0; const r = g.openChest(); const potions = g.S.potions;
+    if (g.S.stats.goldenChests > golden) { golden++; gG = r.gold; if (r.item.r < 3) bad++; if (potions !== 3) bad++; } else { plain++; gP = r.gold; if (potions !== 1) bad++; }
+  }
+  assert.ok(golden >= 20 && golden <= 70, "dorés : " + golden + " sur 600"); assert.equal(bad, 0); assert.equal(ev, golden, "annoncés");
+  assert.ok(Math.abs(gG / gP - 5) < 0.01, "cinq fois l'or : " + gG / gP);
+});
+
 test("succès Démolisseur (it. 3653) : 1 000 monstres pulvérisés", () => {
   const S = freshState(); S.stats.smashes = 999;
   assert.ok(!reachedAchievements(S).includes("SMASH_1000")); assert.deepEqual(ACH_PROGRESS.SMASH_1000(S), [999, 1000]);

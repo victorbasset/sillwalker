@@ -2649,5 +2649,8 @@ export default {
   3774: "Smash {n} monster|Smash {n} monsters",
   3775: "An annihilated monster shows how far the blow exceeded its HP (×312…); the biggest blow becomes a record, celebrated when it's beaten.",
   3776: "New quest: smash monsters, offered when your hero is crushing their zone.",
-  3777: "Fairer quests: Bestiary milestones and surges are only offered when they can be done (they sometimes stayed stuck for hours)."
+  3777: "Fairer quests: Bestiary milestones and surges are only offered when they can be done (they sometimes stayed stuck for hours).",
+  3778: "Golden chest! +{0} gold, three potions and {1}.",
+  3779: "Golden chest! +{0} gold",
+  3780: "Golden chests"
 };

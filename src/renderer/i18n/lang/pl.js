@@ -2649,5 +2649,8 @@ export default {
   3774: "Zmiażdż {n} potwora|Zmiażdż {n} potwory|Zmiażdż {n} potworów",
   3775: "Unicestwiony potwór pokazuje, ile razy cios przekroczył jego PŻ (×312…); największy cios staje się rekordem, świętowanym, gdy zostanie pobity.",
   3776: "Nowe zadanie: miażdżenie potworów, proponowane, gdy twój bohater rozgramia swoją strefę.",
-  3777: "Uczciwsze zadania: progi Bestiariusza i szarże są proponowane tylko wtedy, gdy da się je wykonać (czasem utykały na wiele godzin)."
+  3777: "Uczciwsze zadania: progi Bestiariusza i szarże są proponowane tylko wtedy, gdy da się je wykonać (czasem utykały na wiele godzin).",
+  3778: "Złota skrzynia! +{0} złota, trzy mikstury i {1}.",
+  3779: "Złota skrzynia! +{0} złota",
+  3780: "Złote skrzynie"
 };

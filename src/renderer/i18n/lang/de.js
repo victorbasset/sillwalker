@@ -2649,5 +2649,8 @@ export default {
   3774: "{n} Monster zermalmen|{n} Monster zermalmen",
   3775: "Ein ausgelöschtes Monster zeigt, um wie viel der Schlag seine LP übertraf (×312 …); der größte Schlag wird zum Rekord und gefeiert, wenn er übertroffen wird.",
   3776: "Neue Quest: Monster zermalmen, angeboten, wenn dein Held seine Zone überrollt.",
-  3777: "Fairere Quests: Bestiarium-Stufen und Sturmlauf werden nur angeboten, wenn sie machbar sind (sie hingen manchmal stundenlang fest)."
+  3777: "Fairere Quests: Bestiarium-Stufen und Sturmlauf werden nur angeboten, wenn sie machbar sind (sie hingen manchmal stundenlang fest).",
+  3778: "Goldene Truhe! +{0} Gold, drei Tränke und {1}.",
+  3779: "Goldene Truhe! +{0} Gold",
+  3780: "Goldene Truhen"
 };

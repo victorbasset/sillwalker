@@ -608,7 +608,8 @@ export class Sound {
     game.on("starCaught", () => { this.play("star"); this.coin(4); }); // attrapée : l'étoile tinte, puis l'or tombe
     game.on("nuggetCaught", ({ big } = {}) => { this.coin(6); if (big) this.play("jackpot"); }); // (it. 3469) grosse pépite : le son du jackpot en plus // (it. 3437) pépite ramassée : une poignée de pièces
     game.on("nugget", () => { if (this.enabled && this.ensure()) this.tone(NOTES.G6, 0, 0.08, "sine", 0.05); }); // un petit « ting » : elle brille
-    game.on("chest", () => this.play("chest"));
+    // (it. 3664) coffre doré : le son du coffre, puis la cascade du jackpot
+    game.on("chest", ({ golden } = {}) => { this.play("chest"); if (golden) this.play("jackpot"); });
     game.on("chestOpen", () => this.play("chest")); // (it. 1604) coffre ouvert sous les yeux (boutique, quête)
     game.on("expedition", () => this.play("loot"));
     game.on("codex", () => this.play("codex"));

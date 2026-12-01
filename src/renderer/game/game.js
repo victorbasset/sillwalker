@@ -44,7 +44,7 @@ import { PET_INDEX, PET_MAX_LVL, EGG_CHANCE, DUPLICATE_XP, petXpNeed, rollPet, E
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestigeEffects } from "./prestige.js";
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
-import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
+import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
 import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
@@ -2767,15 +2767,18 @@ export class Game {
   /** Coffre au trésor trouvé sur le chemin. */
   openChest() {
     const S = this.S, hs = this.stats();
-    const gold = Math.round(3 * Math.pow(1.25, S.best - 1) * CHEST.gold * (1 + hs.gold / 100));
+    // (it. 3664) coffre doré, une surprise : un sur 15
+    const golden = rand() < GOLDEN_CHEST.chance;
+    const gold = Math.round(3 * Math.pow(1.25, S.best - 1) * CHEST.gold * (1 + hs.gold / 100) * (golden ? GOLDEN_CHEST.gold : 1));
     S.gold += gold;
     S.stats.goldTotal = (S.stats.goldTotal || 0) + gold;
     S.stats.chests = (S.stats.chests || 0) + 1;
+    if (golden) S.stats.goldenChests = (+S.stats.goldenChests || 0) + 1;
     this.questProgress("chest", 1); // quête « Trouver N coffres au trésor » (aussi pendant l'absence)
-    const x = rand(), item = this.newItem(x < CHEST.legendary ? 4 : x < CHEST.epic ? 3 : 2);
-    S.potions = Math.min(POTION_MAX, S.potions + 1);
-    this.log(`${tx("Coffre au trésor ! +{0} or, une potion et {1}.", { 0: fmt(gold), 1: itemName(item) })}`);
-    this.emit("chest", { gold, item });
+    const x = rand(), item = this.newItem(golden ? (x < CHEST.legendary * GOLDEN_CHEST.legendary ? 4 : 3) : x < CHEST.legendary ? 4 : x < CHEST.epic ? 3 : 2);
+    S.potions = Math.min(POTION_MAX, S.potions + (golden ? GOLDEN_CHEST.potions : 1));
+    this.log(golden ? tx("Coffre doré ! +{0} or, trois potions et {1}.", { 0: fmt(gold), 1: itemName(item) }) : `${tx("Coffre au trésor ! +{0} or, une potion et {1}.", { 0: fmt(gold), 1: itemName(item) })}`);
+    this.emit("chest", { gold, item, golden });
     // (it. 2956) PAS de place faite ici : demande 14 de Victor (it. 221), « sac plein : le butin reste au sol, perdu (plus de vente ni
     // d'échange automatique) » ; le coffre trouvé en chemin est du butin (l'it. 2947 l'avait fait vendre un objet : annulé)
     this.addToBag(item);

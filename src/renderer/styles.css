@@ -614,6 +614,10 @@ button.primary { background: var(--accent); color: var(--panel); border-color: v
 .chest .box::after { content: ""; position: absolute; left: 7px; top: 3px; width: 4px; height: 3px; background: #ffd34d; }
 .chest .lid { position: absolute; left: 0; top: 0; width: 18px; height: 6px; background: #a8703a; box-shadow: inset 0 3px 0 #c4884a; transform-origin: 0 100%; }
 .chest.open .lid { transform: translate(-3px, -3px) rotate(-35deg); }
+/* (it. 3664) coffre doré */
+.chest.golden .box { background: #e0a82a; box-shadow: inset 0 -3px 0 #a8701a, inset 0 3px 0 #fff2b0; }
+.chest.golden .box::after { background: #fff2b0; }
+.chest.golden .lid { background: #f0c040; box-shadow: inset 0 3px 0 #ffe27a; }
 .chest.open::before { content: ""; position: absolute; left: 2px; top: -6px; width: 14px; height: 12px; background: radial-gradient(#fff6c8, rgba(255, 211, 77, 0)); }
 
 /* Collection d'objets (onglet Bestiaire) */

@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3664) Coffre doré (surprise du butin) : un coffre au trésor sur 15 (events.js GOLDEN_CHEST) rapporte 5 fois l'or, trois potions et un
+  objet épique ou mieux (légendaire ×3) ; teinte d'or, plus de pièces et d'étincelles, bannière, son du jackpot ajouté, moment du mode mini,
+  ligne « Coffres dorés » (Statistiques), journal classé (log.js). Capture 1280 px fr et de : la pluie de pièces masquait le montant → juice.banner
+  reçoit endBefore (le texte finit avant une abscisse). Test (600 coffres). 10 langues ; max-save. lang-overflow all : aucun défaut ; npm test 469,
+  autotest 351/351.
 - 2026-12-01 (it. 3663) Pour Victor : décision n° 3 (chasses) avec la mesure de l'it. 3660, n° 8 ajoutée (étoiles filantes hors ligne, idée de l'it. 3226) ;
   section 0.1.17 : quêtes plus justes. Jeu inchangé.
 - 2026-12-01 (it. 3662) « Quoi de neuf » 260 (multiplicateur et record d'anéantissement, quête Pulvériser, quêtes proposées seulement quand faisables),

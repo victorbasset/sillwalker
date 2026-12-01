@@ -303,7 +303,7 @@ export class Juice {
       if (this.full) this.flash("#ff4a4a", 0.15);
     });
     g.on("starMissed", () => this.removeStar());
-    g.on("chest", ({ gold }) => this.chest(gold));
+    g.on("chest", ({ gold, golden }) => this.chest(gold, golden));
     g.on("starCaught", ({ gold }) => {
       const p = this.starPos();
       this.removeStar();
@@ -396,7 +396,7 @@ export class Juice {
   }
 
   /** Bannière qui surgit au-dessus de la scène. */
-  banner(text, color, x, big) {
+  banner(text, color, x, big, endBefore = null) {
     if (!this.active) return;
     const node = el("div", "banner" + (big ? " big" : ""), this.layer);
     node.textContent = text;
@@ -405,6 +405,8 @@ export class Juice {
     const half = Math.ceil((node.offsetWidth || 300) * 1.1 / 2) + 8;
     const life = big ? 3.2 : 2.4, xMax = this.s.W - (this.s.rightReserve || 0) - 160 - half;
     let cx = Math.max(half, Math.min(xMax, x));
+    // (it. 3664) endBefore : le texte se termine avant cette abscisse (coffre doré : la pluie de pièces masquait le montant)
+    if (endBefore != null) cx = Math.max(half, Math.min(cx, endBefore - half));
     // (it. 2777) bulle de parole du héros affichée : la bannière passe à côté (elle débordait de 3 à 9 px sur la bulle). Vérifié
     // pendant l'apparition (0,25 s, masquée par le zoom) : la bulle lancée au même moment n'a sa place qu'à l'image suivante.
     const sp = this.s, dodge = () => {
@@ -749,9 +751,10 @@ export class Juice {
   }
 
   /* ---------- Coffre au trésor ---------- */
-  chest(gold) {
+  chest(gold, golden = false) {
     if (!this.active) return;
-    const x = this.s.heroX + 46, y = this.ground() - 18, node = el("div", "chest", this.layer);
+    // (it. 3664) coffre doré : teinte d'or, plus de pièces et d'étincelles, sa propre bannière
+    const x = this.s.heroX + 46, y = this.ground() - 18, node = el("div", golden ? "chest golden" : "chest", this.layer);
     node.innerHTML = "<i class=\"lid\"></i><i class=\"box\"></i>";
     let opened = false;
     this.add(node, (p) => {
@@ -759,14 +762,14 @@ export class Juice {
       if (!opened && p.t > 0.45) {
         opened = true;
         node.classList.add("open");
-        this.coins(x + 8, y - 4, 26, true);
-        this.sparkles(x + 8, y - 10, "#ffd34d", 16);
+        this.coins(x + 8, y - 4, golden ? 60 : 26, true);
+        this.sparkles(x + 8, y - 10, "#ffd34d", golden ? 34 : 16);
         if (this.full) this.flash("#ffe9a8", 0.2);
       }
       node.style.opacity = p.t > 2.6 ? String(Math.max(0, 1 - (p.t - 2.6) / 0.4)) : "";
       return p.t < 3;
     });
-    this.banner(`${tx("Coffre au trésor ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", x, true);
+    this.banner(golden ? `✦ ${tx("Coffre doré ! +{0} or", { 0: fmt(gold) })}` : `${tx("Coffre au trésor ! +{0} or", { 0: fmt(gold) })}`, golden ? "#ffe27a" : "#ffd34d", x, true, golden ? x - 40 : null); // doré : finie avant la pluie de pièces, qui masquait le montant
   }
 
   /* ---------- Étoile filante (cliquable) ---------- */

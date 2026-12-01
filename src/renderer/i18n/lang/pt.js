@@ -2649,5 +2649,8 @@ export default {
   3774: "Pulverizar {n} monstro|Pulverizar {n} monstros",
   3775: "Um monstro aniquilado mostra quanto o golpe superou seus PV (×312…); o maior golpe vira um recorde, comemorado quando é batido.",
   3776: "Nova missão: pulverizar monstros, proposta quando seu herói está esmagando a zona.",
-  3777: "Missões mais justas: os marcos do Bestiário e as avalanches só são propostos quando dá para cumpri-los (às vezes ficavam travados por horas)."
+  3777: "Missões mais justas: os marcos do Bestiário e as avalanches só são propostos quando dá para cumpri-los (às vezes ficavam travados por horas).",
+  3778: "Baú dourado! +{0} de ouro, três poções e {1}.",
+  3779: "Baú dourado! +{0} de ouro",
+  3780: "Baús dourados"
 };

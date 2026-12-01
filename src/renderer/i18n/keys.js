@@ -3779,5 +3779,8 @@ export const KEYS = [
   "Pulvériser {n} monstre|Pulvériser {n} monstres",
   "Un monstre anéanti montre de combien le coup a dépassé ses PV (×312…) ; le plus gros coup devient un record, fêté quand il est battu.",
   "Nouvelle quête : pulvériser des monstres, proposée quand ton héros écrase sa zone.",
-  "Quêtes plus justes : les paliers du Bestiaire et le déferlement ne sont proposés que lorsqu’ils sont faisables (ils restaient parfois bloqués des heures)."
+  "Quêtes plus justes : les paliers du Bestiaire et le déferlement ne sont proposés que lorsqu’ils sont faisables (ils restaient parfois bloqués des heures).",
+  "Coffre doré ! +{0} or, trois potions et {1}.",
+  "Coffre doré ! +{0} or",
+  "Coffres dorés"
 ];

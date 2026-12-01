@@ -2649,5 +2649,8 @@ export default {
   3774: "Pulverizar {n} monstruo|Pulverizar {n} monstruos",
   3775: "Un monstruo aniquilado muestra cuánto superó el golpe sus PV (×312…); el golpe más grande se convierte en un récord, celebrado cuando se supera.",
   3776: "Nueva misión: pulverizar monstruos, propuesta cuando tu héroe arrasa su zona.",
-  3777: "Misiones más justas: los hitos del Bestiario y las rachas arrolladoras solo se proponen cuando se pueden cumplir (a veces se quedaban atascadas horas)."
+  3777: "Misiones más justas: los hitos del Bestiario y las rachas arrolladoras solo se proponen cuando se pueden cumplir (a veces se quedaban atascadas horas).",
+  3778: "¡Cofre dorado! +{0} de oro, tres pociones y {1}.",
+  3779: "¡Cofre dorado! +{0} de oro",
+  3780: "Cofres dorados"
 };
