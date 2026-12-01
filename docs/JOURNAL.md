@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3616) Bande : une FUITE (gobelin doré, Fugitif) n'est plus dessinée comme une mort. Avant, makeCorpse jouait la chute du vaincu ; maintenant
+  le monstre se retourne (classe flip) et détale vers la droite à petits bonds en s'effaçant (strip.js corpseFall « flee » : +140 px). Vérifié par mise en
+  scène (1662 → 1752 px en 0,3 s, retourné). npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3615) Sortie 0.1.16 : devlog-0.1.16.md complété (éditions 248-252, sélection révisée, titre « a runaway elite »), accroches des 10 langues
   (deux nouvelles élites, nouvelle bénédiction du jour).
 - 2026-12-01 (it. 3614) « Quoi de neuf » 252 (« Attrapé ! » et succès Rattrapeur), 10 langues ; lang-overflow all : aucun défaut (succès compris).

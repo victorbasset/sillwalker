@@ -447,7 +447,8 @@ export class StripRenderer {
     g.on("fleeSoon", () => this.float(this.monX() + 14, 40, tx("Il va filer !"), "#7fe0ff", true)); // (it. 3605) Fugitif : 5 s avant sa fuite
     g.on("flee", ({ mon }) => {
       this.float(this.monX() + 14, 40, tx("Il s’enfuit !"), "#ffd34d", true);
-      if (this.active) this.makeCorpse(mon, this.monX());
+      // (it. 3616) une fuite n'est pas une mort : dos tourné, il détale vers la droite en s'effaçant (avant : il « tombait » comme un vaincu)
+      if (this.active) { this.makeCorpse(mon, this.monX()); if (this.corpse) { this.corpse.fall.kind = "flee"; this.corpse.el.classList.add("flip"); } }
     });
     g.on("egg", () => this.float(this.heroX + 16, 30, tx("Un œuf !"), "#ffe27a", true));
     g.on("petLevel", ({ pet }) => this.float(this.heroX - 10, 50, pet.name + tx(" monte de niveau"), "#9fe0a8"));
@@ -1347,6 +1348,7 @@ export class StripRenderer {
       case "squash": dy = 5 * p; break; // gluant, méduse : s'affaisse
       case "crumble": dy = 8 * p; dx = Math.floor(p * 10) % 2 ? 1 : -1; break; // golem, squelette : s'effondre en tremblant
       case "boss": dy = 4 * p; break;
+      case "flee": dx = 140 * p; dy = -Math.abs(Math.sin(p * Math.PI * 4)) * 4; break; // (it. 3616) il détale à petits bonds
       default: dy = 3 * p; // les autres tombent un peu
     }
     a.move(f.x + dx, f.y0 + dy);
