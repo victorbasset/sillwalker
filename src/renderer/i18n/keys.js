@@ -3705,5 +3705,6 @@ export const KEYS = [
   "Première victoire !",
   "Et d’un ! L’or et le butin tombent tout seuls.",
   "Nouveau succès : « Chasseur de Prodigues (25 prodigues) ». Et pour les nouveaux venus, la toute première victoire est saluée sur la bande.",
-  "Fin du déferlement : {n} zone d’affilée|Fin du déferlement : {n} zones d’affilée"
+  "Fin du déferlement : {n} zone d’affilée|Fin du déferlement : {n} zones d’affilée",
+  "Déferlement : dès 10 zones d’affilée, ton héros s’entoure d’un halo bleu, et la fin d’une belle série est annoncée (« Fin du déferlement : 32 zones d’affilée »)."
 ];

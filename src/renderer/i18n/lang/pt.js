@@ -2575,5 +2575,6 @@ export default {
   3700: "Primeira vitória!",
   3701: "Menos um! O ouro e o espólio caem sozinhos.",
   3702: "Nova conquista: “Caçador de Pródigos (25 pródigos)”. E para quem está começando, a primeira vitória é comemorada na faixa.",
-  3703: "Fim da avalanche: {n} zona seguida|Fim da avalanche: {n} zonas seguidas"
+  3703: "Fim da avalanche: {n} zona seguida|Fim da avalanche: {n} zonas seguidas",
+  3704: "Avalanche: a partir de 10 zonas seguidas, seu herói fica envolto num halo azul, e o fim de uma grande sequência é anunciado (“Fim da avalanche: 32 zonas seguidas”)."
 };

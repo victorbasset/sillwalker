@@ -2575,5 +2575,6 @@ export default {
   3700: "First victory!",
   3701: "One down! Gold and loot drop all by themselves.",
   3702: "New achievement: “Lavish Hunter (25 Lavish elites)”. And for newcomers, the very first victory is celebrated on the strip.",
-  3703: "Surge over: {n} zone in a row|Surge over: {n} zones in a row"
+  3703: "Surge over: {n} zone in a row|Surge over: {n} zones in a row",
+  3704: "Surge: from 10 zones in a row, your hero is wrapped in a blue glow, and the end of a great streak is announced (“Surge over: 32 zones in a row”)."
 };

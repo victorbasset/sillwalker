@@ -2575,5 +2575,6 @@ export default {
   3700: "Erster Sieg!",
   3701: "Einer weniger! Gold und Beute fallen ganz von selbst.",
   3702: "Neuer Erfolg: „Jäger der Verschwenderischen (25 Verschwenderische)“. Und für Neulinge wird der allererste Sieg auf der Leiste gefeiert.",
-  3703: "Sturmlauf vorbei: {n} Zone am Stück|Sturmlauf vorbei: {n} Zonen am Stück"
+  3703: "Sturmlauf vorbei: {n} Zone am Stück|Sturmlauf vorbei: {n} Zonen am Stück",
+  3704: "Sturmlauf: Ab 10 Zonen am Stück umgibt deinen Helden ein blauer Schein, und das Ende einer großen Serie wird angekündigt („Sturmlauf vorbei: 32 Zonen am Stück“)."
 };
