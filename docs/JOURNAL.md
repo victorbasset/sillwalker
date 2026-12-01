@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3651) REVUE GÉNÉRALE : perf:linux bande 19,3 %, panneau 19,1 %, mini 5,4 %, icône 0,5 % (normal) ; balance.mjs 12 v0.1.16 :
+  64,7 / 64,7, écart +0,0 (le coup démesuré ne touche pas l'équilibre) ; --dump-text ru (dev-data et fin de partie) : rien de non traduit
+  (« attributs » = repère de l'outil, Qa / Qi = abréviations des grands nombres) ; capture Statistiques en thème clair à 1366 px : lignes
+  « Monstres pulvérisés / anéantis » rangées dans « Moments rares ». Jeu inchangé.
 - 2026-12-01 (it. 3650) Coup démesuré (sensations de combat, 0.1.17) : dernier coup ≥ 10 fois les PV max d'un monstre (pas un boss) → « Pulvérisé ! »
   (une fois toutes les 4 s au plus) et le vaincu projeté en arc ; ≥ 100 fois → « Anéanti ! », plus loin, secousse. Mesure sur 12 h avant de choisir
   les seuils (sonde temporaire) : ≥ 10× 6-13 % des victoires, ≥ 100× 0,5-0,9 %, surtout en remontant après une ascension. game.js OVERKILL,
