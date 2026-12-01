@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3596) Après le plafond des volants (it. 3595) : hud-probe à 1280 px : dev-data HPROBE 0 / 75, partie neuve 0 / 25, partie d'une semaine 0 / 240.
+  Capture d'une file de 9 chauves-souris : hauteurs toujours variées, toutes sous la rangée d'informations. Jeu inchangé.
 - 2026-12-01 (it. 3595) Bande : les volants en attente ne passent plus sur la rangée d'informations. Le contrôle instable de l'it. 3580, rejoué 20 fois par
   mise en scène : 7 échecs sur 20 (jusqu'à 18 px pour 26 ; marge normale 1 px). Croisière des volants (≈ −16 px), geste (−6) et réactions s'additionnaient
   sans plafond ; le cadre du dessin dépasse en plus de 3 à 6 px au-dessus de sa position. strip.js : y d'un volant en attente borné à HUD_H + 9. Rejoué
