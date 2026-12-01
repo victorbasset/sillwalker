@@ -11,7 +11,7 @@ import { CLASSES } from "../../game/classes.js";
 import { codexCounts } from "../../game/codex.js";
 import { SET_KEYS, SETS } from "../../game/sets.js";
 import { EVENTS, FEATHER, STAR, CHEST, KILL_STEPS } from "../../game/events.js";
-import { GOBLIN, ELITE, CHAMPION, POUPOUCE } from "../../game/data.js";
+import { GOBLIN, ELITE, CHAMPION, POUPOUCE, affixWins } from "../../game/data.js";
 import { EGG_CHANCE } from "../../game/pets.js";
 import { activeDayMod, DAY_MODS, blessingsSeenEffects } from "../../game/daymods.js";
 import { describeEffects } from "../../game/talents.js";
@@ -145,6 +145,7 @@ export class StatsTab {
         ${line(tx("Étoiles filantes attrapées"), fmt(st.stars || 0))}
         <li title="${esc(Object.values(EVENTS).map((e) => e.name).join(csep()))}"><span>${esc(tx("Événements rares"))}</span><b>${fmt(st.events || 0)}</b></li>
         ${line(tx("Coffres au trésor"), fmt(st.chests || 0))}
+        ${(() => { const n = affixWins(st.affixesSeen && st.affixesSeen.fugitive); return n > 0 ? line(tx("Fugitifs attrapés"), fmt(n)) : ""; })() /* (it. 3630) succès Rattrapeur */}
         ${/* (it. 1670) Poupouce : sa ligne (avant : un ✦ au survol, à côté des gobelins) */ ""}
         ${+st.poupouce > 0 ? `<li><span class="tint" style="--c:#ff9ad2">✦ ${esc(tx("{0} vaincus", { 0: POUPOUCE.name }))}</span><b>${fmt(+st.poupouce)}</b></li>` : ""}
         ${(() => { // (it. 1224) bénédictions du jour déjà vécues ; la liste au survol (✓ vue, · pas encore)

@@ -2623,5 +2623,6 @@ export default {
   3748: "¡{0} vuelve de una expedición: +{1} de oro!",
   3749: "El regreso de una mascota de expedición se celebra en la franja, con su oro en lluvia de monedas.",
   3750: "Tu héroe tiene algo que decir cuando un Fugitivo se le escapa entre los dedos.",
-  3751: "Contra un Fugitivo, una fina barra sobre su vida muestra el tiempo que te queda antes de que huya."
+  3751: "Contra un Fugitivo, una fina barra sobre su vida muestra el tiempo que te queda antes de que huya.",
+  3752: "Fugitivos atrapados"
 };

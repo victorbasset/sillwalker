@@ -2623,5 +2623,6 @@ export default {
   3748: "{0} is back from an expedition: +{1} gold!",
   3749: "A pet coming back from an expedition is celebrated on the strip, with its gold in a shower of coins.",
   3750: "Your hero has something to say when a Runaway slips through their fingers.",
-  3751: "Against a Runaway, a thin gauge above its health shows how much time you have left before it bolts."
+  3751: "Against a Runaway, a thin gauge above its health shows how much time you have left before it bolts.",
+  3752: "Runaways caught"
 };

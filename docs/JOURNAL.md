@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3630) Statistiques > Moments rares : « Fugitifs attrapés » (dès le premier ; affixWins de affixesSeen.fugitive ; max-save 99 999). 10 langues.
+  npm test 464, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3629) first-minutes après les ajouts du jour : à 10 min zone 9-10, niveau 16 ; premier boss à 67-80 s, objet 8-67 s, épique 129-152 s (repère
   it. 3466 : zone 9-10, niveau 16-17, boss 66-79 s) : début de partie inchangé. Jeu inchangé.
 - 2026-12-01 (it. 3628) « Quoi de neuf » 255 (jauge du Fugitif), 10 langues ; halo du Déferlement vérifié : dégradé fixe, sans animation (rien à adapter pour
