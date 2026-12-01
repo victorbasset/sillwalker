@@ -1407,6 +1407,11 @@ test("coup démesuré (it. 3650) : pulvérisé à ≥ 10 fois les PV max, anéan
   assert.equal(kill(-500), 0, "5 fois : rien"); assert.equal(kill(-1000), 1, "10 fois : pulvérisé"); assert.equal(kill(-10000), 2, "100 fois : anéanti");
   assert.deepEqual(seen, [0, 1, 2]); assert.equal(g.S.stats.smashes, 2); assert.equal(g.S.stats.annihilations, 1);
   assert.equal(OVERKILL.smash, 10); assert.equal(OVERKILL.annihilate, 100);
+  // (it. 3657) record : le plus gros dépassement est gardé ; fêté seulement quand un anéantissement bat un record d'au moins ×100
+  assert.equal(g.S.stats.bestOverkill, 100); let recs = []; g.on("overkillRecord", ({ x }) => recs.push(x));
+  kill(-50000); assert.deepEqual(recs, [500], "×500 bat ×100"); kill(-20000); assert.deepEqual(recs, [500], "×200 ne bat pas"); assert.equal(g.S.stats.bestOverkill, 500);
+  const f = new Game(freshState()); let fr = 0; f.on("overkillRecord", () => fr++); const m1 = f.makeMonster(false); m1.max = 100; m1.hp = -30000; f.R.mon = m1; f.R.mode = "fight"; f.killMonster();
+  assert.equal(fr, 0, "le tout premier anéantissement n'est pas un record fêté"); assert.equal(f.S.stats.bestOverkill, 300);
   const b = new Game(freshState()); let bs = -1; b.on("kill", ({ smash }) => { bs = smash; });
   const m = b.makeMonster(true); m.max = 100; m.hp = -1e6; b.R.mon = m; b.R.mode = "fight"; b.killMonster();
   assert.equal(bs, 0, "un boss n'est jamais pulvérisé"); assert.ok(!b.S.stats.smashes);

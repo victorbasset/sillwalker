@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3657) Coup démesuré, gros chiffres : « Anéanti ! ×312 » (bande et mode mini) ; record stats.bestOverkill (Statistiques > Records,
+  « Plus gros coup démesuré ») ; bannière « 💥 Record d'anéantissement : ×N ! » quand un anéantissement bat un record d'au moins ×100 (pas le tout
+  premier). Mesure 48 h (sonde temporaire) : 122-185 anéantis, médiane ×129-195, max ×1 862-4 179, 7 à 13 records. Test ; 10 langues ; max-save.
+  Capture fr (ru : bannière d'événement au même instant). Idée P3 de l'it. 3226 (étoiles hors ligne) laissée : « à proposer à Victor ». lang-overflow
+  all : aucun défaut ; npm test 467, autotest 351/351.
 - 2026-12-01 (it. 3656) Après les nouvelles données sauvegardées (stats.smashes, annihilations) : save-fuzz dev-data 1 288 corruptions, FUZZ_BASE=semaine
   1 295, toutes « ok ». Jeu inchangé.
 - 2026-12-01 (it. 3655) Mode mini : un monstre anéanti (≥ 100 fois ses PV) s'annonce aussi par un moment « 💥 Anéanti ! » (file des moments).

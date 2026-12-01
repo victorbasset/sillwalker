@@ -82,7 +82,7 @@ export class MiniRenderer {
     game.on("streak", ({ n }) => { if (n >= 25) this.showMoment("🔥 " + txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })); });
     game.on("perfectItem", () => this.showMoment("✦ " + tx("Objet parfait !"))); // (it. 3458)
     // (it. 3608) Fugitif attrapé ; (it. 3655) monstre anéanti (≥ 100 fois ses PV, rare) : la bande le dit, le mode mini aussi
-    game.on("kill", ({ mon, smash }) => { if (mon && mon.affix === "fugitive") this.showMoment("🎯 " + tx("Attrapé !")); else if (smash === 2) this.showMoment("💥 " + tx("Anéanti !")); });
+    game.on("kill", ({ mon, smash, over }) => { if (mon && mon.affix === "fugitive") this.showMoment("🎯 " + tx("Attrapé !")); else if (smash === 2) this.showMoment("💥 " + tx("Anéanti !") + " ×" + fmt(Math.round(over || 0))); });
     game.on("fleeSoon", () => this.showMoment("💨 " + tx("Il va filer !"))); // (it. 3607) Fugitif : 5 s avant sa fuite
     game.on("forgeMax", ({ name }) => this.showMoment("🔨 " + tx("Forge au maximum : {0} +10 !", { 0: name }))); // (it. 3580)
     // (it. 3568) record de déferlement battu : aussi en mode mini

@@ -1428,8 +1428,13 @@ export class Game {
     const over = !m.boss && m.max > 0 ? -m.hp / m.max : 0;
     const smash = over >= OVERKILL.annihilate ? 2 : over >= OVERKILL.smash ? 1 : 0;
     if (smash) { S.stats.smashes = (+S.stats.smashes || 0) + 1; if (smash === 2) S.stats.annihilations = (+S.stats.annihilations || 0) + 1; }
+    // (it. 3657) plus gros dépassement : record fêté quand un anéantissement le bat (pas le tout premier ; mesure 48 h : 7 à 13 records, max ×1 862 à ×4 179)
+    if (smash && over > (+S.stats.bestOverkill || 0)) {
+      const before = +S.stats.bestOverkill || 0; S.stats.bestOverkill = Math.round(over);
+      if (smash === 2 && before >= OVERKILL.annihilate) this.emit("overkillRecord", { x: Math.round(over) });
+    }
     R.smash = smash;
-    this.emit("kill", { mon: m, gold, smash });
+    this.emit("kill", { mon: m, gold, smash, over });
     this.rollRareThings(m);
     this.autoBuyPotions();
     this.autoBuffs();

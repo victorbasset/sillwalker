@@ -3773,5 +3773,7 @@ export const KEYS = [
   "Monstres anéantis",
   "Démolisseur (1 000 monstres pulvérisés)",
   "Coup démesuré : un monstre achevé par un coup de 10 fois ses PV est « Pulvérisé ! » et projeté au loin, avec un choc ; à 100 fois, il est « Anéanti ! ».",
-  "Nouveau succès, « Démolisseur (1 000 monstres pulvérisés) » ; les monstres pulvérisés et anéantis sont comptés dans les Statistiques."
+  "Nouveau succès, « Démolisseur (1 000 monstres pulvérisés) » ; les monstres pulvérisés et anéantis sont comptés dans les Statistiques.",
+  "Record d’anéantissement : ×{0} !",
+  "Plus gros coup démesuré"
 ];

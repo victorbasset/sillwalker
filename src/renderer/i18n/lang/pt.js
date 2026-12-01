@@ -2643,5 +2643,7 @@ export default {
   3768: "Monstros aniquilados",
   3769: "Demolidor (1000 monstros pulverizados)",
   3770: "Golpe descomunal: um monstro finalizado por um golpe de 10 vezes seus PV fica “Pulverizado!” e sai voando, com um impacto; a 100 vezes, fica “Aniquilado!”.",
-  3771: "Nova conquista, “Demolidor (1000 monstros pulverizados)”; os monstros pulverizados e aniquilados são contados nas Estatísticas."
+  3771: "Nova conquista, “Demolidor (1000 monstros pulverizados)”; os monstros pulverizados e aniquilados são contados nas Estatísticas.",
+  3772: "Recorde de aniquilação: ×{0}!",
+  3773: "Maior golpe descomunal"
 };

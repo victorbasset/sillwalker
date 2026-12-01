@@ -468,7 +468,7 @@ export class StripRenderer {
     });
     g.on("chest", () => this.shake(0.2));
     g.on("heroHurt", ({ dmg }) => { this.flash = 0.12; this.float(this.heroX + 16, 44, "-" + fmt(Math.round(dmg)), "#ff7a6b", false, true); });
-    g.on("kill", ({ mon, gold, smash }) => {
+    g.on("kill", ({ mon, gold, smash, over }) => {
       if (mon.boss || mon.champion) this.shake(0.35);
       if (mon.champion && !mon.boss) this.say(SPEECH.champion);
       // (it. 1654) Poupouce vaincu : la réplique remplace celle de son arrivée (souvent dite il y a moins de 6 s)
@@ -478,7 +478,8 @@ export class StripRenderer {
       // (it. 3650) coup démesuré : le vaincu est projeté au loin ; « Pulvérisé ! » une fois toutes les 4 s au plus (un déferlement
       // en enchaîne plusieurs par seconde), « Anéanti ! » (≥ 100 fois ses PV) toujours, avec une secousse
       if (smash && this.corpse && this.game.S.settings.fullEffects !== false) this.corpse.fall.kind = smash === 2 ? "annihilate" : "blast";
-      if (smash === 2) { this.shake(0.25); this.float(this.monX() + 14, 34, tx("Anéanti !"), "#ff9a3d", true); }
+      // (it. 3657) anéanti : le multiplicateur du coup (« ×312 »)
+      if (smash === 2) { this.shake(0.25); this.float(this.monX() + 14, 34, tx("Anéanti !") + " ×" + fmt(Math.round(over || 0)), "#ff9a3d", true); }
       else if (smash && this.game.R.time - (this.smashSaidAt ?? -1e9) >= 4) { this.smashSaidAt = this.game.R.time; this.float(this.monX() + 14, 40, tx("Pulvérisé !"), "#ffc46b", true); }
     });
 
