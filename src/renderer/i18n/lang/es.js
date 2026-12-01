@@ -2627,5 +2627,14 @@ export default {
   3752: "Fugitivos atrapados",
   3753: "Atrapar a un Fugitivo a tiempo hace sonar una fanfarria, y las Estadísticas cuentan los fugitivos atrapados.",
   3754: "El Día del torrente, el contador de la racha arrolladora muestra una ola 🌊 en lugar del rayo.",
-  3755: "Al terminar un evento raro, su resumen (monstruos vencidos, oro, objetos…) también aparece en la franja, no solo en el Diario."
+  3755: "Al terminar un evento raro, su resumen (monstruos vencidos, oro, objetos…) también aparece en la franja, no solo en el Diario.",
+  3756: "Racha arrolladora: cruza zonas seguidas a toda velocidad; cada hito (5, 10, 25, 50…) se celebra y se paga en oro; tu récord se celebra y una misión te anima.",
+  3757: "Partida anterior alcanzada: tras una ascensión, un estandarte te dice cuánto tardaste en alcanzar tu antiguo récord, frente a la vez anterior.",
+  3758: "Hitos del Bestiario: cada monstruo vencido 10, 100, 1000 veces… se celebra y da un bono permanente; los hitos cercanos destacan.",
+  3759: "Dos nuevas élites: el «Pródigo», inofensivo, que deja un objeto épico y el doble de oro; y el «Fugitivo», que huye a los 15 segundos si no lo vences a tiempo.",
+  3760: "Nuevo evento raro, la «Batida»: durante 30 segundos, cada victoria cuenta tres veces en el Bestiario.",
+  3761: "Nueva bendición del día, el «Día del torrente»: plazo de las rachas arrolladoras doble e hitos el doble de pagados.",
+  3762: "Nueva mascota, el «Galgo» (rachas más largas); y tu mascota celebra los grandes momentos.",
+  3763: "Tres nuevos poderes legendarios: el «Reloj del torrente», el «Cuerno del Pródigo» y el «Martillo del maestro», que hace encontrar objetos ya forjados.",
+  3764: "Forja: un objeto llevado a +10 se celebra (estandarte, sonido), con una misión y un logro; el oro total, el Brillo estelar de la ascensión y los regresos de expedición también se celebran."
 };

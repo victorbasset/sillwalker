@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3648) Sortie 0.1.16 : package.json 0.1.16, RELEASE_0116 (9 nouveautés, 10 langues, after: 227 ; la 0.1.17 prendra after: 258),
+  test-logic mis à jour, devlog-0.1.16.html (9 × 10 langues). Fenêtre de version capturée en fr et ru : « 1 000 » coupé en fin de ligne en français
+  → espace insécable. npm test 465, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3647) Prêtresse 12 h sur 7 graines : 0.1.15 65,6, actuel 62,4 (−3,1). Dichotomie (graines 7/11/21/31 : 0.1.15 67,5 ; commit 40 65 ;
   commit 80 63,25 ; commit 120 66 ; HEAD 61,5) : pas monotone, aucun commit coupable ; la prêtresse saute de palier (62 / 65 / 69 / 71) au moindre
   changement de tirage (ex. la file de l'it. 3635). Bruit de paliers, pas un recul de puissance. Jeu inchangé ; idée P3 gardée (le mur 62).

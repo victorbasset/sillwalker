@@ -2627,5 +2627,14 @@ export default {
   3752: "Złapani zbiegowie",
   3753: "Złapanie Zbiegłego na czas gra fanfarę, a Statystyki liczą złapanych zbiegów.",
   3754: "W Dniu potoku licznik szarży pokazuje falę 🌊 zamiast błyskawicy.",
-  3755: "Po zakończeniu rzadkiego wydarzenia jego podsumowanie (pokonane potwory, złoto, przedmioty…) pojawia się też na pasku, nie tylko w Dzienniku."
+  3755: "Po zakończeniu rzadkiego wydarzenia jego podsumowanie (pokonane potwory, złoto, przedmioty…) pojawia się też na pasku, nie tylko w Dzienniku.",
+  3756: "Szarża: przechodź strefy jedna po drugiej w pełnym pędzie; każdy próg (5, 10, 25, 50…) jest świętowany i płatny w złocie; twój rekord jest świętowany, a zadanie cię zachęca.",
+  3757: "Poprzedni bieg doścignięty: po wniebowstąpieniu baner pokazuje, jak szybko osiągnąłeś dawny rekord, w porównaniu z poprzednim razem.",
+  3758: "Progi Bestiariusza: każdy potwór pokonany 10, 100, 1000 razy… jest świętowany i daje stały bonus; bliskie progi się wyróżniają.",
+  3759: "Dwie nowe elity: „Hojny”, niegroźny, zostawia przedmiot epicki i dwa razy więcej złota; oraz „Zbiegły”, który ucieka po 15 sekundach, jeśli nie pokonasz go na czas.",
+  3760: "Nowe rzadkie wydarzenie, „Obława”: przez 30 sekund każde zwycięstwo liczy się potrójnie w Bestiariuszu.",
+  3761: "Nowe błogosławieństwo dnia, „Dzień potoku”: podwójny czas szarż i progi płacące podwójnie.",
+  3762: "Nowy pupil, „Chart” (dłuższe szarże); a twój pupil cieszy się z wielkich chwil.",
+  3763: "Trzy nowe legendarne moce: „Klepsydra potoku”, „Róg Hojnego” i „Młot mistrza”, dzięki któremu znajdujesz przedmioty już wykute.",
+  3764: "Kuźnia: przedmiot doprowadzony do +10 jest świętowany (baner, dźwięk), z zadaniem i osiągnięciem; świętowane są też łączne złoto, Gwiezdny blask wniebowstąpienia i powroty z wypraw."
 };

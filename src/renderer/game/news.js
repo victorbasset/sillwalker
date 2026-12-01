@@ -1329,9 +1329,21 @@ const RELEASE_0115 = [
   "Ton héros encourage : quand un boss tombe sous 15 % de ses PV, il annonce que la victoire est proche ; et il t’explique ton premier objet parfait.",
 ];
 
+const RELEASE_0116 = [
+  "Déferlement : franchis les zones d’affilée à toute allure, chaque palier (5, 10, 25, 50…) est fêté et payé en or ; ton record est célébré, et une quête t’y pousse.",
+  "Course précédente rattrapée : après une ascension, une bannière te dit en combien de temps tu as rejoint ton ancien record, contre la fois d’avant.",
+  "Paliers du Bestiaire : chaque monstre vaincu 10, 100, 1 000 fois… est fêté et donne un bonus permanent ; les paliers tout proches ressortent.",
+  "Deux nouvelles élites : le « Prodigue », sans danger, qui laisse un objet épique et deux fois plus d’or ; et le « Fugitif », qui s’enfuit au bout de 15 secondes si tu ne le bats pas à temps.",
+  "Nouvel événement rare, la « Battue » : pendant 30 secondes, chaque victoire compte trois fois au Bestiaire.",
+  "Nouvelle bénédiction du jour, le « Jour du torrent » : délai des déferlements doublé et leurs paliers deux fois mieux payés.",
+  "Nouveau familier, le « Lévrier » (déferlements plus longs) ; et ton familier se réjouit des grands moments.",
+  "Trois nouveaux pouvoirs légendaires : le « Sablier du torrent », la « Corne du Prodigue » et le « Marteau du maître », qui fait trouver des objets déjà forgés.",
+  "Forge : un objet porté à +10 est fêté (bannière, son), avec une quête et un succès ; l’or total, la Lueur stellaire de l’ascension et les retours d’expédition sont fêtés eux aussi.",
+];
+
 // 0.1.3 distribuée avec l'édition 58, 0.1.4 avec l'édition 101, 0.1.5 avec l'édition 114, 0.1.6 avec l'édition 132, 0.1.7 avec l'édition 152, 0.1.8 avec l'édition 176, 0.1.9 avec l'édition 183, 0.1.10 avec l'édition 189,
-// 0.1.11 avec l'édition 195, 0.1.12 avec l'édition 202, 0.1.13 avec l'édition 212, 0.1.14 avec l'édition 220, 0.1.15 avec l'édition 227 (NEWS_ID) : la suivante prendra after: 227.
-export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }, { version: "0.1.14", after: 212, items: RELEASE_0114 }, { version: "0.1.15", after: 220, items: RELEASE_0115 }];
+// 0.1.11 avec l'édition 195, 0.1.12 avec l'édition 202, 0.1.13 avec l'édition 212, 0.1.14 avec l'édition 220, 0.1.15 avec l'édition 227, 0.1.16 avec l'édition 258 (NEWS_ID) : la suivante prendra after: 258.
+export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }, { version: "0.1.14", after: 212, items: RELEASE_0114 }, { version: "0.1.15", after: 220, items: RELEASE_0115 }, { version: "0.1.16", after: 227, items: RELEASE_0116 }];
 /** Notes de version à montrer à un joueur qui a lu jusqu'à l'édition `seen` (la plus récente qu'il n'a pas vue), ou null. */
 export function releaseFor(seen = 0) {
   const r = NEWS_RELEASES.filter((x) => seen <= x.after && NEWS_ID > x.after);

@@ -2627,5 +2627,14 @@ export default {
   3752: "Runaways caught",
   3753: "Catching a Runaway in time plays a fanfare, and Statistics count the Runaways caught.",
   3754: "On Torrent Day, the surge counter shows a wave 🌊 instead of the lightning bolt.",
-  3755: "When a rare event ends, its summary (monsters defeated, gold, items…) now also shows on the strip, not just in the Log."
+  3755: "When a rare event ends, its summary (monsters defeated, gold, items…) now also shows on the strip, not just in the Log.",
+  3756: "Surges: blaze through zones in a row, and each milestone (5, 10, 25, 50…) is celebrated and paid in gold; your record is celebrated too, and a quest pushes you on.",
+  3757: "Previous run caught up: after an ascension, a banner tells you how fast you reached your old record, compared with the time before.",
+  3758: "Bestiary milestones: each monster defeated 10, 100, 1,000 times… is celebrated and gives a permanent bonus; milestones that are close stand out.",
+  3759: "Two new elites: the “Lavish”, harmless, which leaves an epic item and twice the gold; and the “Runaway”, which flees after 15 seconds if you don’t beat it in time.",
+  3760: "New rare event, the “Beat Hunt”: for 30 seconds, each victory counts three times in the Bestiary.",
+  3761: "New daily blessing, “Torrent Day”: surges get twice the time and their milestones pay twice as much.",
+  3762: "New pet, the “Greyhound” (longer surges); and your pet cheers for the big moments.",
+  3763: "Three new legendary powers: the “Torrent Hourglass”, the “Lavish Horn” and the “Master’s Hammer”, which finds items already forged.",
+  3764: "Forge: an item brought to +10 is celebrated (banner, sound), with a quest and an achievement; your total gold, the Stellar Glow of ascension and expedition returns are celebrated as well."
 };

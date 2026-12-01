@@ -2627,5 +2627,14 @@ export default {
   3752: "Erwischte Flüchtige",
   3753: "Einen Flüchtigen rechtzeitig zu erwischen spielt eine Fanfare, und Statistiken zählt die erwischten Flüchtigen.",
   3754: "Am Sturzbachtag zeigt der Sturmlauf-Zähler eine Welle 🌊 statt des Blitzes.",
-  3755: "Am Ende eines seltenen Ereignisses erscheint seine Bilanz (besiegte Monster, Gold, Gegenstände …) jetzt auch auf der Leiste, nicht nur im Protokoll."
+  3755: "Am Ende eines seltenen Ereignisses erscheint seine Bilanz (besiegte Monster, Gold, Gegenstände …) jetzt auch auf der Leiste, nicht nur im Protokoll.",
+  3756: "Sturmlauf: Fege Zone um Zone in Höchstgeschwindigkeit durch; jede Stufe (5, 10, 25, 50 …) wird gefeiert und in Gold bezahlt; dein Rekord wird gefeiert, und eine Quest spornt dich an.",
+  3757: "Vorheriger Lauf eingeholt: Nach einem Aufstieg zeigt ein Banner, wie schnell du deinen alten Rekord erreicht hast, im Vergleich zum Mal davor.",
+  3758: "Bestiarium-Stufen: Jedes 10, 100, 1.000 Mal besiegte Monster … wird gefeiert und gibt einen dauerhaften Bonus; nahe Stufen werden hervorgehoben.",
+  3759: "Zwei neue Eliten: der „Verschwenderisch“, harmlos, der einen epischen Gegenstand und doppelt so viel Gold hinterlässt; und der „Flüchtig“, der nach 15 Sekunden flieht, wenn du ihn nicht rechtzeitig besiegst.",
+  3760: "Neues seltenes Ereignis, die „Treibjagd“: 30 Sekunden lang zählt jeder Sieg dreifach im Bestiarium.",
+  3761: "Neuer Segen des Tages, der „Sturzbachtag“: doppelte Zeit für Sturmläufe, und ihre Stufen zahlen doppelt.",
+  3762: "Neuer Begleiter, der „Windhund“ (längere Sturmläufe); und dein Begleiter freut sich über große Momente.",
+  3763: "Drei neue legendäre Kräfte: die „Sanduhr des Sturzbachs“, das „Horn des Verschwenderischen“ und der „Hammer des Meisters“, mit dem man schon geschmiedete Gegenstände findet.",
+  3764: "Schmiede: Ein auf +10 gebrachter Gegenstand wird gefeiert (Banner, Klang), dazu eine Quest und ein Erfolg; auch dein Gold insgesamt, der Sternenglanz des Aufstiegs und Expeditionsrückkehrer werden gefeiert."
 };

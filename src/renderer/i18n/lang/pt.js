@@ -2627,5 +2627,14 @@ export default {
   3752: "Fugitivos pegos",
   3753: "Pegar um Fugitivo a tempo toca uma fanfarra, e as Estatísticas contam os fugitivos pegos.",
   3754: "No Dia da torrente, o contador da avalanche mostra uma onda 🌊 em vez do raio.",
-  3755: "Ao fim de um evento raro, seu resumo (monstros derrotados, ouro, itens…) também aparece na tira, não só no Diário."
+  3755: "Ao fim de um evento raro, seu resumo (monstros derrotados, ouro, itens…) também aparece na tira, não só no Diário.",
+  3756: "Avalanche: atravesse zonas seguidas a toda velocidade; cada marco (5, 10, 25, 50…) é comemorado e pago em ouro; seu recorde é celebrado e uma missão incentiva você.",
+  3757: "Corrida anterior alcançada: depois de uma ascensão, uma faixa diz em quanto tempo você alcançou seu antigo recorde, comparado com a vez anterior.",
+  3758: "Marcos do Bestiário: cada monstro derrotado 10, 100, 1.000 vezes… é comemorado e dá um bônus permanente; os marcos próximos se destacam.",
+  3759: "Duas novas elites: o “Pródigo”, inofensivo, que deixa um item épico e o dobro de ouro; e o “Fugitivo”, que foge após 15 segundos se você não o vencer a tempo.",
+  3760: "Novo evento raro, a “Batida”: durante 30 segundos, cada vitória conta três vezes no Bestiário.",
+  3761: "Nova bênção do dia, o “Dia da torrente”: prazo das avalanches dobrado e marcos que pagam o dobro.",
+  3762: "Novo mascote, o “Galgo” (avalanches mais longas); e seu mascote comemora os grandes momentos.",
+  3763: "Três novos poderes lendários: a “Ampulheta da torrente”, o “Chifre do Pródigo” e o “Martelo do mestre”, que faz encontrar itens já forjados.",
+  3764: "Forja: um item levado a +10 é comemorado (faixa, som), com uma missão e uma conquista; o ouro total, o Brilho estelar da ascensão e as voltas de expedição também são comemorados."
 };

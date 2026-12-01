@@ -3757,5 +3757,14 @@ export const KEYS = [
   "Fugitifs attrapés",
   "Attraper un Fugitif à temps joue une fanfare, et les Statistiques comptent les Fugitifs attrapés.",
   "Le Jour du torrent, le compteur de déferlement prend une vague 🌊 au lieu de l’éclair.",
-  "À la fin d’un événement rare, son bilan (monstres vaincus, or, objets…) s’affiche aussi sur la bande, plus seulement dans le Journal."
+  "À la fin d’un événement rare, son bilan (monstres vaincus, or, objets…) s’affiche aussi sur la bande, plus seulement dans le Journal.",
+  "Déferlement : franchis les zones d’affilée à toute allure, chaque palier (5, 10, 25, 50…) est fêté et payé en or ; ton record est célébré, et une quête t’y pousse.",
+  "Course précédente rattrapée : après une ascension, une bannière te dit en combien de temps tu as rejoint ton ancien record, contre la fois d’avant.",
+  "Paliers du Bestiaire : chaque monstre vaincu 10, 100, 1 000 fois… est fêté et donne un bonus permanent ; les paliers tout proches ressortent.",
+  "Deux nouvelles élites : le « Prodigue », sans danger, qui laisse un objet épique et deux fois plus d’or ; et le « Fugitif », qui s’enfuit au bout de 15 secondes si tu ne le bats pas à temps.",
+  "Nouvel événement rare, la « Battue » : pendant 30 secondes, chaque victoire compte trois fois au Bestiaire.",
+  "Nouvelle bénédiction du jour, le « Jour du torrent » : délai des déferlements doublé et leurs paliers deux fois mieux payés.",
+  "Nouveau familier, le « Lévrier » (déferlements plus longs) ; et ton familier se réjouit des grands moments.",
+  "Trois nouveaux pouvoirs légendaires : le « Sablier du torrent », la « Corne du Prodigue » et le « Marteau du maître », qui fait trouver des objets déjà forgés.",
+  "Forge : un objet porté à +10 est fêté (bannière, son), avec une quête et un succès ; l’or total, la Lueur stellaire de l’ascension et les retours d’expédition sont fêtés eux aussi."
 ];
