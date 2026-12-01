@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3620) Bande : le héros réagit quand un Fugitif lui échappe (SPEECH.fugitiveLost, trois répliques, 0,6 s après la fuite). 10 langues.
+  npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3619) Fin de partie après les ajouts de la journée : simulate.js 168 h guerrier : record 350 (dernières courses 350 / 349 / 350, 6 158 éclats),
   identique au repère (350, mur de l'écho de la zone 350) ; aucune erreur. Jeu inchangé.
 - 2026-12-01 (it. 3618) « Quoi de neuf » 253 (les fuyards détalent), 10 langues ; lang-overflow all : aucun défaut. npm test 464, autotest 351/351.

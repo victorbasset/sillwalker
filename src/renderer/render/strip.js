@@ -92,6 +92,7 @@ const SPEECH = {
   hexer: [tx("Une aura maléfique… Gare à ses malédictions !")], // (it. 3343) premier Maléfique
   firstKill: [tx("Et d’un ! L’or et le butin tombent tout seuls.")], // (it. 3548) toute première victoire
   lavish: [tx("Un Prodigue ! Celui-là va bien payer."), tx("Oh, un Prodigue… Ça sent le beau butin !")], // (it. 3524) élite généreuse
+  fugitiveLost: [tx("Reviens ici, lâche !"), tx("Il m’a filé entre les doigts…"), tx("La prochaine fois, je frappe plus vite.")], // (it. 3620) Fugitif échappé
   nuggetFirst: [tx("Une pépite d’or ! Clique dessus avant qu’elle s’éteigne !")],
   // (it. 3483) premier objet parfait : ce que c'est (le compteur passe à 1 juste avant l'événement)
   perfectFirst: [tx("Un objet parfait ! Ses statistiques sont au maximum, regarde le ✦ dans le sac.")],
@@ -286,6 +287,7 @@ export class StripRenderer {
       g.on(ev, () => { this.petJoy = g.R.time; });
     g.on("classUnlock", () => this.say(SPEECH.freed, true));
     g.on("egg", () => this.say(SPEECH.egg));
+    g.on("flee", ({ mon }) => { if (mon && mon.affix === "fugitive") setTimeout(() => this.say(SPEECH.fugitiveLost), 600); }); // (it. 3620)
     g.on("firstKill", () => setTimeout(() => this.say(SPEECH.firstKill, true), 4000)); // (it. 3548) après la bannière et la réplique d'accueil
     g.on("bagFull", () => this.say(SPEECH.bag)); // ordinaire : au plus une réplique toutes les 45 s // ordinaire : pas de bulle sur le nom d'un boss
     g.on("bossNemesis", () => this.say(SPEECH.nemesis, true));

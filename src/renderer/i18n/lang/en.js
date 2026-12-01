@@ -2616,5 +2616,8 @@ export default {
   3741: "Caught!",
   3742: "Catcher (25 Runaways caught)",
   3743: "The Runaway caught in time: “Caught!” on the strip and in mini mode; and a new achievement, “Catcher (25 Runaways caught)”.",
-  3744: "A fleeing Golden Goblin or Runaway now really runs off, back turned, to the right, instead of falling like a beaten foe (strip and mini mode)."
+  3744: "A fleeing Golden Goblin or Runaway now really runs off, back turned, to the right, instead of falling like a beaten foe (strip and mini mode).",
+  3745: "Come back here, coward!",
+  3746: "It slipped right through my fingers…",
+  3747: "Next time, I'll hit faster."
 };

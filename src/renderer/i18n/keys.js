@@ -3746,5 +3746,8 @@ export const KEYS = [
   "Attrapé !",
   "Rattrapeur (25 fugitifs attrapés)",
   "Le Fugitif attrapé à temps : « Attrapé ! » sur la bande et en mode mini ; et un nouveau succès, « Rattrapeur (25 fugitifs attrapés) ».",
-  "Un gobelin doré ou un Fugitif qui s’enfuit détale vraiment, dos tourné vers la droite, au lieu de tomber comme un vaincu (bande et mode mini)."
+  "Un gobelin doré ou un Fugitif qui s’enfuit détale vraiment, dos tourné vers la droite, au lieu de tomber comme un vaincu (bande et mode mini).",
+  "Reviens ici, lâche !",
+  "Il m’a filé entre les doigts…",
+  "La prochaine fois, je frappe plus vite."
 ];

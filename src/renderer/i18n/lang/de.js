@@ -2616,5 +2616,8 @@ export default {
   3741: "Erwischt!",
   3742: "Fänger (25 Flüchtige erwischt)",
   3743: "Der Flüchtige rechtzeitig erwischt: „Erwischt!“ auf der Leiste und im Mini-Modus; und ein neuer Erfolg, „Fänger (25 Flüchtige erwischt)“.",
-  3744: "Ein fliehender Goldkobold oder Flüchtiger rennt jetzt wirklich davon, mit dem Rücken zu dir nach rechts, statt wie ein Besiegter umzufallen (Leiste und Mini-Modus)."
+  3744: "Ein fliehender Goldkobold oder Flüchtiger rennt jetzt wirklich davon, mit dem Rücken zu dir nach rechts, statt wie ein Besiegter umzufallen (Leiste und Mini-Modus).",
+  3745: "Komm zurück, du Feigling!",
+  3746: "Er ist mir durch die Finger geschlüpft …",
+  3747: "Nächstes Mal schlage ich schneller zu."
 };

@@ -2616,5 +2616,8 @@ export default {
   3741: "Pego!",
   3742: "Caçador de fujões (25 fugitivos pegos)",
   3743: "O Fugitivo pego a tempo: “Pego!” na tira e no modo mini; e uma nova conquista, “Caçador de fujões (25 fugitivos pegos)”.",
-  3744: "Um Goblin dourado ou um Fugitivo que foge agora sai correndo de verdade para a direita, de costas, em vez de cair como um derrotado (tira e modo mini)."
+  3744: "Um Goblin dourado ou um Fugitivo que foge agora sai correndo de verdade para a direita, de costas, em vez de cair como um derrotado (tira e modo mini).",
+  3745: "Volte aqui, covarde!",
+  3746: "Escapou por entre meus dedos…",
+  3747: "Da próxima vez, eu bato mais rápido."
 };
