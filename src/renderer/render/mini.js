@@ -416,7 +416,7 @@ export class MiniRenderer {
     // mode mini ne l'annonçait qu'à son début)
     const ev = Object.entries(R.events || {}).find(([id, t]) => t > 0 && EVENTS[id]);
     // (it. 3504) déferlement en cours : « ⚡ 7/10 » à la place de la progression dans la zone (comme la pastille de la bande)
-    const sg = ev ? "" : surgeHud(R, surgeGap(this.game.stats().surge));
+    const sg = ev ? "" : surgeHud(R, surgeGap(this.game.stats().surge), activeDayMod(this.game.S)?.surgeGold ? "🌊" : "⚡"); // (it. 3639)
     const info = S.lvl + "|" + fmt(S.gold) + "|" + S.zone + "|" + S.kills + "/" + this.game.lineup().length + "|" + (ev ? ev[0] + Math.ceil(ev[1]) : "") + "|" + !!this.game.stuckInfo() + "|" + sg; // (it. 1465) bloqué : bulle à jour
     if (info !== this.infoKey) {
       this.infoKey = info; mark("hud");
