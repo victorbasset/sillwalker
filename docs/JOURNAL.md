@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3663) Pour Victor : décision n° 3 (chasses) avec la mesure de l'it. 3660, n° 8 ajoutée (étoiles filantes hors ligne, idée de l'it. 3226) ;
+  section 0.1.17 : quêtes plus justes. Jeu inchangé.
 - 2026-12-01 (it. 3662) « Quoi de neuf » 260 (multiplicateur et record d'anéantissement, quête Pulvériser, quêtes proposées seulement quand faisables),
   10 langues ; termes « déferlement » et « paliers du Bestiaire » alignés sur ceux du jeu dans 8 langues (es racha arrolladora, de Sturmlauf, ja 快進撃…).
   Chasses (idée P3 de l'it. 2869) laissées : « à proposer à Victor avant de changer ». lang-overflow all : aucun défaut ; npm test 468, autotest 351/351.

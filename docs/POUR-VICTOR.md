@@ -8,6 +8,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 - Combat : coup démesuré (« Pulvérisé ! » à 10 fois les PV max, « Anéanti ! » à 100 fois : le monstre est projeté, avec son choc) ;
   86e succès, Démolisseur (1 000 monstres pulvérisés) ; record du plus gros coup fêté ; 28e sorte de quête (pulvériser N monstres).
+- Quêtes plus justes : paliers du Bestiaire, déferlement et pulvériser ne sont proposés que lorsqu'ils sont faisables (ils restaient parfois
+  bloqués des heures, it. 3659-3660).
 - Steam (si déjà saisi) : page du magasin à 28 sortes de quêtes.
 - Steam (si déjà saisi) : créer le succès SMASH_1000 (86 succès) et téléverser son icône.
 
@@ -189,10 +191,14 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
    de Poupouce (« Légendaire · non gardé ») et les épiques des 4 champions ; 0 objet gardé.
 2. Absence : 27-53 % de l'or d'une heure de jeu, la note dit « un peu moins » (it. 2886-2888) [garder l'écart, écrire « moins »]
 3. Chasses lentes après la Carte du voyageur (69 min contre 11 pour « vaincre N monstres », it. 2869) [cible qui suit la zone, avancée gardée]
+   Mesure du 01/12 (it. 3660, après une ascension, sans retour en arrière par la Carte) : 4 chasses sur 6 et 5 sur 9 non finies, en attente
+   depuis 3 à 4 h. Les autres quêtes qui restaient bloquées ainsi (paliers du Bestiaire, déferlement) sont corrigées.
 4. « 15 % » espacé en portugais et polonais, alors que l'usage local colle « 15% » (it. 2859) [usage local : coller en pt et pl]
 5. Suffixes russes « k, M, T » latins, sauf « млрд » (revue it. 2771) [garder : plus court]
 6. Creuset et vente automatique consomment les objets FORGÉS devenus inutiles (it. 19/11) [garder : sinon le sac se bouche]
 7. Points du grand graphe en surplus : où les placer (it. 2352) ; boutons des cartes de héros à 1280 px (it. 2236) [à voir en jouant]
+8. Étoiles filantes pendant l'absence avec le Filet à étoiles (it. 3226) : aujourd'hui aucune n'est attrapée hors ligne. Les compter donnerait
+   or, quête et +2 % de vitesse permanente par étoile (≈ 11 en 12 h d'absence) [oui, mais plafonnées : l'absence rapporterait plus]
 8. Écart entre sortes d'élites (18 à 50 % de défaites) et or inutile en fin de course (Idées, it. 2877, 2896) [pas urgent]
    Cas concret (it. 3033, partie d'une semaine) : vendre les 48 objets inutiles du sac (niveau 345-353) rapporte 123 k d'or en tout, pour
    2,26 Dd (≈ 2e39) d'or en poche : en fin de partie la vente ne compte plus. Cause (vérifiée it. 3034) : le prix suit le niveau de l'objet
