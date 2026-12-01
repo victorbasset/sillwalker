@@ -2603,5 +2603,7 @@ export default {
   3728: "Dzień potoku",
   3729: "Szarże: +100 % czasu, progi płacą podwójnie.",
   3730: "Dzień potoku: teraz się nie zatrzymujemy, strefa za strefą!",
-  3731: "Nowe błogosławieństwo dnia, „Dzień potoku”: szarże mają +100 % czasu, a ich progi dają dwa razy więcej złota."
+  3731: "Nowe błogosławieństwo dnia, „Dzień potoku”: szarże mają +100 % czasu, a ich progi dają dwa razy więcej złota.",
+  3732: "Twój pupil cieszy się z wielkich chwil: trzy podskoki za skrzynię, jackpot, rekord, próg…",
+  3733: "Przedmiot wykuty do +10 i rekord szarży mają teraz własny dźwięk."
 };

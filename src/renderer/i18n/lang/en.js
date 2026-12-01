@@ -2603,5 +2603,7 @@ export default {
   3728: "Torrent Day",
   3729: "Surges: +100% time, milestones pay twice as much.",
   3730: "Torrent Day: no stopping now, zone after zone!",
-  3731: "New daily blessing, “Torrent Day”: surges get +100% time, and their milestones pay twice as much gold."
+  3731: "New daily blessing, “Torrent Day”: surges get +100% time, and their milestones pay twice as much gold.",
+  3732: "Your pet cheers for the big moments: three little hops for a chest, a jackpot, a record, a milestone…",
+  3733: "An item forged to +10 and a surge record now have their own sound."
 };

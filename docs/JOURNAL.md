@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3598) « Quoi de neuf » 249 (familier qui se réjouit ; sons de la forge +10 et du record de déferlement), 10 langues ; lang-overflow all :
+  aucun défaut. npm test 461, autotest 351/351.
 - 2026-12-01 (it. 3597) Bande : le familier se réjouit des grands moments (strip.js petJoy : trois bonds de 6 px en 1,2 s) : jackpot, coffre, pépite attrapée,
   palier de victoires, coup record, palier du Bestiaire, forge à +10, niveau du familier, nouveau pouvoir, rang de guilde, emplacement de collection,
   palier de déferlement. Pas les montées de niveau (incessantes en partie avancée). Aucun effet sur le jeu. Vérifié par mise en scène (hauteur relevée
