@@ -2599,5 +2599,8 @@ export default {
   3724: "Neuer Erfolg, „Meister des Ambosses (10 Gegenstände auf +10 geschmiedet)“, und ihre Zahl in Statistiken.",
   3725: "Hammer des Meisters",
   3726: "Chance, dass ein gefundener Gegenstand um eine Stufe geschmiedet ankommt",
-  3727: "Neue legendäre Kraft, der „Hammer des Meisters“: Jeder vierte gefundene Gegenstand ist schon eine Stufe höher geschmiedet, dazu +10 % Angriff."
+  3727: "Neue legendäre Kraft, der „Hammer des Meisters“: Jeder vierte gefundene Gegenstand ist schon eine Stufe höher geschmiedet, dazu +10 % Angriff.",
+  3728: "Sturzbachtag",
+  3729: "Sturmläufe: +100 % Zeit, Stufen zahlen doppelt.",
+  3730: "Sturzbachtag: Jetzt halten wir nicht mehr an, Zone um Zone!"
 };

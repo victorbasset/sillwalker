@@ -2599,5 +2599,8 @@ export default {
   3724: "Nova conquista, “Mestre da bigorna (10 itens forjados até +10)”, e a contagem em Estatísticas.",
   3725: "Martelo do mestre",
   3726: "de chance de um item encontrado vir forjado um nível",
-  3727: "Novo poder lendário, o “Martelo do mestre”: um em cada quatro itens encontrados já vem forjado um nível acima, e +10 % de ataque."
+  3727: "Novo poder lendário, o “Martelo do mestre”: um em cada quatro itens encontrados já vem forjado um nível acima, e +10 % de ataque.",
+  3728: "Dia da torrente",
+  3729: "Avalanches: +100 % de prazo, marcos pagam o dobro.",
+  3730: "Dia da torrente: agora não paramos mais, zona após zona!"
 };

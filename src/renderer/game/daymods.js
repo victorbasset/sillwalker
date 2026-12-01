@@ -44,6 +44,8 @@ export const DAY_MODS = {
   // (it. 3389) 22e, ajouté à la FIN : la boutique (potions, coffres, œufs et renouvellement de l'étal à moitié prix) ; premier jour :
   // le 10/12/2026 (sel « #3 » : « # » prenait le 02/12, premier Jour des voyages déjà annoncé)
   market: { icon: "🏷", name: "Jour du marché", desc: "Potions, coffres et œufs à moitié prix.", eff: {}, market: 0.5 },
+  // (it. 3587) 23e, à la FIN : Déferlement (events.js SURGE) plus facile à tenir et mieux payé ; sel « #3 » (22) : rien de changé avant le 07/12/2026 (« # » aurait changé le 13/11)
+  torrent: { icon: "🌊", name: "Jour du torrent", desc: "Déferlements : +100 % de délai, paliers deux fois mieux payés.", eff: { surge: 100 }, surgeGold: 2 },
 };
 export const DAY_MOD_KEYS = Object.keys(DAY_MODS);
 
@@ -63,7 +65,7 @@ const DAY_MODS_BASE = 9;
  *  ajout un jour sur n, mais CE jour-là peut tomber aujourd'hui ou demain (déjà annoncé) : la 13e aurait remplacé la
  *  bénédiction du 14/11/2026 en pleine journée. On choisit alors un autre sel pour CE rang, qui épargne aujourd'hui et
  *  les jours suivants ; ne jamais changer le sel d'un rang déjà publié (son calendrier bougerait). */
-export const DAY_MOD_SALT = { 12: "#2", 17: "#3", 18: "#2", 19: "#5", 21: "#3" }; // (it. 3195) 18e : « # » aurait changé le 17/11/2026, déjà joué
+export const DAY_MOD_SALT = { 12: "#2", 17: "#3", 18: "#2", 19: "#5", 21: "#3", 22: "#3" }; // (it. 3195) 18e : « # » aurait changé le 17/11/2026, déjà joué
 export function dayModFor(day) {
   let k = DAY_MOD_KEYS[fnv(day) % DAY_MODS_BASE];
   for (let i = DAY_MODS_BASE; i < DAY_MOD_KEYS.length; i++) if (fnv(day + (DAY_MOD_SALT[i] || "#") + i) % (i + 1) === 0) k = DAY_MOD_KEYS[i];

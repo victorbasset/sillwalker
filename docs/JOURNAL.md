@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3587) Contenu : 23e bénédiction du jour, le JOUR DU TORRENT (daymods.js torrent : eff surge 100, surgeGold 2 ; game.js surgeStep) : délai des
+  déferlements +100 %, or des paliers ×2. Sel « #3 » (rang 22) : premier le 07/12/2026, rien de changé du 08/11 au 06/12 (« # » aurait remplacé le 13/11).
+  Parole du héros, README. Description chiffrée (« +100 % », test it. 1322). Test (calendrier, or ×2, délai +100). 10 langues. npm test 461,
+  lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3586) Sortie 0.1.16 préparée : devlog-0.1.16.md (éditions 239-247 de la nuit, sélection proposée pour RELEASE_0116 en 10 lignes, titre),
   accroches des 10 langues (steam/itch/intros-0.1.16.json) complétées : élite généreuse, nouvel événement rare, nouveau familier, marteau de maître.
 - 2026-12-01 (it. 3585) « Quoi de neuf » 247 (le Marteau du maître), 10 langues ; lang-overflow all : aucun défaut. npm test 460, autotest 351/351.

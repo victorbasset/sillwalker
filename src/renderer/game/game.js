@@ -1547,7 +1547,7 @@ export class Game {
     if (R.surge > (+S.stats.bestSurge || 0)) S.stats.bestSurge = R.surge;
     this.questProgress("surge", R.surge); // (it. 3557)
     if (!SURGE.steps.includes(R.surge)) return;
-    const gold = Math.round(Math.max(0, +bossGold || 0) * SURGE.goldMul * R.surge / 5);
+    const gold = Math.round(Math.max(0, +bossGold || 0) * SURGE.goldMul * R.surge / 5 * (activeDayMod(S)?.surgeGold || 1)); // (it. 3587) Jour du torrent
     S.gold += gold; S.stats.goldTotal = (S.stats.goldTotal || 0) + gold;
     this.log(txn(R.surge, "Déferlement : {n} zone d’affilée ! +{0} or|Déferlement : {n} zones d’affilée ! +{0} or", { n: R.surge, 0: fmt(gold) }));
     this.emit("surge", { n: R.surge, gold });

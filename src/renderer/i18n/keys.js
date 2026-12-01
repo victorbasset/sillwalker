@@ -3729,5 +3729,8 @@ export const KEYS = [
   "Nouveau succès, « Maître de l’enclume (10 objets forgés à +10) », et leur compte dans Statistiques.",
   "Marteau du maître",
   "de chances qu’un objet trouvé arrive forgé d’un cran",
-  "Nouveau pouvoir légendaire, le « Marteau du maître » : un objet trouvé sur quatre arrive déjà forgé d’un cran de plus, et +10 % d’attaque."
+  "Nouveau pouvoir légendaire, le « Marteau du maître » : un objet trouvé sur quatre arrive déjà forgé d’un cran de plus, et +10 % d’attaque.",
+  "Jour du torrent",
+  "Déferlements : +100 % de délai, paliers deux fois mieux payés.",
+  "Jour du torrent : on ne s’arrête plus, zone après zone !"
 ];

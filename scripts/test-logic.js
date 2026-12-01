@@ -867,6 +867,16 @@ test("Pie-grièche : +3 % de dégâts contre les cibles sous 30 % de vie par niv
   assert.ok(Math.abs((g.stats().execute || 0) - e0 - 30) < 1e-9, "achèvement " + g.stats().execute);
 });
 
+test("Jour du torrent (it. 3587) : premier le 07/12/2026, du 08/11 au 06/12 inchangés ; délai +100 %, or des paliers ×2", () => {
+  const { dayModFor } = M_daymods_js;
+  assert.equal(dayModFor("2026-12-07"), "torrent");
+  for (let t = Date.parse("2026-11-08T12:00:00Z"); t <= Date.parse("2026-12-06T12:00:00Z"); t += 864e5) assert.notEqual(dayModFor(new Date(t).toISOString().slice(0, 10)), "torrent");
+  const pay = (mod) => { const g = new Game(freshState()); g.S.daily = { ...(g.S.daily || {}), mod }; g.invalidateStats(); let got = 0; g.on("surge", (e) => { got += e.gold; }); for (let i = 0; i < 5; i++) { g.R.time += 1; g.surgeStep(100); } return [got, g.stats().surge]; };
+  const [g0, s0] = pay(null), [g1, s1] = pay("torrent");
+  assert.ok(g0 > 0 && g1 === g0 * 2, g0 + " → " + g1);
+  assert.equal(s1 - s0, 100);
+});
+
 test("Jour du marché (it. 3389) : premier le 10/12/2026, aucun jour du 08/11 au 29/11 ni le 02/12 changé ; potions, coffres, œufs à moitié prix", () => {
   const { dayModFor } = M_daymods_js;
   assert.equal(dayModFor("2026-12-10"), "market");
