@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3602) mem-watch 10 min après les nouveautés de la journée : réel 566-587 Mo, plat (fin à 577 ; repère 570-588). Pas de familier en mode mini
+  (encart de 64 px) : la joie du familier reste propre à la bande. Jeu inchangé.
 - 2026-12-01 (it. 3601) REVUE GÉNÉRALE. Perf avec un héros à DISTANCE (copie de dev-data, rôdeur) : bande 16,8 %, panneau 21,1 %, mini 5,1 %, icône 0,5 %
   (quest-pace tournait en même temps). simulate.js 12 h : nécromancien 62, barde 62, arbalétrier 62 (mur de la zone 62) ; aucune erreur. quest-pace 12 h
   × 3 graines : ≈ 158 accomplies (154 au repère de la veille) ; ni « forger jusqu'à +10 » ni « déferlement » tirées (le joueur simulé n'y arrive pas
