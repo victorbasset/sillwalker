@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3675) Moment du premier coffre d'une partie neuve (10 graines, joueur minimal qui équipe et réclame ses quêtes) : 2, 6, 5, 6, 6, 6, 6, 5, 6,
+  5 min. Le premier coffre doré (it. 3674) tombe donc dans les premières minutes. Jeu inchangé.
 - 2026-12-02 (it. 3674) Le tout premier coffre d'une partie est toujours doré (stats.chests à 0) : un moment « wow » qui fait découvrir la nouveauté au
   nouveau joueur. early-pace avant / après : 60 min zone 23-26 / 23-25, niveau 38-42 / 39-41 (inchangé). Test. npm test 472, autotest 351/351.
 - 2026-12-02 (it. 3673) Brouillon du devlog 0.1.17 (docs/devlog-0.1.17.md, marqué BROUILLON : itch-push.sh refuse de partir tant qu'il reste) :
