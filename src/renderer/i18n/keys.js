@@ -3743,5 +3743,6 @@ export const KEYS = [
   "Le Fugitif s’est échappé…",
   "Il va filer !",
   "Nouvelle élite, le « Fugitif » : il s’enfuit au bout de 15 secondes de combat (prévenu 5 secondes avant) ; vaincu à temps, il laisse un objet rare ou mieux et trois fois plus d’or.",
-  "Attrapé !"
+  "Attrapé !",
+  "Rattrapeur (25 fugitifs attrapés)"
 ];

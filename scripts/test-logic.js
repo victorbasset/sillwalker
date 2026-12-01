@@ -1401,6 +1401,16 @@ test("Fugitif (it. 3604) : s’enfuit après 15 s de combat sans butin ; vaincu 
   assert.ok(got.length === 1 && got[0] >= 2, "butin : " + got.join(","));
 });
 
+test("succès Rattrapeur (it. 3613) : 25 Fugitifs vaincus (une fuite ne compte pas)", () => {
+  const S = freshState(); (S.stats.affixesSeen ||= {}).fugitive = 24;
+  assert.ok(!reachedAchievements(S).includes("FUGITIVE_25")); assert.deepEqual(ACH_PROGRESS.FUGITIVE_25(S), [24, 25]);
+  S.stats.affixesSeen.fugitive = 25; assert.ok(reachedAchievements(S).includes("FUGITIVE_25"));
+  const g = new Game(freshState()); let fled = 0; g.on("flee", () => fled++);
+  const m = g.makeMonster(false); Object.assign(m, { elite: true, affix: "fugitive", fleeT: 0.05, hp: 1e30, max: 1e30 }); g.R.mon = m; g.R.mode = "fight";
+  for (let i = 0; i < 5 && !fled; i++) g.advance(0.1);
+  assert.equal(fled, 1); assert.ok(!g.S.stats.affixesSeen || !g.S.stats.affixesSeen.fugitive, "fuite non comptée");
+});
+
 test("Fête des familiers (it. 3318) : expérience du familier ×10, seulement avec un familier qui peut encore monter", () => {
   const g = new Game(freshState()); const { EVENTS } = M_events_js;
   g.S.pets.owned.cat = { lvl: 1, xp: 0 }; g.S.pets.active = "cat";

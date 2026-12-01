@@ -2594,9 +2594,9 @@ export default {
   3719: "Nowe rzadkie wydarzenie, „Obława”: przez 30 sekund każde zwycięstwo liczy się potrójnie w Bestiariuszu, a jego progi przychodzą dużo szybciej.",
   3720: "Kuźnia na maksimum: {0} +10!",
   3721: "Wykucie przedmiotu do +10 jest świętowane: baner na pasku i chwila w trybie mini.",
-  3722: "Mistrz kowadła (10 przedmiotów wykutych do +10)",
+  3722: "Mistrz kowadła (10 razy +10)",
   3723: "Przedmioty wykute do +10",
-  3724: "Nowe osiągnięcie, „Mistrz kowadła (10 przedmiotów wykutych do +10)”, i ich liczba w zakładce Statystyki.",
+  3724: "Nowe osiągnięcie, „Mistrz kowadła (10 razy +10)”, i ich liczba w zakładce Statystyki.",
   3725: "Młot mistrza",
   3726: "szansy, że znaleziony przedmiot będzie już wykuty o poziom",
   3727: "Nowa legendarna moc, „Młot mistrza”: co czwarty znaleziony przedmiot jest już wykuty o poziom wyżej, do tego +10 % ataku.",
@@ -2613,5 +2613,6 @@ export default {
   3738: "Zbiegły uciekł…",
   3739: "Zaraz ucieknie!",
   3740: "Nowa elita, „Zbiegły”: ucieka po 15 sekundach walki (ostrzeżenie 5 sekund wcześniej); pokonany na czas zostawia przedmiot rzadki lub lepszy i trzy razy więcej złota.",
-  3741: "Złapany!"
+  3741: "Złapany!",
+  3742: "Łowca zbiegów (25 złapanych)"
 };

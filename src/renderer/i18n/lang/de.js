@@ -2594,9 +2594,9 @@ export default {
   3719: "Neues seltenes Ereignis, die „Treibjagd“: 30 Sekunden lang zählt jeder Sieg dreifach im Bestiarium, und seine Stufen kommen viel schneller.",
   3720: "Schmiede am Maximum: {0} +10!",
   3721: "Einen Gegenstand auf +10 zu schmieden wird gefeiert: Banner auf der Leiste, Moment im Mini-Modus.",
-  3722: "Meister des Ambosses (10 Gegenstände auf +10 geschmiedet)",
+  3722: "Ambossmeister (10 Gegenstände auf +10)",
   3723: "Auf +10 geschmiedet",
-  3724: "Neuer Erfolg, „Meister des Ambosses (10 Gegenstände auf +10 geschmiedet)“, und ihre Zahl in Statistiken.",
+  3724: "Neuer Erfolg, „Ambossmeister (10 Gegenstände auf +10)“, und ihre Zahl in Statistiken.",
   3725: "Hammer des Meisters",
   3726: "Chance, dass ein gefundener Gegenstand um eine Stufe geschmiedet ankommt",
   3727: "Neue legendäre Kraft, der „Hammer des Meisters“: Jeder vierte gefundene Gegenstand ist schon eine Stufe höher geschmiedet, dazu +10 % Angriff.",
@@ -2613,5 +2613,6 @@ export default {
   3738: "Der Flüchtige ist entkommen …",
   3739: "Gleich haut er ab!",
   3740: "Neue Elite, „Flüchtig“: Sie flieht nach 15 Sekunden Kampf (5 Sekunden vorher gewarnt); rechtzeitig besiegt, hinterlässt sie einen seltenen oder besseren Gegenstand und dreimal so viel Gold.",
-  3741: "Erwischt!"
+  3741: "Erwischt!",
+  3742: "Fänger (25 Flüchtige erwischt)"
 };
