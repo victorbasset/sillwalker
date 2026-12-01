@@ -1170,6 +1170,17 @@ test("fin d'un déferlement (it. 3555) : dite quand une série de 10 zones ou pl
   for (let i = 0; i < 10; i++) zone(1); g.heroDown(); assert.deepEqual(got, [12, 11], "défaite : annoncé aussi");
 });
 
+test("quête « déferlement » (it. 3557) : après une ascension seulement, la progression est la plus longue série", () => {
+  const QT = M_quests_js.QUEST_TEMPLATES;
+  const S0 = freshState(); assert.ok(!QT.surge.ok(S0), "sans ascension : pas proposée");
+  const g = new Game(freshState()); g.S.prestige.count = 1; assert.ok(QT.surge.ok(g.S));
+  g.S.quests.slots = [{ uid: 7, kind: "surge", goal: 5, progress: 0, reward: { gold: 1 } }];
+  const zone = (dt) => { g.R.time += dt; g.surgeStep(10); };
+  for (let i = 0; i < 3; i++) zone(1); assert.equal(g.S.quests.slots[0].progress, 3);
+  zone(999); assert.equal(g.S.quests.slots[0].progress, 3, "série rompue : la meilleure reste");
+  for (let i = 0; i < 4; i++) zone(1); assert.equal(g.S.quests.slots[0].progress, 5);
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

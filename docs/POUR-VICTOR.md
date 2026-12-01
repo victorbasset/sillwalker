@@ -13,7 +13,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   puissance de 10 (1 M, 1 Md, 1 T…) ; 14e sorte d'élite, le Prodigue (sans danger, objet épique garanti) ; 32e pouvoir, la Corne
   du Prodigue.
 - Steam (si déjà saisi) : page du magasin à 14 sortes d'élites.
-- Steam (si déjà saisi) : page du magasin à 25 sortes de quêtes.
+- Steam (si déjà saisi) : page du magasin à 26 sortes de quêtes (avec la quête du déferlement).
 - Steam (si déjà saisi) : créer les succès SURGE_25, BESTIARY_TIERS_100 et LAVISH_25 (83 succès) et téléverser leurs icônes.
 
 ## Version 0.1.15 (envoyée le 30/11 vers 18 h 15, it. 3494, devlog https://victor-basset.itch.io/sillwalker/devlog/1820152)

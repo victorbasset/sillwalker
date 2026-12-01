@@ -1526,6 +1526,7 @@ export class Game {
     R.surge = keep ? (R.surge || 1) + 1 : 1;
     R.surgeT = t;
     if (R.surge > (+S.stats.bestSurge || 0)) S.stats.bestSurge = R.surge;
+    this.questProgress("surge", R.surge); // (it. 3557)
     if (!SURGE.steps.includes(R.surge)) return;
     const gold = Math.round(Math.max(0, +bossGold || 0) * SURGE.goldMul * R.surge / 5);
     S.gold += gold; S.stats.goldTotal = (S.stats.goldTotal || 0) + gold;
@@ -2919,7 +2920,7 @@ export class Game {
       if ((kind === "hunt" || kind === "prey") && q.type !== type) continue;
       // Zèle (événement) : les quêtes avancent deux fois plus vite
       // (it. 3247) Jour du zèle (bénédiction) : aussi deux fois plus vite, cumulable avec l'événement
-      q.progress = kind === "zone" ? this.S.best : q.progress + n * ((this.R.events.zeal || 0) > 0 ? 2 : 1) * (activeDayMod(this.S)?.quests || 1);
+      q.progress = kind === "zone" ? this.S.best : kind === "surge" ? Math.max(q.progress, n) /* (it. 3557) plus longue série */ : q.progress + n * ((this.R.events.zeal || 0) > 0 ? 2 : 1) * (activeDayMod(this.S)?.quests || 1);
       if (questDone(q)) {
         this.emit("questDone", { quest: q });
         if (this.S.quests.auto && !(q.reward.chest && this.bagFull())) this.R.autoClaim = true;

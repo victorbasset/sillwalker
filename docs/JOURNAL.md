@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3557) Contenu : 26e sorte de quête, « Enchaîner un déferlement de N zones » (5 à 8 ; 2 coffres et de l'or ; seulement après une première
+  ascension ; progression = plus longue série depuis le tirage, une série rompue ne fait pas reculer). Page Steam à 26 sortes de quêtes (10 langues),
+  README, checklist. Test ; 10 langues ; npm test 453, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3556) « Quoi de neuf » 239 (halo et fin du Déferlement), 10 langues ; lang-overflow all : aucun défaut. npm test 452, autotest 351/351.
 - 2026-12-01 (it. 3555) Fin d'un Déferlement de 10 zones ou plus : bannière sobre « Fin du déferlement : 32 zones d'affilée » (zone trop lente, défaite ou
   voyage), comme pour une série de victoires perdue (game.surgeEnd). Test ; 10 langues ; npm test 452, autotest 351/351.

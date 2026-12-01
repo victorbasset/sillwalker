@@ -2576,5 +2576,6 @@ export default {
   3701: "Jeden z głowy! Złoto i łupy spadają same.",
   3702: "Nowe osiągnięcie: „Łowca Hojnych (25 hojnych)”. A dla nowicjuszy pierwsze zwycięstwo jest świętowane na pasku.",
   3703: "Koniec szarży: {n} strefa z rzędu|Koniec szarży: {n} strefy z rzędu|Koniec szarży: {n} stref z rzędu",
-  3704: "Szarża: od 10 stref z rzędu bohatera otacza niebieska poświata, a koniec dobrej serii zostaje ogłoszony („Koniec szarży: 32 strefy z rzędu”)."
+  3704: "Szarża: od 10 stref z rzędu bohatera otacza niebieska poświata, a koniec dobrej serii zostaje ogłoszony („Koniec szarży: 32 strefy z rzędu”).",
+  3705: "Osiągnij szarżę przez {0} stref"
 };
