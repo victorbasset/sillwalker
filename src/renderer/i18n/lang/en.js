@@ -2571,5 +2571,7 @@ export default {
   3696: "Item collection: all {0} types found!",
   3697: "New legendary powers",
   3698: "Item collection: finding every type for a slot (all weapons, all helmets…) is celebrated on the strip. The away summary also counts the legendary powers discovered.",
-  3699: "Lavish Hunter (25 Lavish elites)"
+  3699: "Lavish Hunter (25 Lavish elites)",
+  3700: "First victory!",
+  3701: "One down! Gold and loot drop all by themselves."
 };

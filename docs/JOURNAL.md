@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3548) Dix premières minutes : la toute première victoire d'une partie est saluée (bannière « ✦ Première victoire ! », pièces, son ;
+  4 s plus tard le héros : « Et d'un ! L'or et le butin tombent tout seuls. »). Vérifié sur une partie neuve en français : victoire à 4-6 s, bannière
+  affichée ; la réplique s'affiche à 1920 px, à 1280 px la règle de l'it. 2797 la tait (pas de place à côté des barres de vie au tout début), la
+  bannière reste. Test (une fois par partie) ; 10 langues ; npm test 451, autotest 351/351.
 - 2026-12-01 (it. 3547) 83e succès, « Chasseur de Prodigues (25 prodigues) » : objectif à moyen terme pour la nouvelle élite (la Corne du Prodigue le
   rapproche). Icône coffre royal (achicons s:chest_royal), steam/achievements.md, checklist, Pour Victor, README. Test ; 10 langues ; npm test 450,
   lang-overflow all : aucun défaut, autotest 351/351.

@@ -627,6 +627,7 @@ export class Sound {
     game.on("surge", ({ n }) => this.play("surge", n)); // (it. 3490) déferlement ; (it. 3527) son propre
     game.on("caughtUp", () => this.play("level")); // (it. 3498) course précédente rattrapée
     game.on("goldStep", () => this.play("level")); // (it. 3516) or total : puissance de 10
+    game.on("firstKill", () => this.play("level")); // (it. 3548) toute première victoire
     game.on("questDone", () => this.play("quest"));
   }
 }

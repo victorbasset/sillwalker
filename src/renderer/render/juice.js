@@ -206,6 +206,8 @@ export class Juice {
     g.on("guildRank", ({ rank, name }) => { this.banner(`🛡 ${tx("Guilde : rang {0}, {1} !", { 0: rank + 1, 1: name })}`, "#ffd34d", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffd34d", 14); });
     // (it. 3543) un emplacement complet dans la Collection d'objets
     g.on("codexSlot", ({ name }) => { this.banner(`📚 ${tx("Collection d’objets : {0} au complet !", { 0: name })}`, "#9fe0ff", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#9fe0ff", 14); });
+    // (it. 3548) toute première victoire : un nouveau joueur voit tout de suite que ça rapporte
+    g.on("firstKill", () => { this.banner(`✦ ${tx("Première victoire !")}`, "#ffe27a", this.s.monX() - 20, true); this.coins(this.s.monX() + 10, this.ground() - 20, 14, true); });
     g.on("streakLost", ({ n }) => this.banner(txn(n, "Série terminée : {n} victoire|Série terminée : {n} victoires", { n: fmt(n) }), "#c9a37a", this.s.heroX + 60));
     // (it. 3404) Jackpot : bannière dorée, gerbe de pièces et éclair
     g.on("jackpot", ({ gold }) => { this.banner(`✦ ${tx("JACKPOT ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", this.s.monX() - 20, true); this.coins(this.s.monX() + 10, this.ground() - 20, 48, true); this.sparkles(this.s.monX() + 10, this.ground() - 34, "#ffd34d", 14); this.flash("#ffe9a8", 0.25); });

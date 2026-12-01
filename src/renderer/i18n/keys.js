@@ -3701,5 +3701,7 @@ export const KEYS = [
   "Collection d’objets : {0} au complet !",
   "Nouveaux pouvoirs légendaires",
   "Collection d’objets : trouver tous les types d’un emplacement (toutes les armes, tous les casques…) est fêté sur la bande. Le résumé d’absence compte aussi les pouvoirs légendaires découverts.",
-  "Chasseur de Prodigues (25 prodigues)"
+  "Chasseur de Prodigues (25 prodigues)",
+  "Première victoire !",
+  "Et d’un ! L’or et le butin tombent tout seuls."
 ];

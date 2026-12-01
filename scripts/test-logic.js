@@ -1155,6 +1155,12 @@ test("succès Chasseur de Prodigues (it. 3547) : 25 Prodigues vaincus", () => {
   S.stats.affixesSeen.lavish = 25; assert.ok(reachedAchievements(S).includes("LAVISH_25"));
 });
 
+test("première victoire (it. 3548) : annoncée une seule fois par partie", () => {
+  const g = new Game(freshState()); let n = 0; g.on("firstKill", () => n++);
+  const kill = () => { g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); };
+  kill(); kill(); kill(); assert.equal(n, 1);
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

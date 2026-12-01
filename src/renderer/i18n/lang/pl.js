@@ -2571,5 +2571,7 @@ export default {
   3696: "Kolekcja przedmiotów: {0} — komplet!",
   3697: "Nowe legendarne moce",
   3698: "Kolekcja przedmiotów: znalezienie wszystkich typów danego miejsca (wszystkie bronie, wszystkie hełmy…) jest świętowane na pasku. Podsumowanie nieobecności liczy też odkryte legendarne moce.",
-  3699: "Łowca Hojnych (25 hojnych)"
+  3699: "Łowca Hojnych (25 hojnych)",
+  3700: "Pierwsze zwycięstwo!",
+  3701: "Jeden z głowy! Złoto i łupy spadają same."
 };

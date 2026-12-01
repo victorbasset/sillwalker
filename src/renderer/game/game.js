@@ -1361,6 +1361,7 @@ export class Game {
     // Boss à Malédiction vaincu sous la protection du Talisman de pureté (succès « Cœur pur »)
     if (m.boss && m.mech && m.mech.includes("curse") && hs.purity >= 100) S.stats.pureBoss = (S.stats.pureBoss || 0) + 1;
     S.stats.kills++;
+    if (S.stats.kills === 1) this.emit("firstKill"); // (it. 3548) toute première victoire de la partie : un petit moment (dix premières minutes)
     // (it. 3464) victoire ronde (100e, 1 000e, 10 000e…) : fêtée, avec un coffre au trésor
     if (KILL_STEPS.includes(S.stats.kills)) {
       this.log(txn(S.stats.kills, "{n} victoire au total : un coffre au trésor en récompense !|{n} victoires au total : un coffre au trésor en récompense !", { n: fmtFull(S.stats.kills) }));

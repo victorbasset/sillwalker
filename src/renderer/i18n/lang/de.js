@@ -2571,5 +2571,7 @@ export default {
   3696: "Gegenstandssammlung: {0} komplett!",
   3697: "Neue legendäre Kräfte",
   3698: "Gegenstandssammlung: Alle Typen eines Platzes zu finden (alle Waffen, alle Helme …) wird auf der Leiste gefeiert. Die Abwesenheitsübersicht zählt auch entdeckte legendäre Kräfte.",
-  3699: "Jäger der Verschwenderischen (25 Verschwenderische)"
+  3699: "Jäger der Verschwenderischen (25 Verschwenderische)",
+  3700: "Erster Sieg!",
+  3701: "Einer weniger! Gold und Beute fallen ganz von selbst."
 };

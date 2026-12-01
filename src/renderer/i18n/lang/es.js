@@ -2571,5 +2571,7 @@ export default {
   3696: "Colección de objetos: ¡{0} al completo!",
   3697: "Nuevos poderes legendarios",
   3698: "Colección de objetos: encontrar todos los tipos de una ranura (todas las armas, todos los cascos…) se celebra en la franja. El resumen de ausencia también cuenta los poderes legendarios descubiertos.",
-  3699: "Cazador de Pródigos (25 pródigos)"
+  3699: "Cazador de Pródigos (25 pródigos)",
+  3700: "¡Primera victoria!",
+  3701: "¡Uno menos! El oro y el botín caen solos."
 };
