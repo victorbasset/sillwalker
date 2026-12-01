@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3601) REVUE GÉNÉRALE. Perf avec un héros à DISTANCE (copie de dev-data, rôdeur) : bande 16,8 %, panneau 21,1 %, mini 5,1 %, icône 0,5 %
+  (quest-pace tournait en même temps). simulate.js 12 h : nécromancien 62, barde 62, arbalétrier 62 (mur de la zone 62) ; aucune erreur. quest-pace 12 h
+  × 3 graines : ≈ 158 accomplies (154 au repère de la veille) ; ni « forger jusqu'à +10 » ni « déferlement » tirées (le joueur simulé n'y arrive pas
+  en 12 h : voulu, ce sont des quêtes de partie avancée). Captures des Quêtes à 1280 px (fr, ja, de) avec la nouvelle quête : rien de coupé. Texte
+  polonais de la fin de partie : aucun mot français repéré.
 - 2026-12-01 (it. 3600) « Quoi de neuf » 250 (quête de la forge à +10 ; +10 du Maître de forge fêtés et comptés), 10 langues (nom du déblocage repris tel que
   traduit) ; lang-overflow all : aucun défaut. npm test 462, autotest 351/351.
 - 2026-12-01 (it. 3599) Contenu : 27e sorte de quête, « Forger un objet jusqu'à +10 » (quests.js forgemax : après un premier +10 ; 2 coffres et de l'or ; icône
