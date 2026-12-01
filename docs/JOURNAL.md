@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3565) Berserker sur 7 graines (7/3/11/21/31/41/51), 12 h : 0.1.15 (worktree) 66 65 66 65 70 65 66 = 66,1 ; actuel 71 74 71 71 69 71 66 = 70,4 :
+  +4,3 zones, CONFIRMÉ (moyenne des héros +1). Cause à chercher par dichotomie sur les commits depuis v0.1.15 (idée mise à jour). Jeu inchangé.
 - 2026-12-01 (it. 3564) Équilibrage après les ajouts de la nuit (Prodigue, Corne, quêtes, Lévrier, Sablier) : balance.mjs 12 h contre la 0.1.15, graines 7 et 3 :
   +1,1 et +1,0 zone (bruit ±1,5) : pas de compensation. Berserker en hausse sur les deux (66 → 71, 65 → 74) : idée P3 ci-dessous. Jeu inchangé.
 - 2026-12-01 (it. 3563) « Quoi de neuf » 241 (le Lévrier), 10 langues (nom de l'onglet repris tel que traduit : Begleiter, mascote) ; lang-overflow all :
@@ -10743,7 +10745,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P3 (it. 3564) Berserker +5 et +9 zones en 12 h contre la 0.1.15 (graines 7 et 3), les autres héros ±3 : vérifier sur 7 graines et contre l'ancien commit
+- P2 (it. 3565 : CONFIRMÉ, 7 graines 66,1 → 70,4) P3 (it. 3564) Berserker +5 et +9 zones en 12 h contre la 0.1.15 (graines 7 et 3), les autres héros ±3 : vérifier sur 7 graines et contre l'ancien commit
   (worktree) ; si confirmé, chercher ce qui le favorise (Prodigue et objets épiques ? or des déferlements ? Corne ?). Déjà signalé à l'it. 3275 (bruit alors).
 - FAIT (it. 3492, barre étroite) P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
   entière (strip.js updateHudBars, monFits) alors qu'il manque ≈ 40 px. Piste : une barre du monstre plus étroite (texte seul, 140 px au plus bas)
