@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3581) REVUE GÉNÉRALE. Perf de la partie d'une SEMAINE (PERF_SAVE) : bande 25,4 %, panneau 27,2 %, mini 6,9 %, icône 0,8 % (repère it. 2984 :
+  bande ≈ 26 %). simulate.js 12 h : lancier 65, artificier 65, cryomancienne 62 ; aucune erreur. Captures des Familiers à 1280 px en espagnol, chinois,
+  polonais : rien de coupé (comptes « trouvés » différents d'une copie à l'autre : expéditions revenues au lancement, aucun familier perdu, vérifié).
+  Texte japonais de dev-data : aucun mot non traduit (« pt » = abréviation voulue des traductions, HP, Lv).
 - 2026-12-01 (it. 3580) Forge au maximum aussi en mode mini (mini.js, « 🔨 … ») ; « Quoi de neuf » 245 (forge +10 fêtée), 10 langues. Capture du mode mini
   fr et ru (deux lignes). lang-overflow all : aucun défaut (une 1re mesure coupée par le délai de 590 s : relancée avec 1000 s). npm test 458.
   Autotest : 350/351 une fois (« un volant au plus haut ne touche pas la rangée d'informations », 24 / 26 px), puis 351/351 : contrôle instable, première
