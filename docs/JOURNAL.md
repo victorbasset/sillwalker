@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3642) Chiffres avant la sortie : le jeu compte 23 événements rares, 15 élites, 27 quêtes, 85 succès, 29 familiers, 33 pouvoirs, 23 bénédictions ;
+  README (29 compagnons, 33 pouvoirs, 15 sortes d'élites) et page du magasin (vérifiée par npm test) à jour. Jeu inchangé.
 - 2026-12-01 (it. 3641) REVUE GÉNÉRALE. Perf avec un héros à distance (rôdeur, copie de dev-data) : bande 17,2 %, panneau 19,3 %, mini 5,0 %, icône 0,5 %
   (it. 3601 : 16,8 / 21,1 / 5,1). simulate.js 12 h : cryomancienne 66, artificier 62, lancier 65 ; aucune erreur. Captures du mode mini (zh, pl) : propres.
   Texte allemand de la fin de partie : aucun mot français (« des » = article allemand).
