@@ -88,6 +88,8 @@ body.mode-mini #root { display: none; }
 .actor .silk[hidden] { display: none; }
 .hpbar { position: absolute; left: 0; top: 0; width: 38px; height: 6px; border: 1px solid #14121f; background: #3a1c24; }
 .hpbar[hidden] { display: none; }
+.hpbar.flee { height: 3px; background: #1c2a38; } /* (it. 3626) Fugitif : temps avant sa fuite */
+.hpbar.flee > i { height: 1px; }
 .hpbar > i { display: block; width: 36px; height: 4px; transform-origin: left; }
 .crown { position: absolute; top: -9px; width: 18px; height: 9px;
   background: linear-gradient(#ffcc33, #ffcc33) 0 6px / 18px 3px no-repeat, linear-gradient(#ffcc33, #ffcc33) 0 0 / 3px 6px no-repeat,

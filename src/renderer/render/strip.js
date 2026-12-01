@@ -1646,6 +1646,10 @@ export class StripRenderer {
       const pierced = !fighting && (k === line.length ? R.bossPierced > 0 : line[k]?.pierced > 0);
       a.bar.visible(!!fighting || pierced);
       if (fighting) a.bar.set(R.mon.hp / R.mon.max); else if (pierced) a.bar.set(game.slotHealth(k));
+      // (it. 3626) Fugitif : fine jauge au-dessus de sa vie, le temps qui lui reste avant de filer
+      const fug = !!fighting && R.mon.affix === "fugitive" && R.mon.fleeT > 0;
+      if (fug && !a.fleeBar) { a.fleeBar = new Bar(a.el, "#7fe0ff", "flee"); a.fleeBar.el.style.left = a.bar.el.style.left; a.fleeBar.el.style.top = "-15px"; }
+      if (a.fleeBar) { a.fleeBar.visible(fug); if (fug) a.fleeBar.set(R.mon.fleeT / ELITE_AFFIXES.fugitive.flee); }
       // (it. 3203) Acharné : son étiquette dit le bonus de ses coups, par paliers de 10 % (DOM touché seulement quand il change)
       if (fighting && R.mon.affix === "relentless") {
         const rp = Math.round((relentlessMul(R.mon) - 1) * 10) * 10;
