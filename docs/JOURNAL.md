@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3661) REVUE GÉNÉRALE : perf:linux bande 19,4 %, panneau 19,1 %, mini 5,3 %, icône 0,5 % (inchangés) ; balance.mjs 12 v0.1.16 : 64,7 /
+  64,8, écart +0,1 (par héros, trajectoires changées par les tirages de quêtes : bruit) ; capture Quêtes ru et de à 1366 px avec la quête « Pulvériser »
+  (pluriel russe « 15 монстров », icône marteau). Jeu inchangé.
 - 2026-12-01 (it. 3660) Quêtes bloquées, recherche systématique (quest-pace BASE=endgame / week ASCEND=1, 6 graines × 6 h ; le joueur simulé ne fait
   qu'équiper et réclamer : transmuter, forger, +10, expédition, dépenser non jugeables). Paliers du Bestiaire : 0 sur 4 en fin de partie (non finies
   depuis 4 h 50 : tous les monstres ont passé 1 000 ou 10 000) → proposée seulement si deux espèces des zones proches (zone et 3 suivantes) sont à
