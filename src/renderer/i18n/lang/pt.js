@@ -2612,5 +2612,6 @@ export default {
   3737: "Foge após 15 s de combate; vencido a tempo, deixa um item raro ou melhor e o triplo de ouro.",
   3738: "O Fugitivo escapou…",
   3739: "Ele vai fugir!",
-  3740: "Nova elite, o “Fugitivo”: foge após 15 segundos de combate (com aviso 5 segundos antes); vencido a tempo, deixa um item raro ou melhor e o triplo de ouro."
+  3740: "Nova elite, o “Fugitivo”: foge após 15 segundos de combate (com aviso 5 segundos antes); vencido a tempo, deixa um item raro ou melhor e o triplo de ouro.",
+  3741: "Pego!"
 };

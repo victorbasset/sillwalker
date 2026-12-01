@@ -81,6 +81,7 @@ export class MiniRenderer {
     game.on("killStep", ({ n }) => this.showMoment("🏆 " + txn(n, "{n} victoire !|{n} victoires !", { n: fmtFull(n) }))); // (it. 3464)
     game.on("streak", ({ n }) => { if (n >= 25) this.showMoment("🔥 " + txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })); });
     game.on("perfectItem", () => this.showMoment("✦ " + tx("Objet parfait !"))); // (it. 3458)
+    game.on("kill", ({ mon }) => { if (mon && mon.affix === "fugitive") this.showMoment("🎯 " + tx("Attrapé !")); }); // (it. 3608)
     game.on("fleeSoon", () => this.showMoment("💨 " + tx("Il va filer !"))); // (it. 3607) Fugitif : 5 s avant sa fuite
     game.on("forgeMax", ({ name }) => this.showMoment("🔨 " + tx("Forge au maximum : {0} +10 !", { 0: name }))); // (it. 3580)
     // (it. 3568) record de déferlement battu : aussi en mode mini

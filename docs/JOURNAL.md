@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3608) Fugitif vaincu à temps : « Attrapé ! » sur la bande (strip.js, événement kill) et « 🎯 Attrapé ! » en mode mini. 10 langues.
+  npm test 463, autotest 351/351.
 - 2026-12-01 (it. 3607) Mode mini : l'avertissement du Fugitif aussi (« 💨 Il va filer ! », mini.js fleeSoon). Capture en allemand. npm test 463, autotest 351/351.
 - 2026-12-01 (it. 3606) « Quoi de neuf » 251 (le Fugitif), 10 langues ; Pour Victor (27e quête, 15e élite). lang-overflow all : aucun défaut.
   npm test 463, autotest 351/351.
