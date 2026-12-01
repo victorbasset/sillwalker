@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3551) REVUE GÉNÉRALE. Perf : bande 19,5 %, panneau 18,7 %, mini 5,3 %, icône 0,4 % (stable). simulate.js 12 h : paladin 65, assassin 65,
+  arbalétrier 71 ; aucune erreur. Captures à 1280 px : Bestiaire > Collection d'objets et Élites (avec le Prodigue) en français, anglais, polonais :
+  rien de coupé ni de recouvert. Texte coréen de la partie d'une semaine : aucun mot non traduit.
 - 2026-12-01 (it. 3550) Sortie 0.1.16 : brouillon docs/devlog-0.1.16.md complété des éditions 234-238 (Prodigue, Corne, pouvoirs, guilde et collection fêtés,
   Chasseur de Prodigues, première victoire), avec une consigne de tri pour RELEASE_0116 (dix nouveautés majeures au plus). Jeu inchangé.
 - 2026-12-01 (it. 3549) « Quoi de neuf » 238 (Chasseur de Prodigues, première victoire saluée), 10 langues ; lang-overflow all : aucun défaut. npm test 451,
