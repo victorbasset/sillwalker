@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3647) Prêtresse 12 h sur 7 graines : 0.1.15 65,6, actuel 62,4 (−3,1). Dichotomie (graines 7/11/21/31 : 0.1.15 67,5 ; commit 40 65 ;
+  commit 80 63,25 ; commit 120 66 ; HEAD 61,5) : pas monotone, aucun commit coupable ; la prêtresse saute de palier (62 / 65 / 69 / 71) au moindre
+  changement de tirage (ex. la file de l'it. 3635). Bruit de paliers, pas un recul de puissance. Jeu inchangé ; idée P3 gardée (le mur 62).
 - 2026-12-01 (it. 3646) hero-table HEROES=all, 12 h, graines 7/3/11 (repère de la 0.1.16) : moyenne 65,8 (it. 3578 : 65,4), écart 6,7 (5,3) : prêtresse 62,0
   (62 sur les trois graines : le mur de la zone 62) → berserker 68,7 (+2,9 : sous le seuil de 5 de l'it. 3566). Pas de réglage le jour d'une sortie ;
   idée P3 : la prêtresse au mur 62, à revoir sur 7 graines.
