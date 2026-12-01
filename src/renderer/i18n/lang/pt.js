@@ -2591,5 +2591,6 @@ export default {
   3716: "Cada vitória conta três vezes no Bestiário!",
   3717: "{n} vitória a mais no Bestiário|{n} vitórias a mais no Bestiário",
   3718: "Avante! Cada presa conta triplo!",
-  3719: "Novo evento raro, a “Batida”: durante 30 segundos, cada vitória conta três vezes no Bestiário, e seus marcos chegam bem mais rápido."
+  3719: "Novo evento raro, a “Batida”: durante 30 segundos, cada vitória conta três vezes no Bestiário, e seus marcos chegam bem mais rápido.",
+  3720: "Forja no máximo: {0} +10!"
 };

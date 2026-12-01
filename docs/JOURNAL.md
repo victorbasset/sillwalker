@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3579) Forge : un objet qui atteint +10 est fêté (game.js forge émet forgeMax ; juice.js : bannière orangée « 🔨 Forge au maximum : <objet>
+  +10 ! » et étincelles ; avant, une ligne de Journal seulement). Formulation sans accord (« forgé » ne s'accordait pas aux objets féminins). Test (une fois,
+  au passage à +10). 10 langues ; capture fr et de avec le nom d'objet le plus long : tient à 1280 px. npm test 458, autotest 351/351.
 - 2026-12-01 (it. 3578) hero-table HEROES=all, 12 h, graines 7/3/11 : moyenne 65,4, écart 5,3 (druide, chaman, barde 63,0 → danseur de lames 68,3) ;
   berserker 65,7 (+0,3) : dans la moyenne avec le joueur simulé complet (maîtrises, sac…), l'idée P3 des it. 3564-3566 est CLOSE. Repères : it. 2609 65,1 / 5,0.
 - 2026-12-01 (it. 3577) « Quoi de neuf » 244 (la Battue), 10 langues ; POUR-VICTOR.md : nouveautés de la nuit et page du magasin à 23 événements rares.

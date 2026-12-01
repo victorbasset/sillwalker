@@ -3721,5 +3721,6 @@ export const KEYS = [
   "Chaque victoire compte trois fois au Bestiaire !",
   "{n} victoire de plus au Bestiaire|{n} victoires de plus au Bestiaire",
   "Taïaut ! Chaque proie compte triple !",
-  "Nouvel événement rare, la « Battue » : pendant 30 secondes, chaque victoire compte trois fois au Bestiaire, et ses paliers arrivent bien plus vite."
+  "Nouvel événement rare, la « Battue » : pendant 30 secondes, chaque victoire compte trois fois au Bestiaire, et ses paliers arrivent bien plus vite.",
+  "Forge au maximum : {0} +10 !",
 ];

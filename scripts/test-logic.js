@@ -1338,6 +1338,14 @@ test("Battue (it. 3576) : victoire comptée trois fois au Bestiaire ; un palier 
   const ln = g.eventReport("greathunt"); assert.ok(ln && /Bestiary/.test(ln), "bilan : " + ln);
 });
 
+test("forge au maximum (it. 3579) : fêtée une fois, au passage à +10", () => {
+  const g = new Game(freshState()); const got = []; g.on("forgeMax", (e) => got.push(e.name));
+  const it = { ...g.newItem(0, "weapon"), plus: 8 }; g.S.bag = [it]; g.S.gold = 1e30;
+  assert.ok(g.forge(it)); assert.equal(got.length, 0);
+  assert.ok(g.forge(it)); assert.equal(it.plus, 10); assert.equal(got.length, 1);
+  assert.ok(!g.forge(it)); assert.equal(got.length, 1);
+});
+
 test("Fête des familiers (it. 3318) : expérience du familier ×10, seulement avec un familier qui peut encore monter", () => {
   const g = new Game(freshState()); const { EVENTS } = M_events_js;
   g.S.pets.owned.cat = { lvl: 1, xp: 0 }; g.S.pets.active = "cat";

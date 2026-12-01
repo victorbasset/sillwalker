@@ -245,6 +245,8 @@ export class Juice {
       this.banner(`◆ ${tx("{0} : bonus {1} pièces !", { 0: st.name, 1: n })}`, st.color, this.s.heroX + 60, n >= 4);
       this.sparkles(this.s.heroX + 18, this.ground() - 40, st.color, n >= 4 ? 18 : 10);
     });
+    // (it. 3579) objet forgé au maximum (+10)
+    g.on("forgeMax", ({ name }) => { this.banner(`🔨 ${tx("Forge au maximum : {0} +10 !", { 0: name })}`, "#ffb347", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffb347", 16); });
     g.on("ascend", ({ count, gain } = {}) => { // nouvelle course : moment marquant, mais bref
       this.banner(`✦ ${txn(gain || 0, "Ascension n° {0} ! +{n} éclat d’étoile|Ascension n° {0} ! +{n} éclats d’étoile", { 0: count })}`, "#c9b8ff", this.s.heroX + 40, true);
       this.sparkles(this.s.heroX + 18, this.ground() - 40, "#e0d8ff", 20);
