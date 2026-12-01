@@ -76,6 +76,8 @@ export const EVENTS = {
     req: (S) => { const a = S.pets && S.pets.active, o = a && S.pets.owned && S.pets.owned[a]; return !!(o && o.lvl < PET_MAX_LVL); } },
   // (it. 3361) 22e : chaque objet trouvé arrive déjà forgé (SKYFORGE_PLUS) ; à la FIN (tirage dans l'ordre)
   skyforge: { name: "Forge céleste", chance: 0.0015, duration: 30, text: "Chaque objet trouvé arrive déjà forgé (+2) !", color: "#ffb347" },
+  // (it. 3576) 23e : chaque victoire compte GREAT_HUNT fois au Bestiaire (ses paliers, fêtés depuis l'it. 3506, arrivent plus vite) ; à la FIN
+  greathunt: { name: "Battue", chance: 0.0015, duration: 30, text: "Chaque victoire compte trois fois au Bestiaire !", color: "#d9a066" },
 };
 /** (it. 3409) Record de coup : célébré s'il bat l'ancien d'au moins `factor`, une fois toutes les `gap` secondes au plus. */
 export const HIT_RECORD = { factor: 1.25, gap: 60 };
@@ -102,6 +104,8 @@ export function surgeHud(R, gap = SURGE.gap) {
 }
 /** (it. 3361) Forge céleste : niveau de forge minimal des objets trouvés au combat. */
 export const SKYFORGE_PLUS = 2;
+/** (it. 3576) Battue : victoires comptées au Bestiaire pour une. */
+export const GREAT_HUNT = 3;
 /** (it. 3318) Fête des familiers : multiplicateur de l'expérience du familier. */
 export const PET_FEST = 10;
 /** Nuée d'étoiles : délai avant l'étoile suivante, une fois la précédente attrapée ou partie (s). */

@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3576) Contenu : 23e événement rare, la BATTUE (events.js greathunt, GREAT_HUNT = 3) : 30 s pendant lesquelles chaque victoire compte trois
+  fois au Bestiaire ; ses paliers (fêtés depuis l'it. 3506) arrivent plus vite. Palier franchi en sautant par-dessus (8 → 11 fête le 10) ; bilan « N victoires
+  de plus au Bestiaire » ; son (cor de chasse), parole du héros. « Grande chasse » était déjà une bénédiction du jour : renommé avant traduction. Page du
+  magasin (23 événements, 10 langues), checklist, README. Test. Capture fr et pl (bannière, compte à rebours). npm test 457, lang-overflow all : aucun défaut,
+  autotest 351/351, fuzz 400 parties 0 bloquée.
 - 2026-12-01 (it. 3575) Tour de la Carte, de la Boutique et des Talents d'une partie de fin de partie (1280 px) : rien de cassé. Constat : les objets du
   Marchand coûtent 6 × sellValue (linéaire en niveau d'objet), quand potions et coffres suivent zoneScale : 43 k d'or contre 6,57 Qi en poche (zone 150),
   20 k contre 447 Md en zone 57. Pas changé (le Marchand attitré et l'équilibrage en dépendent ; un prix qui gêne ne donne pas de plaisir) : idée P3 ci-dessous.

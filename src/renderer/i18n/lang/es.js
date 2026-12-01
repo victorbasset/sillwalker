@@ -2586,5 +2586,9 @@ export default {
   3711: "Batir tu récord de racha arrolladora se celebra: estandarte dorado al final de la serie, línea en el Diario y momento en el modo mini.",
   3712: "Brillo estelar extra:",
   3713: "Brillo estelar: ¡+{0} % de ataque y puntos de vida!",
-  3714: "Ascensión: al pasar sobre los fragmentos prometidos, el Brillo estelar que añadirán; y al subir a las estrellas, un estandarte dorado muestra el poder ganado para siempre."
+  3714: "Ascensión: al pasar sobre los fragmentos prometidos, el Brillo estelar que añadirán; y al subir a las estrellas, un estandarte dorado muestra el poder ganado para siempre.",
+  3715: "Batida",
+  3716: "¡Cada victoria cuenta tres veces en el Bestiario!",
+  3717: "{n} victoria más en el Bestiario|{n} victorias más en el Bestiario",
+  3718: "¡A por ellos! ¡Cada presa cuenta triple!"
 };

@@ -1329,6 +1329,15 @@ test("Forge céleste (it. 3361) : les objets trouvés au combat arrivent forgés
   const ln = g.eventReport("skyforge"); assert.ok(ln && /forged/.test(ln), "bilan : " + ln);
 });
 
+test("Battue (it. 3576) : victoire comptée trois fois au Bestiaire ; un palier sauté (8 → 11) est fêté quand même ; bilan", () => {
+  const g = new Game(freshState()); const tiers = []; g.on("bestiaryTier", (e) => tiers.push(e.n));
+  g.startEvent("greathunt");
+  g.R.mon = g.makeMonster(false); const type = g.R.mon.type; g.S.bestiary[type] = 8; g.R.events.greathunt = 30; g.killMonster();
+  assert.equal(g.S.bestiary[type], 11);
+  assert.deepEqual(tiers, [10]);
+  const ln = g.eventReport("greathunt"); assert.ok(ln && /Bestiary/.test(ln), "bilan : " + ln);
+});
+
 test("Fête des familiers (it. 3318) : expérience du familier ×10, seulement avec un familier qui peut encore monter", () => {
   const g = new Game(freshState()); const { EVENTS } = M_events_js;
   g.S.pets.owned.cat = { lvl: 1, xp: 0 }; g.S.pets.active = "cat";

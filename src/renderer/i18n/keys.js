@@ -3716,5 +3716,9 @@ export const KEYS = [
   "Battre ton record de déferlement est fêté : bannière dorée à la fin de la série, ligne au Journal et moment en mode mini.",
   "Lueur stellaire en plus :",
   "Lueur stellaire : +{0} % attaque et points de vie !",
-  "Ascension : au survol des éclats promis, la Lueur stellaire qu'ils ajouteront ; et à la montée vers les étoiles, une bannière dorée chiffre la puissance gagnée pour toujours."
+  "Ascension : au survol des éclats promis, la Lueur stellaire qu'ils ajouteront ; et à la montée vers les étoiles, une bannière dorée chiffre la puissance gagnée pour toujours.",
+  "Battue",
+  "Chaque victoire compte trois fois au Bestiaire !",
+  "{n} victoire de plus au Bestiaire|{n} victoires de plus au Bestiaire",
+  "Taïaut ! Chaque proie compte triple !"
 ];

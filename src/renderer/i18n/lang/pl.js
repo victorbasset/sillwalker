@@ -2586,5 +2586,9 @@ export default {
   3711: "Pobicie rekordu szarży jest świętowane: złoty baner na końcu serii, wpis w Dzienniku i chwila w trybie mini.",
   3712: "Dodatkowy Gwiezdny blask:",
   3713: "Gwiezdny blask: +{0} % ataku i punktów zdrowia!",
-  3714: "Wniebowstąpienie: po najechaniu na obiecane odłamki widać Gwiezdny blask, który dodadzą; a przy wzlocie do gwiazd złoty baner pokazuje moc zdobytą na zawsze."
+  3714: "Wniebowstąpienie: po najechaniu na obiecane odłamki widać Gwiezdny blask, który dodadzą; a przy wzlocie do gwiazd złoty baner pokazuje moc zdobytą na zawsze.",
+  3715: "Obława",
+  3716: "Każde zwycięstwo liczy się potrójnie w Bestiariuszu!",
+  3717: "{n} zwycięstwo więcej w Bestiariuszu|{n} zwycięstwa więcej w Bestiariuszu|{n} zwycięstw więcej w Bestiariuszu",
+  3718: "Hej, na łowy! Każda zdobycz liczy się potrójnie!"
 };
