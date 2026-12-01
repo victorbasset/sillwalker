@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3578) hero-table HEROES=all, 12 h, graines 7/3/11 : moyenne 65,4, écart 5,3 (druide, chaman, barde 63,0 → danseur de lames 68,3) ;
+  berserker 65,7 (+0,3) : dans la moyenne avec le joueur simulé complet (maîtrises, sac…), l'idée P3 des it. 3564-3566 est CLOSE. Repères : it. 2609 65,1 / 5,0.
 - 2026-12-01 (it. 3577) « Quoi de neuf » 244 (la Battue), 10 langues ; POUR-VICTOR.md : nouveautés de la nuit et page du magasin à 23 événements rares.
   lang-overflow all : aucun défaut. npm test 457.
 - 2026-12-01 (it. 3576) Contenu : 23e événement rare, la BATTUE (events.js greathunt, GREAT_HUNT = 3) : 30 s pendant lesquelles chaque victoire compte trois
@@ -10787,7 +10789,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 - P3 (it. 3575) Prix des objets du Marchand dérisoires dès le milieu de partie (linéaires en niveau, l'or est exponentiel) : le choix d'acheter n'en est
   plus un. Piste douce : afficher le prix en « gratuit / x % de ton or » plutôt que de le rendre cher ; ou un étal « de prestige » plus cher et meilleur.
   Mesurer d'abord (balance.mjs, Marchand attitré) avant tout changement de prix.
-- P3 (it. 3566 : cause = or des paliers du Déferlement ≈ +2,5, jeu inchangé ; au prochain hero-table, agir s'il dépasse les autres de plus de 5 zones) (it. 3565 : 7 graines 66,1 → 70,4) (it. 3564) Berserker +5 et +9 zones en 12 h contre la 0.1.15 (graines 7 et 3), les autres héros ±3 : vérifier sur 7 graines et contre l'ancien commit
+- CLOS (it. 3578 : hero-table, berserker 65,7 pour une moyenne de 65,4) P3 (it. 3566 : cause = or des paliers du Déferlement ≈ +2,5, jeu inchangé ; au prochain hero-table, agir s'il dépasse les autres de plus de 5 zones) (it. 3565 : 7 graines 66,1 → 70,4) (it. 3564) Berserker +5 et +9 zones en 12 h contre la 0.1.15 (graines 7 et 3), les autres héros ±3 : vérifier sur 7 graines et contre l'ancien commit
   (worktree) ; si confirmé, chercher ce qui le favorise (Prodigue et objets épiques ? or des déferlements ? Corne ?). Déjà signalé à l'it. 3275 (bruit alors).
 - FAIT (it. 3492, barre étroite) P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
   entière (strip.js updateHudBars, monFits) alors qu'il manque ≈ 40 px. Piste : une barre du monstre plus étroite (texte seul, 140 px au plus bas)
