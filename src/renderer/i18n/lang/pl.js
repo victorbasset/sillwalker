@@ -2614,5 +2614,6 @@ export default {
   3739: "Zaraz ucieknie!",
   3740: "Nowa elita, „Zbiegły”: ucieka po 15 sekundach walki (ostrzeżenie 5 sekund wcześniej); pokonany na czas zostawia przedmiot rzadki lub lepszy i trzy razy więcej złota.",
   3741: "Złapany!",
-  3742: "Łowca zbiegów (25 złapanych)"
+  3742: "Łowca zbiegów (25 złapanych)",
+  3743: "Zbiegły złapany na czas: „Złapany!” na pasku i w trybie mini; oraz nowe osiągnięcie, „Łowca zbiegów (25 złapanych)”."
 };

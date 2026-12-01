@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3614) « Quoi de neuf » 252 (« Attrapé ! » et succès Rattrapeur), 10 langues ; lang-overflow all : aucun défaut (succès compris).
+  npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3613) Succès : 85e, « Rattrapeur (25 fugitifs attrapés) » (FUGITIVE_25 : affixesSeen.fugitive, seulement les Fugitifs vaincus ; une fuite
   ne compte pas, testé). Icône (achicons s:ws_speed), steam/achievements.md, checklist, README, Pour Victor. 10 langues. lang-overflow all : la liste
   des succès défilait de 13 px en allemand (1280) et en polonais (1280, 1600 ; grilles de 7 et 6 colonnes : une rangée de plus) → « Maître de l'enclume »

@@ -2614,5 +2614,6 @@ export default {
   3739: "Ele vai fugir!",
   3740: "Nova elite, o “Fugitivo”: foge após 15 segundos de combate (com aviso 5 segundos antes); vencido a tempo, deixa um item raro ou melhor e o triplo de ouro.",
   3741: "Pego!",
-  3742: "Caçador de fujões (25 fugitivos pegos)"
+  3742: "Caçador de fujões (25 fugitivos pegos)",
+  3743: "O Fugitivo pego a tempo: “Pego!” na tira e no modo mini; e uma nova conquista, “Caçador de fujões (25 fugitivos pegos)”."
 };

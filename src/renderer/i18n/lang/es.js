@@ -2614,5 +2614,6 @@ export default {
   3739: "¡Se va a escapar!",
   3740: "Nueva élite, el «Fugitivo»: huye tras 15 segundos de combate (con aviso 5 segundos antes); vencido a tiempo, deja un objeto raro o mejor y el triple de oro.",
   3741: "¡Atrapado!",
-  3742: "Atrapador (25 fugitivos atrapados)"
+  3742: "Atrapador (25 fugitivos atrapados)",
+  3743: "El Fugitivo atrapado a tiempo: «¡Atrapado!» en la franja y en el modo mini; y un nuevo logro, «Atrapador (25 fugitivos atrapados)»."
 };
