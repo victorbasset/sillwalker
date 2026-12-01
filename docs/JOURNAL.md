@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3547) 83e succès, « Chasseur de Prodigues (25 prodigues) » : objectif à moyen terme pour la nouvelle élite (la Corne du Prodigue le
+  rapproche). Icône coffre royal (achicons s:chest_royal), steam/achievements.md, checklist, Pour Victor, README. Test ; 10 langues ; npm test 450,
+  lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3546) « Quoi de neuf » 237 (emplacement complet de la collection fêté, pouvoirs découverts dans le résumé d'absence), 10 langues ;
   lang-overflow all : aucun défaut. npm test 449, autotest 351/351.
 - 2026-12-01 (it. 3545) Résumé d'absence : « ★ Nouveaux pouvoirs légendaires : N » (découverts pendant l'absence, fêtés en jeu depuis l'it. 3538 mais

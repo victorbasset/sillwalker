@@ -3700,5 +3700,6 @@ export const KEYS = [
   "Moments fêtés : chaque nouveau pouvoir légendaire découvert (avec ta collection, « 12 / 32 ») et chaque nouveau rang de la guilde ont maintenant leur bannière sur la bande.",
   "Collection d’objets : {0} au complet !",
   "Nouveaux pouvoirs légendaires",
-  "Collection d’objets : trouver tous les types d’un emplacement (toutes les armes, tous les casques…) est fêté sur la bande. Le résumé d’absence compte aussi les pouvoirs légendaires découverts."
+  "Collection d’objets : trouver tous les types d’un emplacement (toutes les armes, tous les casques…) est fêté sur la bande. Le résumé d’absence compte aussi les pouvoirs légendaires découverts.",
+  "Chasseur de Prodigues (25 prodigues)"
 ];

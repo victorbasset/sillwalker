@@ -1149,6 +1149,12 @@ test("absence (it. 3545) : les pouvoirs légendaires découverts pendant l'absen
   assert.ok(typeof sum.powers === "number");
 });
 
+test("succès Chasseur de Prodigues (it. 3547) : 25 Prodigues vaincus", () => {
+  const S = freshState(); (S.stats.affixesSeen ||= {}).lavish = 24;
+  assert.ok(!reachedAchievements(S).includes("LAVISH_25")); assert.deepEqual(ACH_PROGRESS.LAVISH_25(S), [24, 25]);
+  S.stats.affixesSeen.lavish = 25; assert.ok(reachedAchievements(S).includes("LAVISH_25"));
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

@@ -1,6 +1,6 @@
 # Succès Steam : noms dans les 10 langues
 
-Généré par `scripts/steam-achievements.mjs` (82 succès). À recopier dans Steamworks → Stats & Achievements.
+Généré par `scripts/steam-achievements.mjs` (83 succès). À recopier dans Steamworks → Stats & Achievements.
 
 | Identifiant | fr | en | es | pt | de | pl | ru | zh | ja | ko |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,6 +75,7 @@ Généré par `scripts/steam-achievements.mjs` (82 succès). À recopier dans St
 | `COLOSSAL_25` | Tombeur de colosses (25 colossaux) | Colossus Slayer (25 colossals) | Derribacolosos (25 colosales) | Derrubador de colossos (25 colossais) | Kolossbezwinger (25 Kolossale) | Pogromca kolosów (25 kolosalnych) | Победитель колоссов (25 колоссальных) | 巨像克星（25 只巨硕精英） | 巨人殺し（巨大なエリート 25 体） | 거인 사냥꾼 (거대한 정예 25마리) |
 | `RELENTLESS_25` | Plus acharné que lui (25 acharnés) | More Relentless Than Them (25 relentless) | Más implacable que ellos (25 implacables) | Mais implacável que eles (25 implacáveis) | Verbissener als sie (25 Verbissene) | Bardziej zawzięty od nich (25 zawziętych) | Неистовее неистовых (25 неистовых) | 比执拗更执拗（25 只执拗精英） | 執念には執念を（執念のエリート 25 体） | 더 집요하게 (집요한 정예 25마리) |
 | `HEXER_25` | Briseur de maléfices (25 maléfiques) | Hex Breaker (25 hexing) | Rompemaleficios (25 maléficos) | Quebra-maldições (25 maléficos) | Fluchbrecher (25 Unheilvolle) | Łamacz klątw (25 złowrogich) | Разрушитель проклятий (25 зловещих) | 破咒者（25 个邪咒的） | 呪い破り（呪いのエリート 25 体） | 저주 파괴자 (저주하는 25) |
+| `LAVISH_25` | Chasseur de Prodigues (25 prodigues) | Lavish Hunter (25 Lavish elites) | Cazador de Pródigos (25 pródigos) | Caçador de Pródigos (25 pródigos) | Jäger der Verschwenderischen (25 Verschwenderische) | Łowca Hojnych (25 hojnych) | Охотник на Щедрых (25 щедрых) | 慷慨猎手（25 个慷慨的） | 気前のいい狩人（気前のいいエリート 25 体） | 후한 자 사냥꾼 (후한 정예 25) |
 | `POWERS_ALL` | Tous les pouvoirs légendaires | All legendary powers | Todos los poderes legendarios | Todos os poderes lendários | Alle legendären Kräfte | Wszystkie legendarne moce | Все легендарные силы | 所有传说之力 | すべてのレジェンドの力 | 모든 전설의 힘 |
 | `POTIONS_50` | Alchimiste (50 potions bues) | Alchemist (50 potions drunk) | Alquimista (50 pociones bebidas) | Alquimista (50 poções bebidas) | Alchemist (50 Tränke getrunken) | Alchemik (50 wypitych mikstur) | Алхимик (50 выпитых зелий) | 炼金术士（喝下 50 瓶药水） | 錬金術師（ポーション 50 個） | 연금술사 (물약 50개) |
 | `UNLOCK_FIRST` | Premier déblocage | First Unlock | Primer desbloqueo | Primeiro desbloqueio | Erste Freischaltung | Pierwsze odblokowanie | Первое улучшение | 首次解锁 | 初めての解放 | 첫 해금 |

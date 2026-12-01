@@ -2570,5 +2570,6 @@ export default {
   3695: "Gefeierte Momente: Jede neu entdeckte legendäre Kraft (mit deiner Sammlung, „12 / 32“) und jeder neue Gildenrang bekommen jetzt ihr eigenes Banner auf der Leiste.",
   3696: "Gegenstandssammlung: {0} komplett!",
   3697: "Neue legendäre Kräfte",
-  3698: "Gegenstandssammlung: Alle Typen eines Platzes zu finden (alle Waffen, alle Helme …) wird auf der Leiste gefeiert. Die Abwesenheitsübersicht zählt auch entdeckte legendäre Kräfte."
+  3698: "Gegenstandssammlung: Alle Typen eines Platzes zu finden (alle Waffen, alle Helme …) wird auf der Leiste gefeiert. Die Abwesenheitsübersicht zählt auch entdeckte legendäre Kräfte.",
+  3699: "Jäger der Verschwenderischen (25 Verschwenderische)"
 };

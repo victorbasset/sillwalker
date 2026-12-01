@@ -2570,5 +2570,6 @@ export default {
   3695: "Momentos celebrados: cada nuevo poder legendario descubierto (con tu colección, «12 / 32») y cada nuevo rango del gremio tienen ahora su propio anuncio en la franja.",
   3696: "Colección de objetos: ¡{0} al completo!",
   3697: "Nuevos poderes legendarios",
-  3698: "Colección de objetos: encontrar todos los tipos de una ranura (todas las armas, todos los cascos…) se celebra en la franja. El resumen de ausencia también cuenta los poderes legendarios descubiertos."
+  3698: "Colección de objetos: encontrar todos los tipos de una ranura (todas las armas, todos los cascos…) se celebra en la franja. El resumen de ausencia también cuenta los poderes legendarios descubiertos.",
+  3699: "Cazador de Pródigos (25 pródigos)"
 };
