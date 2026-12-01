@@ -2625,5 +2625,6 @@ export default {
   3750: "Seu herói tem algo a dizer quando um Fugitivo escapa por entre os dedos.",
   3751: "Contra um Fugitivo, uma barra fina acima da vida mostra quanto tempo resta antes que ele fuja.",
   3752: "Fugitivos pegos",
-  3753: "Pegar um Fugitivo a tempo toca uma fanfarra, e as Estatísticas contam os fugitivos pegos."
+  3753: "Pegar um Fugitivo a tempo toca uma fanfarra, e as Estatísticas contam os fugitivos pegos.",
+  3754: "No Dia da torrente, o contador da avalanche mostra uma onda 🌊 em vez do raio."
 };

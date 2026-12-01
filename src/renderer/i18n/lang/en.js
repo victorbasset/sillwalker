@@ -2625,5 +2625,6 @@ export default {
   3750: "Your hero has something to say when a Runaway slips through their fingers.",
   3751: "Against a Runaway, a thin gauge above its health shows how much time you have left before it bolts.",
   3752: "Runaways caught",
-  3753: "Catching a Runaway in time plays a fanfare, and Statistics count the Runaways caught."
+  3753: "Catching a Runaway in time plays a fanfare, and Statistics count the Runaways caught.",
+  3754: "On Torrent Day, the surge counter shows a wave 🌊 instead of the lightning bolt."
 };

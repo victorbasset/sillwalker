@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3640) « Quoi de neuf » 257 (la vague du Jour du torrent), 10 langues ; lang-overflow all : aucun défaut. npm test 465, autotest 351/351.
 - 2026-12-01 (it. 3639) Jour du torrent : la pastille du déferlement prend une vague (« 🌊 7/10 » au lieu de « ⚡ 7/10 ») sur la bande et en mode mini
   (events.js surgeHud : icône en paramètre). Capture à 1280 px. npm test 465, autotest 351/351.
 - 2026-12-01 (it. 3638) Mémoire panneau ouvert : la 0.1.15 (worktree, même dev-data) mesure 614-626 Mo, plate ; la version du jour 624-642 Mo (it. 3637) :

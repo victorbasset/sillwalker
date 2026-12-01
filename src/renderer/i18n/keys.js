@@ -3755,5 +3755,6 @@ export const KEYS = [
   "Ton héros a son mot à dire quand un Fugitif lui file entre les doigts.",
   "Contre un Fugitif, une fine jauge au-dessus de sa vie montre le temps qu’il te reste avant qu’il ne file.",
   "Fugitifs attrapés",
-  "Attraper un Fugitif à temps joue une fanfare, et les Statistiques comptent les Fugitifs attrapés."
+  "Attraper un Fugitif à temps joue une fanfare, et les Statistiques comptent les Fugitifs attrapés.",
+  "Le Jour du torrent, le compteur de déferlement prend une vague 🌊 au lieu de l’éclair."
 ];
