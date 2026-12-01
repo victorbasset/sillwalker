@@ -1,0 +1,35 @@
+# Devlog itch.io : version 0.1.17
+
+Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Reprend les éditions « Quoi de neuf » parues depuis la
+0.1.16 (259 et suivantes), réduites aux nouveautés majeures (NEWS_RELEASES, news.js : RELEASE_0117, after: 258).
+BROUILLON préparé dans la nuit du 1er au 2 décembre (it. 3673) : à compléter le 2 décembre avec les éditions parues dans la journée, puis
+RELIRE LE TITRE ET LES TAGS et retirer cette mention (itch-push.sh refuse de partir tant qu'elle reste, it. 3649).
+
+## Publication sur itch.io
+
+- **Titre :** Sillwalker 0.1.17 – overwhelming blows, golden chests and a corsair's fortune
+- **Image de couverture :** steam/itch/cover-0.1.17.png (1920 × 1080 ; `ONLY=update-0.1.17 electron scripts/steam-capsules/make.js <dossier>`)
+- **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
+  cozy game, gamedev
+- **Langues du jeu :** English, French, Spanish, Portuguese (Brazil), German, Polish, Russian, Chinese (Simplified),
+  Japanese, Korean
+- **Texte :** steam/itch/devlog-0.1.17.html (`scripts/devlog-html.mjs 0.1.17 steam/itch/intros-0.1.17.json`)
+
+---
+
+## Français
+
+**Titre :** Sillwalker 0.1.17 : coups démesurés, coffres dorés et fortune du corsaire
+
+Éditions parues depuis la 0.1.16 (nuit du 1er au 2 décembre, it. 3650-3672) :
+- 259·0 coup démesuré (« Pulvérisé ! » à 10 fois les PV, « Anéanti ! » à 100 fois, le monstre projeté) ; 259·1 succès Démolisseur et compteurs.
+- 260·0 multiplicateur « Anéanti ! ×N » et record d'anéantissement fêté ; 260·1 quête « Pulvériser » (28e sorte) ; 260·2 quêtes plus justes
+  (paliers du Bestiaire, déferlement et pulvériser proposés seulement quand faisables).
+- 261·0 coffre doré (un coffre sur 15 : cinq fois l'or, trois potions, objet épique ou mieux ; compté au retour d'absence).
+- 262·0 panoplie « Fortune du corsaire » (11e) ; 262·1 succès « Trésor doré ».
+
+Proposition de sélection (≤ 10 lignes) : 1 coup démesuré (259·0), 2 multiplicateur et record (260·0), 3 coffre doré (261·0), 4 panoplie du
+corsaire (262·0), 5 quête Pulvériser (260·1), 6 quêtes plus justes (260·2) ; succès (Démolisseur, Trésor doré) dans l'accroche. Compléter
+avec les éditions du 2 décembre.
+
+Couverture (make.js, entrée update-0.1.17) : tags proposés « Overwhelming blows|Golden chests|A corsair's set|Fairer quests ».

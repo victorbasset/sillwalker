@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3673) Brouillon du devlog 0.1.17 (docs/devlog-0.1.17.md, marqué BROUILLON : itch-push.sh refuse de partir tant qu'il reste) :
+  éditions 259-262, sélection proposée, titre et tags provisoires. Jeu inchangé.
 - 2026-12-01 (it. 3672) « Quoi de neuf » 262 (panoplie Fortune du corsaire, succès Trésor doré), 10 langues, noms cités tels que traduits.
   lang-overflow all : aucun défaut ; npm test 471, autotest 351/351.
 - 2026-12-01 (it. 3671) REVUE GÉNÉRALE : perf:linux bande 19,2 %, panneau 19,5 %, mini 5,3 %, icône 0,6 % (inchangés). balance.mjs 12 v0.1.16 après coffre
