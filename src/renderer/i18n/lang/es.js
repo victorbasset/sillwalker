@@ -2656,5 +2656,7 @@ export default {
   3781: "Cofre dorado: uno de cada quince cofres del tesoro sale dorado, con cinco veces el oro, tres pociones y un objeto épico o mejor; los encontrados durante tu ausencia se cuentan a tu regreso.",
   3782: "Tesoro dorado (un cofre dorado)",
   3783: "Fortuna del corsario",
-  3784: "de la Fortuna del corsario"
+  3784: "de la Fortuna del corsario",
+  3785: "Nuevo conjunto, «Fortuna del corsario»: más cofres del tesoro (y por tanto más cofres dorados) y más oro.",
+  3786: "Nuevo logro, «Tesoro dorado (un cofre dorado)»."
 };

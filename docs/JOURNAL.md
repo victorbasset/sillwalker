@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3672) « Quoi de neuf » 262 (panoplie Fortune du corsaire, succès Trésor doré), 10 langues, noms cités tels que traduits.
+  lang-overflow all : aucun défaut ; npm test 471, autotest 351/351.
 - 2026-12-01 (it. 3671) REVUE GÉNÉRALE : perf:linux bande 19,2 %, panneau 19,5 %, mini 5,3 %, icône 0,6 % (inchangés). balance.mjs 12 v0.1.16 après coffre
   doré, panoplie du corsaire, quête Pulvériser : graine 7 +1,7, graine 3 −0,5, graine 11 −3,2 (moyenne −0,7 : sauts de paliers, pas de dérive).
   --dump-text ru, fin de partie avec coffres dorés et pulvérisés : rien de non traduit (Qa / Qi, repères de l'outil) ; panoplie, coffres dorés et

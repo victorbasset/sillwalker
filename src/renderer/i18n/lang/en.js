@@ -2656,5 +2656,7 @@ export default {
   3781: "Golden chest: one treasure chest in fifteen comes out golden, with five times the gold, three potions and an epic or better item; those found while you're away are counted when you return.",
   3782: "Golden Hoard (a golden chest)",
   3783: "Corsair's Fortune",
-  3784: "of the Corsair's Fortune"
+  3784: "of the Corsair's Fortune",
+  3785: "New set, “Corsair's Fortune”: more treasure chests (and so more golden chests) and more gold.",
+  3786: "New achievement, “Golden Hoard (a golden chest)”."
 };

@@ -2656,5 +2656,7 @@ export default {
   3781: "Baú dourado: um em cada quinze baús do tesouro sai dourado, com cinco vezes o ouro, três poções e um item épico ou melhor; os encontrados enquanto você estava fora são contados na volta.",
   3782: "Tesouro dourado (um baú dourado)",
   3783: "Fortuna do corsário",
-  3784: "da Fortuna do corsário"
+  3784: "da Fortuna do corsário",
+  3785: "Novo conjunto, “Fortuna do corsário”: mais baús do tesouro (e portanto mais baús dourados) e mais ouro.",
+  3786: "Nova conquista, “Tesouro dourado (um baú dourado)”."
 };

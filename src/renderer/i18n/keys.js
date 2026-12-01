@@ -3786,5 +3786,7 @@ export const KEYS = [
   "Coffre doré : un coffre au trésor sur quinze sort doré, avec cinq fois l’or, trois potions et un objet épique ou mieux ; ceux trouvés pendant ton absence sont comptés au retour.",
   "Trésor doré (un coffre doré)",
   "Fortune du corsaire",
-  "de la Fortune du corsaire"
+  "de la Fortune du corsaire",
+  "Nouvelle panoplie, « Fortune du corsaire » : plus de coffres au trésor (donc de coffres dorés) et plus d’or.",
+  "Nouveau succès, « Trésor doré (un coffre doré) »."
 ];

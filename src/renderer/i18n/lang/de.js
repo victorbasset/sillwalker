@@ -2656,5 +2656,7 @@ export default {
   3781: "Goldene Truhe: Jede fünfzehnte Schatztruhe ist golden, mit fünffachem Gold, drei Tränken und einem epischen oder besseren Gegenstand; die während deiner Abwesenheit gefundenen werden bei deiner Rückkehr gezählt.",
   3782: "Goldschatz (eine goldene Truhe)",
   3783: "Korsarenglück",
-  3784: "des Korsarenglücks"
+  3784: "des Korsarenglücks",
+  3785: "Neues Set, „Korsarenglück“: mehr Schatztruhen (also mehr goldene Truhen) und mehr Gold.",
+  3786: "Neuer Erfolg, „Goldschatz (eine goldene Truhe)“."
 };
