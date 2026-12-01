@@ -335,7 +335,8 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   Depuis l'it. 3222, itch-push.sh lance d'abord l'AppImage construite 30 s (HOME temporaire) et n'envoie rien si aucun monstre n'est vaincu.
   TOUT AUTOMATIQUE depuis l'it. 3194 (demande de Victor : « même le devlog ») : itch-push.sh dépose aussi les fichiers dans Médias
   et publie le devlog par scripts/itch-devlog.cjs (Electron caché, session web de Victor dans ~/.config/itch/web_session, cookie
-  « itchio » ; itch.io n'a pas d'API de devlog). Préparer donc devlog, texte et couverture AVANT itch-push.sh. Seul :
+  « itchio » ; itch.io n'a pas d'API de devlog). Préparer donc devlog, texte et couverture AVANT itch-push.sh. Un brouillon de devlog porte « BROUILLON » : itch-push.sh refuse de partir tant
+  qu'il reste (it. 3649 : la 0.1.16 a gardé le titre du brouillon de la veille) ; relire titre et tags le jour même. Seul :
   `xvfb-run -a node_modules/.bin/electron --no-sandbox scripts/itch-devlog.cjs <version>` = brouillon, `--publish`, `--edit=<id>` ;
   un billet déjà public de la version n'est jamais refait (DEVLOG-DÉJÀ). « formulaire introuvable » = session expirée : la redemander.
 - « Quoi de neuf » (game/news.js) : après une série de nouveautés visibles, publier une édition (une liste ajoutée à la

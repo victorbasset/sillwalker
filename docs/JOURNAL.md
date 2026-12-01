@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3649) itch-push.sh : un docs/devlog-<version>.md qui porte encore « BROUILLON » arrête tout avant la construction (la 0.1.16 est
+  partie avec le titre du brouillon du 30/11) ; CLAUDE.md, procédure de sortie. Vérifié : syntaxe, arrêt sur un fichier d'essai, devlog 0.1.16 sans la mention.
 - 2026-12-01 (it. 3648, suite) 0.1.16 ENVOYÉE (17 h 48) : construction à blanc (REF=v0.1.16, essai de l'AppImage : 2 monstres en 30 s), puis
   itch-push.sh : canaux windows, linux, mac en 0.1.16 (butler status), fichiers et SHA256-0.1.16.txt dans Médias/dist-itch, devlog publié
   (billet 1823057, couverture envoyée). Titre pris dans docs/devlog-0.1.16.md, celui du brouillon du 30/11 (« surges, Bestiary milestones and a
