@@ -281,6 +281,9 @@ export class StripRenderer {
     g.on("graphOpen", () => this.say(SPEECH.graphOpen, true));
     g.on("graphFull", () => this.say(SPEECH.graphFull, true));
     g.on("ascend", () => setTimeout(() => this.say(SPEECH.ascend, true), 1500)); // (it. 1038) après le bandeau
+    // (it. 3597) le familier se réjouit des grands moments, rares (pas les niveaux : très fréquents en partie avancée) : trois petits bonds
+    for (const ev of ["jackpot", "chest", "nuggetCaught", "killStep", "hitRecord", "bestiaryTier", "forgeMax", "petLevel", "powerNew", "guildRank", "codexSlot", "surge"])
+      g.on(ev, () => { this.petJoy = g.R.time; });
     g.on("classUnlock", () => this.say(SPEECH.freed, true));
     g.on("egg", () => this.say(SPEECH.egg));
     g.on("firstKill", () => setTimeout(() => this.say(SPEECH.firstKill, true), 4000)); // (it. 3548) après la bannière et la réplique d'accueil
@@ -1745,7 +1748,10 @@ export class StripRenderer {
     if (this.pet) {
       const pf = this.pet.frames[0], moving = R.mode === "walk";
       this.pet.show(Math.floor(R.time * (moving ? 5 : 2)) % 2);
-      const py = this.pet.fly ? GROUND - pf.ch - 34 + Math.round(Math.sin(R.time * 3) * 3) : GROUND - pf.ch + 2;
+      let py = this.pet.fly ? GROUND - pf.ch - 34 + Math.round(Math.sin(R.time * 3) * 3) : GROUND - pf.ch + 2;
+      // (it. 3597) joie : trois bonds de 6 px en 1,2 s (plus vifs pour un volant : il pique et remonte)
+      const jt = this.petJoy != null ? R.time - this.petJoy : -1;
+      if (jt >= 0 && jt < 1.2 && R.mode !== "dead") py -= Math.round(Math.abs(Math.sin(jt / 0.4 * Math.PI)) * 6);
       // Compagnon du duo derrière le héros (à distance, ou en marche) : le familier passe derrière lui, pas devant son visage.
       const back = this.partner && this.partnerX < x ? this.partnerX : x;
       this.pet.move(back - pf.cw - 4, py);

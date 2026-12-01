@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3597) Bande : le familier se réjouit des grands moments (strip.js petJoy : trois bonds de 6 px en 1,2 s) : jackpot, coffre, pépite attrapée,
+  palier de victoires, coup record, palier du Bestiaire, forge à +10, niveau du familier, nouveau pouvoir, rang de guilde, emplacement de collection,
+  palier de déferlement. Pas les montées de niveau (incessantes en partie avancée). Aucun effet sur le jeu. Vérifié par mise en scène (hauteur relevée
+  toutes les 50 ms : trois bonds). npm test 461, autotest 351/351.
 - 2026-12-01 (it. 3596) Après le plafond des volants (it. 3595) : hud-probe à 1280 px : dev-data HPROBE 0 / 75, partie neuve 0 / 25, partie d'une semaine 0 / 240.
   Capture d'une file de 9 chauves-souris : hauteurs toujours variées, toutes sous la rangée d'informations. Jeu inchangé.
 - 2026-12-01 (it. 3595) Bande : les volants en attente ne passent plus sur la rangée d'informations. Le contrôle instable de l'it. 3580, rejoué 20 fois par
