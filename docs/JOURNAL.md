@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3570) Robustesse après les nouveautés de la nuit (Déferlement et son record, Prodigue, Lévrier, quêtes) : fuzz.mjs 60 graines : 1200 parties,
+  0 bloquée ; stall-check : 120 parties, 0 figée ; save-fuzz : ok balayage (1288 corruptions), et FUZZ_BASE=semaine : ok. Jeu inchangé.
 - 2026-12-01 (it. 3569) « Quoi de neuf » 242 (record de déferlement fêté), 10 langues (Journal et Mode mini repris tels que traduits) ; lang-overflow all :
   aucun défaut.
 - 2026-12-01 (it. 3568) Record de déferlement : aussi une ligne au Journal (game.js surgeEnd) et un moment en mode mini (mini.js, « 🏆 … ») ; même texte que la
