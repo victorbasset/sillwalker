@@ -135,6 +135,7 @@ export class StatsTab {
         ${/* (it. 2567) total des objets restés au sol faute de place (sac plein), pour qu'il pense à l'agrandir */ ""}${st.grounded > 0 ? line(tx("Laissés au sol (sac plein)"), fmt(st.grounded)) : ""}
         ${line(tx("Achats en boutique"), fmt(st.purchases || 0))}
         ${line(tx("Potions bues"), fmt(st.potionsUsed || 0))}
+        ${+st.forgeMax > 0 ? line(tx("Objets forgés à +10"), fmt(+st.forgeMax)) : "" /* (it. 3583) compteur du succès Maître de l'enclume */}
         ${line(tx("Quêtes accomplies"), fmt(S.quests.completed || 0))}
         ${line(tx("Collection d’objets"), `${codexCounts(S).found} / ${codexCounts(S).total}`)}
         ${line(tx("Panoplies"), `${Object.keys(S.setsDone || {}).length} / ${SET_KEYS.length}`)}

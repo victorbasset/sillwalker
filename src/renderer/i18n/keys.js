@@ -3724,5 +3724,7 @@ export const KEYS = [
   "Nouvel événement rare, la « Battue » : pendant 30 secondes, chaque victoire compte trois fois au Bestiaire, et ses paliers arrivent bien plus vite.",
   "Forge au maximum : {0} +10 !",
   "Forger un objet jusqu'à +10 est fêté : bannière sur la bande, moment en mode mini.",
-  "Maître de l’enclume (10 objets forgés à +10)"
+  "Maître de l’enclume (10 objets forgés à +10)",
+  "Objets forgés à +10",
+  "Nouveau succès, « Maître de l’enclume (10 objets forgés à +10) », et leur compte dans Statistiques."
 ];

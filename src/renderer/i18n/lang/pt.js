@@ -2594,5 +2594,7 @@ export default {
   3719: "Novo evento raro, a “Batida”: durante 30 segundos, cada vitória conta três vezes no Bestiário, e seus marcos chegam bem mais rápido.",
   3720: "Forja no máximo: {0} +10!",
   3721: "Forjar um item até +10 é celebrado: faixa na tira e momento no modo mini.",
-  3722: "Mestre da bigorna (10 itens forjados até +10)"
+  3722: "Mestre da bigorna (10 itens forjados até +10)",
+  3723: "Itens forjados até +10",
+  3724: "Nova conquista, “Mestre da bigorna (10 itens forjados até +10)”, e a contagem em Estatísticas."
 };

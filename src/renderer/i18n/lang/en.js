@@ -2594,5 +2594,7 @@ export default {
   3719: "New rare event, the “Beat Hunt”: for 30 seconds, each victory counts three times in the Bestiary, and its milestones come much faster.",
   3720: "Max forge: {0} +10!",
   3721: "Forging an item up to +10 is celebrated: a banner on the strip, a moment in mini mode.",
-  3722: "Master of the Anvil (10 items forged to +10)"
+  3722: "Master of the Anvil (10 items forged to +10)",
+  3723: "Items forged to +10",
+  3724: "New achievement, “Master of the Anvil (10 items forged to +10)”, and their count in Statistics."
 };

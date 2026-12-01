@@ -2594,5 +2594,7 @@ export default {
   3719: "Nuevo evento raro, la «Batida»: durante 30 segundos, cada victoria cuenta tres veces en el Bestiario y sus hitos llegan mucho antes.",
   3720: "Forja al máximo: ¡{0} +10!",
   3721: "Forjar un objeto hasta +10 se celebra: estandarte en la franja y momento en el modo mini.",
-  3722: "Maestro del yunque (10 objetos forjados a +10)"
+  3722: "Maestro del yunque (10 objetos forjados a +10)",
+  3723: "Objetos forjados a +10",
+  3724: "Nuevo logro, «Maestro del yunque (10 objetos forjados a +10)», y su cuenta en Estadísticas."
 };

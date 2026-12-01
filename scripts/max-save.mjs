@@ -44,7 +44,7 @@ s.stats.eventsSeen = Object.fromEntries(Object.keys(EVENTS).map((k) => [k, 9999]
 s.daily.seen = Object.fromEntries(DAY_MOD_KEYS.map((k) => [k, 9999])); // (it. 3297) comptes de jours (pire cas)
 s.stats.champions = 12345; s.stats.elites = Math.max(s.stats.elites || 0, 987654);
 s.stats.poupouce = 4242; // (it. 1553) ligne « Poupouce vaincus » des Statistiques
-s.stats.bestStreak = 99999; s.stats.bestSurge = 9999; // (it. 3490) Records : série et déferlement au pire cas
+s.stats.bestStreak = 99999; s.stats.bestSurge = 9999; // (it. 3490) Records : série et déferlement au pire cas s.stats.forgeMax = 99999; // (it. 3583) Or et butin : objets forgés à +10
 s.prestige.lastRun = { best: 9999, time: 3600 * 99 + 59 * 60 }; // (it. 3499) Records : course précédente au pire cas
 s.stats.grounded = 987654; // (it. 2567) ligne « Laissés au sol (sac plein) » des Statistiques
 // (it. 2973) montants des suffixes prolongés (it. 2972 : Ud à Vg), parmi les plus larges : « 888.00Qid », « 888.00Sxd »,

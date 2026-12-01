@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3583) Statistiques > Or et butin : ligne « Objets forgés à +10 » (dès le premier ; max-save : 99 999 pour le pire cas) ; « Quoi de neuf » 246
+  (succès Maître de l'enclume), 10 langues. lang-overflow all : aucun défaut. npm test 459, autotest 351/351.
 - 2026-12-01 (it. 3582) Succès : 84e, « Maître de l'enclume (10 objets forgés à +10) » (FORGE_MAX_10 ; nouveau compteur stats.forgeMax, tenu par la forge
   au passage à +10 ; progression affichée). Icône enclume étoilée (achicons s:staranvil), steam/achievements.md, checklist, README, Pour Victor. Test ;
   10 langues. lang-overflow all : « ru 1920 : succès=19 » (nom russe sur deux lignes) → raccourci (« Мастер наковальни (10 предметов на +10) ») : ru aucun
