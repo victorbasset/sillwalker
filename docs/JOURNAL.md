@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3646) hero-table HEROES=all, 12 h, graines 7/3/11 (repère de la 0.1.16) : moyenne 65,8 (it. 3578 : 65,4), écart 6,7 (5,3) : prêtresse 62,0
+  (62 sur les trois graines : le mur de la zone 62) → berserker 68,7 (+2,9 : sous le seuil de 5 de l'it. 3566). Pas de réglage le jour d'une sortie ;
+  idée P3 : la prêtresse au mur 62, à revoir sur 7 graines.
 - 2026-12-01 (it. 3645) Avant la sortie, après le tirage de la file modifié (it. 3635) : FUZZ_DAYMOD=all fuzz.mjs 30 : 600 parties, 0 bloquée ; stall-check :
   120 parties, 0 figée. Jeu inchangé.
 - 2026-12-01 (it. 3644) « Quoi de neuf » 258 (bilan des événements rares sur la bande), 10 langues ; lang-overflow all : aucun défaut. npm test 465,
@@ -10954,6 +10957,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3646) Prêtresse 62,0 en 12 h (graines 7/3/11, le mur de la zone 62), la plus basse des 20 héros (moyenne 65,8) : vérifier sur 7 graines contre
+  la 0.1.15 avant tout réglage (it. 3536 : 63,6 sur 7 graines, « le mur 62, pas une faiblesse »).
 - CLOS (it. 3595 : y des volants borné, 40 mesures sans échec) P3 (it. 3580) Autotest « un volant au plus haut ne touche pas la rangée d'informations » : échoué une fois (24 / 26 px), réussi au passage suivant.
   S'il revient : rejouer le contrôle 30 fois par --stage (SELFTEST_TIMES) et relever ce qui fait monter la chauve-souris de 2 px (climat de la zone, arrivée ?).
 - P3 (it. 3575) Prix des objets du Marchand dérisoires dès le milieu de partie (linéaires en niveau, l'or est exponentiel) : le choix d'acheter n'en est
