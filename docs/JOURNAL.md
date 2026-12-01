@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3558) Capture de la carte de la quête « déferlement » (it. 3557, absente de dev-data donc des mesures automatiques) en allemand et en
+  russe à 1280 px : texte entier, progression 3 / 8, récompenses lisibles. Jeu inchangé.
 - 2026-12-01 (it. 3557) Contenu : 26e sorte de quête, « Enchaîner un déferlement de N zones » (5 à 8 ; 2 coffres et de l'or ; seulement après une première
   ascension ; progression = plus longue série depuis le tirage, une série rompue ne fait pas reculer). Page Steam à 26 sortes de quêtes (10 langues),
   README, checklist. Test ; 10 langues ; npm test 453, lang-overflow all : aucun défaut, autotest 351/351.
