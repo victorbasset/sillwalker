@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3615) Sortie 0.1.16 : devlog-0.1.16.md complété (éditions 248-252, sélection révisée, titre « a runaway elite »), accroches des 10 langues
+  (deux nouvelles élites, nouvelle bénédiction du jour).
 - 2026-12-01 (it. 3614) « Quoi de neuf » 252 (« Attrapé ! » et succès Rattrapeur), 10 langues ; lang-overflow all : aucun défaut (succès compris).
   npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3613) Succès : 85e, « Rattrapeur (25 fugitifs attrapés) » (FUGITIVE_25 : affixesSeen.fugitive, seulement les Fugitifs vaincus ; une fuite

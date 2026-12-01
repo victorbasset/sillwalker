@@ -35,3 +35,10 @@ Proposition de sélection (≤ 10 lignes) : 1 Déferlement (228·0, avec record 
 (247·0), 9 forge à +10 fêtée (245·0), 10 Lueur stellaire de l'ascension (243·0). Les succès (Raz-de-marée, Érudit, Chasseur de Prodigues, Maître
 de l'enclume) : une phrase dans l'accroche plutôt qu'une ligne.
 Titre possible (en) : « Sillwalker 0.1.16 – surges, a generous elite, a new rare event and a master's hammer ».
+
+Éditions de la journée (it. 3587-3614) : 248·0 Jour du torrent (23e bénédiction), 249·0 le familier se réjouit, 249·1 sons de la forge +10 et du record,
+250·0 quête de la forge à +10 et +10 du Maître de forge fêtés, 251·0 le Fugitif (15e élite), 252·0 « Attrapé ! » et succès Rattrapeur.
+Sélection révisée (≤ 10 lignes) : 1 Déferlement (228·0), 2 course précédente rattrapée (229·0), 3 paliers du Bestiaire (230·0), 4 le Prodigue (233·0),
+5 la Battue (244·0), 6 le Fugitif (251·0), 7 le Lévrier (241·0), 8 le Marteau du maître (247·0), 9 Jour du torrent (248·0), 10 forge à +10 fêtée et
+sa quête (250·0). Or total fêté, Lueur stellaire, familier joyeux, sons : dans l'accroche ou regroupés.
+Titre révisé (en) : « Sillwalker 0.1.16 – surges, a runaway elite, a new rare event and a master's hammer ».
