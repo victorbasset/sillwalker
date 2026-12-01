@@ -2567,5 +2567,6 @@ export default {
   3692: "Novo poder lendário, o “Chifre do Pródigo”: os Pródigos ficam três vezes mais frequentes entre as elites, e +10 % de ouro.",
   3693: "Novo poder: {0} ({1} / {2})!",
   3694: "Guilda: posto {0}, {1}!",
-  3695: "Momentos comemorados: cada novo poder lendário descoberto (com sua coleção, “12 / 32”) e cada novo posto da guilda agora têm seu próprio anúncio na faixa."
+  3695: "Momentos comemorados: cada novo poder lendário descoberto (com sua coleção, “12 / 32”) e cada novo posto da guilda agora têm seu próprio anúncio na faixa.",
+  3696: "Coleção de itens: {0} completo!"
 };

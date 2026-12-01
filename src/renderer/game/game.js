@@ -19,11 +19,11 @@ const JOURNEY_MAX = 120, JOURNEY_LEVELS = [10, 25, 50, 100, 250, 500, 1000, 2000
 /** Record de zone noté au carnet : tous les 5 jusqu'à la zone 50, puis tous les 10. */
 export const journeyZoneStep = (z) => z % (z <= 50 ? 5 : 10) === 0;
 import { t as tx, txn, tr, fsp, colon, lc, csep, cend, wsp } from "../i18n/index.js";
-import { codexRecord, SET_CODEX_BONUS, powersFound } from "./codex.js";
+import { codexRecord, SET_CODEX_BONUS, powersFound, CODEX_ENTRIES } from "./codex.js";
 import { activeDayMod, dayModFor, DAY_MODS, DAY_MOD_KEYS, BLESSING_SEEN_BONUS } from "./daymods.js";
 import {
   RARITIES, LEGENDARY, DROP_CHANCE, KILLS_PER_ZONE, ZONE_COUNT, MAX_PLUS, OFFLINE_CAP_S, LOG_SIZE, LOG_MERGE, ELITE, ELITE_AFFIXES, relentlessMul, affixWins, AFFIX_SEEN_BONUS, GOBLIN, POUPOUCE, MONSTERS,
-  SLOT_KEYS, WALK_SPEED, MONSTER_SPEED, SPAWN_DIST, SPAWN_DELAY, SIM_STEP, BAG_MAX,
+  SLOT_KEYS, SLOTS, WALK_SPEED, MONSTER_SPEED, SPAWN_DIST, SPAWN_DELAY, SIM_STEP, BAG_MAX,
   CHAMPION,
 } from "./data.js";
 import {
@@ -1220,6 +1220,12 @@ export class Game {
         // ajouter une (début de partie : un nouveau type presque à chaque objet, le journal en débordait)
         if (deferCodex) this._codexNext = { id: it.id, nm }; else this.log(`${tx("Nouveau type d’objet pour la collection : {0} !", { 0: nm })}`);
         this.emit("codex", { item: it });
+        // (it. 3543) tous les types d'un emplacement trouvés (toutes les armes, tous les casques…) : un palier de la collection, fêté
+        const slot = (it.base || "").split(":")[0] || it.slot;
+        if (!this._offline && SLOTS[slot] && CODEX_ENTRIES.filter((e) => e.slot === slot).every((e) => (this.S.codex || {})[e.key] != null)) {
+          this.log(tx("Collection d’objets : {0} au complet !", { 0: SLOTS[slot].name }));
+          this.emit("codexSlot", { slot, name: SLOTS[slot].name });
+        }
       }
     }
     return it;

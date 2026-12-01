@@ -47,6 +47,7 @@ import * as M_shop_js from "../src/renderer/game/shop.js";
 import * as M_quests_js from "../src/renderer/game/quests.js";
 import * as M_data_js_3534 from "../src/renderer/game/data.js";
 import * as M_powers_3538 from "../src/renderer/game/powers.js";
+import * as M_codex_3543 from "../src/renderer/game/codex.js";
 import { makeQuest } from "../src/renderer/game/quests.js";
 import * as M_skilltree_js from "../src/renderer/game/skilltree.js";
 import { nextHint, markHint } from "../src/renderer/ui/hints.js";
@@ -1128,6 +1129,17 @@ test("rang de guilde (it. 3539) : annoncé avec son nom", () => {
   g.S.guild = { rep: 0 }; g.S.quests.slots = [{ uid: 5, kind: "kill", goal: 1, progress: 1, stars: 3, reward: { gold: 1 } }];
   for (let i = 0; i < 40 && !got.length; i++) { g.S.quests.slots = [{ uid: 100 + i, kind: "kill", goal: 1, progress: 1, stars: 3, reward: { gold: 1 } }]; g.claimQuest(100 + i); }
   assert.ok(got.length >= 1, "un rang gagné"); assert.ok(got[0].name && typeof got[0].name === "string"); assert.ok(got[0].rank >= 1);
+});
+
+test("collection d'objets (it. 3543) : le dernier type d'un emplacement trouvé est fêté, une fois", () => {
+  const { CODEX_ENTRIES } = M_codex_3543;
+  const g = new Game(freshState()); const got = []; g.on("codexSlot", (e) => got.push(e.slot));
+  const ws = CODEX_ENTRIES.filter((e) => e.slot === "weapon"); g.S.codex = {};
+  for (const e of CODEX_ENTRIES) if (e.key !== ws[0].key) g.S.codex[e.key] = 0; // tout est trouvé sauf un type d'arme
+  for (let i = 0; i < 3000 && !got.length; i++) { const it = g.newItem(0); if (it.slot !== "weapon") continue; }
+  assert.deepEqual(got, ["weapon"]);
+  for (let i = 0; i < 200; i++) g.newItem(0);
+  assert.equal(got.filter((x) => x === "weapon").length, 1, "une seule fois");
 });
 
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {

@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3543) Collection d'objets : quand tous les types d'un emplacement sont trouvés (12 armes, 8 casques, 7 armures, 5 bottes, 4 gants,
+  anneaux, amulettes), bannière « 📚 Gegenstandssammlung: Waffe komplett! », étincelles, son, Journal, mode mini (pas pendant l'absence) : sept paliers
+  de collection par partie, autrefois muets. Test (une seule fois) ; 10 langues ; npm test 448, autotest 351/351, capture en allemand.
 - 2026-12-01 (it. 3542) quest-pace 12 h × 3 graines : 154 quêtes accomplies, contre 136 avec la 0.1.15 (même mesure, worktree ; l'ancien repère 226 des
   it. 2892 / 3096 date d'avant les sortes plus longues : perfect, spend, champion…). Paliers du Bestiaire : 8 tirées, 6 accomplies en 23 min ; « dépenser
   de l'or » 3 tirées, 0 accomplie (le joueur de quest-pace n'achète rien : attendu). Jeu inchangé.

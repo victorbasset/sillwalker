@@ -2567,5 +2567,6 @@ export default {
   3692: "Nuevo poder legendario, el «Cuerno del Pródigo»: los Pródigos son tres veces más frecuentes entre las élites, y +10 % de oro.",
   3693: "¡Nuevo poder: {0} ({1} / {2})!",
   3694: "Gremio: ¡rango {0}, {1}!",
-  3695: "Momentos celebrados: cada nuevo poder legendario descubierto (con tu colección, «12 / 32») y cada nuevo rango del gremio tienen ahora su propio anuncio en la franja."
+  3695: "Momentos celebrados: cada nuevo poder legendario descubierto (con tu colección, «12 / 32») y cada nuevo rango del gremio tienen ahora su propio anuncio en la franja.",
+  3696: "Colección de objetos: ¡{0} al completo!"
 };

@@ -607,6 +607,7 @@ export class Sound {
     game.on("bestiaryTier", () => this.play("codex")); // (it. 3506) palier du Bestiaire
     game.on("powerNew", () => this.play("codex")); // (it. 3538) nouveau pouvoir légendaire
     game.on("guildRank", () => this.play("legendary")); // (it. 3539) rang de guilde
+    game.on("codexSlot", () => this.play("legendary")); // (it. 3543) emplacement complet dans la collection
     game.on("heroDown", () => this.play("ko"));
     // Moments marquants qui n'avaient pas de son
     game.on("cinematic", ({ kind, id }) => { if (kind === "intro" || kind === "credits" || kind === "chronicle" || kind === "freed") this.play(kind, id); });
