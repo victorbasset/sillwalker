@@ -103,6 +103,9 @@ export const ascendStartZone = (eff, best) => Math.max(1, Math.min(1 + (eff.star
 /** Pièces de panoplie gardées au plus par « vendre l'inutile » et la transmutation (voir uselessItems). */
 const SET_KEEP_MAX = 6;
 
+/** (it. 3650) Coup démesuré : dépassement des PV max par le dernier coup (en multiples des PV max). */
+export const OVERKILL = { smash: 10, annihilate: 100 };
+
 export class Game {
   constructor(state) {
     this.listeners = {};
@@ -1420,7 +1423,13 @@ export class Game {
     if (eggsAllowed(S) && ((m.boss && rand() < EGG_CHANCE.boss) || (m.elite && rand() < EGG_CHANCE.elite))) this.gainEgg();
     else if ((R.events.nest || 0) > 0 && eggsAllowed(S) && rand() < NEST_CHANCE) this.gainEgg(); // Nichée (events.js)
     if ((R.events.hoard || 0) > 0 && rand() < HOARD_CHANCE) this.openChest(); // (it. 1439) Trésor enfoui
-    this.emit("kill", { mon: m, gold });
+    // (it. 3650) coup démesuré : le dernier coup dépasse de loin les PV du monstre (≥ 10 fois ses PV max : pulvérisé ;
+    // ≥ 100 fois : anéanti). Mesure sur 12 h : 6 à 13 % des victoires, 0,5 à 0,9 % ; surtout en remontant après une ascension
+    const over = !m.boss && m.max > 0 ? -m.hp / m.max : 0;
+    const smash = over >= OVERKILL.annihilate ? 2 : over >= OVERKILL.smash ? 1 : 0;
+    if (smash) { S.stats.smashes = (+S.stats.smashes || 0) + 1; if (smash === 2) S.stats.annihilations = (+S.stats.annihilations || 0) + 1; }
+    R.smash = smash;
+    this.emit("kill", { mon: m, gold, smash });
     this.rollRareThings(m);
     this.autoBuyPotions();
     this.autoBuffs();
@@ -1490,7 +1499,7 @@ export class Game {
       S.kills = 0;
       R.lineupZone = 0; // nouvelle série de monstres
     } else S.kills++;
-    R.corpse = { mon: m, t: 0.45 };
+    R.corpse = { mon: m, t: 0.45, smash: R.smash || 0 }; R.smash = 0;
     R.mon = null;
     R.mode = "walk";
     this.startLeg(rnd(SPAWN_DELAY[0], SPAWN_DELAY[1]));

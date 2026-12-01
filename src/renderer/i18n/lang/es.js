@@ -2636,5 +2636,9 @@ export default {
   3761: "Nueva bendición del día, el «Día del torrente»: plazo de las rachas arrolladoras doble e hitos el doble de pagados.",
   3762: "Nueva mascota, el «Galgo» (rachas más largas); y tu mascota celebra los grandes momentos.",
   3763: "Tres nuevos poderes legendarios: el «Reloj del torrente», el «Cuerno del Pródigo» y el «Martillo del maestro», que hace encontrar objetos ya forjados.",
-  3764: "Forja: un objeto llevado a +10 se celebra (estandarte, sonido), con una misión y un logro; el oro total, el Brillo estelar de la ascensión y los regresos de expedición también se celebran."
+  3764: "Forja: un objeto llevado a +10 se celebra (estandarte, sonido), con una misión y un logro; el oro total, el Brillo estelar de la ascensión y los regresos de expedición también se celebran.",
+  3765: "¡Pulverizado!",
+  3766: "¡Aniquilado!",
+  3767: "Monstruos pulverizados",
+  3768: "Monstruos aniquilados"
 };

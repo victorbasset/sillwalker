@@ -2636,5 +2636,9 @@ export default {
   3761: "Neuer Segen des Tages, der „Sturzbachtag“: doppelte Zeit für Sturmläufe, und ihre Stufen zahlen doppelt.",
   3762: "Neuer Begleiter, der „Windhund“ (längere Sturmläufe); und dein Begleiter freut sich über große Momente.",
   3763: "Drei neue legendäre Kräfte: die „Sanduhr des Sturzbachs“, das „Horn des Verschwenderischen“ und der „Hammer des Meisters“, mit dem man schon geschmiedete Gegenstände findet.",
-  3764: "Schmiede: Ein auf +10 gebrachter Gegenstand wird gefeiert (Banner, Klang), dazu eine Quest und ein Erfolg; auch dein Gold insgesamt, der Sternenglanz des Aufstiegs und Expeditionsrückkehrer werden gefeiert."
+  3764: "Schmiede: Ein auf +10 gebrachter Gegenstand wird gefeiert (Banner, Klang), dazu eine Quest und ein Erfolg; auch dein Gold insgesamt, der Sternenglanz des Aufstiegs und Expeditionsrückkehrer werden gefeiert.",
+  3765: "Zermalmt!",
+  3766: "Ausgelöscht!",
+  3767: "Zermalmte Monster",
+  3768: "Ausgelöschte Monster"
 };

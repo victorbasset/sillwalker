@@ -146,6 +146,8 @@ export class StatsTab {
         <li title="${esc(Object.values(EVENTS).map((e) => e.name).join(csep()))}"><span>${esc(tx("Événements rares"))}</span><b>${fmt(st.events || 0)}</b></li>
         ${line(tx("Coffres au trésor"), fmt(st.chests || 0))}
         ${(() => { const n = affixWins(st.affixesSeen && st.affixesSeen.fugitive); return n > 0 ? line(tx("Fugitifs attrapés"), fmt(n)) : ""; })() /* (it. 3630) succès Rattrapeur */}
+        ${+st.smashes > 0 ? line(tx("Monstres pulvérisés"), fmt(+st.smashes)) : "" /* (it. 3650) coups démesurés */}
+        ${+st.annihilations > 0 ? line(tx("Monstres anéantis"), fmt(+st.annihilations)) : "" /* (it. 3650) ≥ 100 fois leurs PV, sur sa ligne (polonais trop large à 1280 px avec un suffixe) */}
         ${/* (it. 1670) Poupouce : sa ligne (avant : un ✦ au survol, à côté des gobelins) */ ""}
         ${+st.poupouce > 0 ? `<li><span class="tint" style="--c:#ff9ad2">✦ ${esc(tx("{0} vaincus", { 0: POUPOUCE.name }))}</span><b>${fmt(+st.poupouce)}</b></li>` : ""}
         ${(() => { // (it. 1224) bénédictions du jour déjà vécues ; la liste au survol (✓ vue, · pas encore)

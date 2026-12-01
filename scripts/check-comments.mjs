@@ -33,6 +33,9 @@ for (const f of files) fs.readFileSync(f, "utf8").split("\n").forEach((l, i) => 
   // l'ascension garde), quelle que soit la fin du code.
   // (Un exemple de format entre accolades, « { clé: valeur, … } », est une documentation : ignoré.)
   if (/\b[a-zA-Z_$][\w$]*: [a-zA-Z_$][\w$.]*(\([^)]*\))?,/.test(com.replace(/\{[^}]*\}?/g, ""))) { bad.push(`${path.relative(ROOT, f)}:${i + 1}: ${l.trim().slice(0, 150)}`); return; }
+  // (it. 3650) affectation complète « a.b = valeur; » au MILIEU du commentaire : une ligne de code avalée dont le commentaire
+  // suivant finit par un mot (max-save.mjs : forgeMax et fugitifs jamais réglés de l'it. 3583 à l'it. 3650)
+  if (/(^|[\s;])[a-zA-Z_$][\w$]*(\.[\w$]+)+ = [^=;]+; /.test(com)) { bad.push(`${path.relative(ROOT, f)}:${i + 1}: ${l.trim().slice(0, 150)}`); return; }
   // « ); » en fin de commentaire : presque toujours un appel avalé, quelle que soit la fin du code.
   // (it. 1478) « …; } » ou une affectation « x.y = z; » en fin de commentaire : la fin d'un bloc avalée (élite de la
   // bande, it. 1477 : le code avant « // » finissait par « ; », la vérification suivante ne regardait pas le commentaire)

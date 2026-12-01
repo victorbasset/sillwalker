@@ -468,13 +468,18 @@ export class StripRenderer {
     });
     g.on("chest", () => this.shake(0.2));
     g.on("heroHurt", ({ dmg }) => { this.flash = 0.12; this.float(this.heroX + 16, 44, "-" + fmt(Math.round(dmg)), "#ff7a6b", false, true); });
-    g.on("kill", ({ mon, gold }) => {
+    g.on("kill", ({ mon, gold, smash }) => {
       if (mon.boss || mon.champion) this.shake(0.35);
       if (mon.champion && !mon.boss) this.say(SPEECH.champion);
       // (it. 1654) Poupouce vaincu : la réplique remplace celle de son arrivée (souvent dite il y a moins de 6 s)
       if (mon.poupouce) { this.saidAt = -1e9; this.say(SPEECH.poupouceDown, true); }
       this.float(this.monX() + 10, 50, "+" + tx("{0} or", { 0: fmt(gold) }), "#ffd34d");
       if (this.active) this.makeCorpse(mon, this.monX());
+      // (it. 3650) coup démesuré : le vaincu est projeté au loin ; « Pulvérisé ! » une fois toutes les 4 s au plus (un déferlement
+      // en enchaîne plusieurs par seconde), « Anéanti ! » (≥ 100 fois ses PV) toujours, avec une secousse
+      if (smash && this.corpse && this.game.S.settings.fullEffects !== false) this.corpse.fall.kind = smash === 2 ? "annihilate" : "blast";
+      if (smash === 2) { this.shake(0.25); this.float(this.monX() + 14, 34, tx("Anéanti !"), "#ff9a3d", true); }
+      else if (smash && this.game.R.time - (this.smashSaidAt ?? -1e9) >= 4) { this.smashSaidAt = this.game.R.time; this.float(this.monX() + 14, 40, tx("Pulvérisé !"), "#ffc46b", true); }
     });
 
     g.on("heroDown", () => this.float(this.heroX + 6, 40, "K.O.", "#ff7a6b", true));
@@ -1351,6 +1356,9 @@ export class StripRenderer {
       case "squash": dy = 5 * p; break; // gluant, méduse : s'affaisse
       case "crumble": dy = 8 * p; dx = Math.floor(p * 10) % 2 ? 1 : -1; break; // golem, squelette : s'effondre en tremblant
       case "boss": dy = 4 * p; break;
+      // (it. 3650) coup démesuré : projeté vers la droite en arc (anéanti : plus loin, plus haut)
+      case "blast": dx = 150 * p; dy = -22 * Math.sin(Math.PI * Math.min(1, p * 1.2)); break;
+      case "annihilate": dx = 230 * p; dy = -34 * Math.sin(Math.PI * Math.min(1, p * 1.1)); break;
       case "flee": dx = 140 * p; dy = -Math.abs(Math.sin(p * Math.PI * 4)) * 4; break; // (it. 3616) il détale à petits bonds
       default: dy = 3 * p; // les autres tombent un peu
     }

@@ -3766,5 +3766,9 @@ export const KEYS = [
   "Nouvelle bénédiction du jour, le « Jour du torrent » : délai des déferlements doublé et leurs paliers deux fois mieux payés.",
   "Nouveau familier, le « Lévrier » (déferlements plus longs) ; et ton familier se réjouit des grands moments.",
   "Trois nouveaux pouvoirs légendaires : le « Sablier du torrent », la « Corne du Prodigue » et le « Marteau du maître », qui fait trouver des objets déjà forgés.",
-  "Forge : un objet porté à +10 est fêté (bannière, son), avec une quête et un succès ; l’or total, la Lueur stellaire de l’ascension et les retours d’expédition sont fêtés eux aussi."
+  "Forge : un objet porté à +10 est fêté (bannière, son), avec une quête et un succès ; l’or total, la Lueur stellaire de l’ascension et les retours d’expédition sont fêtés eux aussi.",
+  "Pulvérisé !",
+  "Anéanti !",
+  "Monstres pulvérisés",
+  "Monstres anéantis"
 ];

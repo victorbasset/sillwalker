@@ -53,7 +53,7 @@ import { makeQuest } from "../src/renderer/game/quests.js";
 import * as M_skilltree_js from "../src/renderer/game/skilltree.js";
 import { nextHint, markHint } from "../src/renderer/ui/hints.js";
 import { fmt as fmtN, fmtShort as fmtS, fmtFull as fmtFullF, durText, unit as unitF, countdown, eventHudText } from "../src/renderer/game/format.js";
-import { Game, journeyZoneStep } from "../src/renderer/game/game.js";
+import { Game, journeyZoneStep, OVERKILL } from "../src/renderer/game/game.js";
 import { PACK_ARTS as PACK_ARTS1904 } from "../src/renderer/game/game.js";
 import { bossHpFactor as bossHpFactor2058 } from "../src/renderer/game/story.js";
 import { climateGesture as climateGesture2023, gestureOf as gestureOf2024, gestureMotion as gestureMotion2025 } from "../src/renderer/render/monlife.js";
@@ -1399,6 +1399,17 @@ test("Fugitif (it. 3604) : s’enfuit après 15 s de combat sans butin ; vaincu 
   const h = new Game(freshState()); h.S.autoSell = {}; h.S.bag = []; const got = []; h.on("loot", ({ item, mon }) => { if (mon) got.push(item.r); });
   const k = h.makeMonster(false); Object.assign(k, { elite: true, affix: "fugitive", fleeT: 15 }); h.R.mon = k; h.killMonster();
   assert.ok(got.length === 1 && got[0] >= 2, "butin : " + got.join(","));
+});
+
+test("coup démesuré (it. 3650) : pulvérisé à ≥ 10 fois les PV max, anéanti à ≥ 100 ; jamais un boss", () => {
+  const g = new Game(freshState()); const seen = []; g.on("kill", ({ smash }) => seen.push(smash));
+  const kill = (hp, boss = false) => { const m = g.makeMonster(boss); m.max = 100; m.hp = hp; g.R.mon = m; g.R.mode = "fight"; g.killMonster(); return g.R.corpse && g.R.corpse.smash; };
+  assert.equal(kill(-500), 0, "5 fois : rien"); assert.equal(kill(-1000), 1, "10 fois : pulvérisé"); assert.equal(kill(-10000), 2, "100 fois : anéanti");
+  assert.deepEqual(seen, [0, 1, 2]); assert.equal(g.S.stats.smashes, 2); assert.equal(g.S.stats.annihilations, 1);
+  assert.equal(OVERKILL.smash, 10); assert.equal(OVERKILL.annihilate, 100);
+  const b = new Game(freshState()); let bs = -1; b.on("kill", ({ smash }) => { bs = smash; });
+  const m = b.makeMonster(true); m.max = 100; m.hp = -1e6; b.R.mon = m; b.R.mode = "fight"; b.killMonster();
+  assert.equal(bs, 0, "un boss n'est jamais pulvérisé"); assert.ok(!b.S.stats.smashes);
 });
 
 test("succès Rattrapeur (it. 3613) : 25 Fugitifs vaincus (une fuite ne compte pas)", () => {

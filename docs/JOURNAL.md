@@ -5,6 +5,13 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3650) Coup démesuré (sensations de combat, 0.1.17) : dernier coup ≥ 10 fois les PV max d'un monstre (pas un boss) → « Pulvérisé ! »
+  (une fois toutes les 4 s au plus) et le vaincu projeté en arc ; ≥ 100 fois → « Anéanti ! », plus loin, secousse. Mesure sur 12 h avant de choisir
+  les seuils (sonde temporaire) : ≥ 10× 6-13 % des victoires, ≥ 100× 0,5-0,9 %, surtout en remontant après une ascension. game.js OVERKILL,
+  stats.smashes / annihilations ; strip.js (chutes blast / annihilate), mini.js ; Statistiques : deux lignes (une seule avec suffixe débordait en
+  polonais à 1280 px, max). Test logique. Captures à mi-vol (devFreeze). AUSSI : scripts/max-save.mjs, ligne 47 : forgeMax et fugitifs avalés par
+  un commentaire depuis l'it. 3583 (jamais réglés) ; check-comments.mjs repère maintenant une affectation « a.b = v; » au milieu d'un commentaire
+  (validé sur l'ancienne ligne ; 157 fichiers, aucun autre cas). npm test 466, lang-overflow all (toutes largeurs, max), autotest 351/351.
 - 2026-12-01 (it. 3649) itch-push.sh : un docs/devlog-<version>.md qui porte encore « BROUILLON » arrête tout avant la construction (la 0.1.16 est
   partie avec le titre du brouillon du 30/11) ; CLAUDE.md, procédure de sortie. Vérifié : syntaxe, arrêt sur un fichier d'essai, devlog 0.1.16 sans la mention.
 - 2026-12-01 (it. 3648, suite) 0.1.16 ENVOYÉE (17 h 48) : construction à blanc (REF=v0.1.16, essai de l'AppImage : 2 monstres en 30 s), puis

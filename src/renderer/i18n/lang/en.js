@@ -2636,5 +2636,9 @@ export default {
   3761: "New daily blessing, “Torrent Day”: surges get twice the time and their milestones pay twice as much.",
   3762: "New pet, the “Greyhound” (longer surges); and your pet cheers for the big moments.",
   3763: "Three new legendary powers: the “Torrent Hourglass”, the “Lavish Horn” and the “Master’s Hammer”, which finds items already forged.",
-  3764: "Forge: an item brought to +10 is celebrated (banner, sound), with a quest and an achievement; your total gold, the Stellar Glow of ascension and expedition returns are celebrated as well."
+  3764: "Forge: an item brought to +10 is celebrated (banner, sound), with a quest and an achievement; your total gold, the Stellar Glow of ascension and expedition returns are celebrated as well.",
+  3765: "Smashed!",
+  3766: "Annihilated!",
+  3767: "Monsters smashed",
+  3768: "Monsters annihilated"
 };

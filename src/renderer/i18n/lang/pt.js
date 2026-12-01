@@ -2636,5 +2636,9 @@ export default {
   3761: "Nova bênção do dia, o “Dia da torrente”: prazo das avalanches dobrado e marcos que pagam o dobro.",
   3762: "Novo mascote, o “Galgo” (avalanches mais longas); e seu mascote comemora os grandes momentos.",
   3763: "Três novos poderes lendários: a “Ampulheta da torrente”, o “Chifre do Pródigo” e o “Martelo do mestre”, que faz encontrar itens já forjados.",
-  3764: "Forja: um item levado a +10 é comemorado (faixa, som), com uma missão e uma conquista; o ouro total, o Brilho estelar da ascensão e as voltas de expedição também são comemorados."
+  3764: "Forja: um item levado a +10 é comemorado (faixa, som), com uma missão e uma conquista; o ouro total, o Brilho estelar da ascensão e as voltas de expedição também são comemorados.",
+  3765: "Pulverizado!",
+  3766: "Aniquilado!",
+  3767: "Monstros pulverizados",
+  3768: "Monstros aniquilados"
 };

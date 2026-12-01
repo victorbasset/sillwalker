@@ -2636,5 +2636,9 @@ export default {
   3761: "Nowe błogosławieństwo dnia, „Dzień potoku”: podwójny czas szarż i progi płacące podwójnie.",
   3762: "Nowy pupil, „Chart” (dłuższe szarże); a twój pupil cieszy się z wielkich chwil.",
   3763: "Trzy nowe legendarne moce: „Klepsydra potoku”, „Róg Hojnego” i „Młot mistrza”, dzięki któremu znajdujesz przedmioty już wykute.",
-  3764: "Kuźnia: przedmiot doprowadzony do +10 jest świętowany (baner, dźwięk), z zadaniem i osiągnięciem; świętowane są też łączne złoto, Gwiezdny blask wniebowstąpienia i powroty z wypraw."
+  3764: "Kuźnia: przedmiot doprowadzony do +10 jest świętowany (baner, dźwięk), z zadaniem i osiągnięciem; świętowane są też łączne złoto, Gwiezdny blask wniebowstąpienia i powroty z wypraw.",
+  3765: "Zmiażdżony!",
+  3766: "Unicestwiony!",
+  3767: "Zmiażdżone potwory",
+  3768: "Unicestwione potwory"
 };
