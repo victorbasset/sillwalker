@@ -75,7 +75,7 @@ import { KEYS as I18N_KEYS } from "../src/renderer/i18n/keys.js";
 import { TAB_GATES, tabOpen, openTabs } from "../src/renderer/game/tabs.js";
 import { lockLink, LOCK_LOOKAHEAD } from "../src/renderer/ui/locks.js";
 import { ZONES, MONSTERS, KILLS_PER_ZONE, LEGENDARY, ELITE_AFFIXES, relentlessMul, MAX_PLUS as MAX_PLUS_T, CHAMPION as CHAMPION_T } from "../src/renderer/game/data.js";
-import { CHEST as CHEST_T } from "../src/renderer/game/events.js";
+import { CHEST as CHEST_T, GOLDEN_CHEST } from "../src/renderer/game/events.js";
 import { mapPos, MapTab } from "../src/renderer/ui/tabs/map.js";
 import { POUPOUCE as POUPOUCE_1730, MONSTERS as MONSTERS_1730 } from "../src/renderer/game/data.js";
 import { NPCS as NPCS_1739, npcLine as npcLine1739 } from "../src/renderer/game/npcs.js";
@@ -1440,6 +1440,14 @@ test("coffre doré (it. 3664) : un coffre sur 15, cinq fois l'or, trois potions,
   }
   assert.ok(golden >= 20 && golden <= 70, "dorés : " + golden + " sur 600"); assert.equal(bad, 0); assert.equal(ev, golden, "annoncés");
   assert.ok(Math.abs(gG / gP - 5) < 0.01, "cinq fois l'or : " + gG / gP);
+});
+
+test("coffre doré (it. 3665) : ceux trouvés pendant l'absence sont comptés dans le résumé", () => {
+  const keep = GOLDEN_CHEST.chance; GOLDEN_CHEST.chance = 1;
+  try {
+    const S = freshState(); S.best = S.zone = 30; S.lvl = 200; const g = new Game(S); const sum = g.applyOffline(12 * 3600);
+    assert.ok(sum.chests > 0, "des coffres en 12 h : " + sum.chests); assert.equal(sum.goldenChests, sum.chests, "tous dorés ici");
+  } finally { GOLDEN_CHEST.chance = keep; }
 });
 
 test("succès Démolisseur (it. 3653) : 1 000 monstres pulvérisés", () => {

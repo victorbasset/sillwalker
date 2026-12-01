@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3665) Absence : les coffres dorés trouvés pendant l'absence (applyOffline passe par openChest) sont comptés dans le résumé
+  (« Coffres au trésor 5 ✦ 1 », bulle « Coffres dorés » ; sum.goldenChests). Test (chance forcée, 12 h). Pire cas de l'absence (main.js
+  --overflow-report et autotest) avec 2 coffres dorés. Capture fr et ru à 1366 px. lang-overflow all : aucun défaut ; npm test 470, autotest 351/351.
 - 2026-12-01 (it. 3664) Coffre doré (surprise du butin) : un coffre au trésor sur 15 (events.js GOLDEN_CHEST) rapporte 5 fois l'or, trois potions et un
   objet épique ou mieux (légendaire ×3) ; teinte d'or, plus de pièces et d'étincelles, bannière, son du jackpot ajouté, moment du mode mini,
   ligne « Coffres dorés » (Statistiques), journal classé (log.js). Capture 1280 px fr et de : la pluie de pièces masquait le montant → juice.banner

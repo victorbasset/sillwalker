@@ -1658,6 +1658,7 @@ export class Game {
     this.invalidateStats();
     if (kills < 1) return null;
     const bagBefore = new Set(S.bag.map((i) => i.id)), lvl0 = S.lvl, journey0 = (S.journey || []).length;
+    const golden0 = +S.stats.goldenChests || 0; // (it. 3665) coffres dorés trouvés pendant l'absence, comptés dans le résumé
     const qDone0 = S.quests.slots.filter(questDone).length; // (it. 970) quêtes accomplies pendant l'absence
     // (it. 1452) gobelins dorés pendant l'absence : attrapés si le héros abat un gobelin (0,7× les PV) avant sa fuite ;
     // leur or (×15) compte avec le reste
@@ -1800,7 +1801,7 @@ export class Game {
       seconds: sec, duration: durText(sec), zone: zoneName(S.zone),
       // (it. 3257) l'absence a traversé minuit : le résumé annonce la bénédiction du nouveau jour
       newDay: new Date(Date.now() - sec * 1000).toDateString() !== new Date().toDateString(),
-      kills, gold, petGold, questsDone: Math.max(0, S.quests.slots.filter(questDone).length - qDone0), xp, newLevel: S.lvl > lvl0 ? S.lvl : 0, kept: S.bag.filter((i) => !bagBefore.has(i.id)).length, best, feathers, chests,
+      kills, gold, petGold, questsDone: Math.max(0, S.quests.slots.filter(questDone).length - qDone0), xp, newLevel: S.lvl > lvl0 ? S.lvl : 0, kept: S.bag.filter((i) => !bagBefore.has(i.id)).length, best, feathers, chests, goldenChests: Math.max(0, (+S.stats.goldenChests || 0) - golden0),
       steps: (S.journey || []).slice(journey0),
       capped, capH: Math.round(this.offlineCapS() / 3600), bestItemId: bestItem ? bestItem.id : null, bestLostName: bestLost ? itemName(bestLost) : null, bestLostR: bestLost ? bestLost.r : -1, onGround, forged, anviled, transmuted, petWork, herbs, traded, spells, elites, champions: champs,
       goblins, poupouce, poupouceLeg: ppLeg, champEpics: chEpic, // (it. 1780) ; (it. 1643) les gobelins n'arrivaient jamais jusqu'à la fenêtre (ligne prévue depuis l'it. 1452)

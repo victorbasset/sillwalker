@@ -589,7 +589,7 @@ export class Panel {
         ${/* (it. 2159) objets perdus faute de place et vente automatique pas cochée : le remède au survol */ ""}
         ${sum.onGround ? `<li${hasUnlock(this.game.S, "autoSell") && !Object.values(this.game.S.autoSell || {}).some(Boolean) ? ` title="${esc(tx("Astuce : dans le sac (Aventure), coche la vente automatique des objets les plus faibles : ils ne prendront plus la place du butin."))}"` : ""}><span>${tx("Laissés au sol (sac plein)")}</span><b class="delta-n">${fmt(sum.onGround)}</b></li>` : ""}
         ${sum.feathers ? `<li><span>${tx("Plumes du vent")}</span><b>${tx("+{0} % de vitesse", { 0: sum.feathers })}</b></li>` : ""}
-        ${sum.chests ? `<li><span>${tx("Coffres au trésor")}</span><b>${sum.chests}</b></li>` : ""}
+        ${sum.chests ? `<li><span>${tx("Coffres au trésor")}</span><b>${sum.chests}${sum.goldenChests ? ` <span class="tint" style="--c:#ffe27a" title="${esc(tx("Coffres dorés"))}">✦ ${sum.goldenChests}</span>` : "" /* (it. 3665) dont dorés */}</b></li>` : ""}
         ${sum.goblins ? `<li><span>${tx("Gobelins dorés attrapés")}</span><b>${fmt(sum.goblins)}</b></li>` : ""}
         ${sum.poupouce ? `<li><span class="tint" style="--c:#ff9ad2">✦ ${tx("{0} vaincus", { 0: POUPOUCE.name })}</span><b>${fmt(sum.poupouce)}${(sum.poupouceLeg ?? sum.poupouce) > 0 ? ` <small>${txn(sum.poupouceLeg ?? sum.poupouce, "(+{n} objet légendaire)|(+{n} objets légendaires)")}</small>` : ""}</b></li>` : "" /* (it. 1778) chacun laisse un légendaire ; (it. 1780) seulement ceux rangés */}
         ${sum.perfects ? `<li><span class="tint" style="--c:#ffd34d">✦ ${tx("Objets parfaits")}</span><b>${fmt(sum.perfects)}</b></li>` : "" /* (it. 3463) */}
