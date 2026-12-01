@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3564) Équilibrage après les ajouts de la nuit (Prodigue, Corne, quêtes, Lévrier, Sablier) : balance.mjs 12 h contre la 0.1.15, graines 7 et 3 :
+  +1,1 et +1,0 zone (bruit ±1,5) : pas de compensation. Berserker en hausse sur les deux (66 → 71, 65 → 74) : idée P3 ci-dessous. Jeu inchangé.
 - 2026-12-01 (it. 3563) « Quoi de neuf » 241 (le Lévrier), 10 langues (nom de l'onglet repris tel que traduit : Begleiter, mascote) ; lang-overflow all :
   aucun défaut. npm test 455, autotest 351/351.
 - 2026-12-01 (it. 3562) Contenu : 29e familier, le LÉVRIER (pets.js greyhound : +3 % de délai de déferlement et +1 % de vitesse de déplacement par niveau,
@@ -10741,6 +10743,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3564) Berserker +5 et +9 zones en 12 h contre la 0.1.15 (graines 7 et 3), les autres héros ±3 : vérifier sur 7 graines et contre l'ancien commit
+  (worktree) ; si confirmé, chercher ce qui le favorise (Prodigue et objets épiques ? or des déferlements ? Corne ?). Déjà signalé à l'it. 3275 (bruit alors).
 - FAIT (it. 3492, barre étroite) P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
   entière (strip.js updateHudBars, monFits) alors qu'il manque ≈ 40 px. Piste : une barre du monstre plus étroite (texte seul, 140 px au plus bas)
   avant de la cacher ; vérifier avec hud-probe (partie neuve, dev-data, semaine) et les captures dans les 10 langues.
