@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3571) REVUE GÉNÉRALE. Perf : bande 19,2 %, panneau 19,0 %, mini 5,4 %, icône 0,5 % (stable). simulate.js 12 h : paladin 65, nécromancien 62,
+  moine 65 ; aucune erreur. Captures des Statistiques à 1280 px en allemand, coréen, portugais (record de déferlement, course précédente) : rien de coupé.
+  Texte coréen de la fin de partie : aucun mot non traduit (« attributs » = repère de section de --dump-text ; HP, Qa, Lv voulus).
 - 2026-12-01 (it. 3570) Robustesse après les nouveautés de la nuit (Déferlement et son record, Prodigue, Lévrier, quêtes) : fuzz.mjs 60 graines : 1200 parties,
   0 bloquée ; stall-check : 120 parties, 0 figée ; save-fuzz : ok balayage (1288 corruptions), et FUZZ_BASE=semaine : ok. Jeu inchangé.
 - 2026-12-01 (it. 3569) « Quoi de neuf » 242 (record de déferlement fêté), 10 langues (Journal et Mode mini repris tels que traduits) ; lang-overflow all :
