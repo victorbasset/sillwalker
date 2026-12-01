@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3603) Bestiaire : pendant une Battue, « 🏹 Battue ×3 » à côté du titre (bestiary.js ; disparaît à la fin : eventEnd appelle changed()).
+  Compte à rebours essayé puis retiré : le panneau ne se redessine que sur « change », il restait figé. Capture fr et ja. npm test 462 ; autotest
+  350/351 (« proie en meute », échec isolé déjà vu le 28/11) puis 351/351.
 - 2026-12-01 (it. 3602) mem-watch 10 min après les nouveautés de la journée : réel 566-587 Mo, plat (fin à 577 ; repère 570-588). Pas de familier en mode mini
   (encart de 64 px) : la joie du familier reste propre à la bande. Jeu inchangé.
 - 2026-12-01 (it. 3601) REVUE GÉNÉRALE. Perf avec un héros à DISTANCE (copie de dev-data, rôdeur) : bande 16,8 %, panneau 21,1 %, mini 5,1 %, icône 0,5 %
