@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3568) Record de déferlement : aussi une ligne au Journal (game.js surgeEnd) et un moment en mode mini (mini.js, « 🏆 … ») ; même texte que la
+  bannière. Test étendu (une ligne au Journal ; le Journal des tests est en anglais). Capture du mode mini fr et de (deux lignes, comme les autres moments).
+  npm test 456, autotest 351/351.
 - 2026-12-01 (it. 3567) Déferlement : battre son RECORD est fêté (game.js : R.surgeBest0 = record d'avant la série, R.surgeRec ; surgeEnd émet record ;
   juice.js : bannière dorée « 🏆 Record de déferlement : N zones d'affilée ! » et étincelles, au lieu de la fin sobre ; seulement si un record de 2 zones ou plus
   existait et la série en compte 10 ou plus). Test (12, 11, 15 : seule la 3e est un record). 10 langues. Captures fr et ru à 1280 px.

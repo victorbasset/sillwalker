@@ -1521,7 +1521,10 @@ export class Game {
   surgeEnd() {
     const n = this.R.surge || 0;
     // (it. 3567) record personnel battu pendant cette série : fêté à sa fin (une fois, pas à chaque zone)
-    if (n >= 10) this.emit("surgeEnd", { n, record: !!this.R.surgeRec });
+    if (n >= 10) {
+      if (this.R.surgeRec) this.log(txn(n, "Record de déferlement : {n} zone d’affilée !|Record de déferlement : {n} zones d’affilée !", { n: fmt(n) })); // (it. 3568) gardé au Journal
+      this.emit("surgeEnd", { n, record: !!this.R.surgeRec });
+    }
     this.R.surgeRec = false;
   }
 

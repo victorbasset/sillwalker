@@ -1195,6 +1195,7 @@ test("record de déferlement (it. 3567) : fêté à la fin de la série qui le b
   const run = (n) => { g.R.time += 1000; for (let i = 0; i < n; i++) { g.R.time += 1; g.surgeStep(10); } };
   run(12); run(11); run(15); g.surgeEnd();
   assert.deepEqual(got, [[12, false], [11, false], [15, true]]);
+  assert.equal(g.S.log.filter((l) => /(Record de déferlement|Surge record)\s?:\s15\szones/.test(String(l))).length, 1, "une ligne au Journal (it. 3568)");
   assert.equal(g.S.stats.bestSurge, 15);
 });
 

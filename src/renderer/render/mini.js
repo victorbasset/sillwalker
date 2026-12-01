@@ -81,6 +81,8 @@ export class MiniRenderer {
     game.on("killStep", ({ n }) => this.showMoment("🏆 " + txn(n, "{n} victoire !|{n} victoires !", { n: fmtFull(n) }))); // (it. 3464)
     game.on("streak", ({ n }) => { if (n >= 25) this.showMoment("🔥 " + txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })); });
     game.on("perfectItem", () => this.showMoment("✦ " + tx("Objet parfait !"))); // (it. 3458)
+    // (it. 3568) record de déferlement battu : aussi en mode mini
+    game.on("surgeEnd", ({ n, record }) => { if (record) this.showMoment("🏆 " + txn(n, "Record de déferlement : {n} zone d’affilée !|Record de déferlement : {n} zones d’affilée !", { n: fmt(n) })); });
     game.on("surge", ({ n }) => this.showMoment("⚡ " + txn(n, "Déferlement : {n} zone d’affilée !|Déferlement : {n} zones d’affilée !", { n: fmt(n) }))); // (it. 3490)
     game.on("caughtUp", ({ zone, time, prev }) => this.showMoment("⏱ " + (prev > 0 ? tx("Course précédente rattrapée : zone {0} en {1} (avant : {2}) !", { 0: zone, 1: durText(time), 2: durText(prev) }) : tx("Course précédente rattrapée : zone {0} en {1} !", { 0: zone, 1: durText(time) })))); // (it. 3498)
     game.on("bestiaryTier", ({ name, n }) => { if (n >= 100) this.showMoment("📖 " + tx("{0} × {1} !", { 0: name, 1: fmtFull(n) })); }); // (it. 3506)
