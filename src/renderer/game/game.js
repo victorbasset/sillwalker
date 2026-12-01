@@ -323,6 +323,8 @@ export class Game {
     this.S.stats.playTime = (this.S.stats.playTime || 0) + dt;
     if (typeof this.S.runTime === "number") this.S.runTime += dt; // (it. 3498) durée de la course
     this.goldStepCheck();
+    // (it. 3559) déferlement échu (zone suivante pas franchie à temps) : sa fin est dite tout de suite, pas au prochain passage de zone
+    if (this.R.surge > 0 && this.R.surgeT != null && this.R.time - this.R.surgeT > surgeGap(this.stats().surge)) { this.surgeEnd(); this.R.surge = 0; this.R.surgeT = null; }
     this.tickBuffs(dt);
     if (R.potionCd > 0) R.potionCd -= dt;
     if (R.corpse) {

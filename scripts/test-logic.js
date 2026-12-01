@@ -1181,6 +1181,15 @@ test("quête « déferlement » (it. 3557) : après une ascension seulement, la 
   for (let i = 0; i < 4; i++) zone(1); assert.equal(g.S.quests.slots[0].progress, 5);
 });
 
+test("fin d'un déferlement échu (it. 3559) : annoncée dès que le délai est dépassé, sans attendre la zone suivante", () => {
+  const { SURGE } = M_events_js;
+  const g = new Game(freshState()); const got = []; g.on("surgeEnd", (e) => got.push(e.n));
+  for (let i = 0; i < 12; i++) { g.R.time += 1; g.surgeStep(10); }
+  g.R.mode = "dead"; g.R.deadT = 999; // ni combat ni marche : le temps passe seulement
+  for (let i = 0; i < (SURGE.gap + 5) * 10; i++) g.advance(0.1);
+  assert.deepEqual(got, [12]); assert.equal(g.R.surge, 0);
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3559) Fin du Déferlement : annoncée dès que le délai est dépassé (vérifié à chaque pas de jeu), au lieu d'attendre le passage de zone
+  suivant quand le héros piétine sans être vaincu (limite notée à l'it. 3555). Test ; npm test 454, autotest 351/351, simulate.js 8 h normale.
 - 2026-12-01 (it. 3558) Capture de la carte de la quête « déferlement » (it. 3557, absente de dev-data donc des mesures automatiques) en allemand et en
   russe à 1280 px : texte entier, progression 3 / 8, récompenses lisibles. Jeu inchangé.
 - 2026-12-01 (it. 3557) Contenu : 26e sorte de quête, « Enchaîner un déferlement de N zones » (5 à 8 ; 2 coffres et de l'or ; seulement après une première
