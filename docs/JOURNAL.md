@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3590) Robustesse après stats.forgeMax (nouvelle donnée sauvegardée) et le Jour du torrent : save-fuzz : ok balayage (1288 corruptions) ;
+  FUZZ_DAYMOD=torrent fuzz.mjs 40 : 800 parties, 0 bloquée ; STALL_DAYMOD=all stall-check : 120 parties, 0 figée. Jeu inchangé.
 - 2026-12-01 (it. 3589) Équilibrage après le Marteau du maître, la Battue, le Jour du torrent : balance.mjs 12 h contre la 0.1.15, graines 7 et 3 : +1,6 et
   +2,5 zones (it. 3564 : +1,1 / +1,0). Cumul de la journée de récompenses, juste au-dessus du bruit ; début de partie inchangé (early-pace 60 min : niveau
   39-43, zone 23-27, comme à l'it. 3535). Gardé : une journée de nouveautés qui fait monter un peu plus vite, c'est la montée en puissance voulue ; à
