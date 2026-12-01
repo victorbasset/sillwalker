@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3654) « Quoi de neuf » 259 (coup démesuré, succès Démolisseur), 10 langues, libellés cités tels que traduits ; lang-overflow all :
+  aucun défaut. npm test 467, autotest 351/351.
 - 2026-12-01 (it. 3653) 86e succès, « Démolisseur (1 000 monstres pulvérisés) » (SMASH_1000, stats.smashes ; ≈ une journée de jeu), progression,
   test, icône (achicons s:c_bolt), steam/achievements.md, checklist, README, Pour Victor (section 0.1.17), 10 langues (es et ru raccourcis).
   lang-overflow : Statistiques > Succès défilait à 1920 px en espagnol (32 px : une rangée de trois lignes). Raccourcir deux noms ne suffisait pas
