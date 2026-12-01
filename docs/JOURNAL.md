@@ -5,6 +5,12 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3566) Berserker, cause de +4,3 zones (12 h, it. 3565) : dichotomie (graines 7/3/11) : la hausse commence dès le 1er commit après v0.1.15, le
+  Déferlement (ab2ecac5 : 68 65 71 contre 66 65 66). Sur 7 graines, version actuelle : or du Déferlement à 0 → 67,7 ; ×1,5 → 69,7 ; plafonné à 25 zones → 69,7 ;
+  ×3 (actuel) → 70,4 ; 0.1.15 → 66,1. L'or des paliers vaut donc ≈ +2,5 zones au berserker (le plus rapide, il atteint les paliers 5/10/25 à chaque course) ;
+  ni le plafond ni la moitié ne le ramènent nettement (records en paliers 62/65/69/71/74, bruit ±2). Les autres héros : +1 en moyenne (it. 3564). Jeu inchangé :
+  une récompense fêtée (demande de Victor : dopamine) et un héros rapide qui en profite plus, c'est son style ; à revoir au prochain hero-table s'il dépasse
+  les autres de plus de 5 zones (idée remise en P3).
 - 2026-12-01 (it. 3565) Berserker sur 7 graines (7/3/11/21/31/41/51), 12 h : 0.1.15 (worktree) 66 65 66 65 70 65 66 = 66,1 ; actuel 71 74 71 71 69 71 66 = 70,4 :
   +4,3 zones, CONFIRMÉ (moyenne des héros +1). Cause à chercher par dichotomie sur les commits depuis v0.1.15 (idée mise à jour). Jeu inchangé.
 - 2026-12-01 (it. 3564) Équilibrage après les ajouts de la nuit (Prodigue, Corne, quêtes, Lévrier, Sablier) : balance.mjs 12 h contre la 0.1.15, graines 7 et 3 :
@@ -10745,7 +10751,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P2 (it. 3565 : CONFIRMÉ, 7 graines 66,1 → 70,4) P3 (it. 3564) Berserker +5 et +9 zones en 12 h contre la 0.1.15 (graines 7 et 3), les autres héros ±3 : vérifier sur 7 graines et contre l'ancien commit
+- P3 (it. 3566 : cause = or des paliers du Déferlement ≈ +2,5, jeu inchangé ; au prochain hero-table, agir s'il dépasse les autres de plus de 5 zones) (it. 3565 : 7 graines 66,1 → 70,4) (it. 3564) Berserker +5 et +9 zones en 12 h contre la 0.1.15 (graines 7 et 3), les autres héros ±3 : vérifier sur 7 graines et contre l'ancien commit
   (worktree) ; si confirmé, chercher ce qui le favorise (Prodigue et objets épiques ? or des déferlements ? Corne ?). Déjà signalé à l'it. 3275 (bruit alors).
 - FAIT (it. 3492, barre étroite) P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
   entière (strip.js updateHudBars, monFits) alors qu'il manque ≈ 40 px. Piste : une barre du monstre plus étroite (texte seul, 140 px au plus bas)
