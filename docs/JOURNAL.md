@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3669) --crawl après les changements d'interface du jour (copie de dev-data avec coffres dorés, pulvérisés, record d'anéantissement) :
+  fr 509 clics, ru 520 clics, aucune erreur. Jeu inchangé.
 - 2026-12-01 (it. 3668) 87e succès, « Trésor doré (un coffre doré) » (GOLDEN_CHEST ; un coffre doré ≈ toutes les 9-10 h de jeu : 10 aurait pris ≈ 100 h),
   test, icône (achicons s:ws_gold), steam/achievements.md, checklist, README, Pour Victor ; 10 langues. lang-overflow : la liste des succès défilait de
   13 px à 1280 px (es fin de partie ; pl fin, 1 h, 6 h : une rangée de plus). Injection à l'essai : masquer la progression ou interligne 1,08 suffisent
