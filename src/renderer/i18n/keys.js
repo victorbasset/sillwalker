@@ -3732,5 +3732,6 @@ export const KEYS = [
   "Nouveau pouvoir légendaire, le « Marteau du maître » : un objet trouvé sur quatre arrive déjà forgé d’un cran de plus, et +10 % d’attaque.",
   "Jour du torrent",
   "Déferlements : +100 % de délai, paliers deux fois mieux payés.",
-  "Jour du torrent : on ne s’arrête plus, zone après zone !"
+  "Jour du torrent : on ne s’arrête plus, zone après zone !",
+  "Nouvelle bénédiction du jour, le « Jour du torrent » : délai des déferlements +100 %, et leurs paliers rapportent deux fois plus d’or."
 ];

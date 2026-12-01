@@ -2602,5 +2602,6 @@ export default {
   3727: "Nuevo poder legendario, el «Martillo del maestro»: uno de cada cuatro objetos encontrados llega ya forjado un nivel más, y +10 % de ataque.",
   3728: "Día del torrente",
   3729: "Rachas arrolladoras: +100 % de plazo, hitos el doble de pagados.",
-  3730: "Día del torrente: ¡ya no paramos, zona tras zona!"
+  3730: "Día del torrente: ¡ya no paramos, zona tras zona!",
+  3731: "Nueva bendición del día, el «Día del torrente»: las rachas arrolladoras tienen +100 % de plazo y sus hitos dan el doble de oro."
 };

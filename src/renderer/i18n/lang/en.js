@@ -2602,5 +2602,6 @@ export default {
   3727: "New legendary power, the “Master’s Hammer”: one found item in four arrives already forged one step higher, plus +10% attack.",
   3728: "Torrent Day",
   3729: "Surges: +100% time, milestones pay twice as much.",
-  3730: "Torrent Day: no stopping now, zone after zone!"
+  3730: "Torrent Day: no stopping now, zone after zone!",
+  3731: "New daily blessing, “Torrent Day”: surges get +100% time, and their milestones pay twice as much gold."
 };

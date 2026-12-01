@@ -13,7 +13,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   puissance de 10 (1 M, 1 Md, 1 T…) ; 14e sorte d'élite, le Prodigue (sans danger, objet épique garanti) ; 32e pouvoir, la Corne
   du Prodigue ; 29e familier, le Lévrier (déferlements plus longs) ; record de déferlement fêté ; ascension : Lueur stellaire gagnée
   chiffrée (survol et bannière) ; 23e événement rare, la Battue (chaque victoire compte triple au Bestiaire) ; forge à +10 fêtée et 84e succès,
-  Maître de l'enclume ; 33e pouvoir légendaire, le Marteau du maître (objets trouvés parfois déjà forgés).
+  Maître de l'enclume ; 33e pouvoir légendaire, le Marteau du maître (objets trouvés parfois déjà forgés) ; 23e bénédiction du jour, le
+  Jour du torrent (premier le 07/12).
 - Steam (si déjà saisi) : page du magasin à 14 sortes d'élites.
 - Steam (si déjà saisi) : page du magasin à 26 sortes de quêtes (avec la quête du déferlement).
 - Steam (si déjà saisi) : page du magasin à 23 événements rares (avec la Battue).

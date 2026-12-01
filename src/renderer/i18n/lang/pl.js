@@ -2602,5 +2602,6 @@ export default {
   3727: "Nowa legendarna moc, „Młot mistrza”: co czwarty znaleziony przedmiot jest już wykuty o poziom wyżej, do tego +10 % ataku.",
   3728: "Dzień potoku",
   3729: "Szarże: +100 % czasu, progi płacą podwójnie.",
-  3730: "Dzień potoku: teraz się nie zatrzymujemy, strefa za strefą!"
+  3730: "Dzień potoku: teraz się nie zatrzymujemy, strefa za strefą!",
+  3731: "Nowe błogosławieństwo dnia, „Dzień potoku”: szarże mają +100 % czasu, a ich progi dają dwa razy więcej złota."
 };

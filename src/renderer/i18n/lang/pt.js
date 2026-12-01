@@ -2602,5 +2602,6 @@ export default {
   3727: "Novo poder lendário, o “Martelo do mestre”: um em cada quatro itens encontrados já vem forjado um nível acima, e +10 % de ataque.",
   3728: "Dia da torrente",
   3729: "Avalanches: +100 % de prazo, marcos pagam o dobro.",
-  3730: "Dia da torrente: agora não paramos mais, zona após zona!"
+  3730: "Dia da torrente: agora não paramos mais, zona após zona!",
+  3731: "Nova bênção do dia, o “Dia da torrente”: avalanches com +100 % de prazo, e seus marcos rendem o dobro de ouro."
 };

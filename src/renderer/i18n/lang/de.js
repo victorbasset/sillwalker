@@ -2602,5 +2602,6 @@ export default {
   3727: "Neue legendäre Kraft, der „Hammer des Meisters“: Jeder vierte gefundene Gegenstand ist schon eine Stufe höher geschmiedet, dazu +10 % Angriff.",
   3728: "Sturzbachtag",
   3729: "Sturmläufe: +100 % Zeit, Stufen zahlen doppelt.",
-  3730: "Sturzbachtag: Jetzt halten wir nicht mehr an, Zone um Zone!"
+  3730: "Sturzbachtag: Jetzt halten wir nicht mehr an, Zone um Zone!",
+  3731: "Neuer Segen des Tages, der „Sturzbachtag“: Sturmläufe haben +100 % Zeit, und ihre Stufen bringen doppelt so viel Gold."
 };
