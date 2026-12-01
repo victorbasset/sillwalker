@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3666) Équilibre après le coffre doré : balance.mjs 12 4ea44dad : 64,8 → 66,2 (+1,4, bruit) ; assassin 65 → 74 sur une graine, mais sur
+  4 autres (3/11/21/31) 67 → 67,75 : bruit. « Quoi de neuf » 261 (coffre doré, compté au retour), 10 langues. lang-overflow all : aucun défaut ; npm test 470,
+  autotest 351/351.
 - 2026-12-01 (it. 3665) Absence : les coffres dorés trouvés pendant l'absence (applyOffline passe par openChest) sont comptés dans le résumé
   (« Coffres au trésor 5 ✦ 1 », bulle « Coffres dorés » ; sum.goldenChests). Test (chance forcée, 12 h). Pire cas de l'absence (main.js
   --overflow-report et autotest) avec 2 coffres dorés. Capture fr et ru à 1366 px. lang-overflow all : aucun défaut ; npm test 470, autotest 351/351.

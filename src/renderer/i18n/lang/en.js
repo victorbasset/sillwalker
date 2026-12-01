@@ -2652,5 +2652,6 @@ export default {
   3777: "Fairer quests: Bestiary milestones and surges are only offered when they can be done (they sometimes stayed stuck for hours).",
   3778: "Golden chest! +{0} gold, three potions and {1}.",
   3779: "Golden chest! +{0} gold",
-  3780: "Golden chests"
+  3780: "Golden chests",
+  3781: "Golden chest: one treasure chest in fifteen comes out golden, with five times the gold, three potions and an epic or better item; those found while you're away are counted when you return."
 };

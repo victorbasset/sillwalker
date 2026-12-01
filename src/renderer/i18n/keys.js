@@ -3782,5 +3782,6 @@ export const KEYS = [
   "Quêtes plus justes : les paliers du Bestiaire et le déferlement ne sont proposés que lorsqu’ils sont faisables (ils restaient parfois bloqués des heures).",
   "Coffre doré ! +{0} or, trois potions et {1}.",
   "Coffre doré ! +{0} or",
-  "Coffres dorés"
+  "Coffres dorés",
+  "Coffre doré : un coffre au trésor sur quinze sort doré, avec cinq fois l’or, trois potions et un objet épique ou mieux ; ceux trouvés pendant ton absence sont comptés au retour."
 ];
