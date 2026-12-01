@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3577) « Quoi de neuf » 244 (la Battue), 10 langues ; POUR-VICTOR.md : nouveautés de la nuit et page du magasin à 23 événements rares.
+  lang-overflow all : aucun défaut. npm test 457.
 - 2026-12-01 (it. 3576) Contenu : 23e événement rare, la BATTUE (events.js greathunt, GREAT_HUNT = 3) : 30 s pendant lesquelles chaque victoire compte trois
   fois au Bestiaire ; ses paliers (fêtés depuis l'it. 3506) arrivent plus vite. Palier franchi en sautant par-dessus (8 → 11 fête le 10) ; bilan « N victoires
   de plus au Bestiaire » ; son (cor de chasse), parole du héros. « Grande chasse » était déjà une bénédiction du jour : renommé avant traduction. Page du

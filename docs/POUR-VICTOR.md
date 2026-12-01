@@ -11,9 +11,11 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   31e pouvoir légendaire, le Sablier du torrent (déferlements plus faciles à prolonger) ; paliers du Bestiaire fêtés (× 10, × 100…) ;
   82e succès, Érudit (100 paliers du Bestiaire) ; 25e sorte de quête (franchir des paliers du Bestiaire) ; or total fêté à chaque
   puissance de 10 (1 M, 1 Md, 1 T…) ; 14e sorte d'élite, le Prodigue (sans danger, objet épique garanti) ; 32e pouvoir, la Corne
-  du Prodigue ; 29e familier, le Lévrier (déferlements plus longs).
+  du Prodigue ; 29e familier, le Lévrier (déferlements plus longs) ; record de déferlement fêté ; ascension : Lueur stellaire gagnée
+  chiffrée (survol et bannière) ; 23e événement rare, la Battue (chaque victoire compte triple au Bestiaire).
 - Steam (si déjà saisi) : page du magasin à 14 sortes d'élites.
 - Steam (si déjà saisi) : page du magasin à 26 sortes de quêtes (avec la quête du déferlement).
+- Steam (si déjà saisi) : page du magasin à 23 événements rares (avec la Battue).
 - Steam (si déjà saisi) : créer les succès SURGE_25, BESTIARY_TIERS_100 et LAVISH_25 (83 succès) et téléverser leurs icônes.
 
 ## Version 0.1.15 (envoyée le 30/11 vers 18 h 15, it. 3494, devlog https://victor-basset.itch.io/sillwalker/devlog/1820152)

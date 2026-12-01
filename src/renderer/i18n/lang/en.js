@@ -2590,5 +2590,6 @@ export default {
   3715: "Beat Hunt",
   3716: "Each victory counts three times in the Bestiary!",
   3717: "{n} more victory in the Bestiary|{n} more victories in the Bestiary",
-  3718: "Tally-ho! Every prey counts triple!"
+  3718: "Tally-ho! Every prey counts triple!",
+  3719: "New rare event, the “Beat Hunt”: for 30 seconds, each victory counts three times in the Bestiary, and its milestones come much faster."
 };

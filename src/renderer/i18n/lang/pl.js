@@ -2590,5 +2590,6 @@ export default {
   3715: "Obława",
   3716: "Każde zwycięstwo liczy się potrójnie w Bestiariuszu!",
   3717: "{n} zwycięstwo więcej w Bestiariuszu|{n} zwycięstwa więcej w Bestiariuszu|{n} zwycięstw więcej w Bestiariuszu",
-  3718: "Hej, na łowy! Każda zdobycz liczy się potrójnie!"
+  3718: "Hej, na łowy! Każda zdobycz liczy się potrójnie!",
+  3719: "Nowe rzadkie wydarzenie, „Obława”: przez 30 sekund każde zwycięstwo liczy się potrójnie w Bestiariuszu, a jego progi przychodzą dużo szybciej."
 };

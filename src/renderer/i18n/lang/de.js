@@ -2590,5 +2590,6 @@ export default {
   3715: "Treibjagd",
   3716: "Jeder Sieg zählt dreifach im Bestiarium!",
   3717: "{n} Sieg mehr im Bestiarium|{n} Siege mehr im Bestiarium",
-  3718: "Halali! Jede Beute zählt dreifach!"
+  3718: "Halali! Jede Beute zählt dreifach!",
+  3719: "Neues seltenes Ereignis, die „Treibjagd“: 30 Sekunden lang zählt jeder Sieg dreifach im Bestiarium, und seine Stufen kommen viel schneller."
 };
