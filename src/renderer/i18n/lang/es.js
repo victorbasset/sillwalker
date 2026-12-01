@@ -2653,5 +2653,6 @@ export default {
   3778: "¡Cofre dorado! +{0} de oro, tres pociones y {1}.",
   3779: "¡Cofre dorado! +{0} de oro",
   3780: "Cofres dorados",
-  3781: "Cofre dorado: uno de cada quince cofres del tesoro sale dorado, con cinco veces el oro, tres pociones y un objeto épico o mejor; los encontrados durante tu ausencia se cuentan a tu regreso."
+  3781: "Cofre dorado: uno de cada quince cofres del tesoro sale dorado, con cinco veces el oro, tres pociones y un objeto épico o mejor; los encontrados durante tu ausencia se cuentan a tu regreso.",
+  3782: "Tesoro dorado (un cofre dorado)"
 };

@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3668) 87e succès, « Trésor doré (un coffre doré) » (GOLDEN_CHEST ; un coffre doré ≈ toutes les 9-10 h de jeu : 10 aurait pris ≈ 100 h),
+  test, icône (achicons s:ws_gold), steam/achievements.md, checklist, README, Pour Victor ; 10 langues. lang-overflow : la liste des succès défilait de
+  13 px à 1280 px (es fin de partie ; pl fin, 1 h, 6 h : une rangée de plus). Injection à l'essai : masquer la progression ou interligne 1,08 suffisent
+  tous deux ; gardé l'interligne 1,08 sous 1334 px (la progression des presque obtenus reste écrite). Capture pl. lang-overflow all : aucun défaut ;
+  npm test 471, autotest 351/351.
 - 2026-12-01 (it. 3667) mem-watch 10 min (bande, son et musique) après les effets du jour (corps projetés, bannières, coffre doré) : 576-587 Mo,
   plat (repère 565-625). Jeu inchangé.
 - 2026-12-01 (it. 3666) Équilibre après le coffre doré : balance.mjs 12 4ea44dad : 64,8 → 66,2 (+1,4, bruit) ; assassin 65 → 74 sur une graine, mais sur

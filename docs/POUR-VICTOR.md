@@ -8,11 +8,11 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 - Combat : coup démesuré (« Pulvérisé ! » à 10 fois les PV max, « Anéanti ! » à 100 fois : le monstre est projeté, avec son choc) ;
   86e succès, Démolisseur (1 000 monstres pulvérisés) ; record du plus gros coup fêté ; 28e sorte de quête (pulvériser N monstres).
-- Butin : coffre doré (un coffre au trésor sur 15 : cinq fois l'or, trois potions, objet épique ou mieux).
+- Butin : coffre doré (un coffre au trésor sur 15 : cinq fois l'or, trois potions, objet épique ou mieux) ; 87e succès, Trésor doré (un coffre doré).
 - Quêtes plus justes : paliers du Bestiaire, déferlement et pulvériser ne sont proposés que lorsqu'ils sont faisables (ils restaient parfois
   bloqués des heures, it. 3659-3660).
 - Steam (si déjà saisi) : page du magasin à 28 sortes de quêtes.
-- Steam (si déjà saisi) : créer le succès SMASH_1000 (86 succès) et téléverser son icône.
+- Steam (si déjà saisi) : créer les succès SMASH_1000 et GOLDEN_CHEST (87 succès) et téléverser leurs icônes.
 
 ## Version 0.1.16 (envoyée le 01/12 vers 17 h 48, it. 3648, devlog https://victor-basset.itch.io/sillwalker/devlog/1823057)
 

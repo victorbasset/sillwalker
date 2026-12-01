@@ -102,6 +102,8 @@ export const ACHIEVEMENTS = [
   { id: "CHEST",           name: "Chasseur de trésors (un coffre)", test: (S) => (S.stats.chests || 0) >= 1 },
   // (it. 1430) 50 coffres au trésor (la Pie et le Jour des trésors y aident)
   { id: "CHESTS_50",       name: "Pilleur de coffres (50 coffres)", test: (S) => (S.stats.chests || 0) >= 50 },
+  // (it. 3668) coffre doré (un coffre sur 15, it. 3664) : ≈ un toutes les 9 à 10 h de jeu ; le premier fait découvrir la nouveauté
+  { id: "GOLDEN_CHEST",    name: "Trésor doré (un coffre doré)", test: (S) => (+S.stats.goldenChests || 0) >= 1 },
   { id: "CODEX_HALF",      name: "Collectionneur (la moitié des objets)", test: (S) => { const c = codexCounts(S); return c.found * 2 >= c.total; } },
   { id: "CODEX_ALL",       name: "Grand collectionneur (tous les objets)", test: (S) => { const c = codexCounts(S); return c.found >= c.total; } },
   { id: "EXPEDITIONS_10",  name: "Explorateurs (10 expéditions)", test: (S) => (S.stats.expeditions || 0) >= 10 },

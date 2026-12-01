@@ -1450,6 +1450,11 @@ test("coffre doré (it. 3665) : ceux trouvés pendant l'absence sont comptés da
   } finally { GOLDEN_CHEST.chance = keep; }
 });
 
+test("succès Trésor doré (it. 3668) : un premier coffre doré", () => {
+  const S = freshState(); assert.ok(!reachedAchievements(S).includes("GOLDEN_CHEST"));
+  S.stats.goldenChests = 1; assert.ok(reachedAchievements(S).includes("GOLDEN_CHEST"));
+});
+
 test("succès Démolisseur (it. 3653) : 1 000 monstres pulvérisés", () => {
   const S = freshState(); S.stats.smashes = 999;
   assert.ok(!reachedAchievements(S).includes("SMASH_1000")); assert.deepEqual(ACH_PROGRESS.SMASH_1000(S), [999, 1000]);

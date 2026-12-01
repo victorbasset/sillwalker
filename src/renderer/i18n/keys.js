@@ -3783,5 +3783,6 @@ export const KEYS = [
   "Coffre doré ! +{0} or, trois potions et {1}.",
   "Coffre doré ! +{0} or",
   "Coffres dorés",
-  "Coffre doré : un coffre au trésor sur quinze sort doré, avec cinq fois l’or, trois potions et un objet épique ou mieux ; ceux trouvés pendant ton absence sont comptés au retour."
+  "Coffre doré : un coffre au trésor sur quinze sort doré, avec cinq fois l’or, trois potions et un objet épique ou mieux ; ceux trouvés pendant ton absence sont comptés au retour.",
+  "Trésor doré (un coffre doré)"
 ];

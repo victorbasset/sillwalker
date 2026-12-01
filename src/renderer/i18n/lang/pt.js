@@ -2653,5 +2653,6 @@ export default {
   3778: "Baú dourado! +{0} de ouro, três poções e {1}.",
   3779: "Baú dourado! +{0} de ouro",
   3780: "Baús dourados",
-  3781: "Baú dourado: um em cada quinze baús do tesouro sai dourado, com cinco vezes o ouro, três poções e um item épico ou melhor; os encontrados enquanto você estava fora são contados na volta."
+  3781: "Baú dourado: um em cada quinze baús do tesouro sai dourado, com cinco vezes o ouro, três poções e um item épico ou melhor; os encontrados enquanto você estava fora são contados na volta.",
+  3782: "Tesouro dourado (um baú dourado)"
 };

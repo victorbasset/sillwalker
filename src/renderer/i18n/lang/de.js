@@ -2653,5 +2653,6 @@ export default {
   3778: "Goldene Truhe! +{0} Gold, drei Tränke und {1}.",
   3779: "Goldene Truhe! +{0} Gold",
   3780: "Goldene Truhen",
-  3781: "Goldene Truhe: Jede fünfzehnte Schatztruhe ist golden, mit fünffachem Gold, drei Tränken und einem epischen oder besseren Gegenstand; die während deiner Abwesenheit gefundenen werden bei deiner Rückkehr gezählt."
+  3781: "Goldene Truhe: Jede fünfzehnte Schatztruhe ist golden, mit fünffachem Gold, drei Tränken und einem epischen oder besseren Gegenstand; die während deiner Abwesenheit gefundenen werden bei deiner Rückkehr gezählt.",
+  3782: "Goldschatz (eine goldene Truhe)"
 };

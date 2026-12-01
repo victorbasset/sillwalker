@@ -2653,5 +2653,6 @@ export default {
   3778: "Złota skrzynia! +{0} złota, trzy mikstury i {1}.",
   3779: "Złota skrzynia! +{0} złota",
   3780: "Złote skrzynie",
-  3781: "Złota skrzynia: co piętnasta skrzynia ze skarbem jest złota, z pięciokrotnym złotem, trzema miksturami i przedmiotem epickim lub lepszym; te znalezione pod twoją nieobecność są liczone po powrocie."
+  3781: "Złota skrzynia: co piętnasta skrzynia ze skarbem jest złota, z pięciokrotnym złotem, trzema miksturami i przedmiotem epickim lub lepszym; te znalezione pod twoją nieobecność są liczone po powrocie.",
+  3782: "Złoty skarb (złota skrzynia)"
 };
