@@ -3704,5 +3704,6 @@ export const KEYS = [
   "Chasseur de Prodigues (25 prodigues)",
   "Première victoire !",
   "Et d’un ! L’or et le butin tombent tout seuls.",
-  "Nouveau succès : « Chasseur de Prodigues (25 prodigues) ». Et pour les nouveaux venus, la toute première victoire est saluée sur la bande."
+  "Nouveau succès : « Chasseur de Prodigues (25 prodigues) ». Et pour les nouveaux venus, la toute première victoire est saluée sur la bande.",
+  "Fin du déferlement : {n} zone d’affilée|Fin du déferlement : {n} zones d’affilée"
 ];

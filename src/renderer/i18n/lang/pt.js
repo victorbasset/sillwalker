@@ -2574,5 +2574,6 @@ export default {
   3699: "Caçador de Pródigos (25 pródigos)",
   3700: "Primeira vitória!",
   3701: "Menos um! O ouro e o espólio caem sozinhos.",
-  3702: "Nova conquista: “Caçador de Pródigos (25 pródigos)”. E para quem está começando, a primeira vitória é comemorada na faixa."
+  3702: "Nova conquista: “Caçador de Pródigos (25 pródigos)”. E para quem está começando, a primeira vitória é comemorada na faixa.",
+  3703: "Fim da avalanche: {n} zona seguida|Fim da avalanche: {n} zonas seguidas"
 };

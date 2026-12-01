@@ -2574,5 +2574,6 @@ export default {
   3699: "Łowca Hojnych (25 hojnych)",
   3700: "Pierwsze zwycięstwo!",
   3701: "Jeden z głowy! Złoto i łupy spadają same.",
-  3702: "Nowe osiągnięcie: „Łowca Hojnych (25 hojnych)”. A dla nowicjuszy pierwsze zwycięstwo jest świętowane na pasku."
+  3702: "Nowe osiągnięcie: „Łowca Hojnych (25 hojnych)”. A dla nowicjuszy pierwsze zwycięstwo jest świętowane na pasku.",
+  3703: "Koniec szarży: {n} strefa z rzędu|Koniec szarży: {n} strefy z rzędu|Koniec szarży: {n} stref z rzędu"
 };

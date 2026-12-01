@@ -2574,5 +2574,6 @@ export default {
   3699: "Cazador de Pródigos (25 pródigos)",
   3700: "¡Primera victoria!",
   3701: "¡Uno menos! El oro y el botín caen solos.",
-  3702: "Nuevo logro: «Cazador de Pródigos (25 pródigos)». Y para los recién llegados, la primerísima victoria se celebra en la franja."
+  3702: "Nuevo logro: «Cazador de Pródigos (25 pródigos)». Y para los recién llegados, la primerísima victoria se celebra en la franja.",
+  3703: "Fin de la racha arrolladora: {n} zona seguida|Fin de la racha arrolladora: {n} zonas seguidas"
 };

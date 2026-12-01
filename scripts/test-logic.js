@@ -1161,6 +1161,15 @@ test("première victoire (it. 3548) : annoncée une seule fois par partie", () =
   kill(); kill(); kill(); assert.equal(n, 1);
 });
 
+test("fin d'un déferlement (it. 3555) : dite quand une série de 10 zones ou plus s'arrête, pas en dessous", () => {
+  const { SURGE } = M_events_js;
+  const g = new Game(freshState()); const got = []; g.on("surgeEnd", (e) => got.push(e.n));
+  const zone = (dt) => { g.R.time += dt; g.surgeStep(10); };
+  for (let i = 0; i < 4; i++) zone(1); zone(SURGE.gap + 5); assert.deepEqual(got, [], "4 zones : rien");
+  for (let i = 0; i < 11; i++) zone(1); zone(SURGE.gap + 5); assert.deepEqual(got, [12], "12 zones puis une lente : annoncé");
+  for (let i = 0; i < 10; i++) zone(1); g.heroDown(); assert.deepEqual(got, [12, 11], "défaite : annoncé aussi");
+});
+
 test("grosse pépite (it. 3469) : NUGGET.bigMul fois l'or d'une pépite ordinaire, annoncée comme grosse", () => {
   const { NUGGET } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("nuggetCaught", (e) => got.push(e));

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3555) Fin d'un Déferlement de 10 zones ou plus : bannière sobre « Fin du déferlement : 32 zones d'affilée » (zone trop lente, défaite ou
+  voyage), comme pour une série de victoires perdue (game.surgeEnd). Test ; 10 langues ; npm test 452, autotest 351/351.
 - 2026-12-01 (it. 3554) Bande : pendant un Déferlement de 10 zones ou plus, halo bleu derrière le héros (.actor.surging, dégradé radial comme les autres halos
   d'état, sans filtre ni animation ; venin, malédiction, frénésie l'emportent). Vérifié en jeu (classe posée ; capture sans venin : halo discret).
   npm test 451, autotest 351/351.

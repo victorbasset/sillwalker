@@ -1515,10 +1515,15 @@ export class Game {
     this.emit("caughtUp", { zone: L.best, time, prev });
   }
 
+  /** (it. 3555) Fin d'un beau déferlement (10 zones ou plus) : dite sobrement, comme une série de victoires perdue. */
+  surgeEnd() { const n = this.R.surge || 0; if (n >= 10) this.emit("surgeEnd", { n }); }
+
   /** (it. 3490) Déferlement : une zone franchie moins de SURGE.gap s après la précédente prolonge la série ; paliers fêtés et payés. */
   surgeStep(bossGold) {
     const S = this.S, R = this.R, t = R.time;
-    R.surge = R.surgeT != null && t - R.surgeT <= surgeGap(this.stats().surge) ? (R.surge || 1) + 1 : 1;
+    const keep = R.surgeT != null && t - R.surgeT <= surgeGap(this.stats().surge);
+    if (!keep) this.surgeEnd();
+    R.surge = keep ? (R.surge || 1) + 1 : 1;
     R.surgeT = t;
     if (R.surge > (+S.stats.bestSurge || 0)) S.stats.bestSurge = R.surge;
     if (!SURGE.steps.includes(R.surge)) return;
@@ -1539,7 +1544,7 @@ export class Game {
     // (it. 3406) la série de victoires s'arrête (dite si elle était belle)
     if ((R.winStreak || 0) >= 25) this.emit("streakLost", { n: R.winStreak });
     R.winStreak = 0;
-    R.surge = 0; R.surgeT = null; // (it. 3490) le déferlement s'arrête aussi
+    this.surgeEnd(); R.surge = 0; R.surgeT = null; // (it. 3490) le déferlement s'arrête aussi
     this.emit("heroDown");
     // Bloqué depuis peu : prévenir une fois par record (l'interface affiche aussi un repère tant que ça dure).
     const st = this.stuckInfo();
@@ -2032,7 +2037,7 @@ export class Game {
     const R = this.R;
     this.S.zone = z; this.S.kills = 0;
     R.mon = null; R.mode = "walk"; R.deaths = 0;
-    R.surge = 0; R.surgeT = null; // (it. 3490) voyage : le déferlement repart de zéro
+    this.surgeEnd(); R.surge = 0; R.surgeT = null; // (it. 3490) voyage : le déferlement repart de zéro
     this.startLeg(1);
     this.changed();
   }

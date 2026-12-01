@@ -2574,5 +2574,6 @@ export default {
   3699: "Jäger der Verschwenderischen (25 Verschwenderische)",
   3700: "Erster Sieg!",
   3701: "Einer weniger! Gold und Beute fallen ganz von selbst.",
-  3702: "Neuer Erfolg: „Jäger der Verschwenderischen (25 Verschwenderische)“. Und für Neulinge wird der allererste Sieg auf der Leiste gefeiert."
+  3702: "Neuer Erfolg: „Jäger der Verschwenderischen (25 Verschwenderische)“. Und für Neulinge wird der allererste Sieg auf der Leiste gefeiert.",
+  3703: "Sturmlauf vorbei: {n} Zone am Stück|Sturmlauf vorbei: {n} Zonen am Stück"
 };
