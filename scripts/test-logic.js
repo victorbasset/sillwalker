@@ -1411,6 +1411,15 @@ test("succès Rattrapeur (it. 3613) : 25 Fugitifs vaincus (une fuite ne compte p
   assert.equal(fled, 1); assert.ok(!g.S.stats.affixesSeen || !g.S.stats.affixesSeen.fugitive, "fuite non comptée");
 });
 
+test("Fugitif (it. 3635) : jamais champion (tirage de la file, Défi des champions) ; un champion n'a pas de compte à rebours", () => {
+  const g = new Game(freshState()); g.S.zone = 30; g.S.best = 30;
+  let champs = 0;
+  for (let i = 0; i < 3000; i++) { g.R.lineup = null; g.S.kills = 0; const line = g.lineup() || g.R.lineup; for (const sl of line || []) if (sl && sl.champion) { champs++; assert.notEqual(sl.affix, "fugitive"); } }
+  assert.ok(champs > 50, "champions tirés : " + champs);
+  g.R.lineup = [{ type: "slime", elite: true, champion: true, affix: "fugitive" }]; g.R.lineupZone = g.S.zone; g.S.kills = 0;
+  const c = g.makeMonster(false); assert.equal(c.champion, true); assert.equal(c.fleeT, 0);
+});
+
 test("Fête des familiers (it. 3318) : expérience du familier ×10, seulement avec un familier qui peut encore monter", () => {
   const g = new Game(freshState()); const { EVENTS } = M_events_js;
   g.S.pets.owned.cat = { lvl: 1, xp: 0 }; g.S.pets.active = "cat";

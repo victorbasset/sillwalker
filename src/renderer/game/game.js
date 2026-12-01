@@ -198,7 +198,10 @@ export class Game {
           const poupouce = !elite && this.S.zone >= POUPOUCE.minZone && rand() < POUPOUCE.chance * (dm?.poupouce || 1); // (it. 1586) Jour de Poupouce
           // (it. 1730, demande de Victor) Poupouce est un monstre à part : un chat blanc tacheté de noir (art.js)
           if (poupouce) return { type: "poupouce", elite: false, champion: false, affix: null, poupouce };
-          return { type: draw(), elite, champion, affix: elite ? this.pickAffix() : null };
+          // (it. 3635) un champion n'est jamais Fugitif : long à abattre, il filerait presque toujours avec son butin épique
+          let affix = elite ? this.pickAffix() : null;
+          for (let i = 0; champion && affix === "fugitive" && i < 20; i++) affix = this.pickAffix();
+          return { type: draw(), elite, champion, affix };
         })()));
       if ((R.events.bloodmoon || 0) > 0) this.bloodMoon(R.lineup, 0); // Lune de sang : la nouvelle série naît élite
       if ((R.events.goblinrush || 0) > 0) this.goblinRush(R.lineup, 0); // (it. 954) Ruée des gobelins
@@ -1145,7 +1148,7 @@ export class Game {
     const Z = zoneDef(this.S.zone);
     const slot = boss ? { type: Z.boss, elite: false } : this.lineup()[Math.min(this.S.kills, this.lineup().length - 1)];
     const b = monsterBase(this.S.zone, boss, slot.type, slot.elite, !boss && slot.champion);
-    const mon = Object.assign(b, { type: slot.type, boss, elite: slot.elite, champion: !boss && !!slot.champion, goblin: !!slot.goblin, fleeT: slot.goblin ? GOBLIN.flee : slot.elite && slot.affix === "fugitive" ? ELITE_AFFIXES.fugitive.flee : 0,
+    const mon = Object.assign(b, { type: slot.type, boss, elite: slot.elite, champion: !boss && !!slot.champion, goblin: !!slot.goblin, fleeT: slot.goblin ? GOBLIN.flee : slot.elite && !slot.champion && slot.affix === "fugitive" ? ELITE_AFFIXES.fugitive.flee : 0,
       max: b.hp, t: 0.7, dist: SPAWN_DIST, age: 0, burnT: 0, burnDps: 0, poisonT: 0, poisonStacks: 0,
       mech: boss ? bossMechanics(this.S.zone) : null, smashT: 6, shell: 0, affix: slot.affix || null,
       name: boss ? bossName(this.S.zone) : null, fem: boss && bossGender(this.S.zone) === "f", gender: boss ? bossGender(this.S.zone) : null });
@@ -2647,7 +2650,7 @@ export class Game {
   /** (it. 3270) Défi des champions : les élites à venir de la file deviennent des champions (zone des champions atteinte). */
   tourney(line, from) {
     if (this.S.zone < CHAMPION.minZone) return;
-    for (let k = from; k < line.length; k++) { const sl = line[k]; if (sl && sl.elite && !sl.champion) sl.champion = true; }
+    for (let k = from; k < line.length; k++) { const sl = line[k]; if (sl && sl.elite && !sl.champion) { sl.champion = true; if (sl.affix === "fugitive") sl.affix = "furious"; } } // (it. 3635) pas de champion Fugitif
   }
 
   /** Compteurs relevés au début d'un événement, pour son bilan (eventReport). */

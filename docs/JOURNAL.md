@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3635) Fugitif : jamais champion. Un champion (long à abattre : 52 % de défaites) aurait filé presque toujours avec son butin épique.
+  game.js : la file retire l'affixe Fugitif d'un champion ; le Défi des champions le change en Furieux en promouvant une élite ; un champion n'a pas de
+  compte à rebours. Test (3 000 files, plus de 50 champions). npm test 465, fuzz 400 parties 0 bloquée, autotest 351/351.
 - 2026-12-01 (it. 3634) « Quoi de neuf » 256 (fanfare et compteur des Fugitifs attrapés), 10 langues ; lang-overflow all : aucun défaut. npm test 464,
   autotest 351/351.
 - 2026-12-01 (it. 3633) Son : un Fugitif attrapé à temps joue la fanfare des champions et la grosse pluie de pièces (sound.js, kill). npm test 464, autotest 351/351.
