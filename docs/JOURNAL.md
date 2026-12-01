@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3553) Fiabilité de l'autotest après les deux contrôles instables corrigés cette nuit (it. 3509, 3525) : trois passages d'affilée,
+  351/351 chaque fois (161, 171, 163 s). Jeu inchangé.
 - 2026-12-01 (it. 3552) Japonais : le Déferlement devient 快進撃 (« avancée fulgurante ») au lieu de 怒涛の進撃, qui commençait comme le nœud « Élan furieux »
   (怒涛の勢い ; remarque de la revue 3501). Neuf textes (bannière, records, Sablier, « Quoi de neuf », accroche du devlog 0.1.16). npm test 451.
 - 2026-12-01 (it. 3551) REVUE GÉNÉRALE. Perf : bande 19,5 %, panneau 18,7 %, mini 5,3 %, icône 0,4 % (stable). simulate.js 12 h : paladin 65, assassin 65,
