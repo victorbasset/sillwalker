@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3631) REVUE GÉNÉRALE. Perf (copie neuve de dev-data) : bande 19,5 %, panneau 18,7 %, mini 5,3 %, icône 0,5 % (stable). simulate.js 12 h :
+  assassin 62, chaman 65, barde 71 ; aucune erreur. Captures des Statistiques à 1280 px (pl, ja) avec les deux nouvelles lignes (forgés à +10, Fugitifs
+  attrapés) : rien de coupé. Texte coréen de dev-data : aucun mot non traduit.
 - 2026-12-01 (it. 3630) Statistiques > Moments rares : « Fugitifs attrapés » (dès le premier ; affixWins de affixesSeen.fugitive ; max-save 99 999). 10 langues.
   npm test 464, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3629) first-minutes après les ajouts du jour : à 10 min zone 9-10, niveau 16 ; premier boss à 67-80 s, objet 8-67 s, épique 129-152 s (repère
