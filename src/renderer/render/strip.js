@@ -1761,7 +1761,7 @@ export class StripRenderer {
       let py = this.pet.fly ? GROUND - pf.ch - 34 + Math.round(Math.sin(R.time * 3) * 3) : GROUND - pf.ch + 2;
       // (it. 3597) joie : trois bonds de 6 px en 1,2 s (plus vifs pour un volant : il pique et remonte)
       const jt = this.petJoy != null ? R.time - this.petJoy : -1;
-      if (jt >= 0 && jt < 1.2 && R.mode !== "dead") py -= Math.round(Math.abs(Math.sin(jt / 0.4 * Math.PI)) * 6);
+      if (jt >= 0 && jt < 1.2 && R.mode !== "dead" && S.settings.fullEffects !== false) py -= Math.round(Math.abs(Math.sin(jt / 0.4 * Math.PI)) * 6);
       // Compagnon du duo derrière le héros (à distance, ou en marche) : le familier passe derrière lui, pas devant son visage.
       const back = this.partner && this.partnerX < x ? this.partnerX : x;
       this.pet.move(back - pf.cw - 4, py);
