@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3636) Avant la sortie : --crawl en RUSSE sur la partie d'une SEMAINE : 970 clics en 35 s, aucune erreur. Jeu inchangé.
 - 2026-12-01 (it. 3635) Fugitif : jamais champion. Un champion (long à abattre : 52 % de défaites) aurait filé presque toujours avec son butin épique.
   game.js : la file retire l'affixe Fugitif d'un champion ; le Défi des champions le change en Furieux en promouvant une élite ; un champion n'a pas de
   compte à rebours. Test (3 000 files, plus de 50 champions). npm test 465, fuzz 400 parties 0 bloquée, autotest 351/351.
