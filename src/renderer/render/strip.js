@@ -1734,6 +1734,9 @@ export class StripRenderer {
     }
     const frozen = R.mode === "fight" && R.frozen > 0;
     if (this.hero.el.classList.contains("frozen") !== frozen) { this.hero.el.classList.toggle("frozen", frozen); mark("frost"); }
+    // (it. 3554) Déferlement de 10 zones ou plus en cours : halo bleu derrière le héros (dégradé radial, pas de filtre ; les autres halos l'emportent)
+    const surging = (R.surge || 0) >= 10 && !!surgeHud(R, surgeGap(game.stats().surge));
+    if (this.hero.el.classList.contains("surging") !== surging) { this.hero.el.classList.toggle("surging", surging); mark("surge"); }
     if (this.pet) {
       const pf = this.pet.frames[0], moving = R.mode === "walk";
       this.pet.show(Math.floor(R.time * (moving ? 5 : 2)) % 2);

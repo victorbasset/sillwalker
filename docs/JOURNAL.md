@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3554) Bande : pendant un Déferlement de 10 zones ou plus, halo bleu derrière le héros (.actor.surging, dégradé radial comme les autres halos
+  d'état, sans filtre ni animation ; venin, malédiction, frénésie l'emportent). Vérifié en jeu (classe posée ; capture sans venin : halo discret).
+  npm test 451, autotest 351/351.
 - 2026-12-01 (it. 3553) Fiabilité de l'autotest après les deux contrôles instables corrigés cette nuit (it. 3509, 3525) : trois passages d'affilée,
   351/351 chaque fois (161, 171, 163 s). Jeu inchangé.
 - 2026-12-01 (it. 3552) Japonais : le Déferlement devient 快進撃 (« avancée fulgurante ») au lieu de 怒涛の進撃, qui commençait comme le nœud « Élan furieux »

@@ -500,6 +500,8 @@ button.primary { background: var(--accent); color: var(--panel); border-color: v
 .nugget i { position: absolute; left: 6px; top: 8px; width: 10px; height: 8px; background: #ffd34d; box-shadow: 0 0 0 2px #8a5a10, 0 0 10px 4px rgba(255, 211, 77, .7); }
 .star { pointer-events: auto; width: 26px; height: 26px; padding: 0; border: 0; background: none; box-shadow: none; cursor: pointer; }
 .star i { position: absolute; left: 7px; top: 7px; width: 12px; height: 12px; background: #fff6c8; box-shadow: 0 0 0 2px #ffd34d, 0 0 14px 6px rgba(255, 246, 200, .8), 22px -10px 0 -3px rgba(255, 246, 200, .6), 40px -18px 0 -4px rgba(255, 246, 200, .35); transform: rotate(45deg); }
+/* (it. 3554) Déferlement en cours (10 zones ou plus) : placé avant les autres halos, qui l'emportent */
+.actor.surging { background: radial-gradient(farthest-side, color-mix(in srgb, #7fd8ff 45%, transparent) 55%, transparent); }
 .actor.frenzy { background: radial-gradient(farthest-side, color-mix(in srgb, #ff4a4a 50%, transparent) 55%, transparent); }
 .actor.hawkeye { background: radial-gradient(farthest-side, color-mix(in srgb, #ff9f43 50%, transparent) 55%, transparent); }
 .actor.frenzy.hawkeye { background: radial-gradient(farthest-side, color-mix(in srgb, #ff4a4a 50%, transparent) 55%, transparent), radial-gradient(farthest-side, color-mix(in srgb, #ff9f43 50%, transparent) 55%, transparent); }
