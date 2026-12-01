@@ -3737,5 +3737,8 @@ export const KEYS = [
   "Ton familier se réjouit des grands moments : trois petits bonds pour un coffre, un jackpot, un record, un palier…",
   "Un objet forgé à +10 et un record de déferlement ont maintenant leur son.",
   "Forger un objet jusqu’à +10",
-  "Nouvelle sorte de quête : forger un objet jusqu’à +10. Et les +10 du « Maître de forge » sont maintenant fêtés et comptés pour le succès."
+  "Nouvelle sorte de quête : forger un objet jusqu’à +10. Et les +10 du « Maître de forge » sont maintenant fêtés et comptés pour le succès.",
+  "Fugitif",
+  "S’enfuit au bout de 15 s de combat ; vaincu à temps, il laisse un objet rare ou mieux et trois fois plus d’or.",
+  "Le Fugitif s’est échappé…"
 ];

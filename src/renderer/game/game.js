@@ -467,6 +467,11 @@ export class Game {
         if (R.minionT >= 1) { R.minionT -= 1; this.emit("minion", { dmg: hs.atk * hs.minion / 100 }); }
         if (m.hp <= 0) { this.killMonster(); return; }
       }
+      // (it. 3604) Fugitif : il se bat, mais s'enfuit s'il tient assez longtemps
+      if (m.affix === "fugitive" && m.fleeT > 0 && !m.goblin) {
+        m.fleeT -= dt;
+        if (m.fleeT <= 0) { this.monsterFlees(); return; }
+      }
       // Le gobelin doré ne se bat pas : il s'enfuit s'il survit assez longtemps.
       if (m.goblin) {
         m.fleeT -= dt;
@@ -1138,7 +1143,7 @@ export class Game {
     const Z = zoneDef(this.S.zone);
     const slot = boss ? { type: Z.boss, elite: false } : this.lineup()[Math.min(this.S.kills, this.lineup().length - 1)];
     const b = monsterBase(this.S.zone, boss, slot.type, slot.elite, !boss && slot.champion);
-    const mon = Object.assign(b, { type: slot.type, boss, elite: slot.elite, champion: !boss && !!slot.champion, goblin: !!slot.goblin, fleeT: slot.goblin ? GOBLIN.flee : 0,
+    const mon = Object.assign(b, { type: slot.type, boss, elite: slot.elite, champion: !boss && !!slot.champion, goblin: !!slot.goblin, fleeT: slot.goblin ? GOBLIN.flee : slot.elite && slot.affix === "fugitive" ? ELITE_AFFIXES.fugitive.flee : 0,
       max: b.hp, t: 0.7, dist: SPAWN_DIST, age: 0, burnT: 0, burnDps: 0, poisonT: 0, poisonStacks: 0,
       mech: boss ? bossMechanics(this.S.zone) : null, smashT: 6, shell: 0, affix: slot.affix || null,
       name: boss ? bossName(this.S.zone) : null, fem: boss && bossGender(this.S.zone) === "f", gender: boss ? bossGender(this.S.zone) : null });
@@ -1491,7 +1496,7 @@ export class Game {
   monsterFlees() {
     const S = this.S, R = this.R, m = R.mon;
     this.emit("flee", { mon: m });
-    this.log(tx("Le gobelin doré s’est enfui avec son or…"));
+    this.log(m.affix === "fugitive" ? tx("Le Fugitif s’est échappé…") : tx("Le gobelin doré s’est enfui avec son or…")); // (it. 3604)
     S.kills++;
     R.corpse = { mon: m, t: 0.45 };
     R.mon = null;

@@ -2607,5 +2607,8 @@ export default {
   3732: "Your pet cheers for the big moments: three little hops for a chest, a jackpot, a record, a milestone…",
   3733: "An item forged to +10 and a surge record now have their own sound.",
   3734: "Forge an item up to +10",
-  3735: "New kind of quest: forge an item up to +10. And the +10s of the “Master Smith” are now celebrated and count toward the achievement."
+  3735: "New kind of quest: forge an item up to +10. And the +10s of the “Master Smith” are now celebrated and count toward the achievement.",
+  3736: "Runaway",
+  3737: "Flees after 15 s of combat; beaten in time, it leaves a rare or better item and three times the gold.",
+  3738: "The Runaway got away…"
 };

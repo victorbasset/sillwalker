@@ -1388,6 +1388,18 @@ test("quête « forger jusqu’à +10 » (it. 3599) : après un premier +10 ; av
   h.autoForge(); assert.equal(w.plus, 10); assert.equal(got, 1); assert.equal(h.S.stats.forgeMax, 1);
 });
 
+test("Fugitif (it. 3604) : s’enfuit après 15 s de combat sans butin ; vaincu à temps, objet rare ou mieux", () => {
+  const g = new Game(freshState()); let fled = 0; g.on("flee", () => fled++);
+  g.R.lineup = [{ type: "slime", elite: true, champion: false, affix: "fugitive" }]; g.R.lineupZone = g.S.zone; g.S.kills = 0;
+  const m = g.makeMonster(false); assert.equal(m.affix, "fugitive"); assert.ok(m.fleeT > 14 && m.fleeT <= 15, "fleeT " + m.fleeT);
+  m.hp = m.max = 1e30; g.R.mon = m; g.R.mode = "fight";
+  for (let i = 0; i < 170 && fled === 0; i++) g.advance(0.1);
+  assert.equal(fled, 1, "enfui"); assert.equal(g.R.mon, null);
+  const h = new Game(freshState()); h.S.autoSell = {}; h.S.bag = []; const got = []; h.on("loot", ({ item, mon }) => { if (mon) got.push(item.r); });
+  const k = h.makeMonster(false); Object.assign(k, { elite: true, affix: "fugitive", fleeT: 15 }); h.R.mon = k; h.killMonster();
+  assert.ok(got.length === 1 && got[0] >= 2, "butin : " + got.join(","));
+});
+
 test("Fête des familiers (it. 3318) : expérience du familier ×10, seulement avec un familier qui peut encore monter", () => {
   const g = new Game(freshState()); const { EVENTS } = M_events_js;
   g.S.pets.owned.cat = { lvl: 1, xp: 0 }; g.S.pets.active = "cat";
@@ -2467,9 +2479,14 @@ test("quête « proie » : seule la bonne sorte d'élite compte, en jeu et penda
   g.R.mon = g.makeMonster(false); Object.assign(g.R.mon, { elite: true, affix: "elusive" }); g.killMonster();
   assert.equal(g.S.quests.slots[0].progress, 1, "élite fuyante vaincue");
   assert.ok(/Fuyant|Evasive/.test(M_quests_js.questText(g.S.quests.slots[0])), M_quests_js.questText(g.S.quests.slots[0]));
-  const h = new Game(freshState()); h.S.zone = 10;
-  h.S.quests.slots = [{ uid: 901, kind: "prey", type: "fast", goal: 1e9, progress: 0, reward: { gold: 1 } }];
-  h.applyOffline(8 * 3600); assert.ok(h.S.quests.slots[0].progress > 0, "hors ligne : " + h.S.quests.slots[0].progress);
+  // (it. 3604) la part d'une sorte pendant l'absence est arrondie au hasard (moins d'une élite par sorte à 15 sortes) : plusieurs absences
+  let off = 0;
+  for (let i = 0; i < 6 && !off; i++) {
+    const h = new Game(freshState()); h.S.zone = 10;
+    h.S.quests.slots = [{ uid: 901, kind: "prey", type: "fast", goal: 1e9, progress: 0, reward: { gold: 1 } }];
+    h.applyOffline(8 * 3600); off = h.S.quests.slots[0].progress;
+  }
+  assert.ok(off > 0, "hors ligne : " + off);
   const k = new Game(freshState()); k.S.quests.slots = [{ uid: 902, kind: "prey", type: "affixe_disparu", goal: 1, progress: 0, reward: { gold: 1 } }];
   k.ensureQuests(); assert.ok(k.S.quests.slots.every((q) => q.kind !== "prey" || ELITE_AFFIXES[q.type]), "sorte inconnue remplacée");
 });

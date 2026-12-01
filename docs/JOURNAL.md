@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3604) Contenu : 15e sorte d'élite, le FUGITIF (data.js fugitive : flee 15, minRarity 2, goldMul 3 ; game.js : fleeT à la création,
+  décompté pendant le combat, monsterFlees avec son propre message) : une course contre la montre ; il se bat, s'enfuit au bout de 15 s sans rien
+  laisser, vaincu à temps il paie bien. Test du Fugitif ; test « proie hors ligne » rendu indépendant du tirage (part d'une sorte < 1 élite à 15 sortes :
+  arrondi au hasard). Page du magasin (15 élites, 10 langues), checklist, README, Pour Victor. 10 langues. npm test 463, fuzz 1200 parties 0 bloquée,
+  stall-check 0 figée, lang-overflow all : aucun défaut, autotest 351/351.
 - 2026-12-01 (it. 3603) Bestiaire : pendant une Battue, « 🏹 Battue ×3 » à côté du titre (bestiary.js ; disparaît à la fin : eventEnd appelle changed()).
   Compte à rebours essayé puis retiré : le panneau ne se redessine que sur « change », il restait figé. Capture fr et ja. npm test 462 ; autotest
   350/351 (« proie en meute », échec isolé déjà vu le 28/11) puis 351/351.
