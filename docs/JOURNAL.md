@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3593) Son : record de déferlement battu (fin de la série) joue le son des grands paliers (sound.js, surgeEnd record) ; avant, bannière
+  dorée muette. npm test 461, autotest 351/351.
 - 2026-12-01 (it. 3592) Son : objet forgé à +10 (sound.js forgeMax : deux coups d'enclume clairs, puis un accord do-mi-sol-do montant) ; ajouté au rendu
   hors ligne de l'autotest (« son : tous les sons » ok). npm test 461, autotest 351/351.
 - 2026-12-01 (it. 3591) REVUE GÉNÉRALE. Perf (copie neuve de dev-data) : bande 19,5 %, panneau 19,1 %, mini 5,4 %, icône 0,5 % (stable). simulate.js 12 h :

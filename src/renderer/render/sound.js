@@ -629,6 +629,7 @@ export class Sound {
     game.on("killStep", () => this.play("level")); // (it. 3464) victoire ronde
     game.on("streak", ({ n }) => this.play(n >= 100 ? "level" : "champion")); // (it. 3406) palier d'une série de victoires
     game.on("forgeMax", () => this.play("forgeMax")); // (it. 3592)
+    game.on("surgeEnd", ({ record }) => { if (record) this.play("surge", 25); }); // (it. 3593) record de déferlement battu : le son des grands paliers
     game.on("surge", ({ n }) => this.play("surge", n)); // (it. 3490) déferlement ; (it. 3527) son propre
     game.on("caughtUp", () => this.play("level")); // (it. 3498) course précédente rattrapée
     game.on("goldStep", () => this.play("level")); // (it. 3516) or total : puissance de 10
