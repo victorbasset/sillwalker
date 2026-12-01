@@ -542,7 +542,7 @@ export class Sound {
     // il reste quand aucune pièce n'est animée (mode mini, effets réduits, bande cachée).
     // (it. 1649) Poupouce : la pluie de pièces d'un champion (avant : celle d'un monstre ordinaire)
     // (it. 3426) les pièces montent d'un demi-ton par tranche de 10 victoires d'affilée (une octave au plus)
-    game.on("kill", ({ mon }) => { if (performance.now() - (this.inT || 0) > 3000) this.coin(mon.boss ? 5 : mon.champion || mon.poupouce || mon.affix === "lavish" ? 4 : mon.elite ? 3 : 1, Math.floor(((game.R && game.R.winStreak) || 0) / 10)); if (mon.boss) this.play("boss"); else if (mon.champion) this.play("champion"); });
+    game.on("kill", ({ mon }) => { if (performance.now() - (this.inT || 0) > 3000) this.coin(mon.boss ? 5 : mon.champion || mon.poupouce || mon.affix === "lavish" || mon.affix === "fugitive" ? 4 : mon.elite ? 3 : 1, Math.floor(((game.R && game.R.winStreak) || 0) / 10)); if (mon.boss) this.play("boss"); else if (mon.champion || mon.affix === "fugitive") this.play("champion"); }); // (it. 3633) Fugitif attrapé à temps : la fanfare des champions
     game.on("coinIn", ({ big }) => this.coinIn(big));
     // Moments qui n'avaient pas de son (suite de la demande C) ; les plus fréquents sont limités dans le temps.
     const on = (ev, ms, fn) => game.on(ev, (p) => { if (this.enabled && this.ensure() && this.throttle("ev-" + ev, ms)) fn(p); });
