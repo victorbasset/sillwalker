@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3594) Sortie de ce soir : construction à blanc (itch-push.sh --dry-run, version encore 0.1.15) : Windows, Linux, Mac signée ok ; essai de
+  l'AppImage 30 s : ok (2 monstres vaincus) ; rien envoyé. Dossier temporaire de l'AppImage (laissé par le mode à blanc) supprimé. Tous les événements
+  fêtés par une bannière ont un son (vérifié ; manquent seulement des pertes et des moments à cinématique).
 - 2026-12-01 (it. 3593) Son : record de déferlement battu (fin de la série) joue le son des grands paliers (sound.js, surgeEnd record) ; avant, bannière
   dorée muette. npm test 461, autotest 351/351.
 - 2026-12-01 (it. 3592) Son : objet forgé à +10 (sound.js forgeMax : deux coups d'enclume clairs, puis un accord do-mi-sol-do montant) ; ajouté au rendu
