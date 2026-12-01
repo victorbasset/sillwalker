@@ -2640,5 +2640,6 @@ export default {
   3765: "Zmiażdżony!",
   3766: "Unicestwiony!",
   3767: "Zmiażdżone potwory",
-  3768: "Unicestwione potwory"
+  3768: "Unicestwione potwory",
+  3769: "Burzyciel (1000 zmiażdżonych potworów)"
 };

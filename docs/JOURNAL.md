@@ -5,6 +5,12 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3653) 86e succès, « Démolisseur (1 000 monstres pulvérisés) » (SMASH_1000, stats.smashes ; ≈ une journée de jeu), progression,
+  test, icône (achicons s:c_bolt), steam/achievements.md, checklist, README, Pour Victor (section 0.1.17), 10 langues (es et ru raccourcis).
+  lang-overflow : Statistiques > Succès défilait à 1920 px en espagnol (32 px : une rangée de trois lignes). Raccourcir deux noms ne suffisait pas
+  (et l'un est cité dans une édition publiée : annulé) ; la progression « (0 / 1 000) » écrite en ligne est maintenant réservée aux succès presque
+  obtenus à TOUTES les largeurs (avant : seulement sous 1855 px, it. 3442) ; elle reste dans la bulle (it. 3393). lang-overflow all : aucun
+  défaut ; npm test 467, autotest 351/351.
 - 2026-12-01 (it. 3652) Son du coup démesuré (sound.js) : « pulvérisé » = choc sourd et souffle (0,6 s au plus souvent), « anéanti » = choc plus grave,
   souffle long, trois notes qui descendent ; rendus par l'autotest (« son : tous les sons »). Il a attrapé NOTES.G4 inexistant (valeur non finie) :
   392 Hz écrit en clair. npm test 466, autotest 351/351.

@@ -115,6 +115,8 @@ export const ACHIEVEMENTS = [
   { id: "HEXER_25",        name: "Briseur de maléfices (25 maléfiques)", test: (S) => affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.hexer) >= 25 }, // (it. 3355)
   { id: "LAVISH_25",       name: "Chasseur de Prodigues (25 prodigues)", test: (S) => affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.lavish) >= 25 }, // (it. 3547)
   { id: "FUGITIVE_25",     name: "Rattrapeur (25 fugitifs attrapés)", test: (S) => affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.fugitive) >= 25 }, // (it. 3613)
+  // (it. 3653) coup démesuré (≥ 10 fois les PV max) : ≈ 600 en 12 h de jeu, un objectif d'une journée
+  { id: "SMASH_1000",      name: "Démolisseur (1 000 monstres pulvérisés)", test: (S) => (+(S.stats && S.stats.smashes) || 0) >= 1000 },
   { id: "POWERS_ALL",      name: "Tous les pouvoirs légendaires", test: (S) => Object.keys(S.powersSeen || {}).length >= POWERS.length },
   { id: "POTIONS_50",      name: "Alchimiste (50 potions bues)", test: (S) => (S.stats.potionsUsed || 0) >= 50 },
   { id: "UNLOCK_FIRST",    name: "Premier déblocage", test: (S) => Object.keys(S.unlocks || {}).length >= 1 },
@@ -155,6 +157,7 @@ export const ACH_PROGRESS = {
   RELENTLESS_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.relentless)), 25],
   LAVISH_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.lavish)), 25],
   FUGITIVE_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.fugitive)), 25],
+  SMASH_1000: (S) => [Math.min(1000, +(S.stats && S.stats.smashes) || 0), 1000],
   HEXER_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.hexer)), 25],
   ELITES_ALL: (S) => [affixesSeenCount(S), Object.keys(ELITE_AFFIXES).length],
   HEROES_10: (S) => [(S.classesUnlocked || []).length, 10],

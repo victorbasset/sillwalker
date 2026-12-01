@@ -1412,6 +1412,12 @@ test("coup démesuré (it. 3650) : pulvérisé à ≥ 10 fois les PV max, anéan
   assert.equal(bs, 0, "un boss n'est jamais pulvérisé"); assert.ok(!b.S.stats.smashes);
 });
 
+test("succès Démolisseur (it. 3653) : 1 000 monstres pulvérisés", () => {
+  const S = freshState(); S.stats.smashes = 999;
+  assert.ok(!reachedAchievements(S).includes("SMASH_1000")); assert.deepEqual(ACH_PROGRESS.SMASH_1000(S), [999, 1000]);
+  S.stats.smashes = 1000; assert.ok(reachedAchievements(S).includes("SMASH_1000"));
+});
+
 test("succès Rattrapeur (it. 3613) : 25 Fugitifs vaincus (une fuite ne compte pas)", () => {
   const S = freshState(); (S.stats.affixesSeen ||= {}).fugitive = 24;
   assert.ok(!reachedAchievements(S).includes("FUGITIVE_25")); assert.deepEqual(ACH_PROGRESS.FUGITIVE_25(S), [24, 25]);

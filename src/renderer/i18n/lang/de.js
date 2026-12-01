@@ -2640,5 +2640,6 @@ export default {
   3765: "Zermalmt!",
   3766: "Ausgelöscht!",
   3767: "Zermalmte Monster",
-  3768: "Ausgelöschte Monster"
+  3768: "Ausgelöschte Monster",
+  3769: "Abrissbirne (1.000 zermalmte Monster)"
 };

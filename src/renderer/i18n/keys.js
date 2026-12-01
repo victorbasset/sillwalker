@@ -3770,5 +3770,6 @@ export const KEYS = [
   "Pulvérisé !",
   "Anéanti !",
   "Monstres pulvérisés",
-  "Monstres anéantis"
+  "Monstres anéantis",
+  "Démolisseur (1 000 monstres pulvérisés)"
 ];

@@ -6,7 +6,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 ## Prochaine version 0.1.17 (en préparation)
 
-- Rien pour l'instant.
+- Combat : coup démesuré (« Pulvérisé ! » à 10 fois les PV max, « Anéanti ! » à 100 fois : le monstre est projeté, avec son choc) ;
+  86e succès, Démolisseur (1 000 monstres pulvérisés).
+- Steam (si déjà saisi) : créer le succès SMASH_1000 (86 succès) et téléverser son icône.
 
 ## Version 0.1.16 (envoyée le 01/12 vers 17 h 48, it. 3648, devlog https://victor-basset.itch.io/sillwalker/devlog/1823057)
 
@@ -527,7 +529,7 @@ Détail : `docs/MONSTRES-VIVANTS.md`. Vidéo envoyée le 17/11 vers 4 h 30 (zone
   11 sortes d'élites (le Colossal, it. 1617) et 19 sortes de quêtes (it. 1375, 1382, 1406, 1452 et 1617).
 - **Succès** : déclarer `CHAMPIONS_25` « Fléau des champions » (it. 1266) et `EXPLOSIVE_25` « Démineur (25 explosifs) »
   (it. 1395), `CHESTS_50` « Pilleur de coffres (50 coffres) » (it. 1430), `POUPOUCE` « Poupouce ?! » (it. 1576), `COLOSSAL_25` « Tombeur de colosses (25 colossaux) » (it. 1622), chacun avec ses deux icônes (`steam/achievement-icons/`) ; renommer `BLESSINGS_ALL` en « Toutes les bénédictions du jour » (était « Dix jours bénis », it. 1293).
-  Liste complète : `steam/achievements.md` (85 succès).
+  Liste complète : `steam/achievements.md` (86 succès).
 
 ## Version 0.1.4 (sortie le 15/11)
 

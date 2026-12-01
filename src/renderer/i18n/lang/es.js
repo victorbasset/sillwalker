@@ -2640,5 +2640,6 @@ export default {
   3765: "¡Pulverizado!",
   3766: "¡Aniquilado!",
   3767: "Monstruos pulverizados",
-  3768: "Monstruos aniquilados"
+  3768: "Monstruos aniquilados",
+  3769: "Demoledor (1000 pulverizados)"
 };

@@ -1685,7 +1685,8 @@ input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 12p
 @container panel (max-width: 1334px) { .achlist { grid-template-columns: repeat(auto-fill, minmax(164px, 1fr)); font-size: 12px; gap: 1px 8px; } }
 /* (it. 3393) 76 succès : sous 1334 px de panneau, la progression « (3 553 / 10 k) » seulement pour les trois presque obtenus (les autres en
    bulle) : elle faisait passer les noms sur deux lignes (pl, partie d'une heure, 11 px de défilement) */
-@container panel (max-width: 1855px) { .achlist li:not(.near) .achp { display: none; } } /* (it. 3442) jusqu'à 1855 px : 79 succès, pl à 1600 px défilait de 13 px */
+/* (it. 3653) à toutes les largeurs : 86 succès, l'espagnol défilait de 32 px à 1920 px ; la progression reste dans la bulle (it. 3393) */
+.achlist li:not(.near) .achp { display: none; } /* (it. 3442) jusqu'à 1855 px : 79 succès, pl à 1600 px défilait de 13 px */
 /* Mode mini : icône du sort lancé, au-dessus du héros. */
 #mini .minispell { position: absolute; left: 0; top: 0; width: 18px; height: 18px; image-rendering: pixelated; pointer-events: none; }
 .spellbox h2 .spellbook .toggle, .spellbox h2 .spellbook .linkbtn { display: inline-flex; margin: 0; font-size: 12px; width: auto; }

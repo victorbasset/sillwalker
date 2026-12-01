@@ -2640,5 +2640,6 @@ export default {
   3765: "Smashed!",
   3766: "Annihilated!",
   3767: "Monsters smashed",
-  3768: "Monsters annihilated"
+  3768: "Monsters annihilated",
+  3769: "Wrecker (1,000 monsters smashed)"
 };
