@@ -1605,7 +1605,10 @@ export class StripRenderer {
         arrive = (1 - e) * Math.max(0, this.W + 30 - this.fightX(k + 1));
         if (p >= 1 || fighting) a.arriveDelay = null;
       }
-      a.move(arrive + this.fightX(k + 1) + (fighting && this.monHit > 0 ? 3 : 0) + (life ? life.dx * (a.act ?? 1) * (a.brave ? 1.3 : 1) : 0) + (pose ? pose.dx : 0) + rdx - (fighting ? 0 : 9 * (a.eager || 0)), this.monY(a, bob) + (life ? life.dy : 0) + (pose ? pose.dy : 0) + answer + rdy);
+      a.move(arrive + this.fightX(k + 1) + (fighting && this.monHit > 0 ? 3 : 0) + (life ? life.dx * (a.act ?? 1) * (a.brave ? 1.3 : 1) : 0) + (pose ? pose.dx : 0) + rdx - (fighting ? 0 : 9 * (a.eager || 0)), fighting ? this.monY(a, bob) + (life ? life.dy : 0) + (pose ? pose.dy : 0) + answer + rdy
+        // (it. 3595) en attente : jamais au-dessus de la rangée d'informations (croisière des volants + geste + réactions s'additionnaient :
+        // jusqu'à 8 px dessus, contrôle de l'autotest instable, it. 3580) ; + 9 : le cadre du dessin dépasse de 3 à 6 px au-dessus de sa position
+        : Math.max(a.nature === "fly" ? HUD_H + 9 : 0, this.monY(a, bob) + (life ? life.dy : 0) + (pose ? pose.dy : 0) + answer + rdy));
       // (it. 1857) spectre intangible : à demi effacé tant que les coups le traversent
       if (fighting || a.phased) { const ph = !!(fighting && R.mon.phaseT > 0); if (a.phased !== ph) { a.phased = ph; a.alpha(ph ? 0.375 : 1); } }
       // (it. 1929) les spectres qui attendent s'estompent et reviennent lentement (entre 75 et 100 %, par huitièmes :

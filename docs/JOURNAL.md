@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3595) Bande : les volants en attente ne passent plus sur la rangée d'informations. Le contrôle instable de l'it. 3580, rejoué 20 fois par
+  mise en scène : 7 échecs sur 20 (jusqu'à 18 px pour 26 ; marge normale 1 px). Croisière des volants (≈ −16 px), geste (−6) et réactions s'additionnaient
+  sans plafond ; le cadre du dessin dépasse en plus de 3 à 6 px au-dessus de sa position. strip.js : y d'un volant en attente borné à HUD_H + 9. Rejoué
+  40 fois : 0 échec ; autotest « un volant au plus haut… » 33 / 26 (marge 7 px). npm test 461, autotest 351/351. Idée P3 de l'it. 3580 close.
 - 2026-12-01 (it. 3594) Sortie de ce soir : construction à blanc (itch-push.sh --dry-run, version encore 0.1.15) : Windows, Linux, Mac signée ok ; essai de
   l'AppImage 30 s : ok (2 monstres vaincus) ; rien envoyé. Dossier temporaire de l'AppImage (laissé par le mode à blanc) supprimé. Tous les événements
   fêtés par une bannière ont un son (vérifié ; manquent seulement des pertes et des moments à cinématique).
@@ -10829,7 +10833,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P3 (it. 3580) Autotest « un volant au plus haut ne touche pas la rangée d'informations » : échoué une fois (24 / 26 px), réussi au passage suivant.
+- CLOS (it. 3595 : y des volants borné, 40 mesures sans échec) P3 (it. 3580) Autotest « un volant au plus haut ne touche pas la rangée d'informations » : échoué une fois (24 / 26 px), réussi au passage suivant.
   S'il revient : rejouer le contrôle 30 fois par --stage (SELFTEST_TIMES) et relever ce qui fait monter la chauve-souris de 2 px (climat de la zone, arrivée ?).
 - P3 (it. 3575) Prix des objets du Marchand dérisoires dès le milieu de partie (linéaires en niveau, l'or est exponentiel) : le choix d'acheter n'en est
   plus un. Piste douce : afficher le prix en « gratuit / x % de ton or » plutôt que de le rendre cher ; ou un étal « de prestige » plus cher et meilleur.
