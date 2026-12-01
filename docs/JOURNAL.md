@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3656) Après les nouvelles données sauvegardées (stats.smashes, annihilations) : save-fuzz dev-data 1 288 corruptions, FUZZ_BASE=semaine
+  1 295, toutes « ok ». Jeu inchangé.
 - 2026-12-01 (it. 3655) Mode mini : un monstre anéanti (≥ 100 fois ses PV) s'annonce aussi par un moment « 💥 Anéanti ! » (file des moments).
   Capture mini fr, de, ru (ru : la file montrait un autre moment au même instant). npm test 467, autotest 351/351.
 - 2026-12-01 (it. 3654) « Quoi de neuf » 259 (coup démesuré, succès Démolisseur), 10 langues, libellés cités tels que traduits ; lang-overflow all :
