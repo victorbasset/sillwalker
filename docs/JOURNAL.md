@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3624) Tour de sûreté avant la sortie : --crawl sur la partie de FIN de partie : 695 clics en 29 s, aucune erreur ; FUZZ_BASE=fin save-fuzz :
+  ok balayage (1246 corruptions). Jeu inchangé.
 - 2026-12-01 (it. 3623) « Quoi de neuf » 254 (retour d'expédition fêté ; réplique du héros face au Fugitif), 10 langues ; lang-overflow all : aucun défaut.
   npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3622) Familiers : le retour d'une expédition est fêté sur la bande (juice.js : « 🐾 <familier> revient d'expédition : +X or ! » et pièces ; une
