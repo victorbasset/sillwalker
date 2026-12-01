@@ -2622,5 +2622,6 @@ export default {
   3747: "Nächstes Mal schlage ich schneller zu.",
   3748: "{0} ist von einer Expedition zurück: +{1} Gold!",
   3749: "Die Rückkehr eines Begleiters von einer Expedition wird auf der Leiste gefeiert, mit seinem Gold als Münzregen.",
-  3750: "Dein Held hat etwas zu sagen, wenn ihm ein Flüchtiger durch die Finger schlüpft."
+  3750: "Dein Held hat etwas zu sagen, wenn ihm ein Flüchtiger durch die Finger schlüpft.",
+  3751: "Gegen einen Flüchtigen zeigt eine schmale Leiste über seinem Leben, wie viel Zeit dir bleibt, bevor er abhaut."
 };

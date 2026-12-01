@@ -2622,5 +2622,6 @@ export default {
   3747: "Następnym razem uderzę szybciej.",
   3748: "{0} wraca z wyprawy: +{1} złota!",
   3749: "Powrót pupila z wyprawy jest świętowany na pasku, a jego złoto sypie się deszczem monet.",
-  3750: "Twój bohater ma coś do powiedzenia, gdy Zbiegły prześlizgnie mu się przez palce."
+  3750: "Twój bohater ma coś do powiedzenia, gdy Zbiegły prześlizgnie mu się przez palce.",
+  3751: "Przy Zbiegłym cienki pasek nad jego zdrowiem pokazuje, ile czasu zostało, zanim ucieknie."
 };

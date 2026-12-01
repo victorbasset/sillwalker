@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3628) « Quoi de neuf » 255 (jauge du Fugitif), 10 langues ; halo du Déferlement vérifié : dégradé fixe, sans animation (rien à adapter pour
+  les effets réduits ni pour la performance). lang-overflow all : aucun défaut. npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3627) Accessibilité : la joie du familier (it. 3597) respecte « Effets complets » décoché, donc aussi « réduire les animations » du système
   (app.js le décoche). Vérifié par mise en scène : trois bonds avec effets, aucun sans. npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3626) Bande : pendant le combat contre un Fugitif, une fine jauge cyan au-dessus de sa vie montre le temps qui lui reste avant de filer
