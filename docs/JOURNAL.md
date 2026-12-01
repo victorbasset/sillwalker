@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3619) Fin de partie après les ajouts de la journée : simulate.js 168 h guerrier : record 350 (dernières courses 350 / 349 / 350, 6 158 éclats),
+  identique au repère (350, mur de l'écho de la zone 350) ; aucune erreur. Jeu inchangé.
 - 2026-12-01 (it. 3618) « Quoi de neuf » 253 (les fuyards détalent), 10 langues ; lang-overflow all : aucun défaut. npm test 464, autotest 351/351.
 - 2026-12-01 (it. 3617) Mode mini : une fuite file aussi vers la droite en s'effaçant (game.js monsterFlees : R.corpse.fled ; mini.js +50 px). Vérifié par mise
   en scène (54 → 90 px, opacité 1 → 0,25). npm test 464, autotest 351/351.
