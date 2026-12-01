@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3569) « Quoi de neuf » 242 (record de déferlement fêté), 10 langues (Journal et Mode mini repris tels que traduits) ; lang-overflow all :
+  aucun défaut.
 - 2026-12-01 (it. 3568) Record de déferlement : aussi une ligne au Journal (game.js surgeEnd) et un moment en mode mini (mini.js, « 🏆 … ») ; même texte que la
   bannière. Test étendu (une ligne au Journal ; le Journal des tests est en anglais). Capture du mode mini fr et de (deux lignes, comme les autres moments).
   npm test 456, autotest 351/351.

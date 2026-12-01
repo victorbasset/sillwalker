@@ -2582,5 +2582,6 @@ export default {
   3707: "Galgo",
   3708: "Corre sem nunca se cansar: suas avalanches duram mais.",
   3709: "Novo mascote, o “Galgo”: cada nível dá mais prazo para prolongar uma avalanche e acelera o passo do seu herói.",
-  3710: "Recorde de avalanche: {n} zona seguida!|Recorde de avalanche: {n} zonas seguidas!"
+  3710: "Recorde de avalanche: {n} zona seguida!|Recorde de avalanche: {n} zonas seguidas!",
+  3711: "Bater seu recorde de avalanche é celebrado: faixa dourada no fim da série, linha no Diário e momento no modo mini."
 };

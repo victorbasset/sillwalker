@@ -2582,5 +2582,6 @@ export default {
   3707: "Greyhound",
   3708: "It runs and never tires: your surges last longer.",
   3709: "New pet, the “Greyhound”: each level gives more time to extend a surge and speeds up your hero’s step.",
-  3710: "Surge record: {n} zone in a row!|Surge record: {n} zones in a row!"
+  3710: "Surge record: {n} zone in a row!|Surge record: {n} zones in a row!",
+  3711: "Beating your surge record is celebrated: a golden banner when the run ends, a line in the Log and a moment in mini mode."
 };

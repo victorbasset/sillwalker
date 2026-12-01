@@ -2582,5 +2582,6 @@ export default {
   3707: "Windhund",
   3708: "Er rennt und wird nie müde: Deine Sturmläufe halten länger.",
   3709: "Neuer Begleiter, der „Windhund“: Jede Stufe gibt mehr Zeit, einen Sturmlauf zu verlängern, und beschleunigt den Schritt deines Helden.",
-  3710: "Sturmlauf-Rekord: {n} Zone am Stück!|Sturmlauf-Rekord: {n} Zonen am Stück!"
+  3710: "Sturmlauf-Rekord: {n} Zone am Stück!|Sturmlauf-Rekord: {n} Zonen am Stück!",
+  3711: "Deinen Sturmlauf-Rekord zu brechen wird gefeiert: goldenes Banner am Ende der Serie, Zeile im Protokoll und Moment im Mini-Modus."
 };
