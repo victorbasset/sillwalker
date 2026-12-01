@@ -2626,5 +2626,6 @@ export default {
   3751: "Gegen einen Flüchtigen zeigt eine schmale Leiste über seinem Leben, wie viel Zeit dir bleibt, bevor er abhaut.",
   3752: "Erwischte Flüchtige",
   3753: "Einen Flüchtigen rechtzeitig zu erwischen spielt eine Fanfare, und Statistiken zählt die erwischten Flüchtigen.",
-  3754: "Am Sturzbachtag zeigt der Sturmlauf-Zähler eine Welle 🌊 statt des Blitzes."
+  3754: "Am Sturzbachtag zeigt der Sturmlauf-Zähler eine Welle 🌊 statt des Blitzes.",
+  3755: "Am Ende eines seltenen Ereignisses erscheint seine Bilanz (besiegte Monster, Gold, Gegenstände …) jetzt auch auf der Leiste, nicht nur im Protokoll."
 };

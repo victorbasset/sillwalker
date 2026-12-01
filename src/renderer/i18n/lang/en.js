@@ -2626,5 +2626,6 @@ export default {
   3751: "Against a Runaway, a thin gauge above its health shows how much time you have left before it bolts.",
   3752: "Runaways caught",
   3753: "Catching a Runaway in time plays a fanfare, and Statistics count the Runaways caught.",
-  3754: "On Torrent Day, the surge counter shows a wave 🌊 instead of the lightning bolt."
+  3754: "On Torrent Day, the surge counter shows a wave 🌊 instead of the lightning bolt.",
+  3755: "When a rare event ends, its summary (monsters defeated, gold, items…) now also shows on the strip, not just in the Log."
 };

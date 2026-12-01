@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3644) « Quoi de neuf » 258 (bilan des événements rares sur la bande), 10 langues ; lang-overflow all : aucun défaut. npm test 465,
+  autotest 351/351.
 - 2026-12-01 (it. 3643) Événements rares : à leur fin, le bilan (avant : Journal seulement) s'affiche aussi en petite bannière de leur couleur (game.js eventEnd
   porte report ; juice.js). Capture fr et de (« Battue · bilan : 12 monstres vaincus, 24 victoires de plus au Bestiaire »). npm test 465, autotest 351/351.
 - 2026-12-01 (it. 3642) Chiffres avant la sortie : le jeu compte 23 événements rares, 15 élites, 27 quêtes, 85 succès, 29 familiers, 33 pouvoirs, 23 bénédictions ;

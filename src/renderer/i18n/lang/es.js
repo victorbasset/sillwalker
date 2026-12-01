@@ -2626,5 +2626,6 @@ export default {
   3751: "Contra un Fugitivo, una fina barra sobre su vida muestra el tiempo que te queda antes de que huya.",
   3752: "Fugitivos atrapados",
   3753: "Atrapar a un Fugitivo a tiempo hace sonar una fanfarria, y las Estadísticas cuentan los fugitivos atrapados.",
-  3754: "El Día del torrente, el contador de la racha arrolladora muestra una ola 🌊 en lugar del rayo."
+  3754: "El Día del torrente, el contador de la racha arrolladora muestra una ola 🌊 en lugar del rayo.",
+  3755: "Al terminar un evento raro, su resumen (monstruos vencidos, oro, objetos…) también aparece en la franja, no solo en el Diario."
 };
