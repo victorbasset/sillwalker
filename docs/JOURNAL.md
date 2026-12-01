@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-01 (it. 3592) Son : objet forgé à +10 (sound.js forgeMax : deux coups d'enclume clairs, puis un accord do-mi-sol-do montant) ; ajouté au rendu
+  hors ligne de l'autotest (« son : tous les sons » ok). npm test 461, autotest 351/351.
 - 2026-12-01 (it. 3591) REVUE GÉNÉRALE. Perf (copie neuve de dev-data) : bande 19,5 %, panneau 19,1 %, mini 5,4 %, icône 0,5 % (stable). simulate.js 12 h :
   prêtresse 71, gladiateur 65, danseur de lames 71 ; aucune erreur. Captures du Bestiaire à 1280 px en français, coréen, russe : rien de coupé. --crawl sur une copie : 570 clics en 22 s, aucune erreur.
 - 2026-12-01 (it. 3590) Robustesse après stats.forgeMax (nouvelle donnée sauvegardée) et le Jour du torrent : save-fuzz : ok balayage (1288 corruptions) ;

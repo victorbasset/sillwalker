@@ -446,6 +446,9 @@ export class Sound {
       case "surge": { const big = extra >= 25; this.noise(0, big ? 0.5 : 0.35, 0.12, 900, 0.8); this.noise(0.12, big ? 0.4 : 0.25, 0.1, 2400, 0.8);
         [NOTES.E5, NOTES.A5, NOTES.E6].concat(big ? [NOTES.G6] : []).forEach((f, i) => this.tone(f, 0.18 + i * 0.06, 0.16, "triangle", 0.24, 0.15)); break; }
       case "boss": this.tone(110, 0, 0.35, "sawtooth", 0.35, 0.4); this.noise(0, 0.2, 0.3); break;
+      // (it. 3592) objet forgé à +10 : deux coups d'enclume clairs, puis un accord qui monte
+      case "forgeMax": [0, 0.16].forEach((t) => { this.noise(t, 0.06, 0.18, 3500, 0.6); this.tone(NOTES.C6, t, 0.12, "square", 0.12, 0.3); });
+        [NOTES.C5, NOTES.E5, NOTES.G5, NOTES.C6].forEach((f, i) => this.tone(f, 0.34 + i * 0.07, 0.22, "triangle", 0.22, 0.2)); break;
       // (it. 1290) champion vaincu : petite fanfare montante (trois notes, plus douce que le boss et le légendaire)
       case "champion": [NOTES.G5, NOTES.C6, NOTES.E6].forEach((f, i) => this.tone(f, i * 0.09, 0.18, "triangle", 0.26)); break;
       case "smash": this.tone(80, 0, 0.3, "square", 0.4, 0.5); this.noise(0, 0.15, 0.35); break;
@@ -625,6 +628,7 @@ export class Sound {
     game.on("hitRecord", () => this.play("level")); // (it. 3409) record de coup
     game.on("killStep", () => this.play("level")); // (it. 3464) victoire ronde
     game.on("streak", ({ n }) => this.play(n >= 100 ? "level" : "champion")); // (it. 3406) palier d'une série de victoires
+    game.on("forgeMax", () => this.play("forgeMax")); // (it. 3592)
     game.on("surge", ({ n }) => this.play("surge", n)); // (it. 3490) déferlement ; (it. 3527) son propre
     game.on("caughtUp", () => this.play("level")); // (it. 3498) course précédente rattrapée
     game.on("goldStep", () => this.play("level")); // (it. 3516) or total : puissance de 10
