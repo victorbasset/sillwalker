@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3721) REVUE GÉNÉRALE : perf:linux bande 19,2 %, panneau 19,2 %, mini 5,0 %, icône 0,8 % (stables). fight-odds 12 h guerrier 1/2/3 après
+  la quête qui favorise une sorte d'élite (it. 3720) : défaites normaux 0 %, élites 31 %, champions 44 %, boss 57 % (repère it. 2874 : 0 / 31 / 46 / 57) ;
+  par sorte, colosse 57 % → envoûteur 11 %, comme avant. Jeu inchangé.
 - 2026-12-02 (it. 3720) Quête « Vaincre N élites X » (prey) : 102-155 min en moyenne et des quêtes non finies depuis plus de 4 h (quest-pace 12 h). La
   sorte demandée est tirée trois fois plus souvent parmi les élites tant que la quête attend (game.js pickAffix, PREY_QUEST_BOOST = 3 ; le nombre
   d'élites ne change pas) : 52 min, 10 tirées / 10 accomplies. Test (part ≈ 3/17, retour à la normale, sorte inconnue tolérée). fuzz FUZZ_DAYMOD=all
