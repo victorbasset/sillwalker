@@ -3985,6 +3985,15 @@ test("panoplie jamais complétée : les pièces du sac qui couvrent les 4 emplac
   const f = g.setFinisher();
   assert.ok(f && f.set === "wind" && f.items.length === 4, JSON.stringify(f && f.items.map((i) => i.slot)));
   assert.ok(g.todoNow().some((t) => t.id === "setFinish" && t.n === 4));
+  // (it. 3760) parmi les premières lignes (après les quêtes et l'amélioration d'équipement) : le résumé d'absence n'en garde que 8 (it. 3759)
+  // des œufs à faire éclore (Ménagerie) : dans l'ancien ordre, cette ligne passait avant la panoplie
+  const keepU = { ...g.S.unlocks }, keepEggs = g.S.pets.eggs, keepTabs = g.S.tabsOpen;
+  g.S.unlocks.menagerie = true; g.S.pets.eggs = 2; g.S.tabsOpen = { ...(g.S.tabsOpen || {}), pets: true };
+  const order = g.todoNow().map((t) => t.id), at = order.indexOf("setFinish");
+  g.S.unlocks = keepU; g.S.pets.eggs = keepEggs; g.S.tabsOpen = keepTabs;
+  assert.ok(order.length > at + 1, "d'autres lignes présentes : " + order.join(" "));
+  // (le tri de todoNow met toujours en tête sac, quêtes et déblocage)
+  assert.ok(at >= 0 && order.slice(0, at).every((id) => ["bagUp", "bagFull", "quests", "unlock", "upgrade"].includes(id)), order.join(" "));
   // (it. 1007) équipement porté plus fort : remis aussitôt après la complétion (le bonus reste)
   const strong = {}; for (const sl of ["helm", "boots", "gloves", "ring"]) { const it = g.newItem(4); it.slot = sl; it.set = null; it.st = { atk: 1e6, hp: 1e6 }; g.S.equip[sl] = it; strong[sl] = it.id; }
   g.invalidateStats();

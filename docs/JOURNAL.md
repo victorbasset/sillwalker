@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3760) Test : « Compléter la panoplie » passe avant les œufs à faire éclore dans « À faire » (seules les lignes que le tri met en tête la
+  précèdent). Validé sur l'ancien game.js (échec : « upgrade eggs setFinish ») ; deux pièges du test : todoNow écarte les onglets fermés (tabsOpen)
+  et trie sac, quêtes et déblocage en tête. game.js restauré à l'identique. npm test 484.
 - 2026-12-02 (it. 3759) « Quoi de neuf » 275 (aurore dans le ciel, son de la cible de quête, trouvailles du Grand intendant), 10 langues. Autotest :
   échec intermittent « retour d'absence : pièce qui complète une panoplie » (puis réussi au passage suivant) : « Compléter la panoplie » était 15e
   sur 17 dans « À faire » et le résumé d'absence (8 lignes au plus) la perdait ; remontée juste après l'amélioration d'équipement (game.js todoNow).
