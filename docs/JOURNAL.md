@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3734) 24e événement rare, l'« Aurore chatoyante » (30 s : un monstre ordinaire sur dix devient chatoyant, jamais une élite, un
+  gobelin ni Poupouce ; la file le montre) : arpège scintillant, réplique du héros, bilan « N monstres chatoyants vaincus ». Page du magasin à
+  24 événements (10 langues), checklist, README, Pour Victor ; 10 langues. Test (≈ 1 sur 10, aucune élite, bilan). Le test du Jour des trésors pendant
+  l'absence (3 coffres contre 3 sur 8 × 8 h) ne passait que selon le tirage : 20 × 24 h. Capture fr 1280. lang-overflow all : aucun défaut ;
+  npm test 482, autotest 351/351.
 - 2026-12-02 (it. 3733) --crawl après les retouches du jour (cartes de quêtes ×3, Statistiques), copie de dev-data avec une quête des chatoyants :
   fr 519 clics, ru 518 clics en 21 s, aucune erreur. Jeu inchangé.
 - 2026-12-02 (it. 3732) Statistiques : « ✦ Monstres chatoyants vaincus » (ligne dorée, Moments rares) et trouvailles d'expédition (« N · ✦ T » sur la

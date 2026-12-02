@@ -2692,5 +2692,9 @@ export default {
   3817: "¡El próximo cofre será dorado!",
   3818: "El cofre dorado garantizado se anuncia un cofre antes: «¡El próximo cofre será dorado!», con un tintineo (también en el modo mini).",
   3819: "Monstruos tornasolados vencidos",
-  3820: "Hallazgos de expedición"
+  3820: "Hallazgos de expedición",
+  3821: "Aurora tornasolada",
+  3822: "¡Uno de cada diez monstruos es tornasolado!",
+  3823: "¡Todo brilla! ¡Abre bien los ojos!",
+  3824: "{n} monstruo tornasolado vencido|{n} monstruos tornasolados vencidos"
 };

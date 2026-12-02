@@ -2692,5 +2692,9 @@ export default {
   3817: "The next chest will be golden!",
   3818: "The guaranteed golden chest is announced one chest ahead: “The next chest will be golden!”, with a chime (in mini mode too).",
   3819: "Shimmering monsters defeated",
-  3820: "Expedition finds"
+  3820: "Expedition finds",
+  3821: "Shimmering Dawn",
+  3822: "One monster in ten is shimmering!",
+  3823: "Everything's sparkling! Keep your eyes open!",
+  3824: "{n} shimmering monster defeated|{n} shimmering monsters defeated"
 };

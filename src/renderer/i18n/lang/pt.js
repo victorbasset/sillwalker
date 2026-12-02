@@ -2692,5 +2692,9 @@ export default {
   3817: "O próximo baú será dourado!",
   3818: "O baú dourado garantido é anunciado um baú antes: “O próximo baú será dourado!”, com um tilintar (também no modo mini).",
   3819: "Monstros cintilantes derrotados",
-  3820: "Achados de expedição"
+  3820: "Achados de expedição",
+  3821: "Aurora cintilante",
+  3822: "Um em cada dez monstros é cintilante!",
+  3823: "Tudo brilha! Fique de olho!",
+  3824: "{n} monstro cintilante derrotado|{n} monstros cintilantes derrotados"
 };

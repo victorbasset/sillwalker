@@ -3822,5 +3822,9 @@ export const KEYS = [
   "Le prochain coffre sera doré !",
   "Le coffre doré garanti s’annonce un coffre à l’avance : « Le prochain coffre sera doré ! », avec un tintement (aussi en mode mini).",
   "Monstres chatoyants vaincus",
-  "Trouvailles d’expédition"
+  "Trouvailles d’expédition",
+  "Aurore chatoyante",
+  "Un monstre sur dix est chatoyant !",
+  "Tout scintille ! Ouvre l’œil !",
+  "{n} monstre chatoyant vaincu|{n} monstres chatoyants vaincus"
 ];

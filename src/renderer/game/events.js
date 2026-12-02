@@ -16,7 +16,8 @@ export const CHEST = { normal: 0.002, elite: 0.015, boss: 0.03, gold: 80, epic: 
 /** (it. 3664) Coffre doré : un coffre sur 15, cinq fois l'or, trois potions, objet épique ou mieux (légendaire trois fois plus souvent). */
 /** (it. 3686) Monstre chatoyant : un monstre ordinaire sur 400 brille d'or ; vaincu, dix fois l'or, et son espèce entre dans la collection. */
 // (it. 3718) quest : chance multipliée tant qu'une quête « Vaincre un monstre chatoyant » attend (128 min en moyenne sans, quest-pace 12 h)
-export const SHIMMER = { chance: 1 / 400, gold: 10, quest: 3 };
+// (it. 3734) storm : chance pendant l'Aurore chatoyante
+export const SHIMMER = { chance: 1 / 400, gold: 10, quest: 3, storm: 0.1 };
 export const GOLDEN_CHEST = { chance: 1 / 15, gold: 5, potions: 3, legendary: 3, pity: 25 };
 /** (it. 3676) Coffres restant au plus avant un coffre doré garanti (le 25e sans coffre doré l'est toujours). */
 export const goldenChestIn = (S) => Math.max(1, GOLDEN_CHEST.pity - (+(S.stats && S.stats.chestsSinceGolden) || 0));
@@ -85,6 +86,8 @@ export const EVENTS = {
   skyforge: { name: "Forge céleste", chance: 0.0015, duration: 30, text: "Chaque objet trouvé arrive déjà forgé (+2) !", color: "#ffb347" },
   // (it. 3576) 23e : chaque victoire compte GREAT_HUNT fois au Bestiaire (ses paliers, fêtés depuis l'it. 3506, arrivent plus vite) ; à la FIN
   greathunt: { name: "Battue", chance: 0.0015, duration: 30, text: "Chaque victoire compte trois fois au Bestiaire !", color: "#d9a066" },
+  // (it. 3734) 24e : un monstre sur SHIMMER.storm est chatoyant (dix fois l'or, collection du Bestiaire) ; à la FIN
+  shimmerstorm: { name: "Aurore chatoyante", chance: 0.0015, duration: 30, text: "Un monstre sur dix est chatoyant !", color: "#ffe27a" },
 };
 /** (it. 3409) Record de coup : célébré s'il bat l'ancien d'au moins `factor`, une fois toutes les `gap` secondes au plus. */
 export const HIT_RECORD = { factor: 1.25, gap: 60 };

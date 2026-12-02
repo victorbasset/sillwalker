@@ -1160,6 +1160,8 @@ export class Game {
       mech: boss ? bossMechanics(this.S.zone) : null, smashT: 6, shell: 0, affix: slot.affix || null,
       name: boss ? bossName(this.S.zone) : null, fem: boss && bossGender(this.S.zone) === "f", gender: boss ? bossGender(this.S.zone) : null });
     if (!boss && slot.poupouce) { mon.poupouce = true; mon.gold *= POUPOUCE.gold; }
+    // (it. 3734) Aurore chatoyante : un monstre ordinaire sur dix devient chatoyant (la file le montre aussi : slot marqué)
+    if (!boss && !slot.elite && !slot.goblin && !slot.poupouce && !slot.shimmer && (this.R.events.shimmerstorm || 0) > 0 && rand() < SHIMMER.storm) slot.shimmer = true;
     if (!boss && slot.shimmer && !slot.elite) { mon.shimmer = true; mon.gold *= SHIMMER.gold; } // (it. 3686) chatoyant
     // (it. 1853) compétence de sa famille (monskills.js) : monstres ordinaires, ni gobelin ni Poupouce
     // (it. 1899) élites et champions : plus aguerris, leur compétence revient plus vite (−15 % / −25 %, compensée)
@@ -2711,7 +2713,7 @@ export class Game {
     return { kills: st.kills || 0, gold: st.goldTotal || 0, elites: st.elites || 0, items: st.items || 0, crits: +st.crits || 0,
       spells: +st.spells || 0, shards: this.S.prestige.total || 0, stars: st.stars || 0, goblins: st.goblins || 0, bosses: st.bosses || 0,
       xp: this.R.xpGot || 0, eggs: this.R.eggsGot || 0, chests: st.chests || 0, regal: this.R.regalGot || 0, champions: st.champions || 0,
-      petxp: this.R.petXpGot || 0, skyforge: this.R.skyforgeGot || 0, greathunt: this.R.huntGot || 0 };
+      petxp: this.R.petXpGot || 0, skyforge: this.R.skyforgeGot || 0, greathunt: this.R.huntGot || 0, shimmers: +st.shimmers || 0 };
   }
 
   /**
@@ -2743,6 +2745,7 @@ export class Game {
     // (it. 3320) Fête des familiers : l'expérience gagnée par le familier
     if (id === "petfest" && d("petxp")) parts.push(txn(d("petxp"), "+{n} point d’expérience de familier|+{n} points d’expérience de familier", { n: fmt(d("petxp")) }));
     if (id === "greathunt" && d("greathunt")) parts.push(txn(d("greathunt"), "{n} victoire de plus au Bestiaire|{n} victoires de plus au Bestiaire", { n: fmt(d("greathunt")) })); // (it. 3576)
+    if (id === "shimmerstorm" && d("shimmers")) parts.push(txn(d("shimmers"), "{n} monstre chatoyant vaincu|{n} monstres chatoyants vaincus", { n: fmt(d("shimmers")) })); // (it. 3734)
     if (id === "skyforge" && d("skyforge")) parts.push(txn(d("skyforge"), "{n} objet déjà forgé|{n} objets déjà forgés", { n: fmt(d("skyforge")) })); // (it. 3361)
     if (id === "nest" && d("eggs")) parts.push(txn(d("eggs"), "{n} œuf trouvé|{n} œufs trouvés", { n: fmt(d("eggs")) }));
     if (id === "goblinrush" && d("goblins")) parts.push(txn(d("goblins"), "{n} gobelin attrapé|{n} gobelins attrapés", { n: fmt(d("goblins")) }));

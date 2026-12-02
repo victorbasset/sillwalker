@@ -1346,6 +1346,16 @@ test("Forge céleste (it. 3361) : les objets trouvés au combat arrivent forgés
   const ln = g.eventReport("skyforge"); assert.ok(ln && /forged/.test(ln), "bilan : " + ln);
 });
 
+test("Aurore chatoyante (it. 3734) : un monstre sur dix chatoyant, jamais une élite ; bilan", () => {
+  const g = new Game(freshState()); g.S.quests.slots = [];
+  g.startEvent("shimmerstorm"); g.R.events.shimmerstorm = 30;
+  let n = 0, elites = 0;
+  for (let i = 0; i < 2000; i++) { g.R.lineup = null; const m = g.makeMonster(false); if (m.shimmer) { n++; if (m.elite) elites++; } }
+  assert.ok(n > 120 && n < 300, "≈ 1 sur 10 : " + n); assert.equal(elites, 0);
+  g.R.mon = Object.assign(g.makeMonster(false), { shimmer: true }); g.R.mode = "fight"; g.killMonster();
+  const ln = g.eventReport("shimmerstorm"); assert.ok(ln && /shimmering/.test(ln), "bilan : " + ln);
+});
+
 test("Battue (it. 3576) : victoire comptée trois fois au Bestiaire ; un palier sauté (8 → 11) est fêté quand même ; bilan", () => {
   const g = new Game(freshState()); const tiers = []; g.on("bestiaryTier", (e) => tiers.push(e.n));
   g.startEvent("greathunt");
@@ -2605,9 +2615,10 @@ test("familiers : chaque familier a un dessin, les rares sont plus rares", () =>
     };
     const a = count("gold"), b = count("treasure");
     assert.ok(b > a * 2 && b < a * 4.5, "coffres : " + a + " → " + b);
-    const off = (mod) => { const g = new Game(freshState()); g.S.zone = 10; g.S.daily.mod = mod; return g.applyOffline(8 * 3600).chests; };
+    // (it. 3734) 20 absences de 24 h : avec 8 de 8 h, ≈ 3 coffres de chaque côté, le test ne passait que selon le tirage
+    const off = (mod) => { const g = new Game(freshState()); g.S.zone = 10; g.S.daily.mod = mod; return g.applyOffline(24 * 3600).chests; };
     let sa = 0, sb = 0;
-    for (let i = 0; i < 8; i++) { sa += off("gold"); sb += off("treasure"); }
+    for (let i = 0; i < 20; i++) { sa += off("gold"); sb += off("treasure"); }
     assert.ok(sb > sa, "hors ligne aussi : " + sa + " → " + sb);
   });
   test("Jour des prodiges : événements rares ×2 (it. 938)", () => {

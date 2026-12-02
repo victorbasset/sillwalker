@@ -2692,5 +2692,9 @@ export default {
   3817: "Następna skrzynia będzie złota!",
   3818: "Gwarantowana złota skrzynia jest zapowiadana jedną skrzynię wcześniej: „Następna skrzynia będzie złota!”, z dźwiękiem dzwoneczka (także w trybie mini).",
   3819: "Pokonane lśniące potwory",
-  3820: "Znaleziska z wypraw"
+  3820: "Znaleziska z wypraw",
+  3821: "Lśniąca zorza",
+  3822: "Co dziesiąty potwór jest lśniący!",
+  3823: "Wszystko lśni! Miej oczy otwarte!",
+  3824: "{n} lśniący potwór pokonany|{n} lśniące potwory pokonane|{n} lśniących potworów pokonanych"
 };

@@ -2692,5 +2692,9 @@ export default {
   3817: "Die nächste Truhe wird golden!",
   3818: "Die garantierte goldene Truhe wird eine Truhe vorher angekündigt: „Die nächste Truhe wird golden!“, mit einem Klingen (auch im Mini-Modus).",
   3819: "Besiegte schimmernde Monster",
-  3820: "Expeditionsfunde"
+  3820: "Expeditionsfunde",
+  3821: "Schimmernde Morgenröte",
+  3822: "Jedes zehnte Monster schimmert!",
+  3823: "Alles funkelt! Augen auf!",
+  3824: "{n} schimmerndes Monster besiegt|{n} schimmernde Monster besiegt"
 };
