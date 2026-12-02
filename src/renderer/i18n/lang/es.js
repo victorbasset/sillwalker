@@ -2727,5 +2727,7 @@ export default {
   3852: "El modo mini también muestra la aurora de la Aurora tornasolada.",
   3853: "Tu héroe se emociona ante un cofre dorado y presiente el siguiente.",
   3854: "Prisma tornasolado",
-  3855: "más probabilidad de encontrar un monstruo tornasolado"
+  3855: "más probabilidad de encontrar un monstruo tornasolado",
+  3856: "Nuevo poder legendario, el «Prisma tornasolado»: los monstruos tornasolados aparecen el doble de a menudo.",
+  3857: "Al volver: el resumen también muestra el oro ganado para siempre con las nuevas especies tornasoladas."
 };

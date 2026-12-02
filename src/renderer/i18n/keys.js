@@ -3857,5 +3857,7 @@ export const KEYS = [
   "Le mode mini montre aussi l’aurore de l’Aurore chatoyante.",
   "Ton héros s’exclame devant un coffre doré, et sent venir le suivant.",
   "Prisme chatoyant",
-  "de chances en plus de croiser un monstre chatoyant"
+  "de chances en plus de croiser un monstre chatoyant",
+  "Nouveau pouvoir légendaire, le « Prisme chatoyant » : les monstres chatoyants viennent deux fois plus souvent.",
+  "Retour d’absence : le résumé dit aussi l’or gagné pour toujours avec les nouvelles espèces chatoyantes."
 ];

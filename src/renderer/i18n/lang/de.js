@@ -2727,5 +2727,7 @@ export default {
   3852: "Der Mini-Modus zeigt auch das Polarlicht der Schimmernden Morgenröte.",
   3853: "Dein Held jubelt über eine goldene Truhe und ahnt die nächste voraus.",
   3854: "Schimmerndes Prisma",
-  3855: "höhere Chance auf ein schimmerndes Monster"
+  3855: "höhere Chance auf ein schimmerndes Monster",
+  3856: "Neue legendäre Kraft: „Schimmerndes Prisma“ – schimmernde Monster kommen doppelt so oft.",
+  3857: "Rückkehr: Die Übersicht zeigt auch das Gold, das neue schimmernde Arten für immer bringen."
 };

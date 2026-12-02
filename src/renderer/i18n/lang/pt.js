@@ -2727,5 +2727,7 @@ export default {
   3852: "O modo mini também mostra a aurora da Aurora cintilante.",
   3853: "Seu herói vibra com um baú dourado e pressente o próximo.",
   3854: "Prisma cintilante",
-  3855: "mais chance de encontrar um monstro cintilante"
+  3855: "mais chance de encontrar um monstro cintilante",
+  3856: "Novo poder lendário, o “Prisma cintilante”: os monstros cintilantes aparecem duas vezes mais.",
+  3857: "Ao voltar: o resumo também mostra o ouro ganho para sempre com as novas espécies cintilantes."
 };

@@ -2727,5 +2727,7 @@ export default {
   3852: "Mini mode also shows the aurora of the Shimmering Dawn.",
   3853: "Your hero cheers at a golden chest, and senses the next one coming.",
   3854: "Shimmering Prism",
-  3855: "more chance to meet a shimmering monster"
+  3855: "more chance to meet a shimmering monster",
+  3856: "New legendary power, the “Shimmering Prism”: shimmering monsters come twice as often.",
+  3857: "Back from absence: the summary also shows the gold earned forever from new shimmering species."
 };

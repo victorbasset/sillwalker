@@ -2727,5 +2727,7 @@ export default {
   3852: "Tryb mini też pokazuje zorzę Lśniącej zorzy.",
   3853: "Twój bohater cieszy się ze złotej skrzyni i przeczuwa następną.",
   3854: "Lśniący pryzmat",
-  3855: "większa szansa na lśniącego potwora"
+  3855: "większa szansa na lśniącego potwora",
+  3856: "Nowa legendarna moc, „Lśniący pryzmat”: lśniące potwory pojawiają się dwa razy częściej.",
+  3857: "Powrót: podsumowanie pokazuje też złoto zdobyte na zawsze dzięki nowym lśniącym gatunkom."
 };
