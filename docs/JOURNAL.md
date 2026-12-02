@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3842) Son propre au record de série de critiques (sound.js « critChain » : trois coups secs qui montent, A5-C6-E6, puis un éclat aigu ;
+  avant : le son « level » du record de coup). Ajouté au rendu hors ligne de l'autotest (« son : tous les sons… » ok, ni NaN ni saturation).
+  npm test 490, autotest 351/351.
 - 2026-12-02 (it. 3841) REVUE GÉNÉRALE : perf:linux sur la partie d'une semaine (PERF_SAVE=week-save, charge ≈ 3) après la série de critiques, son compte
   « ⚡N » sur les nombres et la Lame en cascade : bande 24,9 %, panneau 27,4 %, mini 7,2 %, icône 0,5 % (repère it. 3748 : 26,4 / 28,0 / 6,7 / 0,9).
   Stable. Jeu inchangé.

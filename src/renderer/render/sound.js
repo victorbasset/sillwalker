@@ -532,6 +532,8 @@ export class Sound {
       case "shimmer": [NOTES.G6, NOTES.C6 * 2, NOTES.E6 * 2].forEach((f, i) => this.tone(f, i * 0.07, 0.18, "sine", 0.12)); break;
       // (it. 3756) cible de quête en vue : deux notes brèves qui montent (triangle, plus mat que le tintement des chatoyants)
       case "target": [NOTES.E5, NOTES.A5].forEach((f, i) => this.tone(f, i * 0.09, 0.12, "triangle", 0.1)); break;
+      // (it. 3842) record de série de critiques : trois coups secs qui montent, puis un éclat aigu (« tac-tac-tac-ding »)
+      case "critChain": [NOTES.A5, NOTES.C6, NOTES.E6].forEach((f, i) => this.tone(f, i * 0.06, 0.05, "square", 0.08)); this.tone(NOTES.A5 * 2, 0.2, 0.22, "triangle", 0.12); break;
       case "chest": this.noise(0, 0.08, 0.2); [NOTES.C5, NOTES.G5, NOTES.C6, NOTES.E6, NOTES.G6].forEach((f, i) => this.tone(f, 0.12 + i * 0.06, 0.16, "square", 0.2)); break;
       case "codex": if (this.throttle(id, 1500)) { this.tone(NOTES.G5, 0, 0.08, "sine", 0.2); this.tone(NOTES.D6, 0.07, 0.14, "sine", 0.2); } break;
       case "ko": this.tone(330, 0, 0.5, "triangle", 0.3, 0.4); break;
@@ -642,7 +644,7 @@ export class Sound {
     game.on("jackpot", () => this.play("jackpot")); // (it. 3404)
     game.on("perfectItem", () => this.play("legendary")); // (it. 3458) objet parfait
     game.on("hitRecord", () => this.play("level")); // (it. 3409) record de coup
-    game.on("critChain", () => this.play("level")); // (it. 3814) record de série de critiques
+    game.on("critChain", () => this.play("critChain")); // (it. 3814) record de série de critiques ; (it. 3842) son propre
     game.on("killStep", () => this.play("level")); // (it. 3464) victoire ronde
     game.on("streak", ({ n }) => this.play(n >= 100 ? "level" : "champion")); // (it. 3406) palier d'une série de victoires
     game.on("forgeMax", () => this.play("forgeMax")); // (it. 3592)
