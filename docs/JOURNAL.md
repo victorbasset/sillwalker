@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3781) REVUE GÉNÉRALE : --dump-text en russe sur la partie d'une semaine (avec chatoyants, coffres dorés et trouvailles ; 31 139 lignes,
+  tous onglets, sous-sections et bulles) : aucun mot latin hors noms propres, langues, touches et suffixes des grands nombres (Ud, Dd, Dc, Td, Sp).
+  Jeu inchangé.
 - 2026-12-02 (it. 3780) CLAUDE.md, pièges connus : ordre de « À faire » (tri, onglets prêts, 8 lignes du résumé, comment tester) ; ciels d'événement
   (bande et mode mini, drapeaux de la clé lus par l'autotest). Jeu inchangé.
 - 2026-12-02 (it. 3779) Résumé d'absence : la bulle des chatoyants dit aussi le bonus des nouvelles espèces (« N nouvelles espèces : +2N % d'or pour
