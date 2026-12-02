@@ -1,10 +1,73 @@
 {
-  "_note": "BROUILLON (it. 3836, 2 décembre au soir) : nouveautés majeures de la 0.1.18 tirées des éditions 280-283 ; à compléter avec celles du 3 décembre (10 au plus), traduire dans les 9 langues, puis RELEASE_0118 dans news.js (NEWS_RELEASES, after: 279) et retirer cette note.",
+  "_note": "BROUILLON (it. 3836, 2 décembre au soir) : nouveautés majeures de la 0.1.18 tirées des éditions 280-283 ; à compléter avec celles du 3 décembre (10 au plus), traduire les ajouts dans les 9 langues (les 5 premières le sont, it. 3838), puis RELEASE_0118 dans news.js (NEWS_RELEASES, after: 279) et retirer cette note.",
   "fr": [
     "Prime de record : chaque nouveau record de zone multiple de 10 offre un coffre au trésor (qui peut être doré) ; la pastille de zone l’annonce quand elle approche (🎁).",
     "Série de critiques : les coups critiques d’affilée sont comptés, le compte s’affiche sur les nombres (⚡7, ⚡8…) et chaque nouveau record (3, 5, 10, 20…) est fêté.",
     "Nouveau pouvoir légendaire, la Lame en cascade : chaque critique d’affilée renforce le suivant (+3 % chacun, jusqu’à +30 %).",
     "Nouvelle quête : enchaîner des coups critiques d’affilée (objectif selon ton taux de critiques), et nouveau succès, Déluge critique (20 d’affilée).",
     "Équilibre : le Gardien des étoiles, nettement au-dessus des autres héros, frappe un peu moins fort."
+  ],
+  "en": [
+    "Record bonus: each new zone record that is a multiple of 10 gives a treasure chest (which can be golden); the zone badge announces it as it gets close (🎁).",
+    "Critical streaks: critical hits in a row are counted, the count shows on hit numbers (⚡7, ⚡8…) and every new record (3, 5, 10, 20…) is celebrated.",
+    "New legendary power, the Cascading Blade: each critical hit in a row strengthens the next one (+3% each, up to +30%).",
+    "New quest: land critical hits in a row (goal based on your crit rate), and a new achievement, Critical Deluge (20 in a row).",
+    "Balance: the Star Warden, well above the other heroes, hits a little less hard."
+  ],
+  "es": [
+    "Prima de récord: cada nuevo récord de zona múltiplo de 10 da un cofre del tesoro (que puede ser dorado); la insignia de zona lo anuncia cuando se acerca (🎁).",
+    "Rachas de críticos: se cuentan los golpes críticos seguidos, la cuenta aparece en los números (⚡7, ⚡8…) y cada nuevo récord (3, 5, 10, 20…) se celebra.",
+    "Nuevo poder legendario, la Hoja en cascada: cada crítico seguido refuerza el siguiente (+3 % cada uno, hasta +30 %).",
+    "Nueva misión: encadenar golpes críticos seguidos (objetivo según tu tasa de críticos), y nuevo logro, Diluvio crítico (20 seguidos).",
+    "Equilibrio: el Guardián de las estrellas, muy por encima de los demás héroes, golpea un poco menos fuerte."
+  ],
+  "pt": [
+    "Prêmio de recorde: cada novo recorde de zona múltiplo de 10 dá um baú do tesouro (que pode ser dourado); o selo da zona o anuncia quando ele se aproxima (🎁).",
+    "Sequências de críticos: os golpes críticos seguidos são contados, a contagem aparece nos números (⚡7, ⚡8…) e cada novo recorde (3, 5, 10, 20…) é comemorado.",
+    "Novo poder lendário, a Lâmina em cascata: cada crítico seguido fortalece o próximo (+3 % cada, até +30 %).",
+    "Nova missão: encadear golpes críticos seguidos (objetivo conforme a sua taxa de críticos), e nova conquista, Dilúvio crítico (20 seguidos).",
+    "Equilíbrio: o Guardião das estrelas, bem acima dos outros heróis, bate um pouco mais fraco."
+  ],
+  "de": [
+    "Rekordprämie: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, bringt eine Schatztruhe (die golden sein kann); das Zonenschild kündigt sie an, wenn sie näher rückt (🎁).",
+    "Kritserien: Kritische Treffer in Folge werden gezählt, der Zähler steht auf den Trefferzahlen (⚡7, ⚡8…) und jeder neue Rekord (3, 5, 10, 20…) wird gefeiert.",
+    "Neue legendäre Kraft, die Kaskadenklinge: Jeder Krit in Folge verstärkt den nächsten (+3 % pro Krit, bis zu +30 %).",
+    "Neue Quest: kritische Treffer in Folge landen (Ziel nach deiner Kritrate), und ein neuer Erfolg, Kritische Flut (20 in Folge).",
+    "Balance: Der Sternenwächter, deutlich stärker als die anderen Helden, schlägt etwas weniger hart zu."
+  ],
+  "pl": [
+    "Premia za rekord: każdy nowy rekord strefy będący wielokrotnością 10 daje skrzynię ze skarbem (może być złota); numer strefy zapowiada ją, gdy jest blisko (🎁).",
+    "Serie trafień krytycznych: liczone są trafienia krytyczne z rzędu, licznik widać na liczbach ciosów (⚡7, ⚡8…), a każdy nowy rekord (3, 5, 10, 20…) jest świętowany.",
+    "Nowa legendarna moc, Kaskadowe ostrze: każde trafienie krytyczne z rzędu wzmacnia następne (+3 % każde, do +30 %).",
+    "Nowe zadanie: zadawaj trafienia krytyczne z rzędu (cel zależny od twojej szansy na trafienie krytyczne) i nowe osiągnięcie, Krytyczna lawina (20 z rzędu).",
+    "Balans: Strażnik gwiazd, wyraźnie silniejszy od innych bohaterów, uderza nieco słabiej."
+  ],
+  "ru": [
+    "Премия за рекорд: каждый новый рекорд зоны, кратный 10, даёт сундук с сокровищами (он может оказаться золотым); номер зоны сообщает о ней, когда она близко (🎁).",
+    "Серии критов: считаются критические удары подряд, счётчик виден на числах ударов (⚡7, ⚡8…), а каждый новый рекорд (3, 5, 10, 20…) празднуется.",
+    "Новая легендарная сила — Каскадный клинок: каждый крит подряд усиливает следующий (+3 % за каждый, до +30 %).",
+    "Новое задание: нанести несколько критических ударов подряд (цель зависит от твоего шанса крита), и новое достижение — Критический ливень (20 подряд).",
+    "Баланс: Страж звёзд, заметно сильнее других героев, теперь бьёт чуть слабее."
+  ],
+  "zh": [
+    "纪录奖励：每创下一个 10 的倍数的区域新纪录，都会送上一个宝箱（可能是金色的）；接近时区域标签会提前显示（🎁）。",
+    "暴击连击：会统计连续暴击次数，伤害数字上会显示连击数（⚡7、⚡8……），每个新纪录（3、5、10、20……）都会庆祝。",
+    "新传奇能力“连锁之刃”：每次连续暴击都会强化下一次（每次 +3%，最高 +30%）。",
+    "新任务：连续打出暴击（目标取决于你的暴击率），以及新成就“暴击洪流”（连续 20 次）。",
+    "平衡：明显强于其他英雄的星辰守卫，攻击力略微降低。"
+  ],
+  "ja": [
+    "記録ボーナス：10の倍数のエリアで新記録を出すたびに宝箱（黄金のことも）がもらえる。近づくとエリア表示で予告される（🎁）。",
+    "クリティカル連続：連続したクリティカルが数えられ、ダメージの数字に回数が表示され（⚡7、⚡8…）、新記録（3、5、10、20…）ごとに祝われる。",
+    "新しい伝説の力「連鎖の刃」：連続クリティカルのたびに次のクリティカルが強くなる（1回ごとに+3%、最大+30%）。",
+    "新クエスト：クリティカルを連続で出す（目標はクリティカル率に応じて変わる）。新実績「クリティカルの嵐」（20連続）も追加。",
+    "バランス：他のヒーローより明らかに強かった星の守護者の攻撃力を少し下げた。"
+  ],
+  "ko": [
+    "기록 보상: 10의 배수 지역에서 새 기록을 세울 때마다 보물 상자(황금일 수도 있음)를 받는다. 가까워지면 지역 표시에 미리 나타난다(🎁).",
+    "치명타 연속: 연속 치명타 횟수를 세어 피해 숫자에 표시하고(⚡7, ⚡8…), 새 기록(3, 5, 10, 20…)마다 축하한다.",
+    "새 전설 능력 '연쇄의 칼날': 연속 치명타마다 다음 치명타가 강해진다 (회당 +3%, 최대 +30%).",
+    "새 퀘스트: 치명타를 연속으로 내기 (목표는 치명타 확률에 따라 달라짐), 그리고 새 업적 '치명타 폭풍' (20연속).",
+    "밸런스: 다른 영웅보다 확연히 강했던 별의 수호자의 공격력이 조금 낮아졌다."
   ]
 }

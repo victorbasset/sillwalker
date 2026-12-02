@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3838) docs/release-0118.json : les 5 nouveautés du brouillon traduites dans les 9 langues (noms repris des traductions du jeu : Lame en
+  cascade, Déluge critique, Gardien des étoiles ; « 3 % » espacé en es/pt/de/pl/ru, collé en en/zh/ja/ko). Jeu inchangé.
 - 2026-12-02 (it. 3837) stall-check STALL_DAYMOD=all après la Lame en cascade et la quête de série : « 120 parties, 0 figées ». Jeu inchangé.
 - 2026-12-02 (it. 3836) Sortie 0.1.18 : brouillon de la liste de la fenêtre de version, docs/release-0118.json (fr, 5 nouveautés majeures des éditions
   280-283, note « BROUILLON ») ; à compléter, traduire puis brancher (RELEASE_0118, after: 279) le 3 décembre. Jeu inchangé.
