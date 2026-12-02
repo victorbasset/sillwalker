@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3853) Couverture du devlog 0.1.18 : entrée update-0.1.18 de make.js (« Record bonuses | Critical streaks | Cascading Blade | A new quest »),
+  image 1920 × 1080 vérifiée, copiée en steam/itch/cover-0.1.18.png. Jeu inchangé.
 - 2026-12-03 (it. 3852) README : prime de record (coffre doré aux grands paliers, pastille « 🎁 »/« 🎁✨ ») et série de critiques (compte, paliers,
   Statistiques, quête, succès, Lame en cascade) décrites avec les coffres dorés. Jeu inchangé.
 - 2026-12-03 (it. 3851) REVUE GÉNÉRALE, jour de la sortie 0.1.18 : balance.mjs 12 v0.1.17 : 63,9 → 64,4 (+0,5, dans le bruit) avec tout ce que la

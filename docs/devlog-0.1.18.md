@@ -31,5 +31,7 @@ Autres changements de la soirée, non annoncés à part : prime de record en mod
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).
 
 Pistes de titre : « Record bonuses and critical streaks ».
+Couverture (it. 3853) : steam/itch/cover-0.1.18.png, tags « Record bonuses|Critical streaks|Cascading Blade|A new quest » (make.js, update-0.1.18) ;
+à refaire si les nouveautés du 3 décembre changent les thèmes.
 
 Liste de la fenêtre de version (brouillon, fr seulement) : docs/release-0118.json (it. 3836), 5 nouveautés ; à compléter et traduire le 3 décembre.
