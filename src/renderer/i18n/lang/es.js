@@ -2671,5 +2671,7 @@ export default {
   3796: "¡Tornasolado!",
   3797: "Monstruo tornasolado: ¡{0} se une a la colección!",
   3798: "Monstruo tornasolado vencido: ¡diez veces el oro!",
-  3799: "Monstruo tornasolado vencido"
+  3799: "Monstruo tornasolado vencido",
+  3800: "Vencido tornasolado",
+  3801: "Tornasolados: {0} / {1}"
 };

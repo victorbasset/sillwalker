@@ -3801,5 +3801,7 @@ export const KEYS = [
   "Chatoyant !",
   "Monstre chatoyant : {0} rejoint la collection !",
   "Monstre chatoyant vaincu : dix fois l’or !",
-  "Monstre chatoyant vaincu"
+  "Monstre chatoyant vaincu",
+  "Vaincu chatoyant",
+  "Chatoyants : {0} / {1}"
 ];

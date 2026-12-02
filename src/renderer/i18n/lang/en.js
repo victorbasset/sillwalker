@@ -2671,5 +2671,7 @@ export default {
   3796: "Shimmering!",
   3797: "Shimmering monster: {0} joins the collection!",
   3798: "Shimmering monster defeated: ten times the gold!",
-  3799: "Shimmering monster defeated"
+  3799: "Shimmering monster defeated",
+  3800: "Defeated shimmering",
+  3801: "Shimmering: {0} / {1}"
 };

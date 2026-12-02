@@ -2671,5 +2671,7 @@ export default {
   3796: "Lśniący!",
   3797: "Lśniący potwór: {0} trafia do kolekcji!",
   3798: "Lśniący potwór pokonany: dziesięciokrotne złoto!",
-  3799: "Lśniący potwór pokonany"
+  3799: "Lśniący potwór pokonany",
+  3800: "Pokonany jako lśniący",
+  3801: "Lśniące: {0} / {1}"
 };

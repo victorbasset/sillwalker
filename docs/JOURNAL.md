@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3687) Bestiaire : collection des monstres chatoyants (✦ dorée sur l'espèce, bulle « Vaincu chatoyant » ; « ✦ Chatoyants : N / 84 » dans
+  l'introduction) ; max-save avec toutes les espèces. Capture de à 1280 px. lang-overflow all : aucun défaut ; npm test 475, autotest 351/351.
 - 2026-12-02 (it. 3686) Monstre chatoyant (collection, surprise) : un monstre ordinaire sur 400 (jamais une élite ; events.js SHIMMER, tiré dans la file)
   porte un contour doré dessiné dans l'image (strip.js SHIMMER_GOLD, comme Poupouce : pas de filtre CSS) ; « ✦ Chatoyant ! » à l'entrée au combat ;
   vaincu : dix fois l'or, stats.shimmers et collection par espèce (stats.shimmerSeen), grande bannière (« rejoint la collection » la 1re fois), son du

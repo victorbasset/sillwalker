@@ -94,6 +94,8 @@ export class BestiaryTab {
   beastsHTML(S) {
     const B = S.bestiary || {};
     const keys = Object.keys(MONSTERS), seen = keys.filter((k) => B[k] > 0).length, travel = hasUnlock(S, "travelMap");
+    // (it. 3687) collection des monstres chatoyants (it. 3686) : une ✦ dorée sur l'espèce, le compte dans l'introduction
+    const SH = (S.stats.shimmerSeen && typeof S.stats.shimmerSeen === "object") ? S.stats.shimmerSeen : {}, shimN = keys.filter((k) => +SH[k] > 0).length;
     const cards = keys.map((k) => {
       const n = B[k] || 0, known = n > 0, tier = bestiaryTier(n), next = BESTIARY_TIERS[tier];
       const pips = BESTIARY_TIERS.map((t, i) => `<i class="${i < tier ? "on" : ""}" title="${esc(tx("{0} victoires", { 0: fmt(t) }))}"></i>`).join("");
@@ -105,12 +107,12 @@ export class BestiaryTab {
       const nearTip = near ? txn(near, "Presque : encore {n} victoire pour le prochain palier.|Presque : encore {n} victoires pour le prochain palier.", { n: fmt(near) }) + "\n" : "";
       return `<article class="panel beast${known ? "" : " unknown"}${gz ? " go" : ""}${near ? " near" : ""}"${gz ? ` data-action="b-go" data-z="${gz}" role="button" tabindex="0" aria-label="${esc(MONSTERS[k].name + " · " + tx("Clic : y aller") + " · " + tx("Zone {0}", { 0: gz }))}"` : ""} title="${esc(known ? nearTip + MONSTERS[k].name + " · " + where(k) + skillLine(k) + (gz ? "\n" + tx("Clic : y aller") + " · " + tx("Zone {0}", { 0: gz }) : "") : tx("Pas encore rencontré") + (whereUnknown(S, k) ? " · " + whereUnknown(S, k) : ""))}">
         <img src="${monsterURL(k, !known)}" alt="">
-        <div class="si"><div class="nm">${known ? esc(MONSTERS[k].name) : "???"}</div>
+        <div class="si"><div class="nm">${+SH[k] > 0 ? `<span class="tint" style="--c:#ffe27a" title="${esc(tx("Vaincu chatoyant"))}">✦</span> ` : ""}${known ? esc(MONSTERS[k].name) : "???"}</div>
         <div class="pips">${pips}<span>${fmt(n)}${next ? " / " + fmt(next) : " " + tx("(complet)")}</span></div></div>
       </article>`;
     }).join("");
     const eff = bestiaryEffects(S);
-    const beasts = `<h2 class="codexh" id="bj-beasts">${tx("Bestiaire")}${(this.game.R.events.greathunt || 0) > 0 ? ` <span class="tint" style="--c:#d9a066">🏹 ${tx("Battue")} ×3</span>` /* (it. 3603) pendant une Battue : les victoires comptent triple */ : ""}</h2><p class="note tabintro">${seen} ${tx("/ {0} monstres rencontrés · {1} paliers atteints.\n      Chaque palier ({2} victoires) d’un monstre donne {3}.\n      Bonus actuel :", { 0: keys.length, 1: bestiaryTiersTotal(S), 2: BESTIARY_TIERS.map(fmt).join(csep()), 3: esc(describeEffects(BESTIARY_BONUS)) })} <b class="delta-p">${Object.keys(eff).length ? esc(describeEffects(eff)) : tx("aucun")}</b>${cend()}</p>
+    const beasts = `<h2 class="codexh" id="bj-beasts">${tx("Bestiaire")}${(this.game.R.events.greathunt || 0) > 0 ? ` <span class="tint" style="--c:#d9a066">🏹 ${tx("Battue")} ×3</span>` /* (it. 3603) pendant une Battue : les victoires comptent triple */ : ""}</h2><p class="note tabintro">${seen} ${tx("/ {0} monstres rencontrés · {1} paliers atteints.\n      Chaque palier ({2} victoires) d’un monstre donne {3}.\n      Bonus actuel :", { 0: keys.length, 1: bestiaryTiersTotal(S), 2: BESTIARY_TIERS.map(fmt).join(csep()), 3: esc(describeEffects(BESTIARY_BONUS)) })} <b class="delta-p">${Object.keys(eff).length ? esc(describeEffects(eff)) : tx("aucun")}</b>${cend()}${shimN ? ` <span class="tint" style="--c:#ffe27a">✦ ${esc(tx("Chatoyants : {0} / {1}", { 0: shimN, 1: keys.length }))}</span>` : ""}</p>
       <div class="beastgrid hscroll" data-hs="beasts">${cards}</div>`;
     return beasts;
   }

@@ -11,6 +11,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Butin : coffre doré (un coffre au trésor sur 15 : cinq fois l'or, trois potions, objet épique ou mieux) ; 87e succès, Trésor doré (un coffre doré) ; 11e panoplie, la Fortune du corsaire (plus de coffres) ; le premier coffre d'une partie est doré, puis un coffre doré est garanti au plus
   tard au 25e (échéance dans les Statistiques).
 - Familiers : trouvaille d'expédition (une sur 12 : quatre fois l'or et un coffre au trésor).
+- Monstres chatoyants (un sur 400 : contour doré, dix fois l'or) et leur collection dans le Bestiaire.
 - Quêtes plus justes : paliers du Bestiaire, déferlement et pulvériser ne sont proposés que lorsqu'ils sont faisables (ils restaient parfois
   bloqués des heures, it. 3659-3660).
 - Steam (si déjà saisi) : page du magasin à 28 sortes de quêtes.

@@ -2671,5 +2671,7 @@ export default {
   3796: "Cintilante!",
   3797: "Monstro cintilante: {0} entra na coleção!",
   3798: "Monstro cintilante derrotado: dez vezes o ouro!",
-  3799: "Monstro cintilante derrotado"
+  3799: "Monstro cintilante derrotado",
+  3800: "Derrotado cintilante",
+  3801: "Cintilantes: {0} / {1}"
 };

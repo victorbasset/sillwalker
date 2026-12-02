@@ -2671,5 +2671,7 @@ export default {
   3796: "Schimmernd!",
   3797: "Schimmerndes Monster: {0} kommt in die Sammlung!",
   3798: "Schimmerndes Monster besiegt: zehnfaches Gold!",
-  3799: "Schimmerndes Monster besiegt"
+  3799: "Schimmerndes Monster besiegt",
+  3800: "Schimmernd besiegt",
+  3801: "Schimmernde: {0} / {1}"
 };
