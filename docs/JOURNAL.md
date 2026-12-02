@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3788) save-fuzz après le Prisme chatoyant : dev-data ok (1 288 corruptions), partie d'une semaine ok (1 295). Jeu inchangé.
 - 2026-12-02 (it. 3787) first-minutes suit aussi le premier coffre et le premier coffre doré : 334-377 s (≈ 6 min, 3 graines), toujours doré (it. 3674).
   Jeu inchangé.
 - 2026-12-02 (it. 3786) first-minutes (3 graines) : premier objet 53-79 s, premier boss 68-86 s, épique ≤ 145 s, onglet Talents 69-87 s ; zone 9-11
