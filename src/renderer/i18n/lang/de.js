@@ -2664,5 +2664,7 @@ export default {
   3789: "Goldene Truhen: Die allererste Truhe einer Partie ist immer golden, danach ist spätestens die 25. Truhe golden (der Countdown steht in der Statistik).",
   3790: "{0} hat unterwegs einen Schatz aufgestöbert: vierfaches Gold und eine Truhe!",
   3791: "Fund! {0} bringt einen Schatz mit: +{1} Gold",
-  3792: "{0} hat unterwegs einen Schatz aufgestöbert"
+  3792: "{0} hat unterwegs einen Schatz aufgestöbert",
+  3793: "Fund: Jede zwölfte Begleiter-Expedition kehrt mit vierfachem Gold und einer Schatztruhe zurück (die golden sein kann).",
+  3794: "Der Goldbetrag der Truhen bleibt lesbar: Der Münzregen verdeckt ihn nicht mehr."
 };

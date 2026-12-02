@@ -2664,5 +2664,7 @@ export default {
   3789: "Baús dourados: o primeiro baú de uma partida é sempre dourado, e depois um baú dourado é garantido no máximo no 25º baú (a contagem está nas Estatísticas).",
   3790: "{0} desenterrou um tesouro no caminho: quatro vezes o ouro e um baú!",
   3791: "Achado! {0} traz um tesouro: +{1} de ouro",
-  3792: "{0} desenterrou um tesouro no caminho"
+  3792: "{0} desenterrou um tesouro no caminho",
+  3793: "Achado: uma em cada doze expedições de mascote volta com quatro vezes o ouro e um baú do tesouro (que pode ser dourado).",
+  3794: "O valor em ouro dos baús continua legível: a chuva de moedas não o esconde mais."
 };

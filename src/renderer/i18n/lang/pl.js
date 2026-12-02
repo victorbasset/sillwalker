@@ -2664,5 +2664,7 @@ export default {
   3789: "Złote skrzynie: pierwsza skrzynia w grze jest zawsze złota, a potem złota skrzynia jest gwarantowana najpóźniej przy 25. skrzyni (odliczanie jest w Statystykach).",
   3790: "{0} znajduje po drodze skarb: czterokrotne złoto i skrzynia!",
   3791: "Znalezisko! {0} przynosi skarb: +{1} złota",
-  3792: "{0} znajduje po drodze skarb"
+  3792: "{0} znajduje po drodze skarb",
+  3793: "Znalezisko: co dwunasta wyprawa pupila wraca z czterokrotnym złotem i skrzynią ze skarbem (która może być złota).",
+  3794: "Kwota złota ze skrzyń pozostaje czytelna: deszcz monet już jej nie zasłania."
 };

@@ -28,6 +28,7 @@ RELIRE LE TITRE ET LES TAGS et retirer cette mention (itch-push.sh refuse de par
 - 261·0 coffre doré (un coffre sur 15 : cinq fois l'or, trois potions, objet épique ou mieux ; compté au retour d'absence).
 - 262·0 panoplie « Fortune du corsaire » (11e) ; 262·1 succès « Trésor doré ».
 - 263·0 coffres dorés : le premier coffre d'une partie est doré, puis un coffre doré garanti au 25e (échéance dans les Statistiques).
+- 264·0 trouvaille d'expédition (une sur 12 : quatre fois l'or et un coffre) ; 264·1 montant des coffres lisible.
 
 Proposition de sélection (≤ 10 lignes) : 1 coup démesuré (259·0), 2 multiplicateur et record (260·0), 3 coffre doré (261·0, avec 263·0 : premier coffre doré et garantie), 4 panoplie du
 corsaire (262·0), 5 quête Pulvériser (260·1), 6 quêtes plus justes (260·2) ; succès (Démolisseur, Trésor doré) dans l'accroche. Compléter

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3684) « Quoi de neuf » 264 (trouvaille d'expédition, montant des coffres lisible), 10 langues (de : « Begleiter » comme l'onglet).
+  lang-overflow all : aucun défaut ; npm test 474, autotest 351/351.
 - 2026-12-02 (it. 3683) Mode mini : la trouvaille d'expédition s'annonce aussi (moment « 🐾 Trouvaille ! … », deux lignes, tient dans le cadre ; capture fr
   et de). npm test 474.
 - 2026-12-02 (it. 3682) Trouvaille d'expédition (pets.js EXPEDITION_FIND) : une expédition sur 12 revient avec quatre fois l'or et un coffre au trésor

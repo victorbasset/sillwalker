@@ -2664,5 +2664,7 @@ export default {
   3789: "Cofres dorados: el primer cofre de una partida siempre es dorado, y luego un cofre dorado está garantizado como mucho en el 25.º cofre (la cuenta está en las Estadísticas).",
   3790: "{0} desenterró un tesoro por el camino: ¡cuatro veces el oro y un cofre!",
   3791: "¡Hallazgo! {0} trae un tesoro: +{1} de oro",
-  3792: "{0} desenterró un tesoro por el camino"
+  3792: "{0} desenterró un tesoro por el camino",
+  3793: "Hallazgo: una de cada doce expediciones de mascota vuelve con cuatro veces el oro y un cofre del tesoro (que puede ser dorado).",
+  3794: "La cantidad de oro de los cofres sigue legible: la lluvia de monedas ya no la tapa."
 };

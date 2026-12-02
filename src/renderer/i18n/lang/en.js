@@ -2664,5 +2664,7 @@ export default {
   3789: "Golden chests: the very first chest of a game is always golden, then a golden chest is guaranteed by the 25th chest at the latest (the countdown is in the Statistics).",
   3790: "{0} dug up a treasure on the way: four times the gold and a chest!",
   3791: "Lucky find! {0} brings back a treasure: +{1} gold",
-  3792: "{0} dug up a treasure on the way"
+  3792: "{0} dug up a treasure on the way",
+  3793: "Lucky find: one pet expedition in twelve comes back with four times the gold and a treasure chest (which can be golden).",
+  3794: "The gold amount of chests stays readable: the shower of coins no longer hides it."
 };
