@@ -97,7 +97,8 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   150 accomplies ; it. 2892, après les it. 2873-2874 : champions 59 min, 226 accomplies ; son joueur n'achète AUCUN déblocage : jamais la
   Carte du voyageur, donc plus aucune chasse depuis l'it. 2873). Il ne fait pas non plus d'ascension : les quêtes réservées aux joueurs ascensionnés
   (déferlement, pulvériser) se mesurent avec `BASE=scripts/fixtures/sixh-save.json ASCEND=1` (ou endgame-save.json), qui part de cette partie et
-  fait une ascension d'emblée ; « non finies depuis N min » repère une quête bloquée (it. 3659).
+  fait une ascension d'emblée ; « non finies depuis N min » repère une quête bloquée (it. 3659). Son joueur ne forge pas et n'envoie aucune expédition : « forge » et « expedition » y restent non finies
+  sans défaut du jeu (it. 3725).
 - Combats : `node --experimental-default-type=module scripts/fight-odds.mjs [heures=12] [graines=1,2,3] [classe]` (taux de défaite contre
   normaux, élites par sorte, champions, boss ; repère it. 2874 : 0 / 31 / 46 / 57 % ; les champions perdaient 94 % avant, plus forts
   que le boss de leur zone, ce qu'aucune simulation de record ne montrait). À relancer après un changement des monstres ou des élites.

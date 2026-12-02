@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3725) quest-pace BASE=sixh ASCEND=1 12 h : pulvériser absente du tirage (héros pas assez fort tout de suite après l'ascension),
+  déferlement 1 min, chatoyants 31 min, élites d'une sorte 34 min, champions 115 min. Non finies : hunt 478 min (chasses, décision 3 de Pour Victor),
+  expedition et forge (le joueur de quest-pace ne les fait jamais : noté dans CLAUDE.md). Jeu inchangé.
 - 2026-12-02 (it. 3724) Contrôle des traductions : --dump-text de la fin de partie en russe (28 653 lignes, tous les onglets, sous-sections et bulles)
   après les ajouts du jour : aucun mot latin hors noms propres, langues, touches et suffixes des grands nombres (Qa, Qi) ; « attributs » est le
   séparateur de l'outil (main.js). Quête « zone » longue en fin de 12 h (quest-pace) : le héros simulé bute sur un mur sans ascension ni déblocage ;
