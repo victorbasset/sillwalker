@@ -2738,5 +2738,6 @@ export default {
   3863: "Balance: Der Sternenwächter, deutlich stärker als die anderen Helden, schlägt etwas weniger hart zu.",
   3864: "Nächste Rekordprämie",
   3865: "Eine Truhe für die Mühe? Gern!",
-  3866: "Zehn Zonen mehr, eine Truhe mehr!"
+  3866: "Zehn Zonen mehr, eine Truhe mehr!",
+  3867: "🎁 im Zonenschild: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, schenkt dir eine Schatztruhe!"
 };

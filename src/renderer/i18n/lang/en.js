@@ -2738,5 +2738,6 @@ export default {
   3863: "Balance: the Star Warden, well above the other heroes, hits a little less hard.",
   3864: "Next record bonus",
   3865: "A chest for my trouble? Don't mind if I do!",
-  3866: "Ten more zones, one more chest!"
+  3866: "Ten more zones, one more chest!",
+  3867: "🎁 in the zone badge: every new zone record that is a multiple of 10 gives you a treasure chest!"
 };

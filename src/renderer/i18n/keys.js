@@ -3868,5 +3868,6 @@ export const KEYS = [
   "Équilibre : le Gardien des étoiles, nettement au-dessus des autres héros, frappe un peu moins fort.",
   "Prochaine prime de record",
   "Un coffre pour la peine ? Je prends !",
-  "Dix zones de plus, un coffre de plus !"
+  "Dix zones de plus, un coffre de plus !",
+  "🎁 dans la pastille de zone : chaque nouveau record de zone multiple de 10 t’offre un coffre au trésor !"
 ];

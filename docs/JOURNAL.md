@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3813) Astuce « recordPrize » (une fois) : la première fois que « 🎁 zone N » s'annonce dans la pastille (it. 3812 ; zone ≥ 5, sur le front
+  du record, à 3 zones ou moins), elle explique la prime de record (la pastille n'a pas de bulle : la bande laisse passer les clics). 10 langues.
+  lang-overflow all (astuces sur trois lignes au plus) : aucun défaut ; npm test 487, autotest 351/351.
 - 2026-12-02 (it. 3812) Bande : sur le front du record, à 3 zones ou moins de la prochaine prime, la pastille de zone affiche « 🎁 zone 60 » en or
   (à la place du vide ; « record N » quand la course est en dessous, événement, blocage et déferlement restent prioritaires). Clé existante « zone {0} ».
   Capture 1280 px (dev-data, zone 57) ; hud-probe « HPROBE 0 / 77 » ; npm test 487, autotest 351/351.

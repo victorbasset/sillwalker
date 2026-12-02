@@ -2738,5 +2738,6 @@ export default {
   3863: "Balans: Strażnik gwiazd, wyraźnie silniejszy od innych bohaterów, uderza nieco słabiej.",
   3864: "Następna premia za rekord",
   3865: "Skrzynia za fatygę? Biorę!",
-  3866: "Dziesięć stref więcej, jedna skrzynia więcej!"
+  3866: "Dziesięć stref więcej, jedna skrzynia więcej!",
+  3867: "🎁 przy numerze strefy: każdy nowy rekord strefy będący wielokrotnością 10 daje ci skrzynię ze skarbem!"
 };

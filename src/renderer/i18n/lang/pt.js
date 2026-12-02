@@ -2738,5 +2738,6 @@ export default {
   3863: "Equilíbrio: o Guardião das estrelas, bem acima dos outros heróis, bate um pouco mais fraco.",
   3864: "Próximo prêmio de recorde",
   3865: "Um baú pelo esforço? Eu aceito!",
-  3866: "Dez zonas a mais, um baú a mais!"
+  3866: "Dez zonas a mais, um baú a mais!",
+  3867: "🎁 no selo da zona: cada novo recorde de zona múltiplo de 10 te dá um baú do tesouro!"
 };

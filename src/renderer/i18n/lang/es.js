@@ -2738,5 +2738,6 @@ export default {
   3863: "Equilibrio: el Guardián de las estrellas, muy por encima de los demás héroes, golpea un poco menos fuerte.",
   3864: "Próxima prima de récord",
   3865: "¿Un cofre por las molestias? ¡Lo acepto!",
-  3866: "¡Diez zonas más, un cofre más!"
+  3866: "¡Diez zonas más, un cofre más!",
+  3867: "🎁 en la insignia de zona: ¡cada nuevo récord de zona múltiplo de 10 te da un cofre del tesoro!"
 };

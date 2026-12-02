@@ -105,6 +105,9 @@ export const HINTS = [
   // (it. 1833) le filtre du Journal (it. 1723) restait à découvrir : une fois le journal bien rempli
   { id: "logimp", tab: "stats", sec: "log", text: tx("Le Journal défile vite ? Coche « Lignes importantes seulement » (Statistiques > Journal) : il ne garde que le butin rare, les événements, les quêtes et les chutes du héros."),
     when: (g) => tabOpen(g.S, "stats") && (g.S.stats.kills || 0) >= 2000 && !g.S.settings.logImportant },
+  // (it. 3813) « 🎁 zone 60 » dans la pastille de zone (it. 3812) : la prime de record (it. 3802) expliquée la première fois qu'elle s'annonce
+  { id: "recordPrize", tab: null, text: tx("🎁 dans la pastille de zone : chaque nouveau record de zone multiple de 10 t’offre un coffre au trésor !"),
+    when: (g) => { const z = g.S.zone, p = (Math.floor(z / 10) + 1) * 10; return z >= 5 && z >= recordZone(g.S) && p - z <= 3; } },
 ];
 
 /** Clé « déjà vu » : une fois pour toutes, ou une fois par course (perRun). */
