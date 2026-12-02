@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3827) La chasse non finie depuis 707 min (it. 3826) : monstre de la zone du tirage ; après une ascension, le héros quitte cette zone
+  en moins d'une minute et le joueur de quest-pace ne revient jamais en arrière (la Carte du voyageur, condition de la chasse, le permet en un clic ;
+  « Changer » aussi). Effet de la simulation, pas un blocage du jeu. Jeu inchangé.
 - 2026-12-02 (it. 3826) quest-pace BASE=sixh ASCEND=1 (après une ascension) : critchain 4 tirées, 4 accomplies, 9 min en moyenne. Autres non finies
   connues (forge et expédition : son joueur ne forge ni n'envoie, it. 3725 ; zone au record). Une chasse non finie depuis 707 min : à regarder à part
   (une sur sept). Jeu inchangé.
