@@ -3815,5 +3815,6 @@ export const KEYS = [
   "Nouvelle quête : vaincre un monstre chatoyant (elle avance aussi pendant ton absence).",
   "Orfèvre (5 coffres dorés)",
   "Un monstre chatoyant s’annonce par un tintement en entrant au combat.",
-  "Nouveau succès, « Orfèvre (5 coffres dorés) »."
+  "Nouveau succès, « Orfèvre (5 coffres dorés) ».",
+  "Tant que cette quête attend, les monstres chatoyants viennent trois fois plus souvent."
 ];

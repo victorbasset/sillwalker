@@ -1,5 +1,6 @@
 // Onglet Quêtes : guilde (rang, réputation, bonus permanents) et trois
 // contrats de 1 à 3 étoiles. Option de réclamation automatique.
+import { SHIMMER } from "../../game/events.js";
 import { npcHTML } from "../npc.js";
 import { t as tx, txn } from "../../i18n/index.js";
 import { questText, questDone, questGold, questRerollPrice, guildRank, guildRankName, GUILD_BONUS, STARS, goblinCatchable } from "../../game/quests.js";
@@ -95,11 +96,14 @@ export class QuestsTab {
       // (it. 1470) « Atteindre la zone N » avec l'avancée automatique coupée : rien ne bouge ; un clic la remet
       if (!done && q.kind === "zone" && !S.autoAdvance) away = ` <button class="qgo" data-action="q-adv">${esc(tx("reprendre l’avancée"))}</button>`;
       // (it. 1469) gobelins dorés trop rapides pour le héros (ils s'enfuient avant d'être abattus) : on le dit
+      // (it. 3719) quête des chatoyants : ils viennent trois fois plus souvent tant qu'elle attend (it. 3718) ; repère court, détail au survol
+      if (!done && q.kind === "shimmer") away = ` <small class="eta">· ✦ ×${SHIMMER.quest}</small>`;
       if (!done && q.kind === "goblin" && !goblinCatchable(S)) away = ` <small class="eta">· ${esc(tx("ils s’enfuient : héros trop lent ici"))}</small>`;
       // (it. 1344) quêtes d'élites : l'Encens de chasse les accélère (astuce au survol, la carte ne grandit pas)
       const lureTip = !done && (q.kind === "elite" || q.kind === "prey") && tabOpen(S, "shop")
         ? ` title="${esc(tx("Astuce : l’Encens de chasse de la Boutique attire deux fois plus d’élites."))}"`
         // (it. 1472) coups au clic : comment les porter (astuce déjà traduite de la bande)
+        : !done && q.kind === "shimmer" ? ` title="${esc(tx("Tant que cette quête attend, les monstres chatoyants viennent trois fois plus souvent."))}"`
         : !done && q.kind === "tap" ? ` title="${esc(tx("Astuce : clique sur le monstre que ton héros combat pour lui porter des coups bonus !"))}"` : "";
       return `<article class="panel questcard s${stars}${done ? " done" : ""}"${lureTip}>
         <div class="qhead"><img src="${(KIND_ICON[q.kind] || KIND_ICON.kill)(S)}" alt=""><div>

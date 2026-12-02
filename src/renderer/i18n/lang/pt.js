@@ -2685,5 +2685,6 @@ export default {
   3810: "Nova missão: derrotar um monstro cintilante (também avança enquanto você está fora).",
   3811: "Ourives (5 baús dourados)",
   3812: "Um monstro cintilante se anuncia com um tilintar ao entrar em combate.",
-  3813: "Nova conquista, “Ourives (5 baús dourados)”."
+  3813: "Nova conquista, “Ourives (5 baús dourados)”.",
+  3814: "Enquanto esta missão espera, os monstros cintilantes aparecem três vezes mais."
 };

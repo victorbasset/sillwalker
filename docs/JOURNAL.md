@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3719) Carte de la quête des chatoyants : repère « ✦ ×3 » après la progression et bulle au survol (ils viennent trois fois plus souvent
+  tant qu'elle attend, it. 3718) ; 10 langues. Capture ru 1280. lang-overflow all : aucun défaut ; npm test 479, autotest 351/351.
 - 2026-12-02 (it. 3718) quest-pace 12 h × 3 graines : la quête « Vaincre un monstre chatoyant » durait 128 min en moyenne (parmi les plus longues
   pour un seul monstre). Chance des chatoyants triplée tant qu'elle attend (SHIMMER.quest = 3, game.js shimmerChance, en jeu et pendant l'absence) :
   46 min. Test (quête accomplie : chance normale ; sauvegarde abîmée). npm test 479, autotest 351/351.

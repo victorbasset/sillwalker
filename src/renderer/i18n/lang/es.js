@@ -2685,5 +2685,6 @@ export default {
   3810: "Nueva misión: vencer a un monstruo tornasolado (también avanza durante tu ausencia).",
   3811: "Orfebre (5 cofres dorados)",
   3812: "Un monstruo tornasolado se anuncia con un tintineo al entrar en combate.",
-  3813: "Nuevo logro, «Orfebre (5 cofres dorados)»."
+  3813: "Nuevo logro, «Orfebre (5 cofres dorados)».",
+  3814: "Mientras esta misión espera, los monstruos tornasolados aparecen tres veces más a menudo."
 };

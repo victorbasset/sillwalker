@@ -2685,5 +2685,6 @@ export default {
   3810: "Nowe zadanie: pokonaj lśniącego potwora (postępuje także podczas twojej nieobecności).",
   3811: "Złotnik (5 złotych skrzyń)",
   3812: "Lśniący potwór zapowiada się dźwiękiem dzwoneczka, gdy wkracza do walki.",
-  3813: "Nowe osiągnięcie: „Złotnik (5 złotych skrzyń)”."
+  3813: "Nowe osiągnięcie: „Złotnik (5 złotych skrzyń)”.",
+  3814: "Dopóki to zadanie czeka, lśniące potwory pojawiają się trzy razy częściej."
 };
