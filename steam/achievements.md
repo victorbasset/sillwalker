@@ -1,6 +1,6 @@
 # Succès Steam : noms dans les 10 langues
 
-Généré par `scripts/steam-achievements.mjs` (88 succès). À recopier dans Steamworks → Stats & Achievements.
+Généré par `scripts/steam-achievements.mjs` (89 succès). À recopier dans Steamworks → Stats & Achievements.
 
 | Identifiant | fr | en | es | pt | de | pl | ru | zh | ja | ko |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -68,6 +68,7 @@ Généré par `scripts/steam-achievements.mjs` (88 succès). À recopier dans St
 | `CHEST` | Chasseur de trésors (un coffre) | Treasure Hunter (a chest) | Cazatesoros (un cofre) | Caçador de tesouros (um baú) | Schatzjäger (eine Truhe) | Łowca skarbów (skrzynia) | Охотник за сокровищами (сундук) | 寻宝者（宝箱） | トレジャーハンター（宝箱） | 보물 사냥꾼 (상자) |
 | `CHESTS_50` | Pilleur de coffres (50 coffres) | Chest Raider (50 chests) | Saqueador de cofres (50 cofres) | Saqueador de baús (50 baús) | Truhenplünderer (50 Truhen) | Łupieżca skrzyń (50 skrzyń) | Грабитель сундуков (50 сундуков) | 宝箱掠夺者（50 个宝箱） | 宝箱あらし（宝箱 50 個） | 상자 약탈자 (상자 50개) |
 | `GOLDEN_CHEST` | Trésor doré (un coffre doré) | Golden Hoard (a golden chest) | Tesoro dorado (un cofre dorado) | Tesouro dourado (um baú dourado) | Goldschatz (eine goldene Truhe) | Złoty skarb (złota skrzynia) | Золотой клад (золотой сундук) | 金色宝藏（一个金色宝箱） | 黄金の財宝（黄金の宝箱1つ） | 황금 보물 (황금 보물 상자 1개) |
+| `GOLDEN_CHESTS_5` | Orfèvre (5 coffres dorés) | Goldsmith (5 golden chests) | Orfebre (5 cofres dorados) | Ourives (5 baús dourados) | Goldschmied (5 goldene Truhen) | Złotnik (5 złotych skrzyń) | Ювелир (5 золотых сундуков) | 金匠（5 个金色宝箱） | 金細工師（黄金の宝箱5個） | 금세공인 (황금 보물 상자 5개) |
 | `SHIMMER_10` | Œil chatoyant (10 espèces chatoyantes) | Shimmer Eye (10 shimmering species) | Ojo tornasolado (10 especies) | Olho cintilante (10 espécies) | Schimmerblick (10 schimmernde Arten) | Lśniące oko (10 gatunków) | Мерцающий глаз (10 видов) | 闪光之眼（10 种闪光怪物） | きらめきの目（きらめく種族10種） | 반짝이는 눈 (반짝이는 종 10종) |
 | `CODEX_HALF` | Collectionneur (la moitié des objets) | Collector (half of the items) | Coleccionista (la mitad de los objetos) | Colecionador (metade dos itens) | Sammler (die Hälfte der Gegenstände) | Kolekcjoner (połowa przedmiotów) | Коллекционер (половина предметов) | 收藏家（一半物品） | コレクター（アイテムの半分） | 수집가 (아이템 절반) |
 | `CODEX_ALL` | Grand collectionneur (tous les objets) | Grand Collector (all items) | Gran coleccionista (todos los objetos) | Grande colecionador (todos os itens) | Großer Sammler (alle Gegenstände) | Wielki kolekcjoner (wszystkie przedmioty) | Великий коллекционер (все предметы) | 大收藏家（全部物品） | 大コレクター（全アイテム） | 위대한 수집가 (모든 아이템) |

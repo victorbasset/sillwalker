@@ -3812,5 +3812,6 @@ export const KEYS = [
   "Monstres chatoyants",
   "Les monstres chatoyants comptent aussi pendant ton absence : au retour, « ✦ » à côté des monstres vaincus, et leurs espèces rejoignent la collection.",
   "Vaincre {n} monstre chatoyant|Vaincre {n} monstres chatoyants",
-  "Nouvelle quête : vaincre un monstre chatoyant (elle avance aussi pendant ton absence)."
+  "Nouvelle quête : vaincre un monstre chatoyant (elle avance aussi pendant ton absence).",
+  "Orfèvre (5 coffres dorés)"
 ];

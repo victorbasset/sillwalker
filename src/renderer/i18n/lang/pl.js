@@ -2682,5 +2682,6 @@ export default {
   3807: "Lśniące potwory",
   3808: "Lśniące potwory liczą się także podczas twojej nieobecności: po powrocie „✦” obok pokonanych potworów, a ich gatunki trafiają do kolekcji.",
   3809: "Pokonaj {n} lśniącego potwora|Pokonaj {n} lśniące potwory|Pokonaj {n} lśniących potworów",
-  3810: "Nowe zadanie: pokonaj lśniącego potwora (postępuje także podczas twojej nieobecności)."
+  3810: "Nowe zadanie: pokonaj lśniącego potwora (postępuje także podczas twojej nieobecności).",
+  3811: "Złotnik (5 złotych skrzyń)"
 };

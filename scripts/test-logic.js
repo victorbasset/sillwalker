@@ -1476,6 +1476,10 @@ test("succès Œil chatoyant (it. 3689) : 10 espèces vaincues en chatoyant", ()
 test("succès Trésor doré (it. 3668) : un premier coffre doré", () => {
   const S = freshState(); assert.ok(!reachedAchievements(S).includes("GOLDEN_CHEST"));
   S.stats.goldenChests = 1; assert.ok(reachedAchievements(S).includes("GOLDEN_CHEST"));
+  // (it. 3716) Orfèvre : 5 coffres dorés, progression lisible et sauvegarde abîmée tolérée
+  assert.ok(!reachedAchievements(S).includes("GOLDEN_CHESTS_5")); assert.deepEqual(ACH_PROGRESS.GOLDEN_CHESTS_5(S), [1, 5]);
+  S.stats.goldenChests = 5; assert.ok(reachedAchievements(S).includes("GOLDEN_CHESTS_5"));
+  S.stats.goldenChests = "abîmé"; assert.deepEqual(ACH_PROGRESS.GOLDEN_CHESTS_5(S), [0, 5]);
 });
 
 test("monstre chatoyant (it. 3686) : dix fois l'or, compté et collectionné par espèce ; jamais une élite", () => {

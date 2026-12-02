@@ -2682,5 +2682,6 @@ export default {
   3807: "Schimmernde Monster",
   3808: "Schimmernde Monster zählen auch während deiner Abwesenheit: Bei der Rückkehr steht ein „✦“ neben den besiegten Monstern, und ihre Arten kommen in die Sammlung.",
   3809: "{n} schimmerndes Monster besiegen|{n} schimmernde Monster besiegen",
-  3810: "Neue Quest: ein schimmerndes Monster besiegen (sie geht auch während deiner Abwesenheit voran)."
+  3810: "Neue Quest: ein schimmerndes Monster besiegen (sie geht auch während deiner Abwesenheit voran).",
+  3811: "Goldschmied (5 goldene Truhen)"
 };

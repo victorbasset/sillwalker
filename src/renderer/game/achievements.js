@@ -106,6 +106,8 @@ export const ACHIEVEMENTS = [
   { id: "CHESTS_50",       name: "Pilleur de coffres (50 coffres)", test: (S) => (S.stats.chests || 0) >= 50 },
   // (it. 3668) coffre doré (un coffre sur 15, it. 3664) : ≈ un toutes les 9 à 10 h de jeu ; le premier fait découvrir la nouveauté
   { id: "GOLDEN_CHEST",    name: "Trésor doré (un coffre doré)", test: (S) => (+S.stats.goldenChests || 0) >= 1 },
+  // (it. 3716) la suite : cinq coffres dorés (le premier est offert, puis ≈ un toutes les 9-10 h, au plus tard au 25e coffre) : ≈ deux jours de jeu
+  { id: "GOLDEN_CHESTS_5", name: "Orfèvre (5 coffres dorés)", test: (S) => (+S.stats.goldenChests || 0) >= 5 },
   // (it. 3689) monstres chatoyants (it. 3686, un sur 400) : dix espèces différentes, un à deux jours de jeu
   { id: "SHIMMER_10",      name: "Œil chatoyant (10 espèces chatoyantes)", test: (S) => shimmerKinds(S) >= 10 },
   { id: "CODEX_HALF",      name: "Collectionneur (la moitié des objets)", test: (S) => { const c = codexCounts(S); return c.found * 2 >= c.total; } },
@@ -165,6 +167,7 @@ export const ACH_PROGRESS = {
   FUGITIVE_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.fugitive)), 25],
   SMASH_1000: (S) => [Math.min(1000, +(S.stats && S.stats.smashes) || 0), 1000],
   SHIMMER_10: (S) => [Math.min(10, shimmerKinds(S)), 10],
+  GOLDEN_CHESTS_5: (S) => [Math.min(5, Math.max(0, Math.floor(+S.stats.goldenChests || 0))), 5],
   HEXER_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.hexer)), 25],
   ELITES_ALL: (S) => [affixesSeenCount(S), Object.keys(ELITE_AFFIXES).length],
   HEROES_10: (S) => [(S.classesUnlocked || []).length, 10],

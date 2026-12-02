@@ -15,7 +15,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Quêtes plus justes : paliers du Bestiaire, déferlement et pulvériser ne sont proposés que lorsqu'ils sont faisables (ils restaient parfois
   bloqués des heures, it. 3659-3660).
 - Steam (si déjà saisi) : page du magasin à 29 sortes de quêtes (avec pulvériser et vaincre un monstre chatoyant).
-- Steam (si déjà saisi) : créer les succès SMASH_1000, GOLDEN_CHEST et SHIMMER_10 (88 succès) et téléverser leurs icônes.
+- Steam (si déjà saisi) : créer les succès SMASH_1000, GOLDEN_CHEST, GOLDEN_CHESTS_5 et SHIMMER_10 (89 succès) et téléverser leurs icônes.
 
 ## Version 0.1.16 (envoyée le 01/12 vers 17 h 48, it. 3648, devlog https://victor-basset.itch.io/sillwalker/devlog/1823057)
 
