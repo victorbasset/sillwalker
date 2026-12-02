@@ -2689,5 +2689,6 @@ export default {
   3814: "Enquanto esta missão espera, os monstros cintilantes aparecem três vezes mais.",
   3815: "Enquanto esta missão espera, esse tipo de elite aparece três vezes mais.",
   3816: "Missões mais rápidas: enquanto uma missão de monstro cintilante ou de elites de um tipo espera, eles aparecem três vezes mais (marca “×3” no cartão).",
-  3817: "O próximo baú será dourado!"
+  3817: "O próximo baú será dourado!",
+  3818: "O baú dourado garantido é anunciado um baú antes: “O próximo baú será dourado!”, com um tilintar (também no modo mini)."
 };

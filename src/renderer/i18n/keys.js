@@ -3819,5 +3819,6 @@ export const KEYS = [
   "Tant que cette quête attend, les monstres chatoyants viennent trois fois plus souvent.",
   "Tant que cette quête attend, cette sorte d’élite vient trois fois plus souvent.",
   "Quêtes plus rapides : tant qu’une quête de monstre chatoyant ou d’élites d’une sorte attend, ils viennent trois fois plus souvent (repère « ×3 » sur la carte).",
-  "Le prochain coffre sera doré !"
+  "Le prochain coffre sera doré !",
+  "Le coffre doré garanti s’annonce un coffre à l’avance : « Le prochain coffre sera doré ! », avec un tintement (aussi en mode mini)."
 ];

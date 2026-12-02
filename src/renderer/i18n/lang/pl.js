@@ -2689,5 +2689,6 @@ export default {
   3814: "Dopóki to zadanie czeka, lśniące potwory pojawiają się trzy razy częściej.",
   3815: "Dopóki to zadanie czeka, ten rodzaj elity pojawia się trzy razy częściej.",
   3816: "Szybsze zadania: dopóki czeka zadanie na lśniącego potwora lub na elity jednego rodzaju, pojawiają się trzy razy częściej (znacznik „×3” na karcie).",
-  3817: "Następna skrzynia będzie złota!"
+  3817: "Następna skrzynia będzie złota!",
+  3818: "Gwarantowana złota skrzynia jest zapowiadana jedną skrzynię wcześniej: „Następna skrzynia będzie złota!”, z dźwiękiem dzwoneczka (także w trybie mini)."
 };

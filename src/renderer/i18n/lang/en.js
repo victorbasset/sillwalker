@@ -2689,5 +2689,6 @@ export default {
   3814: "While this quest is waiting, shimmering monsters come three times as often.",
   3815: "While this quest is waiting, this kind of elite comes three times as often.",
   3816: "Faster quests: while a shimmering-monster quest or a quest for one kind of elite is waiting, they come three times as often (“×3” mark on the card).",
-  3817: "The next chest will be golden!"
+  3817: "The next chest will be golden!",
+  3818: "The guaranteed golden chest is announced one chest ahead: “The next chest will be golden!”, with a chime (in mini mode too)."
 };

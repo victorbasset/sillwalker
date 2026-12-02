@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3730) « Quoi de neuf » 271 (coffre doré garanti annoncé un coffre à l'avance, tintement, mode mini), 10 langues. lang-overflow all :
+  aucun défaut ; npm test 481, autotest 351/351.
 - 2026-12-02 (it. 3729) Son : l'annonce du coffre doré garanti tinte (le tintement doré des chatoyants, avec la seconde bannière). Vérifié au passage :
   « réduire les animations » coupe les étincelles des chatoyants (app.js : fullEffects désactivés, étincelles seulement avec les effets complets).
   npm test 481, autotest 351/351.

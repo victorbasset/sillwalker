@@ -2689,5 +2689,6 @@ export default {
   3814: "Mientras esta misión espera, los monstruos tornasolados aparecen tres veces más a menudo.",
   3815: "Mientras esta misión espera, este tipo de élite aparece tres veces más a menudo.",
   3816: "Misiones más rápidas: mientras espera una misión de monstruo tornasolado o de élites de un tipo, aparecen tres veces más a menudo (marca «×3» en la tarjeta).",
-  3817: "¡El próximo cofre será dorado!"
+  3817: "¡El próximo cofre será dorado!",
+  3818: "El cofre dorado garantizado se anuncia un cofre antes: «¡El próximo cofre será dorado!», con un tintineo (también en el modo mini)."
 };
