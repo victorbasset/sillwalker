@@ -168,6 +168,7 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   lang-overflow mesure aussi une partie NEUVE à 1280 px dans chaque langue (« xx neuve 1280 », it. 3113 ; NO_NEW=1 pour sauter).
   Et l'Ascension d'une PREMIÈRE ascension (aucune constellation achetée, compagnon choisi : « ascension-première=N », it. 3114).
   Et les Talents vierges (ultimes verrouillés : « talents-vierges=N », it. 3115).
+  Et la fenêtre des nouveautés de la dernière version (« version=N », it. 3694 ; l'autotest ne la mesure qu'en anglais).
   Et une partie d'une HEURE (scripts/fixtures/hour-save.json : zone 39, aucune ascension ; « xx heure 1280 », NO_HOUR, it. 3116 ;
   régénérer : DUMP=scripts/fixtures/hour-save.json node … scripts/simulate.js 1 warrior, puis vider « log »).
   Et une partie de 6 HEURES (scripts/fixtures/sixh-save.json, druide : « xx 6h 1280 », NO_SIXH, it. 3149 ; régénérer : simulate.js 6 druid).

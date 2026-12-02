@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3694) --overflow-report (donc lang-overflow) mesure aussi la fenêtre des nouveautés de la dernière version (« version=N » ; l'autotest
+  ne la mesurait qu'en anglais). Validé sur un défaut provoqué (liste de la 0.1.16 ×4 : « version=683 » en allemand), news.js restauré. CLAUDE.md.
+  npm test 476. Jeu inchangé.
 - 2026-12-02 (it. 3693) Sortie 0.1.17, vérification d'avance : fenêtre de version avec les dix lignes de docs/release-0117.json (showRelease, mesure de
   #modal .panel comme l'autotest) dans les 10 langues à 1280 et 1920 px : 0 px de débordement partout. Jeu inchangé.
 - 2026-12-02 (it. 3692) Sortie 0.1.17, préparation : docs/release-0117.json, dix nouveautés majeures reprises des éditions 259-265 (traductions existantes,

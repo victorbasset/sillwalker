@@ -317,6 +317,10 @@ function start() {
             chk(pane, id); }
           P.showNews(); const nb = document.querySelector("#modal .panel"), no = nb ? nb.scrollHeight - nb.clientHeight : 0;
           if (no > 2) out.push("news=" + no); document.querySelector("#modal [data-action=closemodal]")?.click();
+          // (it. 3694) fenêtre des nouveautés de la dernière VERSION (showRelease) : l'autotest ne la mesure qu'en anglais ; dix lignes longues
+          // peuvent déborder dans une autre langue (vérifié à la main pour la 0.1.17, it. 3693)
+          P.showRelease(); { const rb = document.querySelector("#modal .panel"), ro = rb ? rb.scrollHeight - rb.clientHeight : 0;
+            if (ro > 2) out.push("version=" + ro); } document.querySelector("#modal [data-action=closemodal]")?.click();
           // Héros > Sorts et attaque (sorts du héros + style de l'attaque de base)
           // (it. 553) pour les 20 héros : les cartes à deux effets passent sur deux lignes ; le pire est signalé
           // (it. 1490) et chaque duo héros + compagnon (sorts du compagnon en grand, à droite)
