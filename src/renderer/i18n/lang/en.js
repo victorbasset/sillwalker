@@ -2722,5 +2722,8 @@ export default {
   3847: "Shimmering monster",
   3848: "A golden chest! What luck!",
   3849: "Everything's shining in there!",
-  3850: "The next one will be golden, I can feel it!"
+  3850: "The next one will be golden, I can feel it!",
+  3851: "Statistics: the chance of a shimmering monster is listed in the probabilities (×3 during its quest).",
+  3852: "Mini mode also shows the aurora of the Shimmering Dawn.",
+  3853: "Your hero cheers at a golden chest, and senses the next one coming."
 };

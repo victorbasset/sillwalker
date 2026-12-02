@@ -2722,5 +2722,8 @@ export default {
   3847: "Monstro cintilante",
   3848: "Um baú dourado! Que sorte!",
   3849: "Tudo brilha aí dentro!",
-  3850: "O próximo vai ser dourado, eu sinto!"
+  3850: "O próximo vai ser dourado, eu sinto!",
+  3851: "Estatísticas: a chance de um monstro cintilante aparece nas probabilidades (×3 durante a missão dele).",
+  3852: "O modo mini também mostra a aurora da Aurora cintilante.",
+  3853: "Seu herói vibra com um baú dourado e pressente o próximo."
 };

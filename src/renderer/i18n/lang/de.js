@@ -2722,5 +2722,8 @@ export default {
   3847: "Schimmerndes Monster",
   3848: "Eine goldene Truhe! Was für ein Glück!",
   3849: "Da drin glänzt alles!",
-  3850: "Die nächste wird golden, ich spüre es!"
+  3850: "Die nächste wird golden, ich spüre es!",
+  3851: "Statistiken: Die Chance auf ein schimmerndes Monster steht bei den Wahrscheinlichkeiten (×3 während seiner Quest).",
+  3852: "Der Mini-Modus zeigt auch das Polarlicht der Schimmernden Morgenröte.",
+  3853: "Dein Held jubelt über eine goldene Truhe und ahnt die nächste voraus."
 };

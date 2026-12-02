@@ -2722,5 +2722,8 @@ export default {
   3847: "Monstruo tornasolado",
   3848: "¡Un cofre dorado! ¡Qué suerte!",
   3849: "¡Ahí dentro todo brilla!",
-  3850: "¡El próximo será dorado, lo presiento!"
+  3850: "¡El próximo será dorado, lo presiento!",
+  3851: "Estadísticas: la probabilidad de un monstruo tornasolado aparece en las probabilidades (×3 durante su misión).",
+  3852: "El modo mini también muestra la aurora de la Aurora tornasolada.",
+  3853: "Tu héroe se emociona ante un cofre dorado y presiente el siguiente."
 };

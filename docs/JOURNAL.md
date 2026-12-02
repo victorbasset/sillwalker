@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3778) « Quoi de neuf » 277 (chance des chatoyants dans les probabilités, aurore en mode mini, répliques des coffres dorés), 10 langues.
+  lang-overflow all : aucun défaut ; npm test 484, autotest 351/351.
 - 2026-12-02 (it. 3777) stall-check STALL_DAYMOD=all (une bénédiction du jour par héros, file changée aujourd'hui : chatoyants, Aurore, sortes d'élites
   favorisées) : 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-02 (it. 3776) i18n-names.mjs sur les noms du jour : de « der Schimmernden Morgenröte », « des Großen Verwalters » (déclinaisons) ; zh/ko suffixe
