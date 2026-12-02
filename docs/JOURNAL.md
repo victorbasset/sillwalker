@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3777) stall-check STALL_DAYMOD=all (une bénédiction du jour par héros, file changée aujourd'hui : chatoyants, Aurore, sortes d'élites
+  favorisées) : 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-02 (it. 3776) i18n-names.mjs sur les noms du jour : de « der Schimmernden Morgenröte », « des Großen Verwalters » (déclinaisons) ; zh/ko suffixe
   de la Fortune du corsaire « 海盗财运的 » / « 해적 행운의 » au lieu de nom + 的/의 (« 海盗的财运的 », « 해적의 행운의 » doubleraient la particule) :
   faux positifs, rien à corriger. Jeu inchangé.
