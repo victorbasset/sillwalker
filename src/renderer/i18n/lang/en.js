@@ -2679,5 +2679,6 @@ export default {
   3804: "New achievement, “Shimmer Eye (10 shimmering species)”.",
   3805: "Statistics > Achievements: the list is laid out in columns and always fits in the panel, however many achievements there are.",
   3806: "{n} new species|{n} new species",
-  3807: "Shimmering monsters"
+  3807: "Shimmering monsters",
+  3808: "Shimmering monsters also count while you're away: when you return, a “✦” appears next to the monsters defeated, and their species join the collection."
 };

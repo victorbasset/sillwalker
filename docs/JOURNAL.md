@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3702) « Quoi de neuf » 267 (monstres chatoyants pendant l'absence), 10 langues. lang-overflow all : aucun défaut ; npm test 477, autotest 351/351.
 - 2026-12-02 (it. 3701) REVUE GÉNÉRALE : lang-overflow all après les chatoyants de l'absence : aucun défaut. simulate.js IDLE=1 12 h guerrier : record 17
   (repère 15-16 : la progression d'un joueur absent ne bouge pas). simulate.js affichait « Panoplies complétées … / 10 » en dur → SET_KEYS.length (11).
   Perf : it. 3691. npm test 477. Jeu inchangé.

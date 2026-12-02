@@ -2679,5 +2679,6 @@ export default {
   3804: "Nova conquista, “Olho cintilante (10 espécies)”.",
   3805: "Estatísticas > Conquistas: a lista fica em colunas e sempre cabe no painel, seja qual for o número de conquistas.",
   3806: "{n} espécie nova|{n} espécies novas",
-  3807: "Monstros cintilantes"
+  3807: "Monstros cintilantes",
+  3808: "Os monstros cintilantes também contam enquanto você está fora: na volta, um “✦” ao lado dos monstros derrotados, e suas espécies entram na coleção."
 };

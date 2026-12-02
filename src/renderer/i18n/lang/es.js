@@ -2679,5 +2679,6 @@ export default {
   3804: "Nuevo logro, «Ojo tornasolado (10 especies)».",
   3805: "Estadísticas > Logros: la lista se ordena en columnas y siempre cabe en el panel, sea cual sea el número de logros.",
   3806: "{n} especie nueva|{n} especies nuevas",
-  3807: "Monstruos tornasolados"
+  3807: "Monstruos tornasolados",
+  3808: "Los monstruos tornasolados también cuentan durante tu ausencia: al volver, una «✦» junto a los monstruos vencidos, y sus especies se unen a la colección."
 };

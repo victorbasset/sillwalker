@@ -2679,5 +2679,6 @@ export default {
   3804: "Neuer Erfolg, „Schimmerblick (10 schimmernde Arten)“.",
   3805: "Statistiken > Erfolge: Die Liste ist in Spalten angeordnet und passt immer ins Fenster, egal wie viele Erfolge es gibt.",
   3806: "{n} neue Art|{n} neue Arten",
-  3807: "Schimmernde Monster"
+  3807: "Schimmernde Monster",
+  3808: "Schimmernde Monster zählen auch während deiner Abwesenheit: Bei der Rückkehr steht ein „✦“ neben den besiegten Monstern, und ihre Arten kommen in die Sammlung."
 };

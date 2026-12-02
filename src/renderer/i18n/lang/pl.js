@@ -2679,5 +2679,6 @@ export default {
   3804: "Nowe osiągnięcie, „Lśniące oko (10 gatunków)”.",
   3805: "Statystyki > Osiągnięcia: lista jest ułożona w kolumny i zawsze mieści się w panelu, niezależnie od liczby osiągnięć.",
   3806: "{n} nowy gatunek|{n} nowe gatunki|{n} nowych gatunków",
-  3807: "Lśniące potwory"
+  3807: "Lśniące potwory",
+  3808: "Lśniące potwory liczą się także podczas twojej nieobecności: po powrocie „✦” obok pokonanych potworów, a ich gatunki trafiają do kolekcji."
 };

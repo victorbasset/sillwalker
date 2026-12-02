@@ -3809,5 +3809,6 @@ export const KEYS = [
   "Nouveau succès, « Œil chatoyant (10 espèces chatoyantes) ».",
   "Statistiques > Succès : la liste est rangée en colonnes et tient toujours dans le panneau, quel que soit le nombre de succès.",
   "{n} nouvelle espèce|{n} nouvelles espèces",
-  "Monstres chatoyants"
+  "Monstres chatoyants",
+  "Les monstres chatoyants comptent aussi pendant ton absence : au retour, « ✦ » à côté des monstres vaincus, et leurs espèces rejoignent la collection."
 ];
