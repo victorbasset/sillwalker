@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3829) mem-watch 10 min après les ajouts de la soirée : réel 583 → 589-592 Mo, plat depuis 6 min 30 (repères 565-630 Mo, mesure bimodale).
+  Chasse après une ascension : décision n° 3 de Pour Victor (en attente), pas de changement. Jeu inchangé.
 - 2026-12-02 (it. 3828) Bande : pendant une série de critiques de 5 ou plus, le nombre d'un critique s'écrit « ⚡7 12,3 k » au lieu de « Crit 12,3 k » (le compte
   monte à chaque coup ; même longueur). Capture 1280 px (série forcée) : « ⚡8 195k », « ⚡9 181k ». npm test 489, autotest 351/351.
 - 2026-12-02 (it. 3827) La chasse non finie depuis 707 min (it. 3826) : monstre de la zone du tirage ; après une ascension, le héros quitte cette zone
