@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3713) Gladiateur 12 h sur 7 graines (7/3/11/21/31/41/51) : 0.1.16 66,7, actuel 68,0 (+1,3, bruit ; déjà parmi les forts, 67,3 au tableau
+  de l'it. 1584). Les ajouts du jour ne le renforcent pas ; idée P3 de l'it. 3711 classée. Jeu inchangé.
 - 2026-12-02 (it. 3712) « Quoi de neuf » 268 (quête des monstres chatoyants), 10 langues. lang-overflow all : aucun défaut ; npm test 478, autotest 351/351.
 - 2026-12-02 (it. 3711) REVUE GÉNÉRALE : perf:linux bande 19,6 %, panneau 19,1 %, mini 5,2 %, icône 0,6 % (stables). balance.mjs 12 v0.1.16 : graine 7 −1,5,
   3 +0,0, 11 −3,2 (moyenne −1,6 ; −0,7 à l'it. 3671, la graine 11 déjà à −3,2). hero-table HEROES=all 12 h 7/3/11 : moyenne 64,7 (it. 3685 : 65,6 ;
@@ -11164,7 +11166,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P3 (it. 3711) Gladiateur 70,0 en 12 h (65/74/71, graines 7/3/11), +5,3 sur la moyenne des 20 héros (64,7) : au-dessus du seuil de 5. Vérifier sur
+- FAIT (it. 3713 : bruit, +1,3 sur 7 graines) P3 (it. 3711) Gladiateur 70,0 en 12 h (65/74/71, graines 7/3/11), +5,3 sur la moyenne des 20 héros (64,7) : au-dessus du seuil de 5. Vérifier sur
   7 graines contre la 0.1.16 avant tout réglage (sauts de palier probables) ; pas de réglage le jour d'une sortie.
 - FAIT (it. 3695 : colonnes de hauteur fixe) P2 (it. 3690) Statistiques > Succès : à 88 succès, la liste touche le bas du panneau. Chaque ajout depuis le 01/12 (it. 3613, 3653, 3668,
   3689) a demandé un raccourci de traduction ou un interligne plus serré (1,08 jusqu'à 1855 px, la marge est épuisée). AVANT le prochain succès :
