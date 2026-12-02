@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3784) Débordement intermittent « fr 1920 bestiary-sets=10 » : non reproduit en forçant une panoplie complétable (0 px, place libre
+  abondante) ; idée P2 complétée. Jeu inchangé.
 - 2026-12-02 (it. 3783) « Quoi de neuf » 278 (Prisme chatoyant ; bonus des nouvelles espèces au retour d'absence), 10 langues (de : « Schimmerndes Prisma »
   sans article, i18n-quotes refusait la forme déclinée). lang-overflow all : un défaut intermittent (fr 1920 bestiary-sets=10, absent au passage
   suivant : idée P2) ; npm test 485, autotest 351/351.
@@ -11344,6 +11346,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 - P2 (it. 3783) lang-overflow intermittent : « fr 1920 : bestiary-sets=10 » une fois, puis rien au passage suivant (fr 1920 seul). Hypothèse : la partie
   avance pendant la mesure et une panoplie devient complétable (lien « Compléter avec les pièces du sac » sur une carte). Reproduire en forçant
   setFinisher sur dev-data (fr, 1920) ; regarder aussi la Fortune du corsaire, 11e panoplie (it. 3684-3696 : grille à 196 px).
+  (it. 3784) Essai : dev-data fr 1920, quatre pièces de la Fortune du corsaire dans le sac (lien « 4 dans le sac » visible) : panneau 0 px de
+  défilement, deux rangées de cartes et beaucoup de place libre. Non reproduit ; la mesure fautive dépendait d'un autre état du moment.
 - P2 (it. 3751) Écart des 20 héros à 11,0 zones en 12 h (graines 7/3/11) : chaman 61,3 (−5,5) → berserker 72,3 (+5,5) ; moyenne 66,9 (64,7 à
   l'it. 3711 : l'or du jour fait passer des murs, inégalement). Après la sortie : 7 graines sur chaman, berserker, gladiateur et gardien des étoiles
   avant tout réglage (paliers 62 / 65 / 69 / 74).
