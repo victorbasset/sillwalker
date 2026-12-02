@@ -7,6 +7,7 @@ import { setRandom, seeded } from "../src/renderer/game/util.js";
 import { TREES, VOIES, chosenVoie } from "../src/renderer/game/talents.js";
 import { CLASS_KEYS_BY_UNLOCK, canPartner, DUO_SYNERGIES } from "../src/renderer/game/classes.js";
 import { SKILL_TREE, canTakeSkill } from "../src/renderer/game/skilltree.js";
+import { SET_KEYS } from "../src/renderer/game/sets.js";
 import { CONSTELLATIONS, constellationCost } from "../src/renderer/game/prestige.js";
 import { CONSUMABLES, consumablePrice, WORKSHOP, workshopPrice, UPGRADES, upgradePrice } from "../src/renderer/game/shop.js";
 import { SPELL_MAX, classSpells, spellPrice, spellRank } from "../src/renderer/game/spells.js";
@@ -129,7 +130,7 @@ console.table(rows);
 console.log("Courses (une ascension à la fin de chacune) :");
 console.table(runs);
 console.log("Déblocages :\n  " + unlockLog.join("\n  "));
-console.log(`Panoplies complétées (it. 1004) : ${Object.keys(g.S.setsDone || {}).length} / 10`);
+console.log(`Panoplies complétées (it. 1004) : ${Object.keys(g.S.setsDone || {}).length} / ${SET_KEYS.length}`); // (it. 3701) « / 10 » écrit en dur (11 panoplies depuis l'it. 3670)
 // (it. 768) DUMP=fichier : état final écrit comme une sauvegarde (partie très avancée pour mesurer l'interface)
 // (it. 1069) introduction marquée vue, comme chez tout vrai joueur : sinon chaque lancement de cette sauvegarde rejouait la
 // cinématique d'introduction (captures, mesures) et « Quoi de neuf » ne pouvait pas s'y afficher (newsDue l'attend)

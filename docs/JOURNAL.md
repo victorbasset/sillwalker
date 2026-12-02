@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3701) REVUE GÉNÉRALE : lang-overflow all après les chatoyants de l'absence : aucun défaut. simulate.js IDLE=1 12 h guerrier : record 17
+  (repère 15-16 : la progression d'un joueur absent ne bouge pas). simulate.js affichait « Panoplies complétées … / 10 » en dur → SET_KEYS.length (11).
+  Perf : it. 3691. npm test 477. Jeu inchangé.
 - 2026-12-02 (it. 3700) Monstres chatoyants pendant l'absence (comme Poupouce : victoires × 1/400, arrondi au hasard, dix fois l'or ; espèces tirées dans la
   zone, ajoutées à la collection) ; dans le résumé du retour, « ✦ N » sur la ligne des monstres vaincus (bulle : nombre et nouvelles espèces ; une ligne
   à part faisait déborder le résumé au pire cas de 7 px en russe, 15 mesures) ; la ✦ hors de l'élément compté (l'animation remplace son texte). Test ;
