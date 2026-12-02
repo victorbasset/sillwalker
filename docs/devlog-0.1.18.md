@@ -24,6 +24,7 @@ et relire titre et tags le jour même (it. 3649).
 - 281·0 série de critiques (records fêtés aux paliers 3, 5, 10, 20, 50…, meilleure série dans les Statistiques) ; 281·1 🎁 de la pastille de zone
   et répliques du héros.
 - 282·0 quête « enchaîner des coups critiques d'affilée » (30e sorte) ; 282·1 succès Déluge critique (91e).
+- 283·0 pouvoir légendaire Lame en cascade (35e) ; 283·1 compte de la série sur les nombres des coups (⚡7, ⚡8…).
 
 Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).

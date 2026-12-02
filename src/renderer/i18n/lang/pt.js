@@ -2753,5 +2753,7 @@ export default {
   3878: "Nova conquista: Dilúvio crítico (20 críticos seguidos).",
   3879: "O progresso é a sua maior sequência desde que a missão chegou; um golpe não crítico a zera, críticos garantidos não a quebram.",
   3880: "de dano por crítico seguido (10 críticos no máx.)",
-  3881: "Lâmina em cascata"
+  3881: "Lâmina em cascata",
+  3882: "Novo poder lendário, a Lâmina em cascata: cada crítico seguido fortalece o próximo (+3 % cada, até +30 %).",
+  3883: "Durante uma sequência de críticos, os números dos golpes mostram a contagem (⚡7, ⚡8…)."
 };

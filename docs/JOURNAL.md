@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3834) « Quoi de neuf » 283 (Lame en cascade ; compte de la série sur les nombres), 10 langues ; devlog 0.1.18 complété.
+  lang-overflow all : aucun défaut ; npm test 490, autotest 351/351.
 - 2026-12-02 (it. 3833) Lame en cascade (it. 3832), équilibre : balance.mjs 12 contre le commit d'avant : 64,4 → 65,7 (+1,3, dans le bruit) ; samouraï 62 → 71
   sur la graine 7, vérifié sur 4 graines de plus (3, 11, 21, 31) : 64,8 → 67,4 sur 5 graines (+2,6 ; Iaijutsu : beaucoup de critiques enchaînés).
   Dans l'écart toléré (moyenne 65,2 + 5). À revoir au prochain hero-table. Jeu inchangé.

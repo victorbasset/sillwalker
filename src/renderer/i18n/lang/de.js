@@ -2753,5 +2753,7 @@ export default {
   3878: "Neuer Erfolg: Kritische Flut (20 Krits in Folge).",
   3879: "Der Fortschritt ist deine längste Serie seit Erscheinen der Quest; ein nicht kritischer Treffer setzt sie zurück, garantierte Krits unterbrechen sie nicht.",
   3880: "Schaden pro Krit in Folge (max. 10 Krits)",
-  3881: "Kaskadenklinge"
+  3881: "Kaskadenklinge",
+  3882: "Neue legendäre Kraft, die Kaskadenklinge: Jeder Krit in Folge verstärkt den nächsten (+3 % pro Krit, bis zu +30 %).",
+  3883: "Während einer Kritserie zeigen die Trefferzahlen den Zähler (⚡7, ⚡8…)."
 };

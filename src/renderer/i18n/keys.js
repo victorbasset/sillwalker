@@ -3883,5 +3883,7 @@ export const KEYS = [
   "Nouveau succès : Déluge critique (20 critiques d’affilée).",
   "La progression est ta plus longue série depuis l’arrivée de la quête ; un coup non critique la remet à zéro, les critiques garantis ne la cassent pas.",
   "de dégâts par critique d’affilée (10 critiques max)",
-  "Lame en cascade"
+  "Lame en cascade",
+  "Nouveau pouvoir légendaire, la Lame en cascade : chaque critique d’affilée renforce le suivant (+3 % chacun, jusqu’à +30 %).",
+  "Pendant une série de critiques, les nombres des coups affichent le compte (⚡7, ⚡8…)."
 ];

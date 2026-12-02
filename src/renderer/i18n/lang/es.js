@@ -2753,5 +2753,7 @@ export default {
   3878: "Nuevo logro: Diluvio crítico (20 críticos seguidos).",
   3879: "El progreso es tu racha más larga desde que llegó la misión; un golpe no crítico la reinicia, los críticos garantizados no la rompen.",
   3880: "de daño por crítico seguido (10 críticos máx.)",
-  3881: "Hoja en cascada"
+  3881: "Hoja en cascada",
+  3882: "Nuevo poder legendario, la Hoja en cascada: cada crítico seguido refuerza el siguiente (+3 % cada uno, hasta +30 %).",
+  3883: "Durante una racha de críticos, los números de los golpes muestran la cuenta (⚡7, ⚡8…)."
 };

@@ -2753,5 +2753,7 @@ export default {
   3878: "Nowe osiągnięcie: Krytyczna lawina (20 trafień krytycznych z rzędu).",
   3879: "Postęp to twoja najdłuższa seria od pojawienia się zadania; trafienie niekrytyczne ją zeruje, gwarantowane trafienia krytyczne jej nie przerywają.",
   3880: "obrażeń za każde trafienie krytyczne z rzędu (maks. 10)",
-  3881: "Kaskadowe ostrze"
+  3881: "Kaskadowe ostrze",
+  3882: "Nowa legendarna moc, Kaskadowe ostrze: każde trafienie krytyczne z rzędu wzmacnia następne (+3 % każde, do +30 %).",
+  3883: "Podczas serii trafień krytycznych liczby ciosów pokazują licznik (⚡7, ⚡8…)."
 };
