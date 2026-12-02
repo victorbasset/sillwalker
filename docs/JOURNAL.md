@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3767) Sortie 0.1.17 préparée : itch-push.sh --dry-run sur le code du jour (numéro encore 0.1.16) : Windows, Linux et Mac (signé)
+  construits ; AppImage lancée 30 s (HOME temporaire) : 2 monstres vaincus ; rien d'envoyé ni déposé (dist-itch ignoré par git). Jeu inchangé.
 - 2026-12-02 (it. 3766) Sortie 0.1.17 préparée sans risque : la fenêtre des nouveautés de la 0.1.17 (docs/release-0117.json, 10 lignes) mesurée dans un
   git worktree (RELEASE_0117 et NEWS_RELEASES ajoutés là seulement) : lang-overflow all, aucun défaut (showRelease montre la dernière version déclarée,
   « version=N » mesurée dans chaque langue). Dépôt inchangé.
