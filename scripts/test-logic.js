@@ -1229,6 +1229,8 @@ test("série de critiques (it. 3814) : record retenu, fêté aux paliers seuleme
   for (let i = 0; i < 8; i++) g.critChainStep(true);
   assert.deepEqual(seen, [3, 10], "palier 10 annoncé 20 s plus tard");
   assert.equal(g.S.stats.critChain, 13);
+  // (it. 3817) sauvegarde abîmée : une valeur infinie ou illisible ne bloque pas le record
+  for (const bad of [Infinity, "abc", -4]) { const h = new Game(freshState()); h.S.stats.critChain = bad; h.critChainStep(true); assert.equal(h.S.stats.critChain, 1, String(bad)); }
 });
 
 test("prime de record (it. 3802) : un coffre à chaque record de zone multiple de 10", () => {

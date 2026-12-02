@@ -1151,7 +1151,9 @@ export class Game {
     R.critChain = (R.critChain || 0) + 1;
     // (it. 3815) annonces espacées d'au moins 15 s : une sauvegarde d'avant la série (aucun record) avec 90 % de critiques franchissait
     // 3, 5, 10 et 20 en quelques secondes (quatre bannières d'affilée) ; le record est toujours retenu
-    if (R.critChain > (+st.critChain || 0)) {
+    // (it. 3817) valeur sauvegardée illisible ou infinie (sauvegarde abîmée) : comptée 0, sinon le record restait bloqué à jamais
+    if (!(Number.isFinite(+st.critChain) && +st.critChain >= 0)) st.critChain = 0;
+    if (R.critChain > +st.critChain) {
       st.critChain = R.critChain;
       if (CRIT_CHAIN_STEPS.includes(R.critChain) && R.time - (R.critChainT ?? -1e9) >= 15) { R.critChainT = R.time; this.emit("critChain", { n: R.critChain }); }
     }

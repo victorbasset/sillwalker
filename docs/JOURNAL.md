@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3817) Série de critiques et sauvegarde abîmée : une valeur infinie, illisible ou négative de stats.critChain est comptée 0 (avant,
+  Infinity bloquait le record à jamais et les Statistiques affichaient « ⚡×Infinity ») ; affichage par fmt(). Test (Infinity, "abc", −4).
+  npm test 488, autotest 351/351.
 - 2026-12-02 (it. 3816) save-fuzz après la nouvelle donnée stats.critChain (it. 3814) : dev-data « ok balayage (1288 corruptions) », partie d'une semaine
   « ok balayage (1295 corruptions) ». Jeu inchangé.
 - 2026-12-02 (it. 3815) « Quoi de neuf » 281 (série de critiques ; 🎁 de la pastille de zone et répliques), 10 langues. L'autotest a échoué une fois
