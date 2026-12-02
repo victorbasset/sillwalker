@@ -759,7 +759,7 @@ test("sérialisation aller-retour", () => {
 import { POWERS } from "../src/renderer/game/powers.js";
 import { PETS } from "../src/renderer/game/pets.js";
 import { CONSTELLATIONS, ASCEND_MIN_ZONE, constellationCost, shardsFor } from "../src/renderer/game/prestige.js";
-import { bestiaryEffects } from "../src/renderer/game/bestiary.js";
+import { bestiaryEffects, SHIMMER_BONUS } from "../src/renderer/game/bestiary.js";
 
 test("migration v3 -> v4", () => {
   const v3 = freshState(); v3.v = 3; delete v3.prestige; delete v3.quests; delete v3.pets; delete v3.bestiary;
@@ -1344,6 +1344,17 @@ test("Forge céleste (it. 3361) : les objets trouvés au combat arrivent forgés
   assert.ok(ps.length >= 10, "objets trouvés : " + ps.length);
   assert.ok(ps.every((p) => p >= 2), "forges : " + ps.join(","));
   const ln = g.eventReport("skyforge"); assert.ok(ln && /forged/.test(ln), "bilan : " + ln);
+});
+
+test("collection des chatoyants : +2 % d'or par espèce, pour toujours (it. 3739)", () => {
+  const S = freshState(); const g0 = bestiaryEffects(S).gold || 0;
+  const ks = Object.keys(MONSTERS);
+  S.stats.shimmerSeen = { [ks[0]]: 3, [ks[1]]: 1, inconnu: 5 };
+  assert.equal((bestiaryEffects(S).gold || 0) - g0, 2 * SHIMMER_BONUS.gold, "deux espèces connues comptent, l'inconnue non");
+  S.stats.shimmerSeen = "abîmé"; assert.equal(bestiaryEffects(S).gold || 0, g0);
+  const g = new Game(freshState()); const before = heroStats(g.S).gold || 0;
+  g.R.mon = Object.assign(g.makeMonster(false), { shimmer: true }); g.R.mode = "fight"; g.killMonster();
+  assert.equal((heroStats(g.S).gold || 0) - before, SHIMMER_BONUS.gold, "première espèce : bonus aussitôt");
 });
 
 test("Aurore chatoyante (it. 3734) : un monstre sur dix chatoyant, jamais une élite ; bilan", () => {

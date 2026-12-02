@@ -86,7 +86,7 @@ export const zoneCount = () => Math.max(ZONE_COUNT.min, Math.min(ZONE_COUNT.max,
   Math.round(KILLS_PER_ZONE + (rand() + rand() - 1) * (ZONE_COUNT.max - KILLS_PER_ZONE + 0.5))));
 import { freshState } from "./state.js";
 import { fmt, fmtFull, durText, uH, uMin, dec, unit, fmtRound } from "./format.js";
-import { BESTIARY_TIERS, BESTIARY_BONUS, bestiaryTiersTotal } from "./bestiary.js";
+import { BESTIARY_TIERS, BESTIARY_BONUS, bestiaryTiersTotal, SHIMMER_BONUS } from "./bestiary.js";
 import { SPELL_INDEX, SPELL_MAX, classSpells, spellPrice, spellRank, spellValue, spellCd, spellScale, PARTNER_SPELL, pierceTargets, PIERCE_FALLOFF } from "./spells.js";
 import { UNLOCK_INDEX, hasUnlock, unlockAvailable, nextUnlock, recordZone } from "./unlocks.js";
 
@@ -1461,6 +1461,8 @@ export class Game {
       const col = (S.stats.shimmerSeen && typeof S.stats.shimmerSeen === "object") ? S.stats.shimmerSeen : (S.stats.shimmerSeen = {});
       const first = !col[m.type]; col[m.type] = (+col[m.type] || 0) + 1;
       this.log(tx("Monstre chatoyant vaincu : {0} ! Dix fois l’or.", { 0: m.name || MONSTERS[m.type]?.name || m.type }));
+      // (it. 3739) nouvelle espèce de la collection : +2 % d'or pour toujours (bestiary.js SHIMMER_BONUS)
+      if (first) { this.invalidateStats(); this.log(tx("Nouvelle espèce chatoyante : +{0} d’or pour toujours.", { 0: SHIMMER_BONUS.gold + unit("%") })); }
       this.questProgress("shimmer", 1); // (it. 3709) quête « Vaincre un monstre chatoyant »
       this.emit("shimmer", { mon: m, first });
     }

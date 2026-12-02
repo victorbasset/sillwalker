@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3739) La collection des chatoyants rapporte : chaque espèce chatoyante vaincue donne +2 % d'or pour toujours (bestiary.js SHIMMER_BONUS,
+  dans bestiaryEffects : le « Bonus actuel » du Bestiaire l'affiche ; une espèce inconnue ne compte pas), ligne de journal à chaque nouvelle espèce,
+  bulle sur « ✦ Chatoyants : N / M » ; 10 langues. Test (deux espèces, sauvegarde abîmée, bonus aussitôt). npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3738) hud-probe à 1280 px (dev-data et partie d'une semaine) : HPROBE 0 / 83 et 0 / 246 ; puis en provoquant pendant la mesure deux
   annonces de coffre doré et l'Aurore chatoyante : 0 / 94 et 0 / 243. Les nouvelles bannières évitent la rangée d'informations. Jeu inchangé.
 - 2026-12-02 (it. 3737) Le héros remarque un monstre chatoyant (réplique non forcée : « Ça brille là-bas… un chatoyant ! », « Celui-là vaut de l’or ! ») ;

@@ -2700,5 +2700,7 @@ export default {
   3825: "Nowe rzadkie wydarzenie, „Lśniąca zorza”: przez 30 sekund co dziesiąty potwór jest lśniący.",
   3826: "Statystyki: liczone są pokonane lśniące potwory, złote skrzynie i znaleziska z wypraw.",
   3827: "Coś tam lśni… lśniący potwór!",
-  3828: "Ten jest wart złota!"
+  3828: "Ten jest wart złota!",
+  3829: "Nowy lśniący gatunek: +{0} złota na zawsze.",
+  3830: "Każdy pokonany lśniący gatunek daje +{0} złota na zawsze."
 };

@@ -3,7 +3,7 @@ import { npcHTML } from "../npc.js";
 import { t as tx, txn, tr, csep, cend, colon, wsp } from "../../i18n/index.js";
 import { monSkillOf, ELEMENT_TEXT } from "../../game/monskills.js";
 import { MONSTERS, ZONES } from "../../game/data.js";
-import { BESTIARY_TIERS, BESTIARY_BONUS, bestiaryTier, bestiaryTiersTotal, bestiaryEffects } from "../../game/bestiary.js";
+import { BESTIARY_TIERS, BESTIARY_BONUS, bestiaryTier, bestiaryTiersTotal, bestiaryEffects, SHIMMER_BONUS } from "../../game/bestiary.js";
 import { describeEffects } from "../../game/talents.js";
 import { DAY_MODS, BLESSING_SEEN_BONUS, blessingsSeenEffects, dayModFor } from "../../game/daymods.js";
 import { fmt, esc, dec, unit, uS } from "../../game/format.js";
@@ -112,7 +112,7 @@ export class BestiaryTab {
       </article>`;
     }).join("");
     const eff = bestiaryEffects(S);
-    const beasts = `<h2 class="codexh" id="bj-beasts">${tx("Bestiaire")}${(this.game.R.events.greathunt || 0) > 0 ? ` <span class="tint" style="--c:#d9a066">🏹 ${tx("Battue")} ×3</span>` /* (it. 3603) pendant une Battue : les victoires comptent triple */ : ""}</h2><p class="note tabintro">${seen} ${tx("/ {0} monstres rencontrés · {1} paliers atteints.\n      Chaque palier ({2} victoires) d’un monstre donne {3}.\n      Bonus actuel :", { 0: keys.length, 1: bestiaryTiersTotal(S), 2: BESTIARY_TIERS.map(fmt).join(csep()), 3: esc(describeEffects(BESTIARY_BONUS)) })} <b class="delta-p">${Object.keys(eff).length ? esc(describeEffects(eff)) : tx("aucun")}</b>${cend()}${shimN ? ` <span class="tint" style="--c:#ffe27a">✦ ${esc(tx("Chatoyants : {0} / {1}", { 0: shimN, 1: keys.length }))}</span>` : ""}</p>
+    const beasts = `<h2 class="codexh" id="bj-beasts">${tx("Bestiaire")}${(this.game.R.events.greathunt || 0) > 0 ? ` <span class="tint" style="--c:#d9a066">🏹 ${tx("Battue")} ×3</span>` /* (it. 3603) pendant une Battue : les victoires comptent triple */ : ""}</h2><p class="note tabintro">${seen} ${tx("/ {0} monstres rencontrés · {1} paliers atteints.\n      Chaque palier ({2} victoires) d’un monstre donne {3}.\n      Bonus actuel :", { 0: keys.length, 1: bestiaryTiersTotal(S), 2: BESTIARY_TIERS.map(fmt).join(csep()), 3: esc(describeEffects(BESTIARY_BONUS)) })} <b class="delta-p">${Object.keys(eff).length ? esc(describeEffects(eff)) : tx("aucun")}</b>${cend()}${shimN ? ` <span class="tint" style="--c:#ffe27a" title="${esc(tx("Chaque espèce chatoyante vaincue donne +{0} d’or pour toujours.", { 0: SHIMMER_BONUS.gold + unit("%") }))}">✦ ${esc(tx("Chatoyants : {0} / {1}", { 0: shimN, 1: keys.length }))}</span>` : ""}</p>
       <div class="beastgrid hscroll" data-hs="beasts">${cards}</div>`;
     return beasts;
   }

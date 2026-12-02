@@ -2700,5 +2700,7 @@ export default {
   3825: "New rare event, the “Shimmering Dawn”: for 30 seconds, one monster in ten is shimmering.",
   3826: "Statistics: shimmering monsters defeated, golden chests and expedition finds are counted.",
   3827: "Something's shining over there… a shimmering one!",
-  3828: "That one's worth its weight in gold!"
+  3828: "That one's worth its weight in gold!",
+  3829: "New shimmering species: +{0} gold forever.",
+  3830: "Each shimmering species defeated gives +{0} gold forever."
 };

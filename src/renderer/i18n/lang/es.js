@@ -2700,5 +2700,7 @@ export default {
   3825: "Nuevo evento raro, la «Aurora tornasolada»: durante 30 segundos, uno de cada diez monstruos es tornasolado.",
   3826: "Estadísticas: se cuentan los monstruos tornasolados vencidos, los cofres dorados y los hallazgos de expedición.",
   3827: "Algo brilla por allí… ¡un tornasolado!",
-  3828: "¡Ese vale su peso en oro!"
+  3828: "¡Ese vale su peso en oro!",
+  3829: "Nueva especie tornasolada: +{0} de oro para siempre.",
+  3830: "Cada especie tornasolada vencida da +{0} de oro para siempre."
 };

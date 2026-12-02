@@ -2700,5 +2700,7 @@ export default {
   3825: "Novo evento raro, a “Aurora cintilante”: por 30 segundos, um em cada dez monstros é cintilante.",
   3826: "Estatísticas: monstros cintilantes derrotados, baús dourados e achados de expedição são contados.",
   3827: "Algo brilha ali… um cintilante!",
-  3828: "Esse vale ouro!"
+  3828: "Esse vale ouro!",
+  3829: "Nova espécie cintilante: +{0} de ouro para sempre.",
+  3830: "Cada espécie cintilante derrotada dá +{0} de ouro para sempre."
 };
