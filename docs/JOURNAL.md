@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3816) save-fuzz après la nouvelle donnée stats.critChain (it. 3814) : dev-data « ok balayage (1288 corruptions) », partie d'une semaine
+  « ok balayage (1295 corruptions) ». Jeu inchangé.
 - 2026-12-02 (it. 3815) « Quoi de neuf » 281 (série de critiques ; 🎁 de la pastille de zone et répliques), 10 langues. L'autotest a échoué une fois
   (« mode mini : moment marquant (record) ») : la copie sans série fêtait ×3 dans les premières secondes et le moment du contrôle attendait dans la
   file ; contrôle rendu indépendant (file vidée). Même cause côté joueur : une sauvegarde d'avant la série, à 90 % de critiques, franchissait
