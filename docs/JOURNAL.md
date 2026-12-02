@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3801) REVUE GÉNÉRALE : balance.mjs 12 v0.1.17 (graine 7, 10 héros, le Gardien des étoiles n'en fait pas partie) : écart +0,0, résultats
+  identiques : le réglage du Gardien ne touche personne d'autre. Repère 0.1.18 : moyenne 63,9 (10 héros, graine 7). Jeu inchangé.
 - 2026-12-02 (it. 3800) Lancier 12 h sur 7 graines : 63,0 (62/60/62/65/65/65/62), ≈ −2,2 sur la moyenne (65,2) : dans l'écart toléré, pas de réglage.
   Jeu inchangé.
 - 2026-12-02 (it. 3799) hero-table HEROES=all 12 h 7/3/11 après le Gardien des étoiles : moyenne 65,2, écart 9,0 (11,0 avant) : lancier 62,0 … gardien
