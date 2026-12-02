@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3855) --crawl sur la partie d'une semaine : « CRAWL-FINI 927 clics en 32 s », aucune erreur. Jeu inchangé.
 - 2026-12-03 (it. 3854) Accroches du devlog 0.1.18 : steam/itch/intros-0.1.18.json, 10 langues (prime de record, coffre doré des grands paliers,
   série de critiques ; pouvoir, quête et succès). Jeu inchangé.
 - 2026-12-03 (it. 3853) Couverture du devlog 0.1.18 : entrée update-0.1.18 de make.js (« Record bonuses | Critical streaks | Cascading Blade | A new quest »),
