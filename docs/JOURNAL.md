@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3798) Prix du Marchand (idée P3 de l'it. 3575) : prix = 6 × sellValue, linéaire en niveau (rules.js) alors que l'or croît de ×1,25 par
+  zone ; même cause que la revente (décision 8 bis de Pour Victor). Changer l'économie (et le Marchand attitré, achat automatique) est une décision
+  de conception : proposé à Victor avec une recommandation, rien changé. Jeu inchangé.
 - 2026-12-02 (it. 3797) Autotest après le réglage du Gardien des étoiles : 351/351. Pour Victor : rubrique 0.1.18 commencée (équilibre). Jeu inchangé.
 - 2026-12-02 (it. 3796) Berserker 12 h sur 7 graines : 67,9 (65/71/65/66/71/71/66) ; les 72,3 du tableau de l'it. 3751 (3 graines) étaient un saut de
   palier. Chaman : 63,7 (65/62/62/62/65/65/65), aux murs 62 et 65, ≈ −2,5 sur la moyenne. Pas de réglage (écart toléré < 5). Jeu inchangé.
@@ -11390,7 +11393,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
   la 0.1.15 avant tout réglage (it. 3536 : 63,6 sur 7 graines, « le mur 62, pas une faiblesse »).
 - CLOS (it. 3595 : y des volants borné, 40 mesures sans échec) P3 (it. 3580) Autotest « un volant au plus haut ne touche pas la rangée d'informations » : échoué une fois (24 / 26 px), réussi au passage suivant.
   S'il revient : rejouer le contrôle 30 fois par --stage (SELFTEST_TIMES) et relever ce qui fait monter la chauve-souris de 2 px (climat de la zone, arrivée ?).
-- P3 (it. 3575) Prix des objets du Marchand dérisoires dès le milieu de partie (linéaires en niveau, l'or est exponentiel) : le choix d'acheter n'en est
+- PROPOSÉ À VICTOR (it. 3798 : décision 8 bis de Pour Victor, même cause que la revente) P3 (it. 3575) Prix des objets du Marchand dérisoires dès le milieu de partie (linéaires en niveau, l'or est exponentiel) : le choix d'acheter n'en est
   plus un. Piste douce : afficher le prix en « gratuit / x % de ton or » plutôt que de le rendre cher ; ou un étal « de prestige » plus cher et meilleur.
   Mesurer d'abord (balance.mjs, Marchand attitré) avant tout changement de prix.
 - CLOS (it. 3578 : hero-table, berserker 65,7 pour une moyenne de 65,4) P3 (it. 3566 : cause = or des paliers du Déferlement ≈ +2,5, jeu inchangé ; au prochain hero-table, agir s'il dépasse les autres de plus de 5 zones) (it. 3565 : 7 graines 66,1 → 70,4) (it. 3564) Berserker +5 et +9 zones en 12 h contre la 0.1.15 (graines 7 et 3), les autres héros ±3 : vérifier sur 7 graines et contre l'ancien commit

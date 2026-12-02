@@ -224,6 +224,10 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
    2,26 Dd (≈ 2e39) d'or en poche : en fin de partie la vente ne compte plus. Cause (vérifiée it. 3034) : le prix suit le niveau de l'objet
    en ligne droite (rules.js sellValue : 5 × niveau × rareté² × améliorations), l'or des zones croît de façon exponentielle. Piste : prix
    de vente qui suit l'or de la zone.
+   Même cause pour le Marchand (it. 3798) : son prix = 6 × valeur de revente (game.js), donc lui aussi en ligne droite ; dev-data (zone 57)
+   a 447 Md d'or pour des objets à 13-90 M : acheter n'est plus un choix. Un prix qui suit l'or rendrait le Marchand intéressant, mais le
+   Marchand attitré (achat automatique) dépenserait alors bien plus (une dépense automatique a déjà plafonné la progression, it. 486) :
+   à décider avec toi, mesures balance.mjs et semaine à l'appui. [prix qui suit l'or, Marchand attitré plafonné à une part de l'or]
 9. Partie avancée plus gourmande : après une semaine, la bande prend ≈ 26 % d'un cœur (contre ≈ 20 % en début de partie ; chez toi, le
    Gestionnaire des tâches donnait 19,8 % à l'it. 763). Aucune source dominante (it. 2984-2985) : nombres flottants 1-2 points, effets
    de combat ≈ 3, compagnon/serviteur/drone ≈ 3. Alléger (moins de nombres quand plusieurs sources frappent, effets du compagnon plus
