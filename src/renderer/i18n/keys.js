@@ -3863,5 +3863,7 @@ export const KEYS = [
   "Paon",
   "Ses plumes chatoient au soleil : les monstres chatoyants viennent plus souvent.",
   "Nouveau familier, le « Paon » : ses plumes attirent les monstres chatoyants (deux fois plus au niveau 10).",
-  "Prime de record : un coffre au trésor pour la zone {0} !"
+  "Prime de record : un coffre au trésor pour la zone {0} !",
+  "Prime de record : chaque nouveau record de zone multiple de 10 offre un coffre au trésor (qui peut être doré).",
+  "Équilibre : le Gardien des étoiles, nettement au-dessus des autres héros, frappe un peu moins fort."
 ];

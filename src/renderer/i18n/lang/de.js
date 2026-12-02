@@ -2733,5 +2733,7 @@ export default {
   3858: "Pfau",
   3859: "Seine Federn schimmern in der Sonne: Schimmernde Monster kommen öfter.",
   3860: "Neuer Begleiter: „Pfau“ – seine Federn locken schimmernde Monster an (doppelt so viele auf Stufe 10).",
-  3861: "Rekordprämie: eine Schatztruhe für Zone {0}!"
+  3861: "Rekordprämie: eine Schatztruhe für Zone {0}!",
+  3862: "Rekordprämie: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, bringt eine Schatztruhe (die golden sein kann).",
+  3863: "Balance: Der Sternenwächter, deutlich stärker als die anderen Helden, schlägt etwas weniger hart zu."
 };

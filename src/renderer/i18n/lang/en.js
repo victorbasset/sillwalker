@@ -2733,5 +2733,7 @@ export default {
   3858: "Peacock",
   3859: "Its feathers shimmer in the sun: shimmering monsters come more often.",
   3860: "New pet, the “Peacock”: its feathers attract shimmering monsters (twice as many at level 10).",
-  3861: "Record bonus: a treasure chest for zone {0}!"
+  3861: "Record bonus: a treasure chest for zone {0}!",
+  3862: "Record bonus: each new zone record that is a multiple of 10 gives a treasure chest (which can be golden).",
+  3863: "Balance: the Star Warden, well above the other heroes, hits a little less hard."
 };
