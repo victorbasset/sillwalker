@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3747) Mode mini : l'élite recherchée par une quête s'annonce aussi (« 🎯 Cible de quête ! », file des moments). Capture fr.
+  npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3746) Anticipation : une élite de la sorte demandée par une quête « Vaincre N élites X » en cours s'annonce à son entrée en combat
   (« 🎯 Cible de quête ! » au-dessus d'elle, strip.js) ; 10 langues. Capture ru 1280. Idées P3 de l'it. 3087 (ligne du duo) et 3575 (prix du
   Marchand) relues : elles attendent Victor ou une mesure. npm test 483, autotest 351/351.

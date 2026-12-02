@@ -76,6 +76,12 @@ export class MiniRenderer {
       if (nextGolden) this.showMoment("✦ " + tx("Le prochain coffre sera doré !")); // (it. 3728) annonce du coffre doré garanti
     });
     game.on("shimmer", ({ mon, first }) => this.showMoment("✦ " + (first ? tx("Monstre chatoyant : {0} rejoint la collection !", { 0: (mon && (mon.name || mon.type)) || "" }) : tx("Monstre chatoyant vaincu : dix fois l’or !")))); // (it. 3686)
+    // (it. 3747) élite recherchée par une quête « Vaincre N élites X » en cours : annoncée aussi en mode mini (it. 3746 pour la bande)
+    game.on("spawn", (m) => {
+      if (!m || !m.elite || !m.affix) return;
+      const slots = game.S.quests && Array.isArray(game.S.quests.slots) ? game.S.quests.slots : [];
+      if (slots.some((q) => q && q.kind === "prey" && q.type === m.affix && !((+q.progress || 0) >= (+q.goal || 0)))) this.showMoment("🎯 " + tx("Cible de quête !"));
+    });
     game.on("shimmer", ({ first }) => { if (first) this.showMoment("✦ " + tx("+{0} d’or pour toujours", { 0: SHIMMER_BONUS.gold + unit("%") })); }); // (it. 3740) son bonus permanent
     game.on("expedition", (o) => { if (o && o.find && o.pet) this.showMoment("🐾 " + tx("Trouvaille ! {0} rapporte un trésor : +{1} or", { 0: o.pet.name, 1: fmt(o.gold) })); }); // (it. 3683)
     game.on("setBonus", ({ id, n }) => { if (SETS[id]) this.showMoment("◆ " + tx("{0} : bonus {1} pièces !", { 0: SETS[id].name, 1: n })); });
