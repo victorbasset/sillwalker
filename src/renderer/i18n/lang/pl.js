@@ -2755,5 +2755,6 @@ export default {
   3880: "obrażeń za każde trafienie krytyczne z rzędu (maks. 10)",
   3881: "Kaskadowe ostrze",
   3882: "Nowa legendarna moc, Kaskadowe ostrze: każde trafienie krytyczne z rzędu wzmacnia następne (+3 % każde, do +30 %).",
-  3883: "Podczas serii trafień krytycznych liczby ciosów pokazują licznik (⚡7, ⚡8…)."
+  3883: "Podczas serii trafień krytycznych liczby ciosów pokazują licznik (⚡7, ⚡8…).",
+  3884: "Na wielkich progach (strefa 50, 100, 150…) premia za rekord to zawsze złota skrzynia; numer strefy zapowiada ją iskierką (🎁✨)."
 };

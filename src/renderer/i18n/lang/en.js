@@ -2755,5 +2755,6 @@ export default {
   3880: "damage per critical hit in a row (10 crits max)",
   3881: "Cascading Blade",
   3882: "New legendary power, the Cascading Blade: each critical hit in a row strengthens the next one (+3% each, up to +30%).",
-  3883: "During a critical streak, hit numbers show the count (⚡7, ⚡8…)."
+  3883: "During a critical streak, hit numbers show the count (⚡7, ⚡8…).",
+  3884: "At major milestones (zone 50, 100, 150…), the record bonus is always a golden chest; the zone badge announces it with a sparkle (🎁✨)."
 };

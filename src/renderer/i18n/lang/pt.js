@@ -2755,5 +2755,6 @@ export default {
   3880: "de dano por crítico seguido (10 críticos no máx.)",
   3881: "Lâmina em cascata",
   3882: "Novo poder lendário, a Lâmina em cascata: cada crítico seguido fortalece o próximo (+3 % cada, até +30 %).",
-  3883: "Durante uma sequência de críticos, os números dos golpes mostram a contagem (⚡7, ⚡8…)."
+  3883: "Durante uma sequência de críticos, os números dos golpes mostram a contagem (⚡7, ⚡8…).",
+  3884: "Nos grandes marcos (zona 50, 100, 150…), o prêmio de recorde é sempre um baú dourado; o selo da zona o anuncia com um brilho (🎁✨)."
 };

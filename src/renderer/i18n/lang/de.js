@@ -2755,5 +2755,6 @@ export default {
   3880: "Schaden pro Krit in Folge (max. 10 Krits)",
   3881: "Kaskadenklinge",
   3882: "Neue legendäre Kraft, die Kaskadenklinge: Jeder Krit in Folge verstärkt den nächsten (+3 % pro Krit, bis zu +30 %).",
-  3883: "Während einer Kritserie zeigen die Trefferzahlen den Zähler (⚡7, ⚡8…)."
+  3883: "Während einer Kritserie zeigen die Trefferzahlen den Zähler (⚡7, ⚡8…).",
+  3884: "An großen Meilensteinen (Zone 50, 100, 150…) ist die Rekordprämie immer eine goldene Truhe; das Zonenschild kündigt sie mit einem Funkeln an (🎁✨)."
 };

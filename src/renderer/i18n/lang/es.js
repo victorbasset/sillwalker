@@ -2755,5 +2755,6 @@ export default {
   3880: "de daño por crítico seguido (10 críticos máx.)",
   3881: "Hoja en cascada",
   3882: "Nuevo poder legendario, la Hoja en cascada: cada crítico seguido refuerza el siguiente (+3 % cada uno, hasta +30 %).",
-  3883: "Durante una racha de críticos, los números de los golpes muestran la cuenta (⚡7, ⚡8…)."
+  3883: "Durante una racha de críticos, los números de los golpes muestran la cuenta (⚡7, ⚡8…).",
+  3884: "En los grandes hitos (zona 50, 100, 150…), la prima de récord es siempre un cofre dorado; la insignia de zona lo anuncia con un destello (🎁✨)."
 };

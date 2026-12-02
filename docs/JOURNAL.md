@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3847) « Quoi de neuf » 284 (prime dorée des grands paliers, « 🎁✨ »), 10 langues ; liste de version 0.1.18 (1re nouveauté complétée,
+  10 langues) et devlog. lang-overflow all : aucun défaut ; npm test 490, autotest 351/351.
 - 2026-12-02 (it. 3846) Statistiques : la ligne « Meilleure zone » montre aussi « 🎁✨ 50 » pour la prime dorée d'un grand palier (comme la pastille, it. 3845).
   lang-overflow all : aucun défaut ; npm test 490, autotest 351/351.
 - 2026-12-02 (it. 3845) Pastille de zone : « 🎁✨ zone 50 » quand la prochaine prime est celle d'un grand palier (coffre doré, it. 3839), « 🎁 zone N » sinon.
