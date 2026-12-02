@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3825) Série record en 12 h après le correctif du Iaijutsu (it. 3823) : guerrier 35, rôdeur 35, assassin 43, samouraï 45 (avant : 28, 53, 42,
+  18 ; le samouraï, Iaijutsu de naissance, était le plus touché). Paliers fêtés 3, 5, 10, 20 : quatre annonces par course de 12 h ; Déluge critique
+  (20) gagné par les quatre. Jeu inchangé.
 - 2026-12-02 (it. 3824) « Quoi de neuf » 282 (quête série de critiques ; succès Déluge critique), 10 langues ; brouillon du devlog 0.1.18 complété.
   lang-overflow all : aucun défaut ; npm test 489, autotest 351/351.
 - 2026-12-02 (it. 3823) 30e sorte de quête, « Enchaîner N coups critiques d'affilée » (critchain) : dès 25 % de critiques, objectif selon le taux (série
