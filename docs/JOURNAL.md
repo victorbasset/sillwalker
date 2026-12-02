@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3691) REVUE GÉNÉRALE : perf:linux bande 19,5 %, panneau 19,5 %, mini 5,4 %, icône 0,5 % (stables ; un Electron de test éphémère au
+  départ, disparu ensuite, chiffres inchangés). --dump-text ru (fin de partie avec chatoyants, trouvailles) : rien de non traduit. Équilibre : it. 3685
+  (chatoyants ≈ +2 % d'or). Jeu inchangé.
 - 2026-12-02 (it. 3690) Idée P2 notée : la liste des succès n'a plus de marge (88) ; solution de fond à trouver avant le prochain succès. Jeu inchangé.
 - 2026-12-02 (it. 3689) 88e succès, « Œil chatoyant (10 espèces chatoyantes) » (SHIMMER_10, shimmerKinds ; un à deux jours de jeu), progression, test
   (sauvegarde abîmée comprise), icône (achicons s:eye), steam/achievements.md, checklist, README, Pour Victor ; 10 langues. lang-overflow : la liste
