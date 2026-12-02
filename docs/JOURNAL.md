@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3848) Autotest : contrôle de la pastille de zone (« 🎁✨ » deux zones avant un grand palier, rien à cinq zones d'une prime ; événements
+  écartés le temps du contrôle) : « doré rien ». 352 vérifications (CLAUDE.md). npm test 490, autotest 352/352.
 - 2026-12-02 (it. 3847) « Quoi de neuf » 284 (prime dorée des grands paliers, « 🎁✨ »), 10 langues ; liste de version 0.1.18 (1re nouveauté complétée,
   10 langues) et devlog. lang-overflow all : aucun défaut ; npm test 490, autotest 351/351.
 - 2026-12-02 (it. 3846) Statistiques : la ligne « Meilleure zone » montre aussi « 🎁✨ 50 » pour la prime dorée d'un grand palier (comme la pastille, it. 3845).

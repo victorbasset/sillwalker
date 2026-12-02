@@ -103,6 +103,18 @@ async function runSelfTest(strip) {
       s.bubbleT = 0; s.bubble.hidden = true; return out.join(" "); })()`);
     check("bande : une réplique ordinaire s'efface à l'arrivée d'un boss", r === "visible cachée visible", r);
   }
+  // (it. 3848) pastille de zone : prochaine prime de record (it. 3812 ; « 🎁✨ » aux grands paliers, it. 3845) sur le front du record, à 3 zones ou moins
+  {
+    const r = await js(`(() => { const s = window.__strip, G = window.__game, S = G.S, R = G.R, z0 = S.zone, b0 = S.best, ev0 = R.events, out = [];
+      const rec = Math.max(S.best, (S.prestige && S.prestige.bestRun) || 0); R.events = {};
+      const at = (z) => { S.zone = z; S.best = Math.max(b0, z); s.hudLKey = null; s.drawHudLeft(); return s.hudLKey || ""; };
+      const z50 = Math.ceil((rec + 2) / 50) * 50 - 2, z5 = Math.ceil((rec - 5) / 10) * 10 + 5;
+      const k50 = at(z50), k5 = at(z5 < rec ? z5 + 10 : z5);
+      S.zone = z0; S.best = b0; R.events = ev0; s.hudLKey = null; s.drawHudLeft();
+      if (G.stuckInfo && G.stuckInfo()) return "bloqué (sans objet)";
+      return (k50.includes("🎁✨") ? "doré" : "manque:" + k50) + " " + (k5.includes("🎁") ? "en trop:" + k5 : "rien"); })()`);
+    check("bande : la pastille de zone annonce la prochaine prime de record (🎁✨ aux grands paliers)", r === "doré rien" || r === "bloqué (sans objet)", r);
+  }
   // (it. 835) glisser le bouton ⌃ : la fenêtre suit la souris (le processus principal prend la main) et le clic qui
   // suit le relâchement n'ouvre pas le panneau
   {
