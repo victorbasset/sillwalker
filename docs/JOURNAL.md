@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3844) i18n-names (noms du jeu cités dans d'autres textes) après la Lame en cascade et Déluge critique : 38 écarts, tous anciens (déclinaisons
+  allemandes, faux positifs connus) ; aucun dans les clés de la soirée (3861 et suivantes). Jeu inchangé.
 - 2026-12-02 (it. 3843) Pour Victor, section 0.1.18 : coffre doré des grands paliers, quête et succès de la série, son à écouter, page Steam à 30 sortes
   de quêtes, Gardien des étoiles à décider après la sortie. Jeu inchangé.
 - 2026-12-02 (it. 3842) Son propre au record de série de critiques (sound.js « critChain » : trois coups secs qui montent, A5-C6-E6, puis un éclat aigu ;
