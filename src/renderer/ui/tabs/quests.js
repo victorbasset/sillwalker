@@ -1,8 +1,9 @@
 // Onglet Quêtes : guilde (rang, réputation, bonus permanents) et trois
 // contrats de 1 à 3 étoiles. Option de réclamation automatique.
 import { SHIMMER } from "../../game/events.js";
+import { PREY_QUEST_BOOST } from "../../game/game.js";
 import { npcHTML } from "../npc.js";
-import { t as tx, txn } from "../../i18n/index.js";
+import { t as tx, txn, wsp } from "../../i18n/index.js";
 import { questText, questDone, questGold, questRerollPrice, guildRank, guildRankName, GUILD_BONUS, STARS, goblinCatchable } from "../../game/quests.js";
 import { CONSUMABLES } from "../../game/shop.js";
 import { RARITIES } from "../../game/data.js";
@@ -98,9 +99,14 @@ export class QuestsTab {
       // (it. 1469) gobelins dorés trop rapides pour le héros (ils s'enfuient avant d'être abattus) : on le dit
       // (it. 3719) quête des chatoyants : ils viennent trois fois plus souvent tant qu'elle attend (it. 3718) ; repère court, détail au survol
       if (!done && q.kind === "shimmer") away = ` <small class="eta">· ✦ ×${SHIMMER.quest}</small>`;
+      // (it. 3722) quête d'élites d'une sorte : même repère (sorte tirée trois fois plus souvent, it. 3720)
+      if (!done && q.kind === "prey") away = ` <small class="eta">· ×${PREY_QUEST_BOOST}</small>`;
       if (!done && q.kind === "goblin" && !goblinCatchable(S)) away = ` <small class="eta">· ${esc(tx("ils s’enfuient : héros trop lent ici"))}</small>`;
       // (it. 1344) quêtes d'élites : l'Encens de chasse les accélère (astuce au survol, la carte ne grandit pas)
-      const lureTip = !done && (q.kind === "elite" || q.kind === "prey") && tabOpen(S, "shop")
+      const preyTip = tx("Tant que cette quête attend, cette sorte d’élite vient trois fois plus souvent.");
+      const lureTip = !done && q.kind === "prey"
+        ? ` title="${esc(tabOpen(S, "shop") ? preyTip + wsp() + tx("Astuce : l’Encens de chasse de la Boutique attire deux fois plus d’élites.") : preyTip)}"`
+        : !done && q.kind === "elite" && tabOpen(S, "shop")
         ? ` title="${esc(tx("Astuce : l’Encens de chasse de la Boutique attire deux fois plus d’élites."))}"`
         // (it. 1472) coups au clic : comment les porter (astuce déjà traduite de la bande)
         : !done && q.kind === "shimmer" ? ` title="${esc(tx("Tant que cette quête attend, les monstres chatoyants viennent trois fois plus souvent."))}"`

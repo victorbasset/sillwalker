@@ -2686,5 +2686,6 @@ export default {
   3811: "Orfebre (5 cofres dorados)",
   3812: "Un monstruo tornasolado se anuncia con un tintineo al entrar en combate.",
   3813: "Nuevo logro, «Orfebre (5 cofres dorados)».",
-  3814: "Mientras esta misión espera, los monstruos tornasolados aparecen tres veces más a menudo."
+  3814: "Mientras esta misión espera, los monstruos tornasolados aparecen tres veces más a menudo.",
+  3815: "Mientras esta misión espera, este tipo de élite aparece tres veces más a menudo."
 };

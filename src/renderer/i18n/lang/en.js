@@ -2686,5 +2686,6 @@ export default {
   3811: "Goldsmith (5 golden chests)",
   3812: "A shimmering monster announces itself with a chime as it enters the fight.",
   3813: "New achievement, “Goldsmith (5 golden chests)”.",
-  3814: "While this quest is waiting, shimmering monsters come three times as often."
+  3814: "While this quest is waiting, shimmering monsters come three times as often.",
+  3815: "While this quest is waiting, this kind of elite comes three times as often."
 };

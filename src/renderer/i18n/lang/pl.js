@@ -2686,5 +2686,6 @@ export default {
   3811: "Złotnik (5 złotych skrzyń)",
   3812: "Lśniący potwór zapowiada się dźwiękiem dzwoneczka, gdy wkracza do walki.",
   3813: "Nowe osiągnięcie: „Złotnik (5 złotych skrzyń)”.",
-  3814: "Dopóki to zadanie czeka, lśniące potwory pojawiają się trzy razy częściej."
+  3814: "Dopóki to zadanie czeka, lśniące potwory pojawiają się trzy razy częściej.",
+  3815: "Dopóki to zadanie czeka, ten rodzaj elity pojawia się trzy razy częściej."
 };

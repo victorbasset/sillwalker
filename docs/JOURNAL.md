@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3722) Carte de la quête « Vaincre N élites X » : repère « ×3 » et bulle (la sorte vient trois fois plus souvent, it. 3720 ; l'astuce de
+  l'Encens suit quand la Boutique est ouverte) ; 10 langues. Capture ru 1280. lang-overflow all : aucun défaut ; npm test 480, autotest 351/351.
 - 2026-12-02 (it. 3721) REVUE GÉNÉRALE : perf:linux bande 19,2 %, panneau 19,2 %, mini 5,0 %, icône 0,8 % (stables). fight-odds 12 h guerrier 1/2/3 après
   la quête qui favorise une sorte d'élite (it. 3720) : défaites normaux 0 %, élites 31 %, champions 44 %, boss 57 % (repère it. 2874 : 0 / 31 / 46 / 57) ;
   par sorte, colosse 57 % → envoûteur 11 %, comme avant. Jeu inchangé.
