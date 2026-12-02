@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3754) Page du magasin (10 langues) : les monstres chatoyants à collectionner dans la ligne des monstres (sans nouveau chiffre :
+  steam-store-check passe) ; checklist. Pour Victor : à reporter sur Steam si la page est déjà saisie. npm test 483. Jeu inchangé.
 - 2026-12-02 (it. 3753) Aurore chatoyante : une aurore dans le ciel de la bande (deux voiles ondulants en pixels, vert d'eau et or, sous la rangée
   d'informations), cuite dans le décor comme la Lune de sang (aucun coût par image), fondu à l'entrée et à la sortie. Première version trop haute
   (cachée par la rangée) : descendue. Capture fr 1280. npm test 483, autotest 351/351.

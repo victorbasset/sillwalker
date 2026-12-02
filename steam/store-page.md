@@ -28,7 +28,7 @@ Sillwalker vit dans une fine bande au bord de l'écran, juste au-dessus de la ba
 [list]
 [*]20 héros à libérer, qui combattent en duo, chacun avec ses talents et ses sorts uniques
 [*]Un arbre de 144 compétences, entouré d'un grand graphe de 222 nœuds (voies à choisir, synergies), des panoplies, une forge, des familiers et leurs expéditions
-[*]Plus de 30 régions et 80 monstres, élites dorés, gobelins fuyards et boss qui gardent des reliques
+[*]Plus de 30 régions et 80 monstres (et de rares chatoyants à collectionner), élites dorés, gobelins fuyards et boss qui gardent des reliques
 [*]Une histoire racontée en petites cinématiques, jusqu'au Briseur d'Étoiles… et au-delà
 [*]Des ascensions pour repartir plus fort, et 28 automatismes à débloquer au fil du jeu
 [*]Jamais deux heures pareilles : 24 événements rares, 20 capacités de boss, 15 sortes d'élites, une bénédiction différente chaque jour et 29 sortes de quêtes
@@ -59,7 +59,7 @@ Sillwalker lives in a thin strip at the edge of your screen, right above the tas
 [list]
 [*]20 heroes to free, fighting in pairs, each with their own talents and unique spells
 [*]A 144-node skill tree, surrounded by a great 222-node graph (paths to choose, synergies), gear sets, a forge, pets and their expeditions
-[*]Over 30 regions and 80 monsters, golden elites, fleeing goblins and bosses guarding relics
+[*]Over 30 regions and 80 monsters (plus rare shimmering ones to collect), golden elites, fleeing goblins and bosses guarding relics
 [*]A story told through tiny cutscenes, all the way to the Starbreaker… and beyond
 [*]Ascensions to start over stronger, and 28 automations to unlock along the way
 [*]No two hours alike: 24 rare events, 20 boss abilities, 15 kinds of elites, a different blessing every day and 29 kinds of quests
@@ -90,7 +90,7 @@ Sillwalker vive en una franja fina en el borde de la pantalla, justo encima de l
 [list]
 [*]20 héroes que liberar, que luchan en pareja, cada uno con sus talentos y hechizos únicos
 [*]Un árbol de 144 habilidades, rodeado por un gran grafo de 222 nodos (caminos a elegir, sinergias), conjuntos, una forja, mascotas y sus expediciones
-[*]Más de 30 regiones y 80 monstruos, élites dorados, goblins huidizos y jefes que guardan reliquias
+[*]Más de 30 regiones y 80 monstruos (y raros tornasolados para coleccionar), élites dorados, goblins huidizos y jefes que guardan reliquias
 [*]Una historia contada en pequeñas cinemáticas, hasta el Rompeestrellas… y más allá
 [*]Ascensiones para volver a empezar más fuerte, y 28 automatismos que desbloquear
 [*]Nunca dos horas iguales: 24 eventos raros, 20 habilidades de jefe, 15 tipos de élites, una bendición distinta cada día y 29 tipos de misiones
@@ -121,7 +121,7 @@ Sillwalker vive em uma faixa fina na borda da tela, logo acima da barra de taref
 [list]
 [*]20 heróis para libertar, que lutam em dupla, cada um com seus talentos e magias únicas
 [*]Uma árvore de 144 habilidades, rodeada por um grande grafo de 222 nós (caminhos à escolha, sinergias), conjuntos, uma forja, mascotes e suas expedições
-[*]Mais de 30 regiões e 80 monstros, elites dourados, goblins fujões e chefes que guardam relíquias
+[*]Mais de 30 regiões e 80 monstros (e raros cintilantes para colecionar), elites dourados, goblins fujões e chefes que guardam relíquias
 [*]Uma história contada em pequenas cenas, até o Quebra-Estrelas… e além
 [*]Ascensões para recomeçar mais forte, e 28 automatismos para desbloquear
 [*]Nunca duas horas iguais: 24 eventos raros, 20 habilidades de chefe, 15 tipos de elites, uma bênção diferente a cada dia e 29 tipos de missões
@@ -152,7 +152,7 @@ Sillwalker lebt in einem schmalen Streifen am Bildschirmrand, direkt über der T
 [list]
 [*]20 Helden zum Befreien, die zu zweit kämpfen, jeder mit eigenen Talenten und einzigartigen Zaubern
 [*]Ein Fertigkeitenbaum mit 144 Knoten, umgeben von einem großen Graphen mit 222 Knoten (Pfade zur Wahl, Synergien), Ausrüstungssets, eine Schmiede, Begleiter und ihre Expeditionen
-[*]Über 30 Regionen und 80 Monster, goldene Eliten, flüchtende Kobolde und Bosse, die Relikte bewachen
+[*]Über 30 Regionen und 80 Monster (dazu seltene schimmernde zum Sammeln), goldene Eliten, flüchtende Kobolde und Bosse, die Relikte bewachen
 [*]Eine Geschichte in kleinen Zwischensequenzen, bis zum Sternenbrecher… und darüber hinaus
 [*]Aufstiege, um stärker neu zu beginnen, und 28 Automatiken zum Freischalten
 [*]Keine Stunde wie die andere: 24 seltene Ereignisse, 20 Bossfähigkeiten, 15 Elitearten, jeden Tag ein anderer Segen und 29 Questarten
@@ -183,7 +183,7 @@ Sillwalker żyje w wąskim pasku na krawędzi ekranu, tuż nad paskiem zadań. K
 [list]
 [*]20 bohaterów do uwolnienia, walczących w parach, każdy z własnymi talentami i unikalnymi zaklęciami
 [*]Drzewko 144 umiejętności otoczone wielkim grafem 222 węzłów (ścieżki do wyboru, synergie), zestawy ekwipunku, kuźnia, pupile i ich wyprawy
-[*]Ponad 30 krain i 80 potworów, złote elity, uciekające gobliny i bossowie strzegący reliktów
+[*]Ponad 30 krain i 80 potworów (i rzadkie lśniące do kolekcji), złote elity, uciekające gobliny i bossowie strzegący reliktów
 [*]Historia opowiedziana w krótkich przerywnikach, aż do Łamacza Gwiazd… i dalej
 [*]Wniebowstąpienia, by zacząć od nowa silniejszym, i 28 automatyzacji do odblokowania
 [*]Żadne dwie godziny nie są takie same: 24 rzadkie wydarzenia, 20 umiejętności bossów, 15 rodzajów elit, codziennie inne błogosławieństwo i 29 rodzajów zadań
@@ -214,7 +214,7 @@ Sillwalker живёт в узкой полосе у края экрана, пр�
 [list]
 [*]20 героев, которых нужно освободить; они сражаются парами, у каждого свои таланты и уникальные заклинания
 [*]Дерево из 144 навыков в окружении большого графа из 222 узлов (пути на выбор, синергии), комплекты снаряжения, кузница, питомцы и их экспедиции
-[*]Более 30 регионов и 80 монстров, золотые элиты, убегающие гоблины и боссы, охраняющие реликвии
+[*]Более 30 регионов и 80 монстров (и редкие мерцающие для коллекции), золотые элиты, убегающие гоблины и боссы, охраняющие реликвии
 [*]История в коротких роликах — вплоть до Сокрушителя Звёзд… и дальше
 [*]Вознесения, чтобы начать заново сильнее, и 28 автоматизаций, которые можно открыть
 [*]Ни один час не похож на другой: 24 редких события, 20 способностей боссов, 15 видов элит, каждый день новое благословение и 29 видов заданий
@@ -245,7 +245,7 @@ Sillwalker 住在屏幕边缘、任务栏正上方的一条细长条中。鼠标
 [list]
 [*]20 位待解救的英雄，两人一组作战，各有专属天赋与独特法术
 [*]144 个节点的技能树，外围还有 222 个节点的大星图（可选道路、协同效应），以及套装、锻造、宠物及其远征
-[*]30 多个地区与 80 种怪物，金色精英、逃跑的哥布林以及守护圣物的首领
+[*]30 多个地区与 80 种怪物（还有可收集的稀有闪光怪物），金色精英、逃跑的哥布林以及守护圣物的首领
 [*]用小段过场动画讲述的故事，直到碎星者……乃至更远
 [*]飞升后变得更强重新出发，还有 28 项自动化功能等你解锁
 [*]每个小时都不一样：24 种稀有事件、20 种首领技能、15 种精英、每天不同的祝福，以及 29 种任务
@@ -276,7 +276,7 @@ Sillwalker は画面の端、タスクバーのすぐ上にある細い帯の中
 [list]
 [*]解放できる20人のヒーロー。二人一組で戦い、それぞれ固有の天賦と呪文を持つ
 [*]144ノードのスキルツリーと、それを囲む222ノードの大きなグラフ（選べる道、シナジー）、装備セット、鍛冶、ペットとその遠征
-[*]30以上の地域と80種のモンスター、金色のエリート、逃げるゴブリン、聖遺物を守るボス
+[*]30以上の地域と80種のモンスター（集めたい珍しいきらめく個体も）、金色のエリート、逃げるゴブリン、聖遺物を守るボス
 [*]小さなカットシーンで語られる物語。星砕きまで……そしてその先へ
 [*]昇天でより強くなって再出発、解放できる28の自動化
 [*]同じ一時間は二度とない：24 種のレアイベント、20 種のボス能力、15 種のエリート、日替わりの祝福、29 種のクエスト
@@ -307,7 +307,7 @@ Sillwalker는 화면 가장자리, 작업 표시줄 바로 위의 얇은 띠에 
 [list]
 [*]구출할 영웅 20명, 둘씩 짝지어 싸우며 각자 고유한 특성과 주문 보유
 [*]144개 노드의 스킬 트리와 이를 둘러싼 222개 노드의 거대한 그래프(고를 수 있는 길, 시너지), 장비 세트, 대장간, 펫과 원정
-[*]30곳이 넘는 지역과 80종의 몬스터, 황금 정예, 도망치는 고블린, 유물을 지키는 보스
+[*]30곳이 넘는 지역과 80종의 몬스터(수집할 희귀한 반짝이는 몬스터도), 황금 정예, 도망치는 고블린, 유물을 지키는 보스
 [*]짧은 컷신으로 펼쳐지는 이야기, 별파괴자까지… 그리고 그 너머로
 [*]승천으로 더 강해져 다시 출발, 해금할 수 있는 자동화 28가지
 [*]같은 한 시간은 없습니다: 희귀 이벤트 24종, 보스 능력 20종, 정예 15종, 매일 바뀌는 축복, 퀘스트 29종
