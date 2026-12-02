@@ -6,7 +6,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 ## Prochaine version 0.1.18 (en préparation)
 
-- (rien encore ; à régler en premier : écart des héros, Gardien des étoiles, débordement intermittent des Panoplies, voir le journal)
+- Équilibre : Gardien des étoiles ramené dans la moyenne (attaque ×1,1 → ×1,0 : 70,4 → 66,1 zones en 12 h sur 7 graines) ; berserker
+  (67,9) et chaman (63,7) vérifiés sur 7 graines, dans l'écart toléré.
+- Reste à voir : débordement intermittent des Panoplies (fr 1920, vu une fois, non reproduit).
 
 ## Version 0.1.17 (envoyée le 02/12 vers 17 h 17, it. 3793, devlog https://victor-basset.itch.io/sillwalker/devlog/1825836)
 

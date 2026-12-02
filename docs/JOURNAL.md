@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3797) Autotest après le réglage du Gardien des étoiles : 351/351. Pour Victor : rubrique 0.1.18 commencée (équilibre). Jeu inchangé.
 - 2026-12-02 (it. 3796) Berserker 12 h sur 7 graines : 67,9 (65/71/65/66/71/71/66) ; les 72,3 du tableau de l'it. 3751 (3 graines) étaient un saut de
   palier. Chaman : 63,7 (65/62/62/62/65/65/65), aux murs 62 et 65, ≈ −2,5 sur la moyenne. Pas de réglage (écart toléré < 5). Jeu inchangé.
 - 2026-12-02 (it. 3795) Équilibre 0.1.18, Gardien des étoiles (le plus fort : 70,4 en 12 h sur 7 graines) : bossDmg 20 → 10 seul, sans effet (70,7 :
