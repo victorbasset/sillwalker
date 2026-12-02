@@ -256,7 +256,9 @@ export class StripRenderer {
         const t = this.game.R.time;
         if (tier >= 4 && (crit || iai) && !(t - (this._critFxT ?? -9) < 1.5)) { this._critFxT = t; this.juice.flash(color, 0.12); this.shake(0.12); }
       }
-      const label = (iai ? tx("Iai ! ") : first ? tx("Ouverture ") : crit ? tx("Crit ") : "") + fmt(dmg);
+      // (it. 3828) série de critiques en cours (it. 3814) dès 5 : « ⚡7 12,3 k » au lieu de « Crit 12,3 k », le compte monte sous les yeux
+      const chain = crit && !iai ? this.game.R.critChain || 0 : 0;
+      const label = (iai ? tx("Iai ! ") : first ? tx("Ouverture ") : chain >= 5 ? "⚡" + chain + " " : crit ? tx("Crit ") : "") + fmt(dmg);
       this.float(this.monX() + 14 + (extra ? 12 : 0), (mon.boss ? 20 : 46) - (extra ? 10 : 0), label, crit || first ? "#ffe27a" : "#ffffff", crit || first, true);
     });
     g.on("tap", ({ dmg }) => {

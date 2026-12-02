@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3828) Bande : pendant une série de critiques de 5 ou plus, le nombre d'un critique s'écrit « ⚡7 12,3 k » au lieu de « Crit 12,3 k » (le compte
+  monte à chaque coup ; même longueur). Capture 1280 px (série forcée) : « ⚡8 195k », « ⚡9 181k ». npm test 489, autotest 351/351.
 - 2026-12-02 (it. 3827) La chasse non finie depuis 707 min (it. 3826) : monstre de la zone du tirage ; après une ascension, le héros quitte cette zone
   en moins d'une minute et le joueur de quest-pace ne revient jamais en arrière (la Carte du voyageur, condition de la chasse, le permet en un clic ;
   « Changer » aussi). Effet de la simulation, pas un blocage du jeu. Jeu inchangé.
