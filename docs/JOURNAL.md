@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3800) Lancier 12 h sur 7 graines : 63,0 (62/60/62/65/65/65/62), ≈ −2,2 sur la moyenne (65,2) : dans l'écart toléré, pas de réglage.
+  Jeu inchangé.
 - 2026-12-02 (it. 3799) hero-table HEROES=all 12 h 7/3/11 après le Gardien des étoiles : moyenne 65,2, écart 9,0 (11,0 avant) : lancier 62,0 … gardien
   des étoiles 69,0 (66,1 sur 7 graines), gladiateur 71,0 (68,0 sur 7 graines à l'it. 3713). Sur 3 graines, les extrêmes sont des sauts de palier ;
   prochain à vérifier sur 7 graines : le lancier. Jeu inchangé.
