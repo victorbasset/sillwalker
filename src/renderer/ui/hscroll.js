@@ -14,9 +14,10 @@ export function edgeHints(row) {
 
 /** Branche la molette et le glisser sur `root` (délégation : marche pour les rangées créées plus tard). */
 export function initHScroll(root) {
-  root.addEventListener("scroll", (e) => { if (e.target.classList && e.target.classList.contains("hscroll")) edgeHints(e.target); }, true);
+  // (it. 3697) `.hsx` : molette et glisser seulement, sans la mise en page en rangée (liste des succès en colonnes)
+  root.addEventListener("scroll", (e) => { if (e.target.classList && (e.target.classList.contains("hscroll") || e.target.classList.contains("hsx"))) edgeHints(e.target); }, true);
   root.addEventListener("wheel", (e) => {
-    const row = e.target.closest && e.target.closest(".hscroll");
+    const row = e.target.closest && e.target.closest(".hscroll, .hsx");
     if (!row || row.scrollWidth <= row.clientWidth + 1) return;
     const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
     const max = row.scrollWidth - row.clientWidth;
@@ -29,7 +30,7 @@ export function initHScroll(root) {
   let drag = null;
   root.addEventListener("pointerdown", (e) => {
     if (e.button !== 0) return;
-    const row = e.target.closest && e.target.closest(".hscroll");
+    const row = e.target.closest && e.target.closest(".hscroll, .hsx");
     if (!row || row.scrollWidth <= row.clientWidth + 1) return;
     // (it. 1053) zoom du panneau (« Taille de l'interface ») : la rangée suit la souris, pas 30 % plus vite
     const z = row.offsetWidth ? row.getBoundingClientRect().width / row.offsetWidth : 1;

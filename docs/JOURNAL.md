@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3697) Liste des succès en colonnes : la molette (sans Maj) et le glisser la font défiler de côté quand elle déborde (hscroll.js, classe
+  .hsx : molette et glisser sans la mise en page en rangée de .hscroll). Sonde : hauteur forcée à 120 px, molette verticale → 200 px de défilement
+  latéral. npm test 476, autotest 351/351.
 - 2026-12-02 (it. 3696) « Quoi de neuf » 266 (succès Œil chatoyant, liste des succès en colonnes), 10 langues. lang-overflow all : aucun défaut ; npm test 476,
   autotest 351/351.
 - 2026-12-02 (it. 3695) Statistiques > Succès en colonnes de hauteur fixe (stats.js fitAch, .achlist.cols : columns 190 px, column-fill auto) : la liste

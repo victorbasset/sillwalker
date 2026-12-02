@@ -198,7 +198,7 @@ export class StatsTab {
   fitAch(el) {
     const ul = el && el.querySelector(".achlist"), p = document.getElementById("panel");
     if (!ul || !p || this.sec !== "ach" || !ul.offsetParent) return;
-    ul.classList.add("cols"); ul.style.height = "0px";
+    ul.classList.add("cols", "hsx"); ul.style.height = "0px";
     const cs = getComputedStyle(p), free = p.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - el.offsetHeight;
     let h = Math.max(120, Math.floor(free) - 4); ul.style.height = h + "px";
     // le panneau contient aussi la barre des onglets : on retire ce qui dépasse encore (mêmes unités que le panneau, zoom compris)
