@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3790) 30e familier, le Paon (shimmer +10 % par niveau, +100 % au niveau 10 : chatoyants deux fois plus fréquents), dessin 9×6
+  (corps bleu, traîne verte ocellée d'or) ; 10 langues ; README. D'abord « Luciole » : un familier Luciole existait déjà (bonus hors ligne),
+  annulé. Test. Capture agrandie. lang-overflow all : aucun défaut ; npm test 486, autotest 351/351.
 - 2026-12-02 (it. 3789) Correction : le Prisme chatoyant est le 34e pouvoir légendaire (POWERS en compte 34), pas le 33e comme écrit à l'it. 3782
   (journal, commit) ; README (34 pouvoirs, le Prisme cité) et Pour Victor corrigés ; l'édition 278 ne citait pas de numéro. Jeu inchangé.
 - 2026-12-02 (it. 3788) save-fuzz après le Prisme chatoyant : dev-data ok (1 288 corruptions), partie d'une semaine ok (1 295). Jeu inchangé.

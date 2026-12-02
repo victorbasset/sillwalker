@@ -2729,5 +2729,7 @@ export default {
   3854: "Shimmering Prism",
   3855: "more chance to meet a shimmering monster",
   3856: "New legendary power, the “Shimmering Prism”: shimmering monsters come twice as often.",
-  3857: "Back from absence: the summary also shows the gold earned forever from new shimmering species."
+  3857: "Back from absence: the summary also shows the gold earned forever from new shimmering species.",
+  3858: "Peacock",
+  3859: "Its feathers shimmer in the sun: shimmering monsters come more often."
 };

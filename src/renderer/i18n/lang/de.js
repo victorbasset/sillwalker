@@ -2729,5 +2729,7 @@ export default {
   3854: "Schimmerndes Prisma",
   3855: "höhere Chance auf ein schimmerndes Monster",
   3856: "Neue legendäre Kraft: „Schimmerndes Prisma“ – schimmernde Monster kommen doppelt so oft.",
-  3857: "Rückkehr: Die Übersicht zeigt auch das Gold, das neue schimmernde Arten für immer bringen."
+  3857: "Rückkehr: Die Übersicht zeigt auch das Gold, das neue schimmernde Arten für immer bringen.",
+  3858: "Pfau",
+  3859: "Seine Federn schimmern in der Sonne: Schimmernde Monster kommen öfter."
 };

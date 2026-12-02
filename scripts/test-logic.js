@@ -1216,6 +1216,12 @@ test("record de déferlement (it. 3567) : fêté à la fin de la série qui le b
   assert.equal(g.S.stats.bestSurge, 15);
 });
 
+test("Paon (it. 3790) : au niveau 10, chatoyants deux fois plus fréquents", () => {
+  const g = new Game(freshState()); g.S.quests.slots = []; const base = g.shimmerChance();
+  g.S.pets.owned.peacock = { lvl: 10, xp: 0 }; g.S.pets.active = "peacock"; g.invalidateStats();
+  assert.equal(g.stats().shimmer, 100); assert.ok(Math.abs(g.shimmerChance() - base * 2) < 1e-12);
+});
+
 test("Lévrier (it. 3562) : au niveau 10, +30 % de délai de déferlement et +10 % de vitesse de déplacement", () => {
   const g = new Game(freshState());
   g.S.pets.owned.greyhound = { lvl: 10, xp: 0 }; g.S.pets.active = "greyhound"; g.invalidateStats();

@@ -3859,5 +3859,7 @@ export const KEYS = [
   "Prisme chatoyant",
   "de chances en plus de croiser un monstre chatoyant",
   "Nouveau pouvoir légendaire, le « Prisme chatoyant » : les monstres chatoyants viennent deux fois plus souvent.",
-  "Retour d’absence : le résumé dit aussi l’or gagné pour toujours avec les nouvelles espèces chatoyantes."
+  "Retour d’absence : le résumé dit aussi l’or gagné pour toujours avec les nouvelles espèces chatoyantes.",
+  "Paon",
+  "Ses plumes chatoient au soleil : les monstres chatoyants viennent plus souvent."
 ];

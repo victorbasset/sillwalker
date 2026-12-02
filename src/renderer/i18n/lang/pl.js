@@ -2729,5 +2729,7 @@ export default {
   3854: "Lśniący pryzmat",
   3855: "większa szansa na lśniącego potwora",
   3856: "Nowa legendarna moc, „Lśniący pryzmat”: lśniące potwory pojawiają się dwa razy częściej.",
-  3857: "Powrót: podsumowanie pokazuje też złoto zdobyte na zawsze dzięki nowym lśniącym gatunkom."
+  3857: "Powrót: podsumowanie pokazuje też złoto zdobyte na zawsze dzięki nowym lśniącym gatunkom.",
+  3858: "Paw",
+  3859: "Jego pióra lśnią w słońcu: lśniące potwory pojawiają się częściej."
 };

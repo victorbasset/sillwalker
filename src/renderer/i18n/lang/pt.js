@@ -2729,5 +2729,7 @@ export default {
   3854: "Prisma cintilante",
   3855: "mais chance de encontrar um monstro cintilante",
   3856: "Novo poder lendário, o “Prisma cintilante”: os monstros cintilantes aparecem duas vezes mais.",
-  3857: "Ao voltar: o resumo também mostra o ouro ganho para sempre com as novas espécies cintilantes."
+  3857: "Ao voltar: o resumo também mostra o ouro ganho para sempre com as novas espécies cintilantes.",
+  3858: "Pavão",
+  3859: "Suas penas cintilam ao sol: os monstros cintilantes aparecem com mais frequência."
 };

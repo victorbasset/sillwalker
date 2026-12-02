@@ -15,7 +15,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Monstres chatoyants (un sur 400 : contour doré, dix fois l'or) et leur collection dans le Bestiaire (filtre d'un clic) ; chaque nouvelle espèce
   donne +2 % d'or pour toujours ; « Chatoyant inédit ! » quand l'espèce manque ; succès Œil chatoyant (10) et Prisme vivant (25) ; 24e événement
   rare, l'Aurore chatoyante (un monstre sur dix chatoyant pendant 30 s, aurore dans le ciel) ; 29e sorte de quête (vaincre un monstre chatoyant) ;
-  34e pouvoir légendaire, le Prisme chatoyant (chatoyants deux fois plus fréquents).
+  34e pouvoir légendaire, le Prisme chatoyant, et 30e familier, le Paon (chatoyants plus fréquents).
 - Quêtes : plus justes (paliers du Bestiaire, déferlement et pulvériser proposés seulement quand faisables) et plus rapides (chatoyants et élites
   d'une sorte ×3 tant que leur quête attend ; « 🎯 Cible de quête ! » à l'arrivée de l'élite recherchée).
 - **À écouter** (impossible sur le serveur ; rendus sans erreur par l'autotest) : le tintement d'un monstre chatoyant qui entre au combat, celui de

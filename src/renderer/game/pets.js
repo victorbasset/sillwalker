@@ -53,6 +53,8 @@ export const PETS = [
   { id: "octopus", name: "Pieuvre", desc: "Huit bras valent mieux que deux : tes coups frappent parfois deux fois.", eff: { doubleShot: 0.5 } },
   // (it. 3562) Lévrier : délai d'un déferlement (+3 % par niveau, +30 % au niveau 10) et pas plus rapide (+1 % par niveau)
   { id: "greyhound", name: "Lévrier", desc: "Il file sans jamais s’essouffler : tes déferlements durent plus longtemps.", eff: { surge: 3, moveSpd: 1 } },
+  // (it. 3790) Paon : chances de croiser un monstre chatoyant (+10 % par niveau, +100 % au niveau 10 ; même effet que le Prisme chatoyant)
+  { id: "peacock", name: "Paon", desc: "Ses plumes chatoient au soleil : les monstres chatoyants viennent plus souvent.", eff: { shimmer: 10 } },
 ];
 /** Tirage d'un familier selon sa rareté (weight, 1 par défaut). */
 export function rollPet(rand) {

@@ -351,6 +351,10 @@ export const PET_ART = {
     [".........", "..GK.....", "..GGG....", "..DGG....", "..DGGG...", "....GGGG.", "...D..D.."]] },
   // (it. 3366) Pieuvre : tête ronde violette, grands yeux, tentacules qui ondulent (deux images)
   // (it. 3562) Lévrier : fin et gris, long museau, oreille repliée (deuxième image : foulée allongée)
+  // (it. 3790) Paon : corps bleu, aigrette, longue traîne verte ocellée d'or (deuxième image : traîne qui frémit)
+  peacock: { pal: { B: "#3a6ad8", G: "#3aa86a", O: "#ffd34d", E: "#1a1a1a", Y: "#e8a040" }, frames: [
+    [".....B.B.", "......BB.", "GG...BEBY", "GOGGBBB..", "GGOGGBB..", "...Y..Y.."],
+    [".....B.B.", "......BB.", "G....BEBY", "OGGGBBB..", "GGOGGBB..", "...Y..Y.."]] },
   greyhound: { pal: { G: "#b8b4c0", D: "#7a7684", E: "#1a1a1a", N: "#2a2a2a" }, frames: [
     [".......GG", "......GEG", "D....GGGN", ".GGGGGGG.", "..DGGGD..", ".G.G..G.G"],
     [".......GG", "......GEG", "D....GGGN", ".GGGGGGG.", "..DGGGD..", "G......G."]] },
