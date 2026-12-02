@@ -2709,5 +2709,6 @@ export default {
   3834: "Cel zadania!",
   3835: "Żywy pryzmat (25 gatunków)",
   3836: "Elita poszukiwana przez zadanie zapowiada się przy przybyciu: „🎯 Cel zadania!” (także w trybie mini).",
-  3837: "Nowe osiągnięcie: „Żywy pryzmat (25 gatunków)”."
+  3837: "Nowe osiągnięcie: „Żywy pryzmat (25 gatunków)”.",
+  3838: "{n} znalezisko|{n} znaleziska|{n} znalezisk"
 };

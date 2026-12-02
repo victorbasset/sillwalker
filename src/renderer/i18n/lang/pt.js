@@ -2709,5 +2709,6 @@ export default {
   3834: "Alvo da missão!",
   3835: "Prisma vivo (25 espécies)",
   3836: "Uma elite procurada por uma missão se anuncia ao chegar: “🎯 Alvo da missão!” (também no modo mini).",
-  3837: "Nova conquista, “Prisma vivo (25 espécies)”."
+  3837: "Nova conquista, “Prisma vivo (25 espécies)”.",
+  3838: "{n} achado|{n} achados"
 };

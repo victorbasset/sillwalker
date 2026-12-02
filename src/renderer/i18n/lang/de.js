@@ -2709,5 +2709,6 @@ export default {
   3834: "Questziel!",
   3835: "Lebendes Prisma (25 schimmernde Arten)",
   3836: "Eine von einer Quest gesuchte Elite kündigt sich bei ihrer Ankunft an: „🎯 Questziel!“ (auch im Mini-Modus).",
-  3837: "Neuer Erfolg: „Lebendes Prisma (25 schimmernde Arten)“."
+  3837: "Neuer Erfolg: „Lebendes Prisma (25 schimmernde Arten)“.",
+  3838: "{n} Fund|{n} Funde"
 };

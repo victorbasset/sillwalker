@@ -2709,5 +2709,6 @@ export default {
   3834: "¡Objetivo de misión!",
   3835: "Prisma viviente (25 especies)",
   3836: "Una élite buscada por una misión se anuncia al llegar: «🎯 ¡Objetivo de misión!» (también en el modo mini).",
-  3837: "Nuevo logro, «Prisma viviente (25 especies)»."
+  3837: "Nuevo logro, «Prisma viviente (25 especies)».",
+  3838: "{n} hallazgo|{n} hallazgos"
 };

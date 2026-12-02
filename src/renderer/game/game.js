@@ -2371,16 +2371,16 @@ export class Game {
     if (now - (this._petT || 0) < 5000) return 0;
     this._petT = now;
     // Une seule ligne de journal pour tout le travail (les nouveaux familiers gardent la leur).
-    let hatched = 0, back = 0, gold = 0, items = 0, sent = 0;
+    let hatched = 0, back = 0, gold = 0, items = 0, sent = 0, finds = 0;
     this._quiet = true;
     try {
       while (S.pets.eggs > 0 && this.hatchEgg()) hatched++;
-      for (const id of this.expeditionsReady(now)) { const r = this.claimExpedition(id, now); if (r) { back++; gold += r.gold; if (r.item) items++; } }
+      for (const id of this.expeditionsReady(now)) { const r = this.claimExpedition(id, now); if (r) { back++; gold += r.gold; if (r.item) items++; if (r.find) finds++; } }
       const kind = EXPEDITIONS[S.pets.lastKind] ? S.pets.lastKind : "long";
       for (const id of this.idlePets()) if (this.sendExpedition(id, kind, now)) sent++;
     } finally { this._quiet = false; }
     const parts = [];
-    if (back) parts.push(txn(back, "{n} expédition récupérée|{n} expéditions récupérées") + ` (+${tx("{0} or", { 0: fmt(gold) })}${items ? csep() + txn(items, "{n} objet trouvé|{n} objets trouvés") : ""})`);
+    if (back) parts.push(txn(back, "{n} expédition récupérée|{n} expéditions récupérées") + ` (+${tx("{0} or", { 0: fmt(gold) })}${items ? csep() + txn(items, "{n} objet trouvé|{n} objets trouvés") : ""}${finds ? csep() + "✦ " + txn(finds, "{n} trouvaille|{n} trouvailles") : "" /* (it. 3758) */})`);
     if (hatched) parts.push(txn(hatched, "{n} œuf éclos|{n} œufs éclos"));
     if (sent) parts.push(txn(sent, "{n} familier reparti|{n} familiers repartis"));
     if (parts.length) this.log(tx("Grand intendant : {0}.", { 0: parts.join(csep()) }));

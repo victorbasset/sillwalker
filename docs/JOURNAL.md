@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3758) Grand intendant : sa ligne de journal groupée dit aussi les trouvailles d'expédition (« ✦ N trouvailles » ; avant, elles passaient
+  inaperçues dans la récolte en lot) ; 10 langues. npm test 484 (catégories du journal inchangées), autotest 351/351.
 - 2026-12-02 (it. 3757) Code : « élite recherchée par une quête » écrite trois fois (bande, mode mini, son) → quests.js isQuestTarget, testée (sorte,
   quête accomplie, sauvegarde abîmée). npm test 484, autotest 351/351.
 - 2026-12-02 (it. 3756) Son : l'élite recherchée par une quête s'annonce aussi au son (« target », deux notes montantes, triangle) ; rendu par l'autotest.

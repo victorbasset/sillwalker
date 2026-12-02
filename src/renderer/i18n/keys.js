@@ -3839,5 +3839,6 @@ export const KEYS = [
   "Cible de quête !",
   "Prisme vivant (25 espèces chatoyantes)",
   "Une élite recherchée par une quête s’annonce à son arrivée : « 🎯 Cible de quête ! » (aussi en mode mini).",
-  "Nouveau succès, « Prisme vivant (25 espèces chatoyantes) »."
+  "Nouveau succès, « Prisme vivant (25 espèces chatoyantes) ».",
+  "{n} trouvaille|{n} trouvailles"
 ];
