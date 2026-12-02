@@ -110,7 +110,7 @@ export class StatsTab {
         ${line(tx("Objets parfaits trouvés"), fmt(+st.perfects || 0))}
         ${/* (it. 3804) prime de record (it. 3802) : la prochaine zone qui offre un coffre, sur la ligne du record (une ligne de plus débordait au maximum) */ ""}
         ${(() => { const rec = Math.max(S.best, P.bestRun || 0), nxt = (Math.floor(rec / 10) + 1) * 10;
-          return `<li title="${esc(tx("Prochaine prime de record") + colon() + tx("zone {0}", { 0: nxt }))}"><span>${esc(tx("Meilleure zone (toutes courses)"))}</span><b>${rec} · 🎁 ${nxt}</b></li>`; })()}
+          return `<li title="${esc(tx("Prochaine prime de record") + colon() + tx("zone {0}", { 0: nxt }))}"><span>${esc(tx("Meilleure zone (toutes courses)"))}</span><b>${rec} · ${nxt % 50 === 0 ? "🎁✨" /* (it. 3846) coffre doré des grands paliers */ : "🎁"} ${nxt}</b></li>`; })()}
         ${P.lastRun && +P.lastRun.best > 1 ? (+P.lastRun.time > 0 ? line(tx("Course précédente jusqu’à la zone {0}", { 0: P.lastRun.best }), durText(P.lastRun.time)) : line(tx("Course précédente"), tx("zone {0}", { 0: P.lastRun.best }))) : "" /* (it. 3499) l'objectif à rattraper (it. 3498) */}
         ${line(tx("Boss le plus lointain vaincu"), st.biggestBoss ? tx("zone {0}", { 0: st.biggestBoss }) : "—")}
         ${line(tx("Vitesse permanente"), "+" + (S.speed || 0) + unit("%"))}
