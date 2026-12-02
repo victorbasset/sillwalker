@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3738) hud-probe à 1280 px (dev-data et partie d'une semaine) : HPROBE 0 / 83 et 0 / 246 ; puis en provoquant pendant la mesure deux
+  annonces de coffre doré et l'Aurore chatoyante : 0 / 94 et 0 / 243. Les nouvelles bannières évitent la rangée d'informations. Jeu inchangé.
 - 2026-12-02 (it. 3737) Le héros remarque un monstre chatoyant (réplique non forcée : « Ça brille là-bas… un chatoyant ! », « Celui-là vaut de l’or ! ») ;
   le familier se réjouit aussi d'un chatoyant vaincu et d'un record de coup démesuré ; 10 langues. Bulle vérifiée par mise en scène (affichée,
   texte allemand) ; la capture de dev-data la montre sous le conseil « sac plein ». npm test 482, autotest 351/351.
