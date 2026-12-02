@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3821) REVUE GÉNÉRALE : texte affiché en russe (--dump-text, copie de dev-data avec une série de 25) : aucun mot latin hors noms
+  propres, raccourcis et repères ; nouveautés de la soirée présentes en russe (« ⚡×25 », bulle de la série, « Следующая премия за рекорд : зона 60 »,
+  succès « Критический ливень »). Jeu inchangé.
 - 2026-12-02 (it. 3820) --crawl sur une copie de dev-data après les changements d'interface de la soirée : « CRAWL-FINI 516 clics en 17 s », aucune
   erreur. Jeu inchangé.
 - 2026-12-02 (it. 3819) 91e succès, « Déluge critique (20 critiques d'affilée) » (CRIT_CHAIN_20 ; série record ×18-53 en 12 h selon le héros),
