@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3728) Mode mini : l'annonce « ✦ Le prochain coffre sera doré ! » y passe aussi (moment, file des moments). Capture de (après une
+  trouvaille d'expédition déjà en file). npm test 481, autotest 351/351.
 - 2026-12-02 (it. 3727) Anticipation : quand le coffre suivant est garanti doré (24 coffres sans coffre doré), le jeu l'annonce (ligne de journal,
   rangée « lg-rare », et seconde bannière « ✦ Le prochain coffre sera doré ! » 0,9 s après celle du coffre, finissant avant la pluie de pièces) ;
   rien pendant l'absence. Test (annonce, puis coffre doré, absence muette). Captures fr et ru 1280. npm test 481, autotest 351/351.
