@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3841) REVUE GÉNÉRALE : perf:linux sur la partie d'une semaine (PERF_SAVE=week-save, charge ≈ 3) après la série de critiques, son compte
+  « ⚡N » sur les nombres et la Lame en cascade : bande 24,9 %, panneau 27,4 %, mini 7,2 %, icône 0,5 % (repère it. 3748 : 26,4 / 28,0 / 6,7 / 0,9).
+  Stable. Jeu inchangé.
 - 2026-12-02 (it. 3840) Gardien des étoiles, d'où vient la hausse (7 graines, 12 h) : 66,1 au commit 54463e9a (avant la soirée), 71,0 juste avant la Lame en
   cascade (f72f8d46~1), 69,1 maintenant. Donc avant la Lame : la prime de record (coffres) le plus probablement ; il est juste sous le mur de la
   zone 74 (74 sur 3-4 graines sur 7) : un petit gain fait franchir le palier ; la moyenne des 20 héros n'a bougé que de +0,3. Décision après la
