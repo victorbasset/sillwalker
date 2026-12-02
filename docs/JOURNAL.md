@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3833) Lame en cascade (it. 3832), équilibre : balance.mjs 12 contre le commit d'avant : 64,4 → 65,7 (+1,3, dans le bruit) ; samouraï 62 → 71
+  sur la graine 7, vérifié sur 4 graines de plus (3, 11, 21, 31) : 64,8 → 67,4 sur 5 graines (+2,6 ; Iaijutsu : beaucoup de critiques enchaînés).
+  Dans l'écart toléré (moyenne 65,2 + 5). À revoir au prochain hero-table. Jeu inchangé.
 - 2026-12-02 (it. 3832) 35e pouvoir légendaire, la « Lame en cascade » (p_cascade : chainCrit 3 = +3 % de dégâts d'un critique par critique déjà enchaîné,
   10 au plus ; crit +5) ; effet chainCrit (talents.js, rules.js plafonné à 10, game.js heroStrike). La série de critiques compte enfin en combat.
   Test (moyennes sur 300 coups : ×1,2-1,4 à 10 enchaînés, plafonné) ; README, Pour Victor ; 10 langues. lang-overflow all : aucun défaut ;
