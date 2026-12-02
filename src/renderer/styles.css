@@ -1820,3 +1820,7 @@ input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 12p
 /* (it. 1551) même taille que les autres onglets (.controls est en 14 px) ; .tabs.small reste en 12 px */
 .tabs-side { display: flex; margin: 0 4px 0 0; font-size: 16px; color: var(--ink); }
 .tabs-side button[aria-selected="true"] { border-bottom-width: 2px; }
+
+/* (it. 3695) liste des succès en colonnes de hauteur fixe (stats.js fitAch) : plus jamais de défilement vertical de l'onglet */
+.achlist.cols { display: block; columns: 190px; column-gap: 12px; column-fill: auto; overflow-x: auto; overflow-y: hidden; }
+.achlist.cols li { break-inside: avoid; }

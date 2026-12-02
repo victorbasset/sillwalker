@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3695) Statistiques > Succès en colonnes de hauteur fixe (stats.js fitAch, .achlist.cols : columns 190 px, column-fill auto) : la liste
+  prend la place qui reste dans le panneau ; au-delà, des colonnes s'ajoutent à droite (défilement horizontal), plus jamais l'onglet ne défile (idée P2
+  de l'it. 3690). Calcul : hauteur 0, place libre, puis correction par le débordement mesuré (la barre des onglets ; premier essai : +40 px) ; appelé
+  tout de suite (les mesures lisent le panneau aussitôt) et à l'image suivante (polices). 88 succès : 7 colonnes à 1920 px (la dernière presque vide),
+  5 à 1280 px. Sonde pl/fr/ru/ja/de × fin/semaine/heure × 1280-1920 : 0 px. lang-overflow all : aucun défaut ; npm test 476, autotest 351/351.
 - 2026-12-02 (it. 3694) --overflow-report (donc lang-overflow) mesure aussi la fenêtre des nouveautés de la dernière version (« version=N » ; l'autotest
   ne la mesurait qu'en anglais). Validé sur un défaut provoqué (liste de la 0.1.16 ×4 : « version=683 » en allemand), news.js restauré. CLAUDE.md.
   npm test 476. Jeu inchangé.
@@ -11115,7 +11120,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P2 (it. 3690) Statistiques > Succès : à 88 succès, la liste touche le bas du panneau. Chaque ajout depuis le 01/12 (it. 3613, 3653, 3668,
+- FAIT (it. 3695 : colonnes de hauteur fixe) P2 (it. 3690) Statistiques > Succès : à 88 succès, la liste touche le bas du panneau. Chaque ajout depuis le 01/12 (it. 3613, 3653, 3668,
   3689) a demandé un raccourci de traduction ou un interligne plus serré (1,08 jusqu'à 1855 px, la marge est épuisée). AVANT le prochain succès :
   une solution de fond (succès obtenus repliés en une ligne d'icônes, regroupement par catégorie, ou rangée qui défile comme les Familiers),
   vérifiée avec lang-overflow toutes langues et largeurs.

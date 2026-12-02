@@ -186,6 +186,24 @@ export class StatsTab {
       </ul></article>
       <article class="panel achievements"><h2><span class="hicon"><img src="${shopIconURL("trophy", 3)}" alt="">${tx("Succès")}</span> <small>${reached.size} / ${ACHIEVEMENTS.length}</small></h2><ul class="achlist">${ach}</ul></article>
     </div>`;
+    // (it. 3695) tout de suite (les mesures lisent le panneau aussitôt après le rendu) et à l'image suivante (polices chargées entre-temps)
+    if (this.sec === "ach") { this.fitAch(el); requestAnimationFrame(() => this.fitAch(el)); }
+  }
+
+  /**
+   * (it. 3695) Succès en colonnes de hauteur fixe : la liste prend la place qui reste dans le panneau ; au-delà, des colonnes de plus
+   * s'ajoutent à droite (défilement horizontal) au lieu de faire défiler l'onglet. Avant, chaque nouveau succès faisait déborder une
+   * langue (it. 3613, 3653, 3668, 3689) et l'interligne était à bout (idée P2 de l'it. 3690).
+   */
+  fitAch(el) {
+    const ul = el && el.querySelector(".achlist"), p = document.getElementById("panel");
+    if (!ul || !p || this.sec !== "ach" || !ul.offsetParent) return;
+    ul.classList.add("cols"); ul.style.height = "0px";
+    const cs = getComputedStyle(p), free = p.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - el.offsetHeight;
+    let h = Math.max(120, Math.floor(free) - 4); ul.style.height = h + "px";
+    // le panneau contient aussi la barre des onglets : on retire ce qui dépasse encore (mêmes unités que le panneau, zoom compris)
+    const over = p.scrollHeight - p.clientHeight;
+    if (over > 0) { h = Math.max(120, h - over - 2); ul.style.height = h + "px"; }
   }
 
   onAction(a, b) {
