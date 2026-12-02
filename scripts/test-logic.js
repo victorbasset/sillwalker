@@ -1492,6 +1492,10 @@ test("succès Œil chatoyant (it. 3689) : 10 espèces vaincues en chatoyant", ()
   assert.ok(!reachedAchievements(S).includes("SHIMMER_10")); assert.deepEqual(ACH_PROGRESS.SHIMMER_10(S), [9, 10]);
   S.stats.shimmerSeen[Object.keys(MONSTERS)[9]] = 1; assert.ok(reachedAchievements(S).includes("SHIMMER_10"));
   S.stats.shimmerSeen = "abîmé"; assert.deepEqual(ACH_PROGRESS.SHIMMER_10(S), [0, 10], "sauvegarde abîmée : 0");
+  // (it. 3749) Prisme vivant : 25 espèces
+  S.stats.shimmerSeen = Object.fromEntries(Object.keys(MONSTERS).slice(0, 24).map((k) => [k, 1]));
+  assert.ok(!reachedAchievements(S).includes("SHIMMER_25")); assert.deepEqual(ACH_PROGRESS.SHIMMER_25(S), [24, 25]);
+  S.stats.shimmerSeen[Object.keys(MONSTERS)[24]] = 1; assert.ok(reachedAchievements(S).includes("SHIMMER_25"));
 });
 
 test("succès Trésor doré (it. 3668) : un premier coffre doré", () => {

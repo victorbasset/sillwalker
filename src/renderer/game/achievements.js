@@ -110,6 +110,8 @@ export const ACHIEVEMENTS = [
   { id: "GOLDEN_CHESTS_5", name: "Orfèvre (5 coffres dorés)", test: (S) => (+S.stats.goldenChests || 0) >= 5 },
   // (it. 3689) monstres chatoyants (it. 3686, un sur 400) : dix espèces différentes, un à deux jours de jeu
   { id: "SHIMMER_10",      name: "Œil chatoyant (10 espèces chatoyantes)", test: (S) => shimmerKinds(S) >= 10 },
+  // (it. 3749) la suite, avec l'Aurore chatoyante et le bonus d'or de la collection (it. 3734, 3739) : 25 espèces sur 84
+  { id: "SHIMMER_25",      name: "Prisme vivant (25 espèces chatoyantes)", test: (S) => shimmerKinds(S) >= 25 },
   { id: "CODEX_HALF",      name: "Collectionneur (la moitié des objets)", test: (S) => { const c = codexCounts(S); return c.found * 2 >= c.total; } },
   { id: "CODEX_ALL",       name: "Grand collectionneur (tous les objets)", test: (S) => { const c = codexCounts(S); return c.found >= c.total; } },
   { id: "EXPEDITIONS_10",  name: "Explorateurs (10 expéditions)", test: (S) => (S.stats.expeditions || 0) >= 10 },
@@ -167,6 +169,7 @@ export const ACH_PROGRESS = {
   FUGITIVE_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.fugitive)), 25],
   SMASH_1000: (S) => [Math.min(1000, +(S.stats && S.stats.smashes) || 0), 1000],
   SHIMMER_10: (S) => [Math.min(10, shimmerKinds(S)), 10],
+  SHIMMER_25: (S) => [Math.min(25, shimmerKinds(S)), 25],
   GOLDEN_CHESTS_5: (S) => [Math.min(5, Math.max(0, Math.floor(+S.stats.goldenChests || 0))), 5],
   HEXER_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.hexer)), 25],
   ELITES_ALL: (S) => [affixesSeenCount(S), Object.keys(ELITE_AFFIXES).length],

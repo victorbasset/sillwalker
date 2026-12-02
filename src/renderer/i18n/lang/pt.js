@@ -2706,5 +2706,6 @@ export default {
   3831: "+{0} de ouro para sempre",
   3832: "A coleção de cintilantes rende: cada espécie cintilante derrotada dá +2 % de ouro para sempre.",
   3833: "Seu herói nota os monstros cintilantes, e seu mascote comemora quando você derruba um.",
-  3834: "Alvo da missão!"
+  3834: "Alvo da missão!",
+  3835: "Prisma vivo (25 espécies)"
 };

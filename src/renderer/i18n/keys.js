@@ -3836,5 +3836,6 @@ export const KEYS = [
   "+{0} d’or pour toujours",
   "La collection des chatoyants rapporte : chaque espèce chatoyante vaincue donne +2 % d’or pour toujours.",
   "Ton héros remarque les monstres chatoyants, et ton familier se réjouit quand tu en abats un.",
-  "Cible de quête !"
+  "Cible de quête !",
+  "Prisme vivant (25 espèces chatoyantes)"
 ];
