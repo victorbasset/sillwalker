@@ -2673,5 +2673,6 @@ export default {
   3798: "Lśniący potwór pokonany: dziesięciokrotne złoto!",
   3799: "Lśniący potwór pokonany",
   3800: "Pokonany jako lśniący",
-  3801: "Lśniące: {0} / {1}"
+  3801: "Lśniące: {0} / {1}",
+  3802: "Lśniące potwory: jeden potwór na 400 świeci złotym obrysem; pokonany daje dziesięciokrotne złoto, a jego gatunek trafia do kolekcji, oznaczonej ✦ w Bestiariuszu."
 };

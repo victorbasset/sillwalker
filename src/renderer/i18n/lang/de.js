@@ -2673,5 +2673,6 @@ export default {
   3798: "Schimmerndes Monster besiegt: zehnfaches Gold!",
   3799: "Schimmerndes Monster besiegt",
   3800: "Schimmernd besiegt",
-  3801: "Schimmernde: {0} / {1}"
+  3801: "Schimmernde: {0} / {1}",
+  3802: "Schimmernde Monster: Eines von 400 Monstern leuchtet mit goldenem Umriss; besiegt, gibt es zehnfaches Gold und seine Art kommt in eine Sammlung, im Bestiarium mit ✦ markiert."
 };

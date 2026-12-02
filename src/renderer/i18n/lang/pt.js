@@ -2673,5 +2673,6 @@ export default {
   3798: "Monstro cintilante derrotado: dez vezes o ouro!",
   3799: "Monstro cintilante derrotado",
   3800: "Derrotado cintilante",
-  3801: "Cintilantes: {0} / {1}"
+  3801: "Cintilantes: {0} / {1}",
+  3802: "Monstros cintilantes: um em cada 400 monstros brilha com um contorno dourado; derrotado, dá dez vezes o ouro e sua espécie entra numa coleção, marcada com uma ✦ no Bestiário."
 };

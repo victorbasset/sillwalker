@@ -2673,5 +2673,6 @@ export default {
   3798: "Shimmering monster defeated: ten times the gold!",
   3799: "Shimmering monster defeated",
   3800: "Defeated shimmering",
-  3801: "Shimmering: {0} / {1}"
+  3801: "Shimmering: {0} / {1}",
+  3802: "Shimmering monsters: one monster in 400 glows with a golden outline; once defeated, it gives ten times the gold and its species joins a collection, marked with a ✦ in the Bestiary."
 };
