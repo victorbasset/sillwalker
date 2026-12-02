@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3717) « Quoi de neuf » 269 (tintement des chatoyants, succès Orfèvre), 10 langues. lang-overflow all : aucun défaut ; npm test 478,
+  autotest 351/351.
 - 2026-12-02 (it. 3716) 89e succès, « Orfèvre (5 coffres dorés) » (GOLDEN_CHESTS_5 ; la suite du premier coffre doré, ≈ deux jours de jeu), progression
   « 1 / 5 », test (sauvegarde abîmée comprise), icône (achicons s:chest_iron : coffre à serrure dorée ; chest_royal déjà pris par LAVISH_25, s:gold
   est une bourse rouge), steam/achievements.md, checklist, README, Pour Victor ; 10 langues. lang-overflow all : aucun défaut ; npm test 478,

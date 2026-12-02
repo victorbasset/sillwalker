@@ -33,6 +33,7 @@ RELIRE LE TITRE ET LES TAGS et retirer cette mention (itch-push.sh refuse de par
 - 266·0 succès Œil chatoyant ; 266·1 liste des succès en colonnes (tient toujours dans le panneau).
 - 267·0 monstres chatoyants aussi pendant l'absence.
 - 268·0 quête « vaincre un monstre chatoyant » (29e sorte).
+- 269·0 tintement du monstre chatoyant ; 269·1 succès Orfèvre (5 coffres dorés).
 
 Proposition de sélection (≤ 10 lignes) : 1 coup démesuré (259·0), 2 multiplicateur et record (260·0), 3 coffre doré (261·0, avec 263·0 : premier coffre doré et garantie), 4 panoplie du
 corsaire (262·0), 5 quête Pulvériser (260·1), 6 quêtes plus justes (260·2) ; succès (Démolisseur, Trésor doré) dans l'accroche. Compléter
