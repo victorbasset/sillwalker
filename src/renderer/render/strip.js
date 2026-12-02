@@ -7,6 +7,7 @@
 // Le décor est fixe (une seule toile, redessinée au changement de zone) et
 // les personnages sont des éléments DOM déplacés par transform : voir dom.js.
 // Ce module lit l'état de la simulation sans jamais le modifier.
+import { isQuestTarget } from "../game/quests.js";
 import { CLASSES, CLASS_UNLOCK_ZONE, isRanged } from "../game/classes.js";
 import { EVENTS, surgeHud, surgeGap } from "../game/events.js";
 import { activeDayMod } from "../game/daymods.js";
@@ -453,12 +454,7 @@ export class StripRenderer {
     g.on("kill", ({ mon }) => { if (mon && mon.affix === "fugitive") this.float(this.monX() + 14, 40, tx("Attrapé !"), "#7fe0ff", true); }); // (it. 3608) Fugitif vaincu à temps
     // (it. 3686) monstre chatoyant : annoncé quand il entre au combat
     // (it. 3746) élite de la sorte demandée par une quête en cours : repère au-dessus d'elle (anticipation)
-    g.on("spawn", (m) => {
-      if (!m || !m.elite || !m.affix) return;
-      const slots = g.S.quests && Array.isArray(g.S.quests.slots) ? g.S.quests.slots : [];
-      if (slots.some((q) => q && q.kind === "prey" && q.type === m.affix && !((+q.progress || 0) >= (+q.goal || 0))))
-        this.float(this.monX() + 14, 50, "🎯 " + tx("Cible de quête !"), "#ffcf6a", true);
-    });
+    g.on("spawn", (m) => { if (isQuestTarget(g.S, m)) this.float(this.monX() + 14, 50, "🎯 " + tx("Cible de quête !"), "#ffcf6a", true); });
     g.on("spawn", (m) => { if (m && m.shimmer) { this.float(this.monX() + 14, 36, "✦ " + tx("Chatoyant !"), SHIMMER_GOLD, true); this.say(SPEECH.shimmer); } }); // (it. 3737) le héros le remarque
     g.on("fleeSoon", () => this.float(this.monX() + 14, 40, tx("Il va filer !"), "#7fe0ff", true)); // (it. 3605) Fugitif : 5 s avant sa fuite
     g.on("flee", ({ mon }) => {

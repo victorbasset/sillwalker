@@ -1,3 +1,4 @@
+import { isQuestTarget } from "../game/quests.js";
 import { WEATHER } from "./juice.js";
 
 // Effets sonores synthétisés (Web Audio, aucun fichier). Coupés par défaut :
@@ -560,11 +561,7 @@ export class Sound {
     game.on("spawn", (m) => { if (m && m.poupouce && this.enabled && this.ensure()) this.meow(); });
     game.on("spawn", (m) => { if (m && m.shimmer) this.play("shimmer"); }); // (it. 3714)
     // (it. 3756) élite recherchée par une quête « Vaincre N élites X » en cours
-    game.on("spawn", (m) => {
-      if (!m || !m.elite || !m.affix) return;
-      const slots = game.S.quests && Array.isArray(game.S.quests.slots) ? game.S.quests.slots : [];
-      if (slots.some((q) => q && q.kind === "prey" && q.type === m.affix && !((+q.progress || 0) >= (+q.goal || 0)))) this.play("target");
-    });
+    game.on("spawn", (m) => { if (isQuestTarget(game.S, m)) this.play("target"); });
     // (it. 3729) annonce du coffre doré garanti : le même tintement doré, avec la seconde bannière (0,9 s après le coffre)
     game.on("chest", (e) => { if (e && e.nextGolden) setTimeout(() => this.play("shimmer"), 900); });
     on("dodge", 400, () => this.whoosh(0, 0.18, 900, 2600, 0.25, 1.5)); // esquive : souffle bref qui monte

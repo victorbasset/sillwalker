@@ -219,6 +219,13 @@ export const QUEST_TEMPLATES = {
     make: (S) => ({ goal: S.best + randInt(2, 3), reward: { chest: 3, egg: rand() < 0.4, shards: S.prestige.count > 0 ? 3 : 0 } }),
   },
 };
+/** (it. 3757) Ce monstre est-il une élite recherchée par une quête « Vaincre N élites X » en cours ? (bande, mode mini et son, it. 3746-3756) */
+export function isQuestTarget(S, m) {
+  if (!m || !m.elite || !m.affix) return false;
+  const slots = S && S.quests && Array.isArray(S.quests.slots) ? S.quests.slots : [];
+  return slots.some((q) => q && q.kind === "prey" && q.type === m.affix && !((+q.progress || 0) >= (+q.goal || 0)));
+}
+
 /** (it. 3660) Espèces des zones proches (la zone et les 3 suivantes) à 100 victoires au plus de leur prochain palier du Bestiaire. */
 export function beastTiersNear(S, within = 100) {
   const seen = new Set(); let n = 0;

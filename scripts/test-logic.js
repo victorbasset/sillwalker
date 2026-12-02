@@ -49,7 +49,7 @@ import * as M_quests_js_3599 from "../src/renderer/game/quests.js";
 import * as M_data_js_3534 from "../src/renderer/game/data.js";
 import * as M_powers_3538 from "../src/renderer/game/powers.js";
 import * as M_codex_3543 from "../src/renderer/game/codex.js";
-import { makeQuest } from "../src/renderer/game/quests.js";
+import { makeQuest, isQuestTarget } from "../src/renderer/game/quests.js";
 import * as M_skilltree_js from "../src/renderer/game/skilltree.js";
 import { nextHint, markHint } from "../src/renderer/ui/hints.js";
 import { fmt as fmtN, fmtShort as fmtS, fmtFull as fmtFullF, durText, unit as unitF, countdown, eventHudText } from "../src/renderer/game/format.js";
@@ -1524,6 +1524,15 @@ test("monstres chatoyants pendant l'absence (it. 3700) : comptés, collection, n
     assert.ok(sum.shimmers > 0, "des chatoyants : " + sum.shimmers); assert.equal(g.S.stats.shimmers, sum.shimmers);
     const kinds = Object.keys(g.S.stats.shimmerSeen).length; assert.ok(sum.shimmersNew >= 1 && sum.shimmersNew === kinds, "nouvelles espèces " + sum.shimmersNew + " / " + kinds);
   } finally { SHIMMER.chance = keep; }
+});
+
+test("isQuestTarget (it. 3757) : élite de la sorte demandée, quête non finie", () => {
+  const S = freshState(); S.quests.slots = [{ uid: 1, kind: "prey", type: "frosty", goal: 2, progress: 0 }];
+  assert.equal(isQuestTarget(S, { elite: true, affix: "frosty" }), true);
+  assert.equal(isQuestTarget(S, { elite: true, affix: "fast" }), false);
+  assert.equal(isQuestTarget(S, { elite: false }), false);
+  S.quests.slots[0].progress = 2; assert.equal(isQuestTarget(S, { elite: true, affix: "frosty" }), false, "quête accomplie");
+  S.quests.slots = "abîmé"; assert.equal(isQuestTarget(S, { elite: true, affix: "frosty" }), false);
 });
 
 test("élite demandée par une quête plus fréquente (it. 3720)", () => {
