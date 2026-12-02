@@ -2707,5 +2707,7 @@ export default {
   3832: "Die Sammlung der Schimmernden lohnt sich: Jede besiegte schimmernde Art gibt +2 % Gold für immer.",
   3833: "Dein Held bemerkt schimmernde Monster, und dein Begleiter freut sich, wenn du eines besiegst.",
   3834: "Questziel!",
-  3835: "Lebendes Prisma (25 schimmernde Arten)"
+  3835: "Lebendes Prisma (25 schimmernde Arten)",
+  3836: "Eine von einer Quest gesuchte Elite kündigt sich bei ihrer Ankunft an: „🎯 Questziel!“ (auch im Mini-Modus).",
+  3837: "Neuer Erfolg: „Lebendes Prisma (25 schimmernde Arten)“."
 };

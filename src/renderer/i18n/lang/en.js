@@ -2707,5 +2707,7 @@ export default {
   3832: "The shimmering collection pays off: each shimmering species defeated gives +2% gold forever.",
   3833: "Your hero notices shimmering monsters, and your pet cheers when you take one down.",
   3834: "Quest target!",
-  3835: "Living Prism (25 shimmering species)"
+  3835: "Living Prism (25 shimmering species)",
+  3836: "An elite sought by a quest announces itself when it arrives: “🎯 Quest target!” (in mini mode too).",
+  3837: "New achievement, “Living Prism (25 shimmering species)”."
 };

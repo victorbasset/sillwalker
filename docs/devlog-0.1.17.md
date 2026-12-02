@@ -38,6 +38,7 @@ RELIRE LE TITRE ET LES TAGS et retirer cette mention (itch-push.sh refuse de par
 - 271·0 coffre doré garanti annoncé un coffre à l'avance.
 - 272·0 événement rare « Aurore chatoyante » (24e) ; 272·1 compteurs des Statistiques.
 - 273·0 collection des chatoyants : +2 % d'or par espèce ; 273·1 le héros les remarque, le familier s'en réjouit.
+- 274·0 cible de quête annoncée ; 274·1 succès Prisme vivant.
 
 Proposition de sélection (≤ 10 lignes) : 1 coup démesuré (259·0), 2 multiplicateur et record (260·0), 3 coffre doré (261·0, avec 263·0 : premier coffre doré et garantie), 4 panoplie du
 corsaire (262·0), 5 quête Pulvériser (260·1), 6 quêtes plus justes (260·2) ; succès (Démolisseur, Trésor doré) dans l'accroche. Compléter

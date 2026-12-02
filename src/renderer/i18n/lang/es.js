@@ -2707,5 +2707,7 @@ export default {
   3832: "La colección de tornasolados da frutos: cada especie tornasolada vencida da +2 % de oro para siempre.",
   3833: "Tu héroe se fija en los monstruos tornasolados, y tu mascota se alegra cuando abates uno.",
   3834: "¡Objetivo de misión!",
-  3835: "Prisma viviente (25 especies)"
+  3835: "Prisma viviente (25 especies)",
+  3836: "Una élite buscada por una misión se anuncia al llegar: «🎯 ¡Objetivo de misión!» (también en el modo mini).",
+  3837: "Nuevo logro, «Prisma viviente (25 especies)»."
 };

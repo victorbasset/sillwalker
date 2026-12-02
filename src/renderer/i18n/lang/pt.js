@@ -2707,5 +2707,7 @@ export default {
   3832: "A coleção de cintilantes rende: cada espécie cintilante derrotada dá +2 % de ouro para sempre.",
   3833: "Seu herói nota os monstros cintilantes, e seu mascote comemora quando você derruba um.",
   3834: "Alvo da missão!",
-  3835: "Prisma vivo (25 espécies)"
+  3835: "Prisma vivo (25 espécies)",
+  3836: "Uma elite procurada por uma missão se anuncia ao chegar: “🎯 Alvo da missão!” (também no modo mini).",
+  3837: "Nova conquista, “Prisma vivo (25 espécies)”."
 };

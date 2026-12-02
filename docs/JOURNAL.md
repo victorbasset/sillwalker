@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3750) « Quoi de neuf » 274 (cible de quête annoncée ; succès Prisme vivant), 10 langues. lang-overflow all : aucun défaut ;
+  npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3749) 90e succès, « Prisme vivant (25 espèces chatoyantes) » (SHIMMER_25, sur 84 espèces ; la suite d'Œil chatoyant), progression,
   test, icône (achicons s:star), steam/achievements.md, checklist, README, Pour Victor ; 10 langues. lang-overflow all : aucun défaut ;
   npm test 483, autotest 351/351.
