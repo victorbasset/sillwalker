@@ -179,6 +179,11 @@ export const QUEST_TEMPLATES = {
     text: (q) => txn(q.goal, "Pulvériser {n} monstre|Pulvériser {n} monstres"),
     make: (S) => ({ goal: randInt(2, 4) * 5, reward: { gold: Math.round(goldScale(S) * 90), potions: 2, egg: rand() < 0.15 } }),
   },
+  // (it. 3709) monstres chatoyants (un sur 400, it. 3686 ; aussi pendant l'absence) : ≈ un toutes les 50 min de jeu, un objectif de patience
+  shimmer: {
+    text: (q) => txn(q.goal, "Vaincre {n} monstre chatoyant|Vaincre {n} monstres chatoyants"),
+    make: (S) => ({ goal: 1, reward: { chest: 2, gold: Math.round(goldScale(S) * 120), egg: rand() < 0.2 } }),
+  },
   tap: { // jeu actif : coups au clic sur le monstre combattu (jamais obligatoire, rare)
     ok: (S) => (S.stats.taps || 0) > 0, // seulement pour qui a déjà frappé au clic (sinon elle traînerait)
     text: (q) => txn(q.goal, "Frapper {n} fois au clic|Frapper {n} fois au clic"),
@@ -224,7 +229,7 @@ export function beastTiersNear(S, within = 100) {
   }
   return n;
 }
-const WEIGHTS = { kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1, beast: 1, surge: 1, forgemax: 1, smash: 1 };
+const WEIGHTS = { kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1, beast: 1, surge: 1, forgemax: 1, smash: 1, shimmer: 1 };
 
 /**
  * Difficulté : 1 à 3 étoiles. Objectif et récompenses multipliés ; les quêtes

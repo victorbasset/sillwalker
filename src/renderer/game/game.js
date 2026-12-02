@@ -1444,6 +1444,7 @@ export class Game {
       const col = (S.stats.shimmerSeen && typeof S.stats.shimmerSeen === "object") ? S.stats.shimmerSeen : (S.stats.shimmerSeen = {});
       const first = !col[m.type]; col[m.type] = (+col[m.type] || 0) + 1;
       this.log(tx("Monstre chatoyant vaincu : {0} ! Dix fois l’or.", { 0: m.name || MONSTERS[m.type]?.name || m.type }));
+      this.questProgress("shimmer", 1); // (it. 3709) quête « Vaincre un monstre chatoyant »
       this.emit("shimmer", { mon: m, first });
     }
     this.rollRareThings(m);
@@ -1686,6 +1687,7 @@ export class Game {
       const col = (S.stats.shimmerSeen && typeof S.stats.shimmerSeen === "object") ? S.stats.shimmerSeen : (S.stats.shimmerSeen = {});
       const zm = zoneDef(S.zone).monsters;
       for (let i = 0; i < shimmers; i++) { const t = pick(zm); if (!(+col[t] > 0)) shimmersNew++; col[t] = (+col[t] || 0) + 1; }
+      this.questProgress("shimmer", shimmers); // (it. 3709)
     }
     // (it. 882, 1348) élites rencontrées pendant l'absence, aux mêmes chances qu'en jeu (bénédiction du jour, Appât des champions,
     // Encens de chasse au prorata)

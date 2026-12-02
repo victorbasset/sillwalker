@@ -1497,6 +1497,15 @@ test("monstres chatoyants pendant l'absence (it. 3700) : comptés, collection, n
   } finally { SHIMMER.chance = keep; }
 });
 
+test("quête « vaincre un monstre chatoyant » (it. 3709) : avance en jeu et pendant l'absence", () => {
+  const g = new Game(freshState()); g.S.quests.slots = [{ uid: 9, kind: "shimmer", goal: 2, progress: 0, reward: { gold: 1 } }];
+  const m = Object.assign(g.makeMonster(false), { shimmer: true }); g.R.mon = m; g.R.mode = "fight"; g.killMonster();
+  assert.equal(g.S.quests.slots[0].progress, 1, "en jeu");
+  const keep = SHIMMER.chance; SHIMMER.chance = 0.05;
+  try { g.S.best = g.S.zone = 30; g.S.lvl = 200; g.applyOffline(4 * 3600); } finally { SHIMMER.chance = keep; }
+  assert.ok(g.S.quests.slots.every((q) => q.kind !== "shimmer" || q.progress >= 2 || q.uid !== 9), "pendant l'absence");
+});
+
 test("succès Démolisseur (it. 3653) : 1 000 monstres pulvérisés", () => {
   const S = freshState(); S.stats.smashes = 999;
   assert.ok(!reachedAchievements(S).includes("SMASH_1000")); assert.deepEqual(ACH_PROGRESS.SMASH_1000(S), [999, 1000]);

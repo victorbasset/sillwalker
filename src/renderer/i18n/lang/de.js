@@ -2680,5 +2680,6 @@ export default {
   3805: "Statistiken > Erfolge: Die Liste ist in Spalten angeordnet und passt immer ins Fenster, egal wie viele Erfolge es gibt.",
   3806: "{n} neue Art|{n} neue Arten",
   3807: "Schimmernde Monster",
-  3808: "Schimmernde Monster zählen auch während deiner Abwesenheit: Bei der Rückkehr steht ein „✦“ neben den besiegten Monstern, und ihre Arten kommen in die Sammlung."
+  3808: "Schimmernde Monster zählen auch während deiner Abwesenheit: Bei der Rückkehr steht ein „✦“ neben den besiegten Monstern, und ihre Arten kommen in die Sammlung.",
+  3809: "{n} schimmerndes Monster besiegen|{n} schimmernde Monster besiegen"
 };

@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3709) 29e sorte de quête, « Vaincre un monstre chatoyant » (≈ un toutes les 50 min de jeu ; avance aussi pendant l'absence ; icône étoile).
+  Page du magasin à 29 sortes de quêtes (10 langues), checklist, Pour Victor. Test (en jeu ; l'assertion de l'absence est faible : elle passerait si la
+  quête avait été réclamée et remplacée). 10 langues. lang-overflow all : aucun défaut ; npm test 478, autotest 351/351.
 - 2026-12-02 (it. 3708) Sortie 0.1.17, préparation : steam/itch/intros-0.1.17.json (phrase d'accroche du devlog, 10 langues ; Begleiter, Pupile, мерцающих… comme
   dans le jeu). Reste pour ce soir : version, RELEASE_0117 (docs/release-0117.json), devlog-html, retirer « BROUILLON », étiquette, envoi. Jeu inchangé.
 - 2026-12-02 (it. 3707) Sortie 0.1.17, préparation : couverture régénérée (« Overwhelming blows | Golden chests | Shimmering monsters | A corsair's set »),
