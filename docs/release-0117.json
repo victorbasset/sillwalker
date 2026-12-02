@@ -7,8 +7,8 @@
     "Nouvelle panoplie, « Fortune du corsaire » : plus de coffres au trésor (donc de coffres dorés) et plus d’or.",
     "Monstres chatoyants : un monstre sur 400 brille d’un contour doré ; vaincu, il rapporte dix fois l’or et son espèce rejoint une collection, marquée d’une ✦ dans le Bestiaire.",
     "Nouvel événement rare, l’« Aurore chatoyante » : pendant 30 secondes, un monstre sur dix est chatoyant.",
+    "La collection des chatoyants rapporte : chaque espèce chatoyante vaincue donne +2 % d’or pour toujours.",
     "Trouvaille : une expédition de familier sur douze revient avec quatre fois l’or et un coffre au trésor (qui peut être doré).",
-    "Nouvelle quête : pulvériser des monstres, proposée quand ton héros écrase sa zone.",
     "Quêtes plus rapides : tant qu’une quête de monstre chatoyant ou d’élites d’une sorte attend, ils viennent trois fois plus souvent (repère « ×3 » sur la carte)."
   ],
   "en": [
@@ -19,8 +19,8 @@
     "New set, “Corsair's Fortune”: more treasure chests (and so more golden chests) and more gold.",
     "Shimmering monsters: one monster in 400 glows with a golden outline; once defeated, it gives ten times the gold and its species joins a collection, marked with a ✦ in the Bestiary.",
     "New rare event, the “Shimmering Dawn”: for 30 seconds, one monster in ten is shimmering.",
+    "The shimmering collection pays off: each shimmering species defeated gives +2% gold forever.",
     "Lucky find: one pet expedition in twelve comes back with four times the gold and a treasure chest (which can be golden).",
-    "New quest: smash monsters, offered when your hero is crushing their zone.",
     "Faster quests: while a shimmering-monster quest or a quest for one kind of elite is waiting, they come three times as often (“×3” mark on the card)."
   ],
   "es": [
@@ -31,8 +31,8 @@
     "Nuevo conjunto, «Fortuna del corsario»: más cofres del tesoro (y por tanto más cofres dorados) y más oro.",
     "Monstruos tornasolados: uno de cada 400 monstruos brilla con un contorno dorado; vencido, da diez veces el oro y su especie se une a una colección, marcada con una ✦ en el Bestiario.",
     "Nuevo evento raro, la «Aurora tornasolada»: durante 30 segundos, uno de cada diez monstruos es tornasolado.",
+    "La colección de tornasolados da frutos: cada especie tornasolada vencida da +2 % de oro para siempre.",
     "Hallazgo: una de cada doce expediciones de mascota vuelve con cuatro veces el oro y un cofre del tesoro (que puede ser dorado).",
-    "Nueva misión: pulverizar monstruos, propuesta cuando tu héroe arrasa su zona.",
     "Misiones más rápidas: mientras espera una misión de monstruo tornasolado o de élites de un tipo, aparecen tres veces más a menudo (marca «×3» en la tarjeta)."
   ],
   "pt": [
@@ -43,8 +43,8 @@
     "Novo conjunto, “Fortuna do corsário”: mais baús do tesouro (e portanto mais baús dourados) e mais ouro.",
     "Monstros cintilantes: um em cada 400 monstros brilha com um contorno dourado; derrotado, dá dez vezes o ouro e sua espécie entra numa coleção, marcada com uma ✦ no Bestiário.",
     "Novo evento raro, a “Aurora cintilante”: por 30 segundos, um em cada dez monstros é cintilante.",
+    "A coleção de cintilantes rende: cada espécie cintilante derrotada dá +2 % de ouro para sempre.",
     "Achado: uma em cada doze expedições de mascote volta com quatro vezes o ouro e um baú do tesouro (que pode ser dourado).",
-    "Nova missão: pulverizar monstros, proposta quando seu herói está esmagando a zona.",
     "Missões mais rápidas: enquanto uma missão de monstro cintilante ou de elites de um tipo espera, eles aparecem três vezes mais (marca “×3” no cartão)."
   ],
   "de": [
@@ -55,8 +55,8 @@
     "Neues Set, „Korsarenglück“: mehr Schatztruhen (also mehr goldene Truhen) und mehr Gold.",
     "Schimmernde Monster: Eines von 400 Monstern leuchtet mit goldenem Umriss; besiegt, gibt es zehnfaches Gold und seine Art kommt in eine Sammlung, im Bestiarium mit ✦ markiert.",
     "Neues seltenes Ereignis, die „Schimmernde Morgenröte“: 30 Sekunden lang schimmert jedes zehnte Monster.",
+    "Die Sammlung der Schimmernden lohnt sich: Jede besiegte schimmernde Art gibt +2 % Gold für immer.",
     "Fund: Jede zwölfte Begleiter-Expedition kehrt mit vierfachem Gold und einer Schatztruhe zurück (die golden sein kann).",
-    "Neue Quest: Monster zermalmen, angeboten, wenn dein Held seine Zone überrollt.",
     "Schnellere Quests: Solange eine Quest für ein schimmerndes Monster oder für Eliten einer Art offen ist, kommen sie dreimal so oft (Markierung „×3“ auf der Karte)."
   ],
   "pl": [
@@ -67,8 +67,8 @@
     "Nowy zestaw, „Fortuna korsarza”: więcej skrzyń ze skarbem (a więc złotych skrzyń) i więcej złota.",
     "Lśniące potwory: jeden potwór na 400 świeci złotym obrysem; pokonany daje dziesięciokrotne złoto, a jego gatunek trafia do kolekcji, oznaczonej ✦ w Bestiariuszu.",
     "Nowe rzadkie wydarzenie, „Lśniąca zorza”: przez 30 sekund co dziesiąty potwór jest lśniący.",
+    "Kolekcja lśniących się opłaca: każdy pokonany lśniący gatunek daje +2 % złota na zawsze.",
     "Znalezisko: co dwunasta wyprawa pupila wraca z czterokrotnym złotem i skrzynią ze skarbem (która może być złota).",
-    "Nowe zadanie: miażdżenie potworów, proponowane, gdy twój bohater rozgramia swoją strefę.",
     "Szybsze zadania: dopóki czeka zadanie na lśniącego potwora lub na elity jednego rodzaju, pojawiają się trzy razy częściej (znacznik „×3” na karcie)."
   ],
   "ru": [
@@ -79,8 +79,8 @@
     "Новый комплект — «Удача корсара»: больше сундуков с сокровищами (а значит, и золотых сундуков) и больше золота.",
     "Мерцающие монстры: один монстр из 400 светится золотым контуром; побеждённый, он даёт вдесятеро больше золота, а его вид пополняет коллекцию, отмеченную ✦ в Бестиарии.",
     "Новое редкое событие — «Мерцающая заря»: 30 секунд каждый десятый монстр мерцающий.",
+    "Коллекция мерцающих приносит доход: каждый побеждённый мерцающий вид даёт +2 % золота навсегда.",
     "Находка: каждая двенадцатая экспедиция питомца возвращается с вчетверо большим золотом и сундуком с сокровищами (он может быть золотым).",
-    "Новое задание: давить монстров, предлагается, когда твой герой сметает свою зону.",
     "Задания быстрее: пока ждёт задание на мерцающего монстра или на элиту одного вида, они появляются втрое чаще (отметка «×3» на карточке)."
   ],
   "zh": [
@@ -91,8 +91,8 @@
     "新套装“海盗的财运”：更多宝箱（也就有更多金色宝箱）和更多金币。",
     "闪光怪物：每 400 只怪物中有一只带金色轮廓；击败后获得十倍金币，其种类加入收藏，在怪物图鉴中以 ✦ 标出。",
     "新的稀有事件“闪光曙光”：30 秒内，每十只怪物中就有一只闪光怪物。",
+    "闪光收藏有回报了：每击败一种闪光物种，金币永久 +2%。",
     "意外收获：每十二次宠物远征中有一次带回四倍金币和一个宝箱（可能是金色的）。",
-    "新任务：粉碎怪物，在你的英雄碾压所在区域时出现。",
     "任务更快了：闪光怪物任务或某类精英任务进行期间，它们出现的频率提高到三倍（卡片上有“×3”标记）。"
   ],
   "ja": [
@@ -103,8 +103,8 @@
     "新しいセット「海賊の財運」：宝箱が増え（黄金の宝箱も増える）、ゴールドも増える。",
     "きらめくモンスター：400体に1体が金色の輪郭で光る。倒すとゴールド10倍、その種族がコレクションに加わり、モンスター図鑑に✦で示される。",
     "新しいレアイベント「きらめく暁」：30秒間、モンスターの10体に1体がきらめく。",
+    "きらめくコレクションが報われる：倒したきらめく種ごとにゴールド永久+2%。",
     "掘り出し物：ペットの遠征12回に1回、ゴールド4倍と宝箱（黄金のこともある）を持ち帰る。",
-    "新クエスト：モンスターを粉砕する。英雄がゾーンを圧倒しているときに出る。",
     "クエストが速くなった：きらめくモンスターや特定のエリートのクエストが進行中は、それらが3倍の頻度で現れる（カードに「×3」の印）。"
   ],
   "ko": [
@@ -115,8 +115,8 @@
     "새 세트 \"해적의 행운\": 보물 상자가 늘고(황금 보물 상자도 늘어난다) 골드도 늘어난다.",
     "반짝이는 몬스터: 몬스터 400마리 중 하나가 금빛 윤곽으로 빛난다. 처치하면 골드 10배, 그 종은 컬렉션에 추가되어 몬스터 도감에 ✦로 표시된다.",
     "새 희귀 이벤트 '반짝이는 새벽': 30초 동안 몬스터 열 마리 중 한 마리가 반짝인다.",
+    "반짝이는 컬렉션이 보상을 준다: 반짝이는 종을 처치할 때마다 골드 영구 +2%.",
     "횡재: 펫 원정 12번 중 1번은 골드 4배와 보물 상자(황금일 수도 있다)를 가지고 돌아온다.",
-    "새 퀘스트: 몬스터 분쇄하기. 영웅이 지역을 압도할 때 나온다.",
     "퀘스트가 빨라졌다: 반짝이는 몬스터 퀘스트나 특정 정예 퀘스트가 진행 중인 동안 그 대상이 세 배 더 자주 나타난다(카드에 '×3' 표시)."
   ]
 }

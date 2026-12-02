@@ -44,7 +44,7 @@ corsaire (262·0), 5 quête Pulvériser (260·1), 6 quêtes plus justes (260·2)
 avec les éditions du 2 décembre.
 
 Accroches prêtes (it. 3708) : steam/itch/intros-0.1.17.json.
-Liste prête (it. 3692, revue it. 3736) : docs/release-0117.json (éditions 259·0, 260·0, 261·0, 263·0, 262·0, 265·0, 272·0, 264·0, 260·1, 270·0 ;
+Liste prête (it. 3692, revue it. 3736) : docs/release-0117.json (éditions 259·0, 260·0, 261·0, 263·0, 262·0, 265·0, 272·0, 273·0, 264·0, 270·0 ; it. 3743 : 273·0 remplace la quête Pulvériser ;
 10 langues ; « quêtes plus justes » et Démolisseur cèdent la place à l'Aurore chatoyante et aux quêtes plus rapides).
 
 Couverture (make.js, entrée update-0.1.17) : tags « Overwhelming blows|Golden chests|Shimmering monsters|A corsair's set » (it. 3707).

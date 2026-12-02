@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3743) Liste des nouveautés de la 0.1.17 : le bonus de collection des chatoyants (273·0) remplace la quête « Pulvériser » (260·1) ;
+  10 textes, tous des clés existantes (vérifié). Jeu inchangé.
 - 2026-12-02 (it. 3742) « Quoi de neuf » 273 (bonus de collection des chatoyants ; le héros les remarque, le familier s'en réjouit), 10 langues.
   lang-overflow all : aucun défaut ; npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3741) REVUE GÉNÉRALE après le bonus de collection des chatoyants (+2 % d'or par espèce) et l'Aurore chatoyante : simulate.js 168 h
