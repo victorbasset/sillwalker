@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3733) --crawl après les retouches du jour (cartes de quêtes ×3, Statistiques), copie de dev-data avec une quête des chatoyants :
+  fr 519 clics, ru 518 clics en 21 s, aucune erreur. Jeu inchangé.
 - 2026-12-02 (it. 3732) Statistiques : « ✦ Monstres chatoyants vaincus » (ligne dorée, Moments rares) et trouvailles d'expédition (« N · ✦ T » sur la
   ligne des expéditions, détail au survol). Première version en lignes séparées : lang-overflow « max 1920 » débordait de 17 px (38 en es, ru) ;
   coffres dorés ramenés sur la ligne des coffres (« N · ✦ G ») : le panneau garde le nombre de lignes d'avant. max-save : petFinds. Capture fr 1280.
