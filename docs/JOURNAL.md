@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3772) Pour Victor : rubrique 0.1.17 réécrite avec les ajouts du jour (une ligne était tronquée), « À écouter » (quatre sons nouveaux)
+  et l'équilibre à revoir après la sortie. Les coffres de quête restent hors des coffres dorés (autre système : objet garanti, fenêtre animée).
+  Jeu inchangé.
 - 2026-12-02 (it. 3771) REVUE GÉNÉRALE : perf:linux (copie neuve de dev-data) bande 19,4 %, panneau 18,7 %, mini 5,2 %, icône 0,5 % (charge 0,2) : inchangé
   après l'aurore, les repères de quête et les compteurs (ce matin 19,2-19,6 %). Jeu inchangé.
 - 2026-12-02 (it. 3770) Autotest : « ciel des événements en mode mini » couvre aussi l'Aurore chatoyante (4 drapeaux de la clé de scène). Autotest 351/351.

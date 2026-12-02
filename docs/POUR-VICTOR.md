@@ -4,17 +4,24 @@ Tenu à jour par les itérations automatiques (it. 1386). Les décisions et les 
 détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 
-## Prochaine version 0.1.17 (en préparation)
+## Prochaine version 0.1.17 (sortie ce soir, 2 décembre)
 
 - Combat : coup démesuré (« Pulvérisé ! » à 10 fois les PV max, « Anéanti ! » à 100 fois : le monstre est projeté, avec son choc) ;
   86e succès, Démolisseur (1 000 monstres pulvérisés) ; record du plus gros coup fêté ; 28e sorte de quête (pulvériser N monstres).
-- Butin : coffre doré (un coffre au trésor sur 15 : cinq fois l'or, trois potions, objet épique ou mieux) ; 87e succès, Trésor doré (un coffre doré) ; 11e panoplie, la Fortune du corsaire (plus de coffres) ; le premier coffre d'une partie est doré, puis un coffre doré est garanti au plus
-  tard au 25e (échéance dans les Statistiques).
-- Familiers : trouvaille d'expédition (une sur 12 : quatre fois l'or et un coffre au trésor).
-- Monstres chatoyants (un sur 400 : contour doré, dix fois l'or) et leur collection dans le Bestiaire.
-- Quêtes plus justes : paliers du Bestiaire, déferlement et pulvériser ne sont proposés que lorsqu'ils sont faisables (ils restaient parfois
-  bloqués des heures, it. 3659-3660).
-- Steam (si déjà saisi) : page du magasin à 24 événements rares, 29 sortes de quêtes et les monstres chatoyants à collectionner (avec pulvériser et vaincre un monstre chatoyant).
+- Butin : coffre doré (un coffre au trésor sur 15 : cinq fois l'or, trois potions, objet épique ou mieux), le tout premier coffre doré, puis garanti
+  au plus tard au 25e, annoncé un coffre à l'avance (« Le prochain coffre sera doré ! ») ; succès Trésor doré et Orfèvre (5 coffres dorés) ;
+  11e panoplie, la Fortune du corsaire.
+- Familiers : trouvaille d'expédition (une sur 12 : quatre fois l'or et un coffre au trésor), signalée aussi par le Grand intendant.
+- Monstres chatoyants (un sur 400 : contour doré, dix fois l'or) et leur collection dans le Bestiaire (filtre d'un clic) ; chaque nouvelle espèce
+  donne +2 % d'or pour toujours ; « Chatoyant inédit ! » quand l'espèce manque ; succès Œil chatoyant (10) et Prisme vivant (25) ; 24e événement
+  rare, l'Aurore chatoyante (un monstre sur dix chatoyant pendant 30 s, aurore dans le ciel) ; 29e sorte de quête (vaincre un monstre chatoyant).
+- Quêtes : plus justes (paliers du Bestiaire, déferlement et pulvériser proposés seulement quand faisables) et plus rapides (chatoyants et élites
+  d'une sorte ×3 tant que leur quête attend ; « 🎯 Cible de quête ! » à l'arrivée de l'élite recherchée).
+- **À écouter** (impossible sur le serveur ; rendus sans erreur par l'autotest) : le tintement d'un monstre chatoyant qui entre au combat, celui de
+  l'annonce du coffre doré, les deux notes de la cible de quête, l'arpège de l'Aurore chatoyante.
+- Équilibre (après la sortie) : écart des héros à 11 zones en 12 h (chaman 61 → berserker 72) ; Gardien des étoiles +5,7 sur 7 graines. À régler
+  demain, sur 7 graines.
+- Steam (si déjà saisi) : page du magasin à 24 événements rares, 29 sortes de quêtes et les monstres chatoyants à collectionner.
 - Steam (si déjà saisi) : créer les succès SMASH_1000, GOLDEN_CHEST, GOLDEN_CHESTS_5, SHIMMER_10 et SHIMMER_25 (90 succès) et téléverser leurs icônes.
 
 ## Version 0.1.16 (envoyée le 01/12 vers 17 h 48, it. 3648, devlog https://victor-basset.itch.io/sillwalker/devlog/1823057)
