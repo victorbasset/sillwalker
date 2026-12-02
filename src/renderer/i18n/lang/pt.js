@@ -2746,5 +2746,7 @@ export default {
   3871: "O selo da zona anuncia o próximo prêmio de recorde (🎁) quando ele se aproxima, e o herói comemora cada baú ganho assim.",
   3872: "Dilúvio crítico (20 críticos seguidos)",
   3873: "Estou pegando fogo!",
-  3874: "Ninguém me para!"
+  3874: "Ninguém me para!",
+  3875: "Encadear {0} golpes críticos seguidos",
+  3876: "Encadear {n} golpe crítico seguido|Encadear {n} golpes críticos seguidos"
 };

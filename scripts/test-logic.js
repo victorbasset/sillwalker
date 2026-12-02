@@ -1216,6 +1216,18 @@ test("record de déferlement (it. 3567) : fêté à la fin de la série qui le b
   assert.equal(g.S.stats.bestSurge, 15);
 });
 
+test("quête série de critiques (it. 3823) : objectif selon le taux, progression = plus longue série depuis le tirage", () => {
+  const { critChainGoal } = M_quests_js;
+  assert.equal(critChainGoal(25), 4); assert.equal(critChainGoal(50), 8); assert.equal(critChainGoal(90), 38);
+  assert.equal(critChainGoal(0), 4, "taux minuscule : borné à 25 %"); assert.equal(critChainGoal(100), 60, "taux à 100 % : borné à 95 %");
+  const g = new Game(freshState());
+  g.S.quests.slots = [{ uid: 1, kind: "critchain", goal: 5, progress: 0, stars: 1, reward: { gold: 10 } }];
+  for (const c of [true, true, true, false, true, true, true, true]) g.critChainStep(c);
+  assert.equal(g.S.quests.slots[0].progress, 4, "plus longue série (4), pas la somme");
+  g.critChainStep(true);
+  assert.ok(g.S.quests.slots[0].progress >= 5, "série de 5 : objectif atteint");
+});
+
 test("série de critiques (it. 3814) : record retenu, fêté aux paliers seulement, remis à zéro par un coup ordinaire", () => {
   const g = new Game(freshState()); const seen = []; g.on("critChain", ({ n }) => seen.push(n));
   for (const c of [true, true, false, true, true, true, true, false, true, true, true]) g.critChainStep(c);

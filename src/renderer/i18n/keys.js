@@ -3876,5 +3876,7 @@ export const KEYS = [
   "La pastille de zone annonce la prochaine prime de record (🎁) quand elle approche, et le héros se réjouit de chaque coffre gagné ainsi.",
   "Déluge critique (20 critiques d’affilée)",
   "Je suis en feu !",
-  "Personne ne m’arrête !"
+  "Personne ne m’arrête !",
+  "Enchaîner {0} coups critiques d’affilée",
+  "Enchaîner {n} coup critique d’affilée|Enchaîner {n} coups critiques d’affilée"
 ];

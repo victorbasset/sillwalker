@@ -2746,5 +2746,7 @@ export default {
   3871: "La insignia de zona anuncia la próxima prima de récord (🎁) cuando se acerca, y el héroe celebra cada cofre ganado así.",
   3872: "Diluvio crítico (20 críticos seguidos)",
   3873: "¡Estoy que ardo!",
-  3874: "¡Nadie me para!"
+  3874: "¡Nadie me para!",
+  3875: "Encadenar {0} golpes críticos seguidos",
+  3876: "Encadenar {n} golpe crítico seguido|Encadenar {n} golpes críticos seguidos"
 };

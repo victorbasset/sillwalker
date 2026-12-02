@@ -2746,5 +2746,7 @@ export default {
   3871: "The zone badge announces the next record bonus (🎁) as it gets close, and the hero cheers every chest won this way.",
   3872: "Critical Deluge (20 crits in a row)",
   3873: "I'm on fire!",
-  3874: "Nobody can stop me!"
+  3874: "Nobody can stop me!",
+  3875: "Land {0} critical hits in a row",
+  3876: "Land {n} critical hit in a row|Land {n} critical hits in a row"
 };

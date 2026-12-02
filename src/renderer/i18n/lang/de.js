@@ -2746,5 +2746,7 @@ export default {
   3871: "Das Zonenschild kündigt die nächste Rekordprämie (🎁) an, wenn sie näher rückt, und der Held freut sich über jede so gewonnene Truhe.",
   3872: "Kritische Flut (20 Krits in Folge)",
   3873: "Ich bin in Topform!",
-  3874: "Niemand hält mich auf!"
+  3874: "Niemand hält mich auf!",
+  3875: "{0} kritische Treffer in Folge landen",
+  3876: "{n} kritischen Treffer in Folge landen|{n} kritische Treffer in Folge landen"
 };

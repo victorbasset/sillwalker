@@ -1138,7 +1138,9 @@ export class Game {
     if (hs.lifesteal > 0 && !(this.R.cursed > 0)) this.R.hp = Math.min(hs.hp, this.R.hp + dmg * hs.lifesteal / 100);
     if (hs.burn > 0) { m.burnDps = hs.atk * hs.burn / 100; m.burnT = BURN_TIME; }
     if (crit) { this.S.stats.crits = (+this.S.stats.crits || 0) + 1; this.questProgress("crit", 1); }
-    this.critChainStep(crit && !iai && !((this.R.events.hawkeye || 0) > 0));
+    // (it. 3823) critique garanti (Iaijutsu, que le grand graphe donne aussi à d'autres héros ; Œil du faucon) : neutre, il ne compte pas et
+    // ne casse pas la série (avant, il la remettait à zéro tous les quatre coups : séries plafonnées à 8-10 pour 80 % de critiques)
+    if (!(iai || (this.R.events.hawkeye || 0) > 0)) this.critChainStep(crit);
     this.emit("heroAttack", { dmg, crit, mon: m, extra, iai, first: first && hs.firstStrike > 0 });
   }
 
@@ -1149,6 +1151,7 @@ export class Game {
     const R = this.R, st = this.S.stats;
     if (!natural) { R.critChain = 0; return; }
     R.critChain = (R.critChain || 0) + 1;
+    if (R.critChain >= 3) this.questProgress("critchain", R.critChain); // (it. 3823) quête : plus longue série depuis le tirage
     // (it. 3815) annonces espacées d'au moins 15 s : une sauvegarde d'avant la série (aucun record) avec 90 % de critiques franchissait
     // 3, 5, 10 et 20 en quelques secondes (quatre bannières d'affilée) ; le record est toujours retenu
     // (it. 3817) valeur sauvegardée illisible ou infinie (sauvegarde abîmée) : comptée 0, sinon le record restait bloqué à jamais
@@ -3050,7 +3053,7 @@ export class Game {
       if ((kind === "hunt" || kind === "prey") && q.type !== type) continue;
       // Zèle (événement) : les quêtes avancent deux fois plus vite
       // (it. 3247) Jour du zèle (bénédiction) : aussi deux fois plus vite, cumulable avec l'événement
-      q.progress = kind === "zone" ? this.S.best : kind === "surge" ? Math.max(q.progress, n) /* (it. 3557) plus longue série */ : q.progress + n * ((this.R.events.zeal || 0) > 0 ? 2 : 1) * (activeDayMod(this.S)?.quests || 1);
+      q.progress = kind === "zone" ? this.S.best : kind === "surge" || kind === "critchain" ? Math.max(q.progress, n) /* (it. 3557) plus longue série ; (it. 3823) série de critiques */ : q.progress + n * ((this.R.events.zeal || 0) > 0 ? 2 : 1) * (activeDayMod(this.S)?.quests || 1);
       if (questDone(q)) {
         this.emit("questDone", { quest: q });
         if (this.S.quests.auto && !(q.reward.chest && this.bagFull())) this.R.autoClaim = true;

@@ -5,6 +5,13 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3823) 30e sorte de quête, « Enchaîner N coups critiques d'affilée » (critchain) : dès 25 % de critiques, objectif selon le taux (série
+  obtenue en moyenne en ≈ 600 coups, critChainGoal : 4 à 25 %, 17 à 75 %, 38 à 90 %), +1 par étoile, progression = plus longue série depuis le tirage ;
+  icône (lame légendaire), test, pluriels pl/ru, store-page 30 sortes (10 langues). DÉFAUT TROUVÉ en la mesurant (quest-pace BASE=sixh : bloquée 704 min) :
+  le Iaijutsu (critique garanti tous les 4 coups, donné aussi par le grand graphe) remettait la série à zéro : séries plafonnées à 8-10 pour 80 % de
+  critiques. Critique garanti (Iaijutsu, Œil du faucon) désormais neutre : 24-30 en 1 h ; quête accomplie 5 fois sur 5 en 3-4 min (BASE=sixh,
+  graines 1-6). quest-pace sans BASE : jamais tirée (son joueur reste sous 8 % de critiques, comme la quête « crit »). lang-overflow all : aucun défaut ;
+  fuzz 1200 parties, 0 bloquées ; npm test 489, autotest 351/351. Clé 3875 (forme sans pluriel) inutilisée.
 - 2026-12-02 (it. 3822) Répliques du héros à un record de série de critiques annoncé (SPEECH.critChain, « Je suis en feu ! », « Personne ne m'arrête ! »,
   réplique urgente : au plus une annonce par 15 s, it. 3815). 10 langues (de : « Ich bin in Topform! »). npm test 488, autotest 351/351.
 - 2026-12-02 (it. 3821) REVUE GÉNÉRALE : texte affiché en russe (--dump-text, copie de dev-data avec une série de 25) : aucun mot latin hors noms

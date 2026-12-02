@@ -189,6 +189,13 @@ export const QUEST_TEMPLATES = {
     text: (q) => txn(q.goal, "Frapper {n} fois au clic|Frapper {n} fois au clic"),
     make: (S) => ({ goal: randInt(4, 8) * 5, reward: { gold: Math.round(goldScale(S) * 70), potions: 2 } }),
   },
+  // (it. 3823) série de critiques (it. 3814) : la plus longue série depuis le tirage ; objectif selon le taux de critiques (une série
+  // obtenue en moyenne en ≈ 600 coups : 1 / ((1 − p) p^k)), chaque étoile ajoute un critique (comme la zone) ; dès 25 % de critiques
+  critchain: {
+    ok: (S) => heroStats(S, S.equip, { buffs: false }).crit >= 25,
+    text: (q) => txn(q.goal, "Enchaîner {n} coup critique d’affilée|Enchaîner {n} coups critiques d’affilée"),
+    make: (S) => ({ goal: critChainGoal(heroStats(S, S.equip, { buffs: false }).crit), reward: { gold: Math.round(goldScale(S) * 90), potions: 2, egg: rand() < 0.15 } }),
+  },
   crit: { // coups critiques : pour les héros qui en portent assez (sinon elle traînerait)
     ok: (S) => heroStats(S, S.equip, { buffs: false }).crit >= 8,
     text: (q) => txn(q.goal, "Porter {n} coup critique|Porter {n} coups critiques"),
@@ -236,7 +243,12 @@ export function beastTiersNear(S, within = 100) {
   }
   return n;
 }
-const WEIGHTS = { kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1, beast: 1, surge: 1, forgemax: 1, smash: 1, shimmer: 1 };
+/** (it. 3823) objectif de la quête « série de critiques » : la plus longue série k qu'on obtient en moyenne en ≈ 600 coups au taux p */
+export function critChainGoal(critPct) {
+  const p = Math.min(0.95, Math.max(0.25, (+critPct || 0) / 100));
+  return Math.max(3, Math.min(60, Math.floor(Math.log(1 / (600 * (1 - p))) / Math.log(p))));
+}
+const WEIGHTS = { critchain: 1, kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1, beast: 1, surge: 1, forgemax: 1, smash: 1, shimmer: 1 };
 
 /**
  * Difficulté : 1 à 3 étoiles. Objectif et récompenses multipliés ; les quêtes
@@ -266,7 +278,7 @@ export function makeQuest(S, uid, exclude = []) {
   q.stars = stars;
   q.gs = goldScale(S); // (it. 990) échelle de l'or au tirage : la récompense suit la progression (questGold)
   const st = STARS[stars];
-  if (kind === "zone") q.goal += stars - 1;
+  if (kind === "zone" || kind === "critchain") q.goal += stars - 1;
   else q.goal = Math.max(1, Math.round(q.goal * st.goal));
   const rw = q.reward;
   if (rw.gold) rw.gold = Math.round(rw.gold * st.reward);

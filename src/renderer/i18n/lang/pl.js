@@ -2746,5 +2746,7 @@ export default {
   3871: "Numer strefy zapowiada następną premię za rekord (🎁), gdy jest blisko, a bohater cieszy się z każdej tak zdobytej skrzyni.",
   3872: "Krytyczna lawina (20 trafień krytycznych z rzędu)",
   3873: "Jestem w ogniu!",
-  3874: "Nikt mnie nie zatrzyma!"
+  3874: "Nikt mnie nie zatrzyma!",
+  3875: "Zadać {0} trafień krytycznych z rzędu",
+  3876: "Zadać {n} trafienie krytyczne z rzędu|Zadać {n} trafienia krytyczne z rzędu|Zadać {n} trafień krytycznych z rzędu"
 };
