@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3690) Idée P2 notée : la liste des succès n'a plus de marge (88) ; solution de fond à trouver avant le prochain succès. Jeu inchangé.
 - 2026-12-02 (it. 3689) 88e succès, « Œil chatoyant (10 espèces chatoyantes) » (SHIMMER_10, shimmerKinds ; un à deux jours de jeu), progression, test
   (sauvegarde abîmée comprise), icône (achicons s:eye), steam/achievements.md, checklist, README, Pour Victor ; 10 langues. lang-overflow : la liste
   des succès défilait d'une rangée en russe à 1600 px → interligne 1,08 jusqu'à 1855 px (avant : sous 1334 px seulement, it. 3668). Injection à
@@ -11103,6 +11104,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P2 (it. 3690) Statistiques > Succès : à 88 succès, la liste touche le bas du panneau. Chaque ajout depuis le 01/12 (it. 3613, 3653, 3668,
+  3689) a demandé un raccourci de traduction ou un interligne plus serré (1,08 jusqu'à 1855 px, la marge est épuisée). AVANT le prochain succès :
+  une solution de fond (succès obtenus repliés en une ligne d'icônes, regroupement par catégorie, ou rangée qui défile comme les Familiers),
+  vérifiée avec lang-overflow toutes langues et largeurs.
 - P3 (it. 3646) Prêtresse 62,0 en 12 h (graines 7/3/11, le mur de la zone 62), la plus basse des 20 héros (moyenne 65,8) : vérifier sur 7 graines contre
   la 0.1.15 avant tout réglage (it. 3536 : 63,6 sur 7 graines, « le mur 62, pas une faiblesse »).
 - CLOS (it. 3595 : y des volants borné, 40 mesures sans échec) P3 (it. 3580) Autotest « un volant au plus haut ne touche pas la rangée d'informations » : échoué une fois (24 / 26 px), réussi au passage suivant.
