@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3723) « Quoi de neuf » 270 (quêtes des chatoyants et d'élites d'une sorte : ×3 tant qu'elles attendent), 10 langues. lang-overflow all :
+  aucun défaut ; npm test 480, autotest 351/351.
 - 2026-12-02 (it. 3722) Carte de la quête « Vaincre N élites X » : repère « ×3 » et bulle (la sorte vient trois fois plus souvent, it. 3720 ; l'astuce de
   l'Encens suit quand la Boutique est ouverte) ; 10 langues. Capture ru 1280. lang-overflow all : aucun défaut ; npm test 480, autotest 351/351.
 - 2026-12-02 (it. 3721) REVUE GÉNÉRALE : perf:linux bande 19,2 %, panneau 19,2 %, mini 5,0 %, icône 0,8 % (stables). fight-odds 12 h guerrier 1/2/3 après
