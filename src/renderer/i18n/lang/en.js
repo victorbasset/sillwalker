@@ -2731,5 +2731,6 @@ export default {
   3856: "New legendary power, the “Shimmering Prism”: shimmering monsters come twice as often.",
   3857: "Back from absence: the summary also shows the gold earned forever from new shimmering species.",
   3858: "Peacock",
-  3859: "Its feathers shimmer in the sun: shimmering monsters come more often."
+  3859: "Its feathers shimmer in the sun: shimmering monsters come more often.",
+  3860: "New pet, the “Peacock”: its feathers attract shimmering monsters (twice as many at level 10)."
 };

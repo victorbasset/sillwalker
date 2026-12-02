@@ -2731,5 +2731,6 @@ export default {
   3856: "Nuevo poder legendario, el «Prisma tornasolado»: los monstruos tornasolados aparecen el doble de a menudo.",
   3857: "Al volver: el resumen también muestra el oro ganado para siempre con las nuevas especies tornasoladas.",
   3858: "Pavo real",
-  3859: "Sus plumas tornasolan al sol: los monstruos tornasolados aparecen más a menudo."
+  3859: "Sus plumas tornasolan al sol: los monstruos tornasolados aparecen más a menudo.",
+  3860: "Nueva mascota, el «Pavo real»: sus plumas atraen a los monstruos tornasolados (el doble en el nivel 10)."
 };

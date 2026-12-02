@@ -2731,5 +2731,6 @@ export default {
   3856: "Novo poder lendário, o “Prisma cintilante”: os monstros cintilantes aparecem duas vezes mais.",
   3857: "Ao voltar: o resumo também mostra o ouro ganho para sempre com as novas espécies cintilantes.",
   3858: "Pavão",
-  3859: "Suas penas cintilam ao sol: os monstros cintilantes aparecem com mais frequência."
+  3859: "Suas penas cintilam ao sol: os monstros cintilantes aparecem com mais frequência.",
+  3860: "Novo mascote, o “Pavão”: suas penas atraem os monstros cintilantes (o dobro no nível 10)."
 };

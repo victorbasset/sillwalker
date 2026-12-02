@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3791) REVUE GÉNÉRALE (mesures de l'après-midi : perf 3771, mémoire 3774, robustesse 3752/3777/3788, textes russes 3781, lang-overflow
+  3785) ; « Quoi de neuf » 279 (le Paon), 10 langues. lang-overflow all : aucun défaut ; npm test 486, autotest 351/351.
 - 2026-12-02 (it. 3790) 30e familier, le Paon (shimmer +10 % par niveau, +100 % au niveau 10 : chatoyants deux fois plus fréquents), dessin 9×6
   (corps bleu, traîne verte ocellée d'or) ; 10 langues ; README. D'abord « Luciole » : un familier Luciole existait déjà (bonus hors ligne),
   annulé. Test. Capture agrandie. lang-overflow all : aucun défaut ; npm test 486, autotest 351/351.
