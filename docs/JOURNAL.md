@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3831) REVUE GÉNÉRALE (nombres « ⚡N » de la série, it. 3828) : partie d'une semaine à 1280 px, hud-probe « HPROBE 0 / 235 », float-probe
+  « nombres 148 · sur bulle/boss 0 · paires 8 » (repères B 0-1, P 5-18). Bilan de la soirée (it. 3812-3830) : prime de record dans la pastille et son
+  astuce ; série de critiques (paliers fêtés, Statistiques, répliques, compte sur les nombres, succès Déluge critique, quête et sa bulle), défaut du
+  Iaijutsu corrigé ; « Quoi de neuf » 281-282 ; brouillon du devlog 0.1.18. Jeu inchangé.
 - 2026-12-02 (it. 3830) Quêtes : bulle de la carte « série de critiques » (la progression est la plus longue série depuis l'arrivée de la quête ; un coup
   non critique la remet à zéro, les critiques garantis ne la cassent pas), comme celles des élites, chatoyants et coups au clic. 10 langues.
   npm test 489, autotest 351/351.
