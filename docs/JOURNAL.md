@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3835) hero-table HEROES=all 12 h (graines 7/3/11) après les ajouts de la soirée : moyenne 65,5, écart 7,3 (avant : 65,2 / 9,0) ;
+  samouraï 69,0 et Gardien des étoiles 70,7 (+5,2) sur 3 graines. Sur 7 graines : samouraï 66,9 (65/65/65/71/66/65/71), Gardien 69,1
+  (74/74/65/74/69/66/62 ; 66,1 après son réglage de l'it. 3795) : dans l'écart toléré (+3,6). Pas de réglage (sortie demain) ; Gardien à revoir
+  après la 0.1.18. Jeu inchangé.
 - 2026-12-02 (it. 3834) « Quoi de neuf » 283 (Lame en cascade ; compte de la série sur les nombres), 10 langues ; devlog 0.1.18 complété.
   lang-overflow all : aucun défaut ; npm test 490, autotest 351/351.
 - 2026-12-02 (it. 3833) Lame en cascade (it. 3832), équilibre : balance.mjs 12 contre le commit d'avant : 64,4 → 65,7 (+1,3, dans le bruit) ; samouraï 62 → 71
@@ -11482,6 +11486,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3835) Gardien des étoiles remonté à 69,1 sur 7 graines (66,1 après l'it. 3795 ; moyenne 65,5) : après la sortie 0.1.18, chercher ce qui le
+  relève (Lame en cascade ? prime de record ?) et régler s'il dépasse +5.
 - P2 (it. 3783) lang-overflow intermittent : « fr 1920 : bestiary-sets=10 » une fois, puis rien au passage suivant (fr 1920 seul). Hypothèse : la partie
   avance pendant la mesure et une panoplie devient complétable (lien « Compléter avec les pièces du sac » sur une carte). Reproduire en forçant
   setFinisher sur dev-data (fr, 1920) ; regarder aussi la Fortune du corsaire, 11e panoplie (it. 3684-3696 : grille à 196 px).
