@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3811) REVUE GÉNÉRALE : perf:linux (charge 1,3) bande 19,6 %, panneau 18,7 %, mini 5,5 %, icône 0,5 % : dans les repères. Réplique
+  polonaise de la prime mesurée à 1280 px : une ligne, 276 × 24 px. Bilan de la soirée (it. 3800-3810) : prime de record (coffre toutes les 10 zones)
+  avec annonce en mode mini, ligne des Statistiques et répliques ; fuzz, stall-check et first-minutes propres ; deux contrôles intermittents
+  de l'autotest stabilisés. Jeu inchangé.
 - 2026-12-02 (it. 3810) Répliques du héros à la prime de record (record multiple de 10, SPEECH.recordPrize : « Un coffre pour la peine ? Je prends ! »,
   « Dix zones de plus, un coffre de plus ! ») au lieu de celles d'un record ordinaire. 10 langues. npm test 487, autotest 351/351.
 - 2026-12-02 (it. 3809) first-minutes après la prime de record : premier coffre (doré) à 5 min 35-6 min 17 comme avant ; zone 10 atteinte vers la
