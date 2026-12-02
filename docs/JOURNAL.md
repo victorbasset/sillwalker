@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3839) Prime de record d'un grand palier (zone 50, 100, 150…, déjà fêtés par « Cap franchi ») : coffre DORÉ garanti (openChest({ golden }),
+  qui remet aussi la garantie du 25e coffre à zéro). Test (zone 50). À annoncer dans « Quoi de neuf » avec les nouveautés du 3 décembre.
+  npm test 490, autotest 351/351.
 - 2026-12-02 (it. 3838) docs/release-0118.json : les 5 nouveautés du brouillon traduites dans les 9 langues (noms repris des traductions du jeu : Lame en
   cascade, Déluge critique, Gardien des étoiles ; « 3 % » espacé en es/pt/de/pl/ru, collé en en/zh/ja/ko). Jeu inchangé.
 - 2026-12-02 (it. 3837) stall-check STALL_DAYMOD=all après la Lame en cascade et la quête de série : « 120 parties, 0 figées ». Jeu inchangé.

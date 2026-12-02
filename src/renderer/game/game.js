@@ -1552,7 +1552,8 @@ export class Game {
         S.best = Math.max(S.best, S.zone);
         this.emit("zoneUp", { zone: S.zone, record });
         // (it. 3802) prime de record : chaque record de zone multiple de 10 offre un coffre au trésor (qui peut être doré)
-        if (record && S.zone % 10 === 0) { this.log(tx("Prime de record : un coffre au trésor pour la zone {0} !", { 0: S.zone })); this.openChest(); }
+        // (it. 3839) grand palier (zone 50, 100, 150…, déjà « Cap franchi ») : la prime est un coffre doré
+        if (record && S.zone % 10 === 0) { this.log(tx("Prime de record : un coffre au trésor pour la zone {0} !", { 0: S.zone })); this.openChest({ golden: S.zone % 50 === 0 }); }
         this.surgeStep(gold);
         this.caughtUpCheck();
         // Carnet : record tous les 5 zones jusqu'à 50, puis tous les 10 (sinon 40 entrées d'ici la zone 200).
@@ -2836,12 +2837,13 @@ export class Game {
   }
 
   /** Coffre au trésor trouvé sur le chemin. */
-  openChest({ quiet = false } = {}) {
+  openChest({ quiet = false, golden: forceGolden = false } = {}) {
     const S = this.S, hs = this.stats();
     // (it. 3664) coffre doré, une surprise : un sur 15
     // (it. 3674) le tout premier coffre est toujours doré : un moment « wow » qui fait découvrir la nouveauté au nouveau joueur
     // (it. 3676) et garanti au 25e coffre sans coffre doré (affiché dans les Statistiques : de l'anticipation)
-    const golden = rand() < GOLDEN_CHEST.chance || !(+S.stats.chests > 0) || (+S.stats.chestsSinceGolden || 0) >= GOLDEN_CHEST.pity - 1;
+    // (it. 3839) forceGolden : prime de record d'un grand palier (zone 50, 100…)
+    const golden = forceGolden || rand() < GOLDEN_CHEST.chance || !(+S.stats.chests > 0) || (+S.stats.chestsSinceGolden || 0) >= GOLDEN_CHEST.pity - 1;
     S.stats.chestsSinceGolden = golden ? 0 : (+S.stats.chestsSinceGolden || 0) + 1;
     const gold = Math.round(3 * Math.pow(1.25, S.best - 1) * CHEST.gold * (1 + hs.gold / 100) * (golden ? GOLDEN_CHEST.gold : 1));
     S.gold += gold;

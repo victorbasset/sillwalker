@@ -1265,6 +1265,11 @@ test("prime de record (it. 3802) : un coffre à chaque record de zone multiple d
   assert.equal(g.S.zone, 10, "zone franchie"); assert.equal(chests, 1, "un coffre");
   g.S.zone = 10; g.S.best = 12; g.R.mon = Object.assign(g.makeMonster(true), { hp: 0 }); g.R.mode = "fight"; g.killMonster();
   assert.equal(chests, 1, "pas de record (zone 11 déjà atteinte) : pas de coffre");
+  // (it. 3839) grand palier : coffre doré
+  let goldenSeen = 0; g.on("chest", (c) => { if (c && c.golden) goldenSeen++; });
+  g.S.stats.chests = 5; g.S.stats.chestsSinceGolden = 0;
+  g.S.zone = 49; g.S.best = 49; g.R.mon = Object.assign(g.makeMonster(true), { hp: 0 }); g.R.mode = "fight"; g.S.kills = g.lineup().length; g.killMonster();
+  assert.equal(g.S.zone, 50); assert.equal(goldenSeen, 1, "prime de la zone 50 : coffre doré");
 });
 
 test("Paon (it. 3790) : au niveau 10, chatoyants deux fois plus fréquents", () => {
