@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3755) Devlog 0.1.17 : l'accroche (steam/itch/intros-0.1.17.json, 10 langues) dit aussi que chaque nouvelle espèce chatoyante rapporte de
+  l'or pour toujours (bonus de collection de l'it. 3739). Jeu inchangé.
 - 2026-12-02 (it. 3754) Page du magasin (10 langues) : les monstres chatoyants à collectionner dans la ligne des monstres (sans nouveau chiffre :
   steam-store-check passe) ; checklist. Pour Victor : à reporter sur Steam si la page est déjà saisie. npm test 483. Jeu inchangé.
 - 2026-12-02 (it. 3753) Aurore chatoyante : une aurore dans le ciel de la bande (deux voiles ondulants en pixels, vert d'eau et or, sous la rangée
