@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3708) Sortie 0.1.17, préparation : steam/itch/intros-0.1.17.json (phrase d'accroche du devlog, 10 langues ; Begleiter, Pupile, мерцающих… comme
+  dans le jeu). Reste pour ce soir : version, RELEASE_0117 (docs/release-0117.json), devlog-html, retirer « BROUILLON », étiquette, envoi. Jeu inchangé.
 - 2026-12-02 (it. 3707) Sortie 0.1.17, préparation : couverture régénérée (« Overwhelming blows | Golden chests | Shimmering monsters | A corsair's set »),
   titre provisoire du devlog avec les monstres chatoyants. Jeu inchangé.
 - 2026-12-02 (it. 3706) Après les chatoyants (file, absence) et la trouvaille : FUZZ_DAYMOD=all fuzz.mjs 30 : 600 parties, 0 bloquée ; stall-check : 120,
