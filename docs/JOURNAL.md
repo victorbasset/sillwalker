@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3710) Test de la quête des chatoyants renforcé (la quête précise est retrouvée, progression ≥ 2 après l'absence). Validé : sans
+  questProgress de l'absence, il échoue (« pendant l'absence : 1 ») ; game.js restauré à l'identique. npm test 478.
 - 2026-12-02 (it. 3709) 29e sorte de quête, « Vaincre un monstre chatoyant » (≈ un toutes les 50 min de jeu ; avance aussi pendant l'absence ; icône étoile).
   Page du magasin à 29 sortes de quêtes (10 langues), checklist, Pour Victor. Test (en jeu ; l'assertion de l'absence est faible : elle passerait si la
   quête avait été réclamée et remplacée). 10 langues. lang-overflow all : aucun défaut ; npm test 478, autotest 351/351.

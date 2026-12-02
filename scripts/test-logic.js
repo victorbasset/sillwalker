@@ -1503,7 +1503,9 @@ test("quête « vaincre un monstre chatoyant » (it. 3709) : avance en jeu et pe
   assert.equal(g.S.quests.slots[0].progress, 1, "en jeu");
   const keep = SHIMMER.chance; SHIMMER.chance = 0.05;
   try { g.S.best = g.S.zone = 30; g.S.lvl = 200; g.applyOffline(4 * 3600); } finally { SHIMMER.chance = keep; }
-  assert.ok(g.S.quests.slots.every((q) => q.kind !== "shimmer" || q.progress >= 2 || q.uid !== 9), "pendant l'absence");
+  // (it. 3710) assertion renforcée : la quête précise est retrouvée (réclamation automatique désactivée) et a avancé pendant l'absence
+  assert.equal(g.S.quests.auto, false); const q = g.S.quests.slots.find((x) => x.uid === 9);
+  assert.ok(q && q.progress >= 2, "pendant l'absence : " + (q ? q.progress : "quête disparue"));
 });
 
 test("succès Démolisseur (it. 3653) : 1 000 monstres pulvérisés", () => {
