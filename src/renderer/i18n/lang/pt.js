@@ -2703,5 +2703,7 @@ export default {
   3828: "Esse vale ouro!",
   3829: "Nova espécie cintilante: +{0} de ouro para sempre.",
   3830: "Cada espécie cintilante derrotada dá +{0} de ouro para sempre.",
-  3831: "+{0} de ouro para sempre"
+  3831: "+{0} de ouro para sempre",
+  3832: "A coleção de cintilantes rende: cada espécie cintilante derrotada dá +2 % de ouro para sempre.",
+  3833: "Seu herói nota os monstros cintilantes, e seu mascote comemora quando você derruba um."
 };

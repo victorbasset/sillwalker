@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3742) « Quoi de neuf » 273 (bonus de collection des chatoyants ; le héros les remarque, le familier s'en réjouit), 10 langues.
+  lang-overflow all : aucun défaut ; npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3741) REVUE GÉNÉRALE après le bonus de collection des chatoyants (+2 % d'or par espèce) et l'Aurore chatoyante : simulate.js 168 h
   guerrier : record 350 (repère 350, palier de l'écho), 6 158 éclats ; balance.mjs 12 v0.1.16 graine 7 : +1,1 (bruit). Jeu inchangé.
 - 2026-12-02 (it. 3740) Nouvelle espèce chatoyante : son bonus « ✦ +2 % d’or pour toujours » en seconde bannière (0,9 s après, finit avant le héros) et en

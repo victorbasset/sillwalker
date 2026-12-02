@@ -2703,5 +2703,7 @@ export default {
   3828: "Das ist Gold wert!",
   3829: "Neue schimmernde Art: +{0} Gold für immer.",
   3830: "Jede besiegte schimmernde Art gibt +{0} Gold für immer.",
-  3831: "+{0} Gold für immer"
+  3831: "+{0} Gold für immer",
+  3832: "Die Sammlung der Schimmernden lohnt sich: Jede besiegte schimmernde Art gibt +2 % Gold für immer.",
+  3833: "Dein Held bemerkt schimmernde Monster, und dein Begleiter freut sich, wenn du eines besiegst."
 };

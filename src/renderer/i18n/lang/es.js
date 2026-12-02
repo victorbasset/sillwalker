@@ -2703,5 +2703,7 @@ export default {
   3828: "¡Ese vale su peso en oro!",
   3829: "Nueva especie tornasolada: +{0} de oro para siempre.",
   3830: "Cada especie tornasolada vencida da +{0} de oro para siempre.",
-  3831: "+{0} de oro para siempre"
+  3831: "+{0} de oro para siempre",
+  3832: "La colección de tornasolados da frutos: cada especie tornasolada vencida da +2 % de oro para siempre.",
+  3833: "Tu héroe se fija en los monstruos tornasolados, y tu mascota se alegra cuando abates uno."
 };
