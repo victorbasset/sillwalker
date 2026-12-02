@@ -2759,5 +2759,6 @@ export default {
   3884: "Nos grandes marcos (zona 50, 100, 150…), o prêmio de recorde é sempre um baú dourado; o selo da zona o anuncia com um brilho (🎁✨).",
   3885: "Mais algumas zonas e um baú me espera…",
   3886: "Um crítico, dois críticos… quero mais!",
-  3887: "Meu recorde não vai durar muito."
+  3887: "Meu recorde não vai durar muito.",
+  3888: "⚡7 em um número: sua sequência de golpes críticos seguidos. Cada novo recorde de sequência é comemorado, e a melhor fica nas Estatísticas."
 };

@@ -108,6 +108,9 @@ export const HINTS = [
   // (it. 3813) « 🎁 zone 60 » dans la pastille de zone (it. 3812) : la prime de record (it. 3802) expliquée la première fois qu'elle s'annonce
   { id: "recordPrize", tab: null, text: tx("🎁 dans la pastille de zone : chaque nouveau record de zone multiple de 10 t’offre un coffre au trésor !"),
     when: (g) => { const z = g.S.zone, p = (Math.floor(z / 10) + 1) * 10; return z >= 5 && z >= recordZone(g.S) && p - z <= 3; } },
+  // (it. 3858) « ⚡7 » sur les nombres (it. 3828) : la série de critiques expliquée la première fois qu'elle atteint 5
+  { id: "critChain", tab: null, text: tx("⚡7 sur un nombre : ta série de coups critiques d’affilée. Chaque nouveau record de série est fêté, et la meilleure est dans les Statistiques."),
+    when: (g) => (g.R.critChain || 0) >= 5 },
 ];
 
 /** Clé « déjà vu » : une fois pour toutes, ou une fois par course (perRun). */

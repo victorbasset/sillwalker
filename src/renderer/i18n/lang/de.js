@@ -2759,5 +2759,6 @@ export default {
   3884: "An großen Meilensteinen (Zone 50, 100, 150…) ist die Rekordprämie immer eine goldene Truhe; das Zonenschild kündigt sie mit einem Funkeln an (🎁✨).",
   3885: "Noch ein paar Zonen, dann wartet eine Truhe…",
   3886: "Ein Krit, zwei Krits… ich will mehr!",
-  3887: "Mein Rekord hält nicht mehr lange."
+  3887: "Mein Rekord hält nicht mehr lange.",
+  3888: "⚡7 auf einer Zahl: deine Serie kritischer Treffer in Folge. Jeder neue Serienrekord wird gefeiert, die beste steht in der Statistik."
 };

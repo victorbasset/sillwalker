@@ -3889,5 +3889,6 @@ export const KEYS = [
   "Aux grands paliers (zone 50, 100, 150…), la prime de record est toujours un coffre doré ; la pastille de zone l’annonce d’une étincelle (🎁✨).",
   "Encore quelques zones et un coffre m’attend…",
   "Un critique, deux critiques… j’en veux d’autres !",
-  "Mon record ne tiendra pas longtemps."
+  "Mon record ne tiendra pas longtemps.",
+  "⚡7 sur un nombre : ta série de coups critiques d’affilée. Chaque nouveau record de série est fêté, et la meilleure est dans les Statistiques."
 ];

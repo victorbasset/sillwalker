@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3858) Astuce « critChain » (une fois, dès une série de 5) : « ⚡7 sur un nombre : ta série de coups critiques d'affilée… ». 10 langues.
+  lang-overflow all (astuces sur trois lignes au plus) : aucun défaut ; npm test 490, autotest 352/352.
 - 2026-12-03 (it. 3857) Trois répliques au repos du héros sur les nouveautés de la 0.1.18 (« Encore quelques zones et un coffre m'attend… », « Un critique,
   deux critiques… j'en veux d'autres ! », « Mon record ne tiendra pas longtemps. »), 10 langues. Le contrôle « proie en meute » (9,5 s) garde sa
   mesure de 8 s (it. 2969, 3609 : plus court, il échouait au hasard). npm test 490, autotest 352/352.

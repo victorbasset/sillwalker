@@ -2759,5 +2759,6 @@ export default {
   3884: "En los grandes hitos (zona 50, 100, 150…), la prima de récord es siempre un cofre dorado; la insignia de zona lo anuncia con un destello (🎁✨).",
   3885: "Unas zonas más y me espera un cofre…",
   3886: "Un crítico, dos críticos… ¡quiero más!",
-  3887: "Mi récord no durará mucho."
+  3887: "Mi récord no durará mucho.",
+  3888: "⚡7 en un número: tu racha de golpes críticos seguidos. Cada nuevo récord de racha se celebra, y la mejor está en las Estadísticas."
 };

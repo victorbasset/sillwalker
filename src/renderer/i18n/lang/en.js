@@ -2759,5 +2759,6 @@ export default {
   3884: "At major milestones (zone 50, 100, 150…), the record bonus is always a golden chest; the zone badge announces it with a sparkle (🎁✨).",
   3885: "A few more zones and a chest awaits…",
   3886: "One crit, two crits… I want more!",
-  3887: "My record won't last long."
+  3887: "My record won't last long.",
+  3888: "⚡7 on a number: your streak of critical hits in a row. Every new streak record is celebrated, and your best one is in the Statistics."
 };
