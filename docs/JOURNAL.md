@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3793) SORTIE 0.1.17 envoyée à 17 h 17 : étiquette v0.1.17 ; itch-push.sh --dry-run puis envoi (correctifs windows 886 Kio, linux 10,7 Mio,
+  mac 907 Kio) ; essai de l'AppImage : 2 monstres en 30 s ; Médias/dist-itch (SHA256-0.1.17.txt) ; devlog publié avec couverture
+  (https://victor-basset.itch.io/sillwalker/devlog/1825836). Pour Victor mis à jour (rubrique 0.1.18 ouverte).
 - 2026-12-02 (it. 3793) SORTIE 0.1.17 (préparation) : package.json 0.1.17 ; RELEASE_0117 (docs/release-0117.json, 10 nouveautés) et NEWS_RELEASES
   (after: 258) ; tests des notes de version (releaseFor 258 → 0.1.17) ; CLAUDE.md (la 0.1.18 prendra after: 279) ; steam/itch/devlog-0.1.17.html
   (10 × 10) ; mention BROUILLON retirée, titre et tags relus. lang-overflow all (fenêtre de version comprise) : aucun défaut ; npm test 486,
