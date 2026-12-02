@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3807) Autotest : « mode mini : le monstre suivant s'avance… » (échec isolé « true 18 null » à l'it. 3805 : le loup n'a jamais combattu
+  en 12 s) rejoué 15 fois en mise en scène : 15 réussites (x = 162). Deux tentatives désormais, et la trace des états (monstre/mode/victoires/événement)
+  jointe à un échec pour en trouver la cause. npm test 487, autotest 351/351.
 - 2026-12-02 (it. 3806) Autotest plus stable : les deux contrôles de bulle de musique (nouvelle tranche, zone 200) figent le combat (R.devFreeze) ; une bulle
   de maîtrise née du combat passait devant dans la file et faisait échouer le contrôle (it. 3805). npm test 487, autotest 351/351.
 - 2026-12-02 (it. 3805) Mode mini : un record de zone multiple de 10 annonce la prime (« 🎁 Prime de record : un coffre au trésor pour la zone N ! »,

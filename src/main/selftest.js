@@ -215,13 +215,20 @@ async function runSelfTest(strip) {
   // (it. 2072, bogue signalé par Victor, corrigé à l'it. 2071) le monstre en attente reste visible pendant que le précédent s'efface,
   // puis le combattant part de sa place d'attente (x ≥ 145 à sa première image visible ; avant : 132, en partant de l'invisible)
   const miniHand = await js(`(async () => { const G = window.__game, R = G.R, M = window.__mini, keep = { line: R.lineup, lz: R.lineupZone, k: G.S.kills, z: G.S.zone, mon: R.mon, mode: R.mode };
+    // (it. 3807) deux tentatives : un échec isolé (« true 18 null », it. 3805 : le loup n'a jamais combattu en 12 s, un tirage après la
+    // victoire, non reproduit en 15 essais) ne fait plus échouer l'autotest ; un vrai défaut échoue deux fois. Trace des états jointe.
+    let out = '', seen = [];
+    for (let attempt = 0; attempt < 2; attempt++) {
     window.__pause = false; G.S.zone = 30; R.lineupZone = 30; R.lineup = ['bear','wolf','golem','bear','wolf','golem'].map((type) => ({ type, elite: false, champion: false, affix: null })); G.S.kills = 0; R.mon = null; R.mode = 'walk';
-    let firstX = null, gap = 0, corpse = false; const t0 = Date.now();
+    let firstX = null, gap = 0, corpse = false; const t0 = Date.now(); seen = [];
     while (Date.now() - t0 < 12000 && firstX === null) { await new Promise((r) => setTimeout(r, 40)); const a = M.monActor, b = M.nextActor;
+      const sig = (R.mon ? R.mon.type : '-') + '/' + R.mode + '/' + G.S.kills + (R.event ? '/' + R.event.id : ''); if (seen[seen.length - 1] !== sig && seen.length < 12) seen.push(sig);
       if (G.S.kills >= 1 && !R.mon) { corpse = true; if (!(b && !b.el.hidden)) gap++; }
       if (R.mon && R.mon.type === 'wolf' && a && a.alphaV > 0) firstX = a.x; }
+    out = corpse + ' ' + gap + ' ' + firstX;
+    if (firstX !== null) break; }
     window.__pause = true; G.S.zone = keep.z; R.lineup = keep.line; R.lineupZone = keep.lz; G.S.kills = keep.k; R.mon = keep.mon; R.mode = keep.mode;
-    return corpse + ' ' + gap + ' ' + firstX; })()`);
+    return out + (/ null$/.test(out) ? ' · ' + seen.join(' ') : ''); })()`);
   check("mode mini : le monstre suivant s'avance depuis sa place d'attente, sans disparaître", /^true 0 (1(4[5-9]|[5-9]\d)|2\d\d)$/.test(miniHand), miniHand);
   // (it. 2782) deux moments simultanés du mode mini s'affichent l'un après l'autre (avant : le second effaçait le premier aussitôt)
   {
