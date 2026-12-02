@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3715) Contrôle de robustesse avant la 0.1.17 : fuzz FUZZ_DAYMOD=all 1200 parties, 0 bloquées ; save-fuzz ok (balayage 1 288
+  corruptions) ; stall-check 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-02 (it. 3714) Son : un monstre chatoyant qui entre au combat tinte (trois notes aiguës et douces, différentes de l'étoile filante) ; rendu par
   l'autotest (« son : tous les sons »). npm test 478, autotest 351/351.
 - 2026-12-02 (it. 3713) Gladiateur 12 h sur 7 graines (7/3/11/21/31/41/51) : 0.1.16 66,7, actuel 68,0 (+1,3, bruit ; déjà parmi les forts, 67,3 au tableau
