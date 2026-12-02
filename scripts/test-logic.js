@@ -76,7 +76,7 @@ import { KEYS as I18N_KEYS } from "../src/renderer/i18n/keys.js";
 import { TAB_GATES, tabOpen, openTabs } from "../src/renderer/game/tabs.js";
 import { lockLink, LOCK_LOOKAHEAD } from "../src/renderer/ui/locks.js";
 import { ZONES, MONSTERS, KILLS_PER_ZONE, LEGENDARY, ELITE_AFFIXES, relentlessMul, MAX_PLUS as MAX_PLUS_T, CHAMPION as CHAMPION_T } from "../src/renderer/game/data.js";
-import { CHEST as CHEST_T, GOLDEN_CHEST, goldenChestIn } from "../src/renderer/game/events.js";
+import { CHEST as CHEST_T, GOLDEN_CHEST, goldenChestIn, SHIMMER } from "../src/renderer/game/events.js";
 import { mapPos, MapTab } from "../src/renderer/ui/tabs/map.js";
 import { POUPOUCE as POUPOUCE_1730, MONSTERS as MONSTERS_1730 } from "../src/renderer/game/data.js";
 import { NPCS as NPCS_1739, npcLine as npcLine1739 } from "../src/renderer/game/npcs.js";
@@ -1468,6 +1468,16 @@ test("coffre doré (it. 3665) : ceux trouvés pendant l'absence sont comptés da
 test("succès Trésor doré (it. 3668) : un premier coffre doré", () => {
   const S = freshState(); assert.ok(!reachedAchievements(S).includes("GOLDEN_CHEST"));
   S.stats.goldenChests = 1; assert.ok(reachedAchievements(S).includes("GOLDEN_CHEST"));
+});
+
+test("monstre chatoyant (it. 3686) : dix fois l'or, compté et collectionné par espèce ; jamais une élite", () => {
+  const mk = (shimmer, elite = false) => { const g = new Game(freshState()); g.R.lineup = [{ type: "slime", elite, champion: false, shimmer }]; g.R.lineupZone = g.S.zone; g.S.kills = 0; return { g, m: g.makeMonster(false) }; };
+  const a = mk(false), b = mk(true), c = mk(true, true);
+  assert.ok(!a.m.shimmer && b.m.shimmer && !c.m.shimmer, "élite jamais chatoyante"); assert.ok(Math.abs(b.m.gold / a.m.gold - SHIMMER.gold) < 0.01);
+  const firsts = []; b.g.on("shimmer", (e) => firsts.push(e.first));
+  b.g.R.mon = b.m; b.g.R.mode = "fight"; b.g.killMonster();
+  const m2 = Object.assign(b.g.makeMonster(false), { shimmer: true, type: "slime" }); b.g.R.mon = m2; b.g.R.mode = "fight"; b.g.killMonster();
+  assert.equal(b.g.S.stats.shimmers, 2); assert.equal(b.g.S.stats.shimmerSeen.slime, 2); assert.deepEqual(firsts, [true, false], "nouvelle espèce annoncée une fois");
 });
 
 test("succès Démolisseur (it. 3653) : 1 000 monstres pulvérisés", () => {

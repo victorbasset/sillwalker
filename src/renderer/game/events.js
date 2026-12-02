@@ -14,6 +14,8 @@ export const FEATHER = { normal: 0.0015, elite: 0.02, boss: 0.05, gain: 1 };
 /** Coffre au trésor : très rare après une victoire ; or, objet rare ou mieux, potion. */
 export const CHEST = { normal: 0.002, elite: 0.015, boss: 0.03, gold: 80, epic: 0.3, legendary: 0.04 };
 /** (it. 3664) Coffre doré : un coffre sur 15, cinq fois l'or, trois potions, objet épique ou mieux (légendaire trois fois plus souvent). */
+/** (it. 3686) Monstre chatoyant : un monstre ordinaire sur 400 brille d'or ; vaincu, dix fois l'or, et son espèce entre dans la collection. */
+export const SHIMMER = { chance: 1 / 400, gold: 10 };
 export const GOLDEN_CHEST = { chance: 1 / 15, gold: 5, potions: 3, legendary: 3, pity: 25 };
 /** (it. 3676) Coffres restant au plus avant un coffre doré garanti (le 25e sans coffre doré l'est toujours). */
 export const goldenChestIn = (S) => Math.max(1, GOLDEN_CHEST.pity - (+(S.stats && S.stats.chestsSinceGolden) || 0));

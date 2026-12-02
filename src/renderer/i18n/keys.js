@@ -3796,5 +3796,10 @@ export const KEYS = [
   "Trouvaille ! {0} rapporte un trésor : +{1} or",
   "{0} a déniché un trésor en chemin",
   "Trouvaille : une expédition de familier sur douze revient avec quatre fois l’or et un coffre au trésor (qui peut être doré).",
-  "Le montant d’or des coffres reste lisible : la pluie de pièces ne le cache plus."
+  "Le montant d’or des coffres reste lisible : la pluie de pièces ne le cache plus.",
+  "Monstre chatoyant vaincu : {0} ! Dix fois l’or.",
+  "Chatoyant !",
+  "Monstre chatoyant : {0} rejoint la collection !",
+  "Monstre chatoyant vaincu : dix fois l’or !",
+  "Monstre chatoyant vaincu"
 ];

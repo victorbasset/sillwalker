@@ -2666,5 +2666,10 @@ export default {
   3791: "Lucky find! {0} brings back a treasure: +{1} gold",
   3792: "{0} dug up a treasure on the way",
   3793: "Lucky find: one pet expedition in twelve comes back with four times the gold and a treasure chest (which can be golden).",
-  3794: "The gold amount of chests stays readable: the shower of coins no longer hides it."
+  3794: "The gold amount of chests stays readable: the shower of coins no longer hides it.",
+  3795: "Shimmering monster defeated: {0}! Ten times the gold.",
+  3796: "Shimmering!",
+  3797: "Shimmering monster: {0} joins the collection!",
+  3798: "Shimmering monster defeated: ten times the gold!",
+  3799: "Shimmering monster defeated"
 };

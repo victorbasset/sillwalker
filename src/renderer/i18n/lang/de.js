@@ -2666,5 +2666,10 @@ export default {
   3791: "Fund! {0} bringt einen Schatz mit: +{1} Gold",
   3792: "{0} hat unterwegs einen Schatz aufgestöbert",
   3793: "Fund: Jede zwölfte Begleiter-Expedition kehrt mit vierfachem Gold und einer Schatztruhe zurück (die golden sein kann).",
-  3794: "Der Goldbetrag der Truhen bleibt lesbar: Der Münzregen verdeckt ihn nicht mehr."
+  3794: "Der Goldbetrag der Truhen bleibt lesbar: Der Münzregen verdeckt ihn nicht mehr.",
+  3795: "Schimmerndes Monster besiegt: {0}! Zehnfaches Gold.",
+  3796: "Schimmernd!",
+  3797: "Schimmerndes Monster: {0} kommt in die Sammlung!",
+  3798: "Schimmerndes Monster besiegt: zehnfaches Gold!",
+  3799: "Schimmerndes Monster besiegt"
 };

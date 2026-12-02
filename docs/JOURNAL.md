@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3686) Monstre chatoyant (collection, surprise) : un monstre ordinaire sur 400 (jamais une élite ; events.js SHIMMER, tiré dans la file)
+  porte un contour doré dessiné dans l'image (strip.js SHIMMER_GOLD, comme Poupouce : pas de filtre CSS) ; « ✦ Chatoyant ! » à l'entrée au combat ;
+  vaincu : dix fois l'or, stats.shimmers et collection par espèce (stats.shimmerSeen), grande bannière (« rejoint la collection » la 1re fois), son du
+  jackpot, moment du mode mini, ligne de journal classée. Test ; 10 langues. Capture 1280 px (zone 39) : contour fin mais visible. À suivre : la
+  collection dans le Bestiaire. npm test 475, autotest 351/351.
 - 2026-12-02 (it. 3685) hero-table HEROES=all, 12 h, graines 7/3/11, après coffres dorés, garantie, panoplie du corsaire, trouvailles et quêtes : moyenne 65,6
   (veille, it. 3646 : 65,8), écart 5,7 (6,7) : nécromancien, prêtresse, chaman 63,3 → artificier 69,0 (+3,4, sous le seuil de 5). Pas de dérive ;
   la prêtresse remonte (62,0 → 63,3). Jeu inchangé.

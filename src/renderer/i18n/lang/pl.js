@@ -2666,5 +2666,10 @@ export default {
   3791: "Znalezisko! {0} przynosi skarb: +{1} złota",
   3792: "{0} znajduje po drodze skarb",
   3793: "Znalezisko: co dwunasta wyprawa pupila wraca z czterokrotnym złotem i skrzynią ze skarbem (która może być złota).",
-  3794: "Kwota złota ze skrzyń pozostaje czytelna: deszcz monet już jej nie zasłania."
+  3794: "Kwota złota ze skrzyń pozostaje czytelna: deszcz monet już jej nie zasłania.",
+  3795: "Lśniący potwór pokonany: {0}! Dziesięciokrotne złoto.",
+  3796: "Lśniący!",
+  3797: "Lśniący potwór: {0} trafia do kolekcji!",
+  3798: "Lśniący potwór pokonany: dziesięciokrotne złoto!",
+  3799: "Lśniący potwór pokonany"
 };

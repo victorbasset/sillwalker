@@ -2666,5 +2666,10 @@ export default {
   3791: "¡Hallazgo! {0} trae un tesoro: +{1} de oro",
   3792: "{0} desenterró un tesoro por el camino",
   3793: "Hallazgo: una de cada doce expediciones de mascota vuelve con cuatro veces el oro y un cofre del tesoro (que puede ser dorado).",
-  3794: "La cantidad de oro de los cofres sigue legible: la lluvia de monedas ya no la tapa."
+  3794: "La cantidad de oro de los cofres sigue legible: la lluvia de monedas ya no la tapa.",
+  3795: "Monstruo tornasolado vencido: ¡{0}! Diez veces el oro.",
+  3796: "¡Tornasolado!",
+  3797: "Monstruo tornasolado: ¡{0} se une a la colección!",
+  3798: "Monstruo tornasolado vencido: ¡diez veces el oro!",
+  3799: "Monstruo tornasolado vencido"
 };

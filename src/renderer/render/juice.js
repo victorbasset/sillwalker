@@ -245,6 +245,12 @@ export class Juice {
       this.banner(`◆ ${tx("{0} : bonus {1} pièces !", { 0: st.name, 1: n })}`, st.color, this.s.heroX + 60, n >= 4);
       this.sparkles(this.s.heroX + 18, this.ground() - 40, st.color, n >= 4 ? 18 : 10);
     });
+    // (it. 3686) monstre chatoyant vaincu : grande bannière (nouvelle espèce de la collection : dit aussi), étincelles et pièces
+    g.on("shimmer", ({ mon, first }) => {
+      const name = (mon && (mon.name || mon.type)) || "";
+      this.banner("✦ " + (first ? tx("Monstre chatoyant : {0} rejoint la collection !", { 0: name }) : tx("Monstre chatoyant vaincu : dix fois l’or !")), "#ffe27a", this.s.heroX + 60, true);
+      if (this.active) { this.sparkles(this.s.heroX + 70, this.ground() - 20, "#ffe27a", 24); this.coins(this.s.heroX + 70, this.ground() - 18, 30, true); }
+    });
     // (it. 3657) record de coup démesuré battu par un anéantissement
     g.on("overkillRecord", ({ x }) => this.banner("💥 " + tx("Record d’anéantissement : ×{0} !", { 0: fmt(x) }), "#ff9a3d", this.s.heroX + 60, true));
     // (it. 3643) fin d'un événement rare : son bilan (Journal) aussi en petite bannière, de sa couleur

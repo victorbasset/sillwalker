@@ -634,6 +634,7 @@ export class Sound {
     game.on("killStep", () => this.play("level")); // (it. 3464) victoire ronde
     game.on("streak", ({ n }) => this.play(n >= 100 ? "level" : "champion")); // (it. 3406) palier d'une série de victoires
     game.on("forgeMax", () => this.play("forgeMax")); // (it. 3592)
+    game.on("shimmer", () => this.play("jackpot")); // (it. 3686) monstre chatoyant vaincu
     // (it. 3652) coup démesuré : « pulvérisé » 0,6 s au plus souvent (un déferlement en enchaîne), « anéanti » toujours
     game.on("kill", ({ smash }) => { if (smash === 2) this.play("annihilate"); else if (smash && this.throttle("smash", 600)) this.play("smash"); });
     game.on("surgeEnd", ({ record }) => { if (record) this.play("surge", 25); }); // (it. 3593) record de déferlement battu : le son des grands paliers

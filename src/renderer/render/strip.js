@@ -16,6 +16,7 @@ import { completedSectors, skillPointsTotal, SECTORS } from "../game/skilltree.j
 import { PIXEL as P, OUTLINE } from "./art.js";
 import { buildSpriteSet, outlinedFrames, glowFrames, isDarkSprite } from "./sprites.js";
 import { ELITE_AFFIXES, POUPOUCE, MONSTERS, relentlessMul } from "../game/data.js";
+const SHIMMER_GOLD = "#ffe27a"; // (it. 3686) contour du monstre chatoyant
 const POUPOUCE_PINK = "#ff9ad2"; // (it. 1605) contour et étiquette de Poupouce
 import { classDef } from "../game/classes.js";
 import { bossName, bossWear } from "../game/bosses.js";
@@ -447,6 +448,8 @@ export class StripRenderer {
     g.on("bossShieldHit", () => { this.monHit = 0.06; });
     g.on("mirrorHit", ({ dmg }) => { this.flash = Math.max(this.flash, 0.08); this.float(this.heroX + 16, 44, "-" + fmt(Math.round(dmg)), "#e0d8ff", false, true); });
     g.on("kill", ({ mon }) => { if (mon && mon.affix === "fugitive") this.float(this.monX() + 14, 40, tx("Attrapé !"), "#7fe0ff", true); }); // (it. 3608) Fugitif vaincu à temps
+    // (it. 3686) monstre chatoyant : annoncé quand il entre au combat
+    g.on("spawn", (m) => { if (m && m.shimmer) this.float(this.monX() + 14, 36, "✦ " + tx("Chatoyant !"), SHIMMER_GOLD, true); });
     g.on("fleeSoon", () => this.float(this.monX() + 14, 40, tx("Il va filer !"), "#7fe0ff", true)); // (it. 3605) Fugitif : 5 s avant sa fuite
     g.on("flee", ({ mon }) => {
       this.float(this.monX() + 14, 40, tx("Il s’enfuit !"), "#ffd34d", true);
@@ -1266,7 +1269,7 @@ export class StripRenderer {
     for (let k = 0; k < this.fights(); k++) {
       const boss = k === this.fights() - 1;
       // final : le Briseur d'Étoiles ; élite / champion : contour doré / violet dans l'image
-      const a = this.monsterActor(boss ? Z.boss : line[k].type, boss, boss && isFinalZone(g.S.zone), boss ? this.bossOutline() : line[k].elite ? eliteColor(line[k]) : line[k].poupouce ? POUPOUCE_PINK : null, !boss && line[k].affix === "colossal", boss ? majorBoss(g.S.zone)?.art : null); // (it. 1605) Poupouce : contour rose
+      const a = this.monsterActor(boss ? Z.boss : line[k].type, boss, boss && isFinalZone(g.S.zone), boss ? this.bossOutline() : line[k].elite ? eliteColor(line[k]) : line[k].poupouce ? POUPOUCE_PINK : line[k].shimmer ? SHIMMER_GOLD : null, !boss && line[k].affix === "colossal", boss ? majorBoss(g.S.zone)?.art : null); // (it. 1605) Poupouce : contour rose
       // Boss majeur ou Briseur (demande S) : la relique qu'il garde flotte au-dessus de lui, tant qu'elle n'est pas gagnée.
       const carried = boss && (majorBoss(g.S.zone)?.relic || (isFinalZone(g.S.zone) ? "crown" : null));
       // (it. 613) aussi tant qu'elle peut encore monter de niveau (déjà gagnée : un peu plus pâle)
@@ -1337,7 +1340,7 @@ export class StripRenderer {
 
   makeCorpse(mon, x) {
     if (this.corpse) this.corpse.remove();
-    const a = this.monsterActor(mon.type, mon.boss, !!mon.final, mon.elite ? eliteColor(mon) : mon.boss ? this.bossOutline() : mon.poupouce ? POUPOUCE_PINK : null, !mon.boss && mon.affix === "colossal", mon.boss ? mon.art : null);
+    const a = this.monsterActor(mon.type, mon.boss, !!mon.final, mon.elite ? eliteColor(mon) : mon.boss ? this.bossOutline() : mon.poupouce ? POUPOUCE_PINK : mon.shimmer ? SHIMMER_GOLD : null, !mon.boss && mon.affix === "colossal", mon.boss ? mon.art : null);
     if (mon.elite) a.el.classList.add(mon.champion ? "champion" : "elite");
     a.show(0);
     a.move(x, this.monY(a, 0));

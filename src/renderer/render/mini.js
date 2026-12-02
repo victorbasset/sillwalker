@@ -71,6 +71,7 @@ export class MiniRenderer {
     this.moment.hidden = true;
     game.on("loot", ({ item }) => { if (item && item.r >= 4) this.showMoment("★ " + tx("Légendaire") + fsp() + "!", itemName(item)); });
     game.on("chest", ({ gold, golden } = {}) => { if (golden) this.showMoment("✦ " + tx("Coffre doré ! +{0} or", { 0: fmt(gold) })); }); // (it. 3664)
+    game.on("shimmer", ({ mon, first }) => this.showMoment("✦ " + (first ? tx("Monstre chatoyant : {0} rejoint la collection !", { 0: (mon && (mon.name || mon.type)) || "" }) : tx("Monstre chatoyant vaincu : dix fois l’or !")))); // (it. 3686)
     game.on("expedition", (o) => { if (o && o.find && o.pet) this.showMoment("🐾 " + tx("Trouvaille ! {0} rapporte un trésor : +{1} or", { 0: o.pet.name, 1: fmt(o.gold) })); }); // (it. 3683)
     game.on("setBonus", ({ id, n }) => { if (SETS[id]) this.showMoment("◆ " + tx("{0} : bonus {1} pièces !", { 0: SETS[id].name, 1: n })); });
     game.on("bossNemesis", ({ name, fem, gender }) => this.showMoment(agreeDefeated(tx(fem ? "{0} enfin vaincue !" : "{0} enfin vaincu !", { 0: name }), gender)));

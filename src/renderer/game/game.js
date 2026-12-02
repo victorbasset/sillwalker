@@ -44,7 +44,7 @@ import { PET_INDEX, PET_MAX_LVL, EGG_CHANCE, DUPLICATE_XP, petXpNeed, rollPet, E
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestigeEffects } from "./prestige.js";
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
-import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
+import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
 import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
@@ -204,7 +204,8 @@ export class Game {
           // (it. 3635) un champion n'est jamais Fugitif : long à abattre, il filerait presque toujours avec son butin épique
           let affix = elite ? this.pickAffix() : null;
           for (let i = 0; champion && affix === "fugitive" && i < 20; i++) affix = this.pickAffix();
-          return { type: draw(), elite, champion, affix };
+          // (it. 3686) monstre chatoyant (jamais une élite)
+          return elite || rand() >= SHIMMER.chance ? { type: draw(), elite, champion, affix } : { type: draw(), elite, champion, affix, shimmer: true };
         })()));
       if ((R.events.bloodmoon || 0) > 0) this.bloodMoon(R.lineup, 0); // Lune de sang : la nouvelle série naît élite
       if ((R.events.goblinrush || 0) > 0) this.goblinRush(R.lineup, 0); // (it. 954) Ruée des gobelins
@@ -1156,6 +1157,7 @@ export class Game {
       mech: boss ? bossMechanics(this.S.zone) : null, smashT: 6, shell: 0, affix: slot.affix || null,
       name: boss ? bossName(this.S.zone) : null, fem: boss && bossGender(this.S.zone) === "f", gender: boss ? bossGender(this.S.zone) : null });
     if (!boss && slot.poupouce) { mon.poupouce = true; mon.gold *= POUPOUCE.gold; }
+    if (!boss && slot.shimmer && !slot.elite) { mon.shimmer = true; mon.gold *= SHIMMER.gold; } // (it. 3686) chatoyant
     // (it. 1853) compétence de sa famille (monskills.js) : monstres ordinaires, ni gobelin ni Poupouce
     // (it. 1899) élites et champions : plus aguerris, leur compétence revient plus vite (−15 % / −25 %, compensée)
     if (!boss && !slot.goblin && !slot.poupouce) { const s0 = monSkillOf(slot.type); if (s0) { const k = slot.champion ? 0.75 : slot.elite ? 0.85 : 1; const sk = k < 1 ? { ...s0, every: s0.every * k } : s0; mon.skill = sk; mon.skillT = sk.first * rnd(0.7, 1.3); skillBalance(mon, sk); } }
@@ -1436,6 +1438,14 @@ export class Game {
     }
     R.smash = smash;
     this.emit("kill", { mon: m, gold, smash, over });
+    // (it. 3686) monstre chatoyant vaincu : compté, et son espèce entre dans la collection
+    if (m.shimmer) {
+      S.stats.shimmers = (+S.stats.shimmers || 0) + 1;
+      const col = (S.stats.shimmerSeen && typeof S.stats.shimmerSeen === "object") ? S.stats.shimmerSeen : (S.stats.shimmerSeen = {});
+      const first = !col[m.type]; col[m.type] = (+col[m.type] || 0) + 1;
+      this.log(tx("Monstre chatoyant vaincu : {0} ! Dix fois l’or.", { 0: m.name || MONSTERS[m.type]?.name || m.type }));
+      this.emit("shimmer", { mon: m, first });
+    }
     this.rollRareThings(m);
     this.autoBuyPotions();
     this.autoBuffs();

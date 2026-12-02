@@ -2666,5 +2666,10 @@ export default {
   3791: "Achado! {0} traz um tesouro: +{1} de ouro",
   3792: "{0} desenterrou um tesouro no caminho",
   3793: "Achado: uma em cada doze expedições de mascote volta com quatro vezes o ouro e um baú do tesouro (que pode ser dourado).",
-  3794: "O valor em ouro dos baús continua legível: a chuva de moedas não o esconde mais."
+  3794: "O valor em ouro dos baús continua legível: a chuva de moedas não o esconde mais.",
+  3795: "Monstro cintilante derrotado: {0}! Dez vezes o ouro.",
+  3796: "Cintilante!",
+  3797: "Monstro cintilante: {0} entra na coleção!",
+  3798: "Monstro cintilante derrotado: dez vezes o ouro!",
+  3799: "Monstro cintilante derrotado"
 };
