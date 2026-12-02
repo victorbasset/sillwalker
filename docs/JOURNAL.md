@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3830) Quêtes : bulle de la carte « série de critiques » (la progression est la plus longue série depuis l'arrivée de la quête ; un coup
+  non critique la remet à zéro, les critiques garantis ne la cassent pas), comme celles des élites, chatoyants et coups au clic. 10 langues.
+  npm test 489, autotest 351/351.
 - 2026-12-02 (it. 3829) mem-watch 10 min après les ajouts de la soirée : réel 583 → 589-592 Mo, plat depuis 6 min 30 (repères 565-630 Mo, mesure bimodale).
   Chasse après une ascension : décision n° 3 de Pour Victor (en attente), pas de changement. Jeu inchangé.
 - 2026-12-02 (it. 3828) Bande : pendant une série de critiques de 5 ou plus, le nombre d'un critique s'écrit « ⚡7 12,3 k » au lieu de « Crit 12,3 k » (le compte

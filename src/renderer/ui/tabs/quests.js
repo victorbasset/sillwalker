@@ -111,7 +111,9 @@ export class QuestsTab {
         ? ` title="${esc(tx("Astuce : l’Encens de chasse de la Boutique attire deux fois plus d’élites."))}"`
         // (it. 1472) coups au clic : comment les porter (astuce déjà traduite de la bande)
         : !done && q.kind === "shimmer" ? ` title="${esc(tx("Tant que cette quête attend, les monstres chatoyants viennent trois fois plus souvent."))}"`
-        : !done && q.kind === "tap" ? ` title="${esc(tx("Astuce : clique sur le monstre que ton héros combat pour lui porter des coups bonus !"))}"` : "";
+        : !done && q.kind === "tap" ? ` title="${esc(tx("Astuce : clique sur le monstre que ton héros combat pour lui porter des coups bonus !"))}"`
+        // (it. 3830) série de critiques (it. 3823) : la progression est une plus longue série, pas un total
+        : !done && q.kind === "critchain" ? ` title="${esc(tx("La progression est ta plus longue série depuis l’arrivée de la quête ; un coup non critique la remet à zéro, les critiques garantis ne la cassent pas."))}"` : "";
       return `<article class="panel questcard s${stars}${done ? " done" : ""}"${lureTip}>
         <div class="qhead"><img src="${(KIND_ICON[q.kind] || KIND_ICON.kill)(S)}" alt=""><div>
           <div class="stars">${"★".repeat(stars)}<span>${"★".repeat(3 - stars)}</span></div>

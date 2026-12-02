@@ -2750,5 +2750,6 @@ export default {
   3875: "Land {0} critical hits in a row",
   3876: "Land {n} critical hit in a row|Land {n} critical hits in a row",
   3877: "New quest: land critical hits in a row (offered from 25% crit chance, goal based on your rate).",
-  3878: "New achievement: Critical Deluge (20 crits in a row)."
+  3878: "New achievement: Critical Deluge (20 crits in a row).",
+  3879: "Progress is your longest streak since the quest arrived; a non-critical hit resets it, guaranteed crits don't break it."
 };

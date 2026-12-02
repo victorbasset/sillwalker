@@ -2750,5 +2750,6 @@ export default {
   3875: "Encadear {0} golpes críticos seguidos",
   3876: "Encadear {n} golpe crítico seguido|Encadear {n} golpes críticos seguidos",
   3877: "Nova missão: encadear golpes críticos seguidos (a partir de 25 % de críticos, objetivo conforme a sua taxa).",
-  3878: "Nova conquista: Dilúvio crítico (20 críticos seguidos)."
+  3878: "Nova conquista: Dilúvio crítico (20 críticos seguidos).",
+  3879: "O progresso é a sua maior sequência desde que a missão chegou; um golpe não crítico a zera, críticos garantidos não a quebram."
 };

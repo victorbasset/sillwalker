@@ -2750,5 +2750,6 @@ export default {
   3875: "Encadenar {0} golpes críticos seguidos",
   3876: "Encadenar {n} golpe crítico seguido|Encadenar {n} golpes críticos seguidos",
   3877: "Nueva misión: encadenar golpes críticos seguidos (desde un 25 % de críticos, objetivo según tu tasa).",
-  3878: "Nuevo logro: Diluvio crítico (20 críticos seguidos)."
+  3878: "Nuevo logro: Diluvio crítico (20 críticos seguidos).",
+  3879: "El progreso es tu racha más larga desde que llegó la misión; un golpe no crítico la reinicia, los críticos garantizados no la rompen."
 };

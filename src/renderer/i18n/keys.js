@@ -3880,5 +3880,6 @@ export const KEYS = [
   "Enchaîner {0} coups critiques d’affilée",
   "Enchaîner {n} coup critique d’affilée|Enchaîner {n} coups critiques d’affilée",
   "Nouvelle quête : enchaîner des coups critiques d’affilée (proposée dès 25 % de critiques, objectif selon ton taux).",
-  "Nouveau succès : Déluge critique (20 critiques d’affilée)."
+  "Nouveau succès : Déluge critique (20 critiques d’affilée).",
+  "La progression est ta plus longue série depuis l’arrivée de la quête ; un coup non critique la remet à zéro, les critiques garantis ne la cassent pas."
 ];

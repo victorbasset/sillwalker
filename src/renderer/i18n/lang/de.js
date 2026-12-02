@@ -2750,5 +2750,6 @@ export default {
   3875: "{0} kritische Treffer in Folge landen",
   3876: "{n} kritischen Treffer in Folge landen|{n} kritische Treffer in Folge landen",
   3877: "Neue Quest: kritische Treffer in Folge landen (ab 25 % Kritchance, Ziel nach deiner Rate).",
-  3878: "Neuer Erfolg: Kritische Flut (20 Krits in Folge)."
+  3878: "Neuer Erfolg: Kritische Flut (20 Krits in Folge).",
+  3879: "Der Fortschritt ist deine längste Serie seit Erscheinen der Quest; ein nicht kritischer Treffer setzt sie zurück, garantierte Krits unterbrechen sie nicht."
 };

@@ -2750,5 +2750,6 @@ export default {
   3875: "Zadać {0} trafień krytycznych z rzędu",
   3876: "Zadać {n} trafienie krytyczne z rzędu|Zadać {n} trafienia krytyczne z rzędu|Zadać {n} trafień krytycznych z rzędu",
   3877: "Nowe zadanie: zadawaj trafienia krytyczne z rzędu (od 25 % szansy na trafienie krytyczne, cel zależny od twojej szansy).",
-  3878: "Nowe osiągnięcie: Krytyczna lawina (20 trafień krytycznych z rzędu)."
+  3878: "Nowe osiągnięcie: Krytyczna lawina (20 trafień krytycznych z rzędu).",
+  3879: "Postęp to twoja najdłuższa seria od pojawienia się zadania; trafienie niekrytyczne ją zeruje, gwarantowane trafienia krytyczne jej nie przerywają."
 };
