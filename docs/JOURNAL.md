@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3756) Son : l'élite recherchée par une quête s'annonce aussi au son (« target », deux notes montantes, triangle) ; rendu par l'autotest.
+  B5 manquait à NOTES (aurait donné NaN) : A5. npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3755) Devlog 0.1.17 : l'accroche (steam/itch/intros-0.1.17.json, 10 langues) dit aussi que chaque nouvelle espèce chatoyante rapporte de
   l'or pour toujours (bonus de collection de l'it. 3739). Jeu inchangé.
 - 2026-12-02 (it. 3754) Page du magasin (10 langues) : les monstres chatoyants à collectionner dans la ligne des monstres (sans nouveau chiffre :

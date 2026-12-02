@@ -1260,6 +1260,7 @@ async function runSelfTest(strip) {
     await render("play-smash", (s) => s.play("smash")); // (it. 3652) coup démesuré
     await render("play-annihilate", (s) => s.play("annihilate"));
     await render("play-shimmer", (s) => s.play("shimmer")); // (it. 3714) monstre chatoyant
+    await render("play-target", (s) => s.play("target")); // (it. 3756) cible de quête
     return out.join(" ") || "ok";
   } catch (e) { return "erreur " + e.message; } })()`);
   // (it. 1541) Musique : les 4 morceaux (assets/music/*.opus) se décodent, sans NaN ni saturation, à des volumes proches
