@@ -1867,8 +1867,10 @@ export class StripRenderer {
     const rec = recordZone(S);
     // (it. 3495) Déferlement en cours (3 zones ou plus, la suivante encore à temps) : « ⚡ 7/10 », série et prochain palier (anticipation)
     const surge = surgeHud(this.game.R, surgeGap(this.game.stats().surge), activeDayMod(this.game.S)?.surgeGold ? "🌊" : "⚡"); // (it. 3639)
-    let recTxt = ev ? `${EVENTS[ev[0]].name} ${uS(Math.ceil(ev[1]))}` : stuck ? "⚠ " + tx("bloqué") : surge ? surge : S.zone < rec ? tx("record {0}", { 0: rec }) : "";
-    const recCol = ev ? EVENTS[ev[0]].color : stuck ? "#ff6b5a" : surge ? "#7fd8ff" : "#a29ec2";
+    // (it. 3812) sur le front du record, à 3 zones ou moins de la prochaine prime de record (un coffre, it. 3802) : « 🎁 zone 60 » (anticipation)
+    const prize = (Math.floor(S.zone / 10) + 1) * 10, prizeNear = S.zone >= rec && prize - S.zone <= 3;
+    let recTxt = ev ? `${EVENTS[ev[0]].name} ${uS(Math.ceil(ev[1]))}` : stuck ? "⚠ " + tx("bloqué") : surge ? surge : S.zone < rec ? tx("record {0}", { 0: rec }) : prizeNear ? "🎁 " + tx("zone {0}", { 0: prize }) : "";
+    const recCol = ev ? EVENTS[ev[0]].color : stuck ? "#ff6b5a" : surge ? "#7fd8ff" : S.zone < rec ? "#a29ec2" : prizeNear ? "#ffd34d" : "#a29ec2";
     const key = label + "|" + S.kills + "/" + this.game.lineup().length + "|" + recTxt; // (it. 1852) longueur de la série
     if (key === this.hudLKey) return;
     this.hudLKey = key; mark("hud");

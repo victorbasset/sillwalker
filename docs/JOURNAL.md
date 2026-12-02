@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3812) Bande : sur le front du record, à 3 zones ou moins de la prochaine prime, la pastille de zone affiche « 🎁 zone 60 » en or
+  (à la place du vide ; « record N » quand la course est en dessous, événement, blocage et déferlement restent prioritaires). Clé existante « zone {0} ».
+  Capture 1280 px (dev-data, zone 57) ; hud-probe « HPROBE 0 / 77 » ; npm test 487, autotest 351/351.
 - 2026-12-02 (it. 3811) REVUE GÉNÉRALE : perf:linux (charge 1,3) bande 19,6 %, panneau 18,7 %, mini 5,5 %, icône 0,5 % : dans les repères. Réplique
   polonaise de la prime mesurée à 1280 px : une ligne, 276 × 24 px. Bilan de la soirée (it. 3800-3810) : prime de record (coffre toutes les 10 zones)
   avec annonce en mode mini, ligne des Statistiques et répliques ; fuzz, stall-check et first-minutes propres ; deux contrôles intermittents
