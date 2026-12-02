@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3683) Mode mini : la trouvaille d'expédition s'annonce aussi (moment « 🐾 Trouvaille ! … », deux lignes, tient dans le cadre ; capture fr
+  et de). npm test 474.
 - 2026-12-02 (it. 3682) Trouvaille d'expédition (pets.js EXPEDITION_FIND) : une expédition sur 12 revient avec quatre fois l'or et un coffre au trésor
   (qui peut être doré) ; grande bannière « Trouvaille ! », ligne de journal classée (log.js), stats.petFinds. Un test (« pas une ligne par familier »)
   a montré que la récolte groupée du Grand intendant affichait la ligne du coffre : openChest({ quiet }). Capture fr et pl à 1280 px : la pluie de
