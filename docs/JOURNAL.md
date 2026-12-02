@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3751) REVUE GÉNÉRALE : hero-table HEROES=all 12 h graines 7/3/11 : moyenne 66,9 (it. 3711 : 64,7), écart 11,0 : chaman 61,3, mage
+  63,7, rôdeur 64,0 … gladiateur 71,0, berserker 72,3. Les gains d'or du jour (coffres dorés, chatoyants, collection) font passer des murs aux
+  héros déjà forts. Idée P2 notée pour après la sortie. Jeu inchangé.
 - 2026-12-02 (it. 3750) « Quoi de neuf » 274 (cible de quête annoncée ; succès Prisme vivant), 10 langues. lang-overflow all : aucun défaut ;
   npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3749) 90e succès, « Prisme vivant (25 espèces chatoyantes) » (SHIMMER_25, sur 84 espèces ; la suite d'Œil chatoyant), progression,
@@ -11261,6 +11264,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P2 (it. 3751) Écart des 20 héros à 11,0 zones en 12 h (graines 7/3/11) : chaman 61,3 (−5,5) → berserker 72,3 (+5,5) ; moyenne 66,9 (64,7 à
+  l'it. 3711 : l'or du jour fait passer des murs, inégalement). Après la sortie : 7 graines sur chaman, berserker, gladiateur et gardien des étoiles
+  avant tout réglage (paliers 62 / 65 / 69 / 74).
 - FAIT (it. 3713 : bruit, +1,3 sur 7 graines) P3 (it. 3711) Gladiateur 70,0 en 12 h (65/74/71, graines 7/3/11), +5,3 sur la moyenne des 20 héros (64,7) : au-dessus du seuil de 5. Vérifier sur
   7 graines contre la 0.1.16 avant tout réglage (sauts de palier probables) ; pas de réglage le jour d'une sortie.
 - FAIT (it. 3695 : colonnes de hauteur fixe) P2 (it. 3690) Statistiques > Succès : à 88 succès, la liste touche le bas du panneau. Chaque ajout depuis le 01/12 (it. 3613, 3653, 3668,
