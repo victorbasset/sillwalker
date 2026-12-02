@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3685) hero-table HEROES=all, 12 h, graines 7/3/11, après coffres dorés, garantie, panoplie du corsaire, trouvailles et quêtes : moyenne 65,6
+  (veille, it. 3646 : 65,8), écart 5,7 (6,7) : nécromancien, prêtresse, chaman 63,3 → artificier 69,0 (+3,4, sous le seuil de 5). Pas de dérive ;
+  la prêtresse remonte (62,0 → 63,3). Jeu inchangé.
 - 2026-12-02 (it. 3684) « Quoi de neuf » 264 (trouvaille d'expédition, montant des coffres lisible), 10 langues (de : « Begleiter » comme l'onglet).
   lang-overflow all : aucun défaut ; npm test 474, autotest 351/351.
 - 2026-12-02 (it. 3683) Mode mini : la trouvaille d'expédition s'annonce aussi (moment « 🐾 Trouvaille ! … », deux lignes, tient dans le cadre ; capture fr
