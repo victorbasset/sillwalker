@@ -2698,5 +2698,7 @@ export default {
   3823: "Alles funkelt! Augen auf!",
   3824: "{n} schimmerndes Monster besiegt|{n} schimmernde Monster besiegt",
   3825: "Neues seltenes Ereignis, die „Schimmernde Morgenröte“: 30 Sekunden lang schimmert jedes zehnte Monster.",
-  3826: "Statistiken: besiegte schimmernde Monster, goldene Truhen und Expeditionsfunde werden gezählt."
+  3826: "Statistiken: besiegte schimmernde Monster, goldene Truhen und Expeditionsfunde werden gezählt.",
+  3827: "Da drüben glänzt was … ein schimmerndes!",
+  3828: "Das ist Gold wert!"
 };

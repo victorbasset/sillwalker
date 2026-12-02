@@ -109,6 +109,7 @@ const SPEECH = {
   mastery: [tx("Ma maîtrise s’affine."), tx("Un nouveau palier !")],
   graphOpen: [tx("Tout un monde autour de la fleur…")],
   graphFull: [tx("Plus un seul chemin à tracer !")],
+  shimmer: [tx("Ça brille là-bas… un chatoyant !"), tx("Celui-là vaut de l’or !")], // (it. 3737)
   freed: [tx("Un nouvel allié !"), tx("Libre, enfin ! Merci !")],
   egg: [tx("Un œuf ! Qu’est-ce qui va en sortir ?"), tx("Tiens, un œuf…")],
   bag: [tx("Mon sac déborde !"), tx("Plus de place dans le sac…"), tx("Il faudrait vider le sac !")],
@@ -286,7 +287,8 @@ export class StripRenderer {
     g.on("graphFull", () => this.say(SPEECH.graphFull, true));
     g.on("ascend", () => setTimeout(() => this.say(SPEECH.ascend, true), 1500)); // (it. 1038) après le bandeau
     // (it. 3597) le familier se réjouit des grands moments, rares (pas les niveaux : très fréquents en partie avancée) : trois petits bonds
-    for (const ev of ["jackpot", "chest", "nuggetCaught", "killStep", "hitRecord", "bestiaryTier", "forgeMax", "petLevel", "powerNew", "guildRank", "codexSlot", "surge"])
+    // (it. 3737) aussi un monstre chatoyant vaincu et un record de coup démesuré
+    for (const ev of ["jackpot", "chest", "nuggetCaught", "killStep", "hitRecord", "bestiaryTier", "forgeMax", "petLevel", "powerNew", "guildRank", "codexSlot", "surge", "shimmer", "overkillRecord"])
       g.on(ev, () => { this.petJoy = g.R.time; });
     g.on("classUnlock", () => this.say(SPEECH.freed, true));
     g.on("egg", () => this.say(SPEECH.egg));
@@ -450,7 +452,7 @@ export class StripRenderer {
     g.on("mirrorHit", ({ dmg }) => { this.flash = Math.max(this.flash, 0.08); this.float(this.heroX + 16, 44, "-" + fmt(Math.round(dmg)), "#e0d8ff", false, true); });
     g.on("kill", ({ mon }) => { if (mon && mon.affix === "fugitive") this.float(this.monX() + 14, 40, tx("Attrapé !"), "#7fe0ff", true); }); // (it. 3608) Fugitif vaincu à temps
     // (it. 3686) monstre chatoyant : annoncé quand il entre au combat
-    g.on("spawn", (m) => { if (m && m.shimmer) this.float(this.monX() + 14, 36, "✦ " + tx("Chatoyant !"), SHIMMER_GOLD, true); });
+    g.on("spawn", (m) => { if (m && m.shimmer) { this.float(this.monX() + 14, 36, "✦ " + tx("Chatoyant !"), SHIMMER_GOLD, true); this.say(SPEECH.shimmer); } }); // (it. 3737) le héros le remarque
     g.on("fleeSoon", () => this.float(this.monX() + 14, 40, tx("Il va filer !"), "#7fe0ff", true)); // (it. 3605) Fugitif : 5 s avant sa fuite
     g.on("flee", ({ mon }) => {
       this.float(this.monX() + 14, 40, tx("Il s’enfuit !"), "#ffd34d", true);

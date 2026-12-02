@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3737) Le héros remarque un monstre chatoyant (réplique non forcée : « Ça brille là-bas… un chatoyant ! », « Celui-là vaut de l’or ! ») ;
+  le familier se réjouit aussi d'un chatoyant vaincu et d'un record de coup démesuré ; 10 langues. Bulle vérifiée par mise en scène (affichée,
+  texte allemand) ; la capture de dev-data la montre sous le conseil « sac plein ». npm test 482, autotest 351/351.
 - 2026-12-02 (it. 3736) Sortie 0.1.17 : liste des nouveautés revue (docs/release-0117.json) : l'Aurore chatoyante (272·0) et les quêtes plus rapides
   (270·0) remplacent « quêtes plus justes » et le succès Démolisseur ; les 10 textes français sont des clés existantes (vérifié), 10 langues. Jeu inchangé.
 - 2026-12-02 (it. 3735) « Quoi de neuf » 272 (Aurore chatoyante ; compteurs des Statistiques), 10 langues. lang-overflow all : aucun défaut ;

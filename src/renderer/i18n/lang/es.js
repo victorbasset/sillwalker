@@ -2698,5 +2698,7 @@ export default {
   3823: "¡Todo brilla! ¡Abre bien los ojos!",
   3824: "{n} monstruo tornasolado vencido|{n} monstruos tornasolados vencidos",
   3825: "Nuevo evento raro, la «Aurora tornasolada»: durante 30 segundos, uno de cada diez monstruos es tornasolado.",
-  3826: "Estadísticas: se cuentan los monstruos tornasolados vencidos, los cofres dorados y los hallazgos de expedición."
+  3826: "Estadísticas: se cuentan los monstruos tornasolados vencidos, los cofres dorados y los hallazgos de expedición.",
+  3827: "Algo brilla por allí… ¡un tornasolado!",
+  3828: "¡Ese vale su peso en oro!"
 };

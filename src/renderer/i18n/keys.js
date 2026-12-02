@@ -3828,5 +3828,7 @@ export const KEYS = [
   "Tout scintille ! Ouvre l’œil !",
   "{n} monstre chatoyant vaincu|{n} monstres chatoyants vaincus",
   "Nouvel événement rare, l’« Aurore chatoyante » : pendant 30 secondes, un monstre sur dix est chatoyant.",
-  "Statistiques : monstres chatoyants vaincus, coffres dorés et trouvailles d’expédition comptés."
+  "Statistiques : monstres chatoyants vaincus, coffres dorés et trouvailles d’expédition comptés.",
+  "Ça brille là-bas… un chatoyant !",
+  "Celui-là vaut de l’or !"
 ];
