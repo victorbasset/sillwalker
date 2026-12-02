@@ -2741,5 +2741,7 @@ export default {
   3866: "Ten more zones, one more chest!",
   3867: "🎁 in the zone badge: every new zone record that is a multiple of 10 gives you a treasure chest!",
   3868: "Record critical streak: ×{0}!",
-  3869: "Best streak of critical hits in a row"
+  3869: "Best streak of critical hits in a row",
+  3870: "Critical streaks: critical hits in a row are counted; every new record (3, 5, 10, 20, 50…) is celebrated, and your best streak is in the Statistics.",
+  3871: "The zone badge announces the next record bonus (🎁) as it gets close, and the hero cheers every chest won this way."
 };

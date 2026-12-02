@@ -2741,5 +2741,7 @@ export default {
   3866: "Dziesięć stref więcej, jedna skrzynia więcej!",
   3867: "🎁 przy numerze strefy: każdy nowy rekord strefy będący wielokrotnością 10 daje ci skrzynię ze skarbem!",
   3868: "Rekordowa seria trafień krytycznych: ×{0}!",
-  3869: "Najdłuższa seria trafień krytycznych z rzędu"
+  3869: "Najdłuższa seria trafień krytycznych z rzędu",
+  3870: "Serie trafień krytycznych: liczone są trafienia krytyczne z rzędu; każdy nowy rekord (3, 5, 10, 20, 50…) jest świętowany, a najlepsza seria trafia do Statystyk.",
+  3871: "Numer strefy zapowiada następną premię za rekord (🎁), gdy jest blisko, a bohater cieszy się z każdej tak zdobytej skrzyni."
 };

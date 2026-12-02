@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3815) « Quoi de neuf » 281 (série de critiques ; 🎁 de la pastille de zone et répliques), 10 langues. L'autotest a échoué une fois
+  (« mode mini : moment marquant (record) ») : la copie sans série fêtait ×3 dans les premières secondes et le moment du contrôle attendait dans la
+  file ; contrôle rendu indépendant (file vidée). Même cause côté joueur : une sauvegarde d'avant la série, à 90 % de critiques, franchissait
+  3, 5, 10 et 20 en quelques secondes : annonces de la série espacées d'au moins 15 s (record toujours retenu ; test). lang-overflow all : aucun défaut ;
+  npm test 488, autotest 351/351.
 - 2026-12-02 (it. 3814) Série de critiques (sensation de combat) : critiques tirés au hasard d'affilée (ni Iaijutsu ni Œil du faucon), meilleure série dans
   S.stats.critChain ; un record fêté aux paliers CRIT_CHAIN_STEPS (3, 5, 10, 20, 50, 100, 200, 500) : bannière « ⚡ Série de critiques record : ×N ! »,
   moment du mode mini, son, joie du familier ; Statistiques : « Coups critiques … · ⚡×N » (bulle). Mesure 12 h : série record ×18 (samouraï) à

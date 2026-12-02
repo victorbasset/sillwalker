@@ -2741,5 +2741,7 @@ export default {
   3866: "Zehn Zonen mehr, eine Truhe mehr!",
   3867: "🎁 im Zonenschild: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, schenkt dir eine Schatztruhe!",
   3868: "Rekord-Kritserie: ×{0}!",
-  3869: "Längste Serie kritischer Treffer in Folge"
+  3869: "Längste Serie kritischer Treffer in Folge",
+  3870: "Kritserien: Kritische Treffer in Folge werden gezählt; jeder neue Rekord (3, 5, 10, 20, 50…) wird gefeiert, deine beste Serie steht in der Statistik.",
+  3871: "Das Zonenschild kündigt die nächste Rekordprämie (🎁) an, wenn sie näher rückt, und der Held freut sich über jede so gewonnene Truhe."
 };

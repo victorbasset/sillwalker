@@ -1222,8 +1222,12 @@ test("série de critiques (it. 3814) : record retenu, fêté aux paliers seuleme
   assert.equal(g.S.stats.critChain, 4, "meilleure série : 4");
   assert.deepEqual(seen, [3], "fêtée à 3 (palier), pas à 4 ni à la série suivante de 3 (pas un record)");
   assert.equal(g.R.critChain, 3, "série en cours");
-  for (let i = 0; i < 10; i++) g.critChainStep(true);
-  assert.deepEqual(seen, [3, 5, 10], "paliers 5 et 10 franchis par la série en cours (13)");
+  g.critChainStep(true); g.critChainStep(true);
+  assert.deepEqual(seen, [3], "palier 5 franchi moins de 15 s après l'annonce précédente : record retenu, pas d'annonce (it. 3815)");
+  assert.equal(g.S.stats.critChain, 5);
+  g.R.time += 20;
+  for (let i = 0; i < 8; i++) g.critChainStep(true);
+  assert.deepEqual(seen, [3, 10], "palier 10 annoncé 20 s plus tard");
   assert.equal(g.S.stats.critChain, 13);
 });
 

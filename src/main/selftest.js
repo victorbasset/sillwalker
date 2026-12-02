@@ -189,7 +189,9 @@ async function runSelfTest(strip) {
   await sleep(300);
   const miniTip = await js("(document.querySelector('#mini .mini-info') || {}).title || ''");
   check("mode mini : bulle d'aide (prochain déblocage, agrandir)", miniTip.split("\n").length >= 2, JSON.stringify(miniTip));
-  await js("window.__game.emit('zoneUp', { zone: 99, record: true })");
+  // (it. 3815) file des moments vidée d'abord : un record de série de critiques (it. 3814, ×3 dès les premières secondes d'une copie sans série)
+  // occupait le mode mini 2 s et ce moment attendait dans la file
+  await js("(() => { const M = window.__mini; if (M) { M.momentQ = []; M.momentAt = 0; clearTimeout(M.momentNext); } window.__game.emit('zoneUp', { zone: 99, record: true }); })()");
   await sleep(200);
   check("mode mini : moment marquant (record) affiché", await js("document.querySelector('#mini').classList.contains('moment') && !document.querySelector('#mini .minimoment').hidden && document.querySelector('#mini .minimoment').textContent.includes('99')"));
   if (process.env.SELFTEST_SHOT4) require("fs").writeFileSync(process.env.SELFTEST_SHOT4, (await wc.capturePage()).toPNG());

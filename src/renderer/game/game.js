@@ -1149,7 +1149,12 @@ export class Game {
     const R = this.R, st = this.S.stats;
     if (!natural) { R.critChain = 0; return; }
     R.critChain = (R.critChain || 0) + 1;
-    if (R.critChain > (+st.critChain || 0)) { st.critChain = R.critChain; if (CRIT_CHAIN_STEPS.includes(R.critChain)) this.emit("critChain", { n: R.critChain }); }
+    // (it. 3815) annonces espacées d'au moins 15 s : une sauvegarde d'avant la série (aucun record) avec 90 % de critiques franchissait
+    // 3, 5, 10 et 20 en quelques secondes (quatre bannières d'affilée) ; le record est toujours retenu
+    if (R.critChain > (+st.critChain || 0)) {
+      st.critChain = R.critChain;
+      if (CRIT_CHAIN_STEPS.includes(R.critChain) && R.time - (R.critChainT ?? -1e9) >= 15) { R.critChainT = R.time; this.emit("critChain", { n: R.critChain }); }
+    }
   }
 
   drinkPotion(hs) {
