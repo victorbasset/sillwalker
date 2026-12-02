@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3707) Sortie 0.1.17, préparation : couverture régénérée (« Overwhelming blows | Golden chests | Shimmering monsters | A corsair's set »),
+  titre provisoire du devlog avec les monstres chatoyants. Jeu inchangé.
 - 2026-12-02 (it. 3706) Après les chatoyants (file, absence) et la trouvaille : FUZZ_DAYMOD=all fuzz.mjs 30 : 600 parties, 0 bloquée ; stall-check : 120,
   0 figée. Jeu inchangé.
 - 2026-12-02 (it. 3705) Mode mini, chatoyant : VÉRIFIÉ en capture (contour doré autour du contour sombre ; mise en scène qui remplace makeMonster, attendre

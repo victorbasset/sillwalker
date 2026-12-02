@@ -7,7 +7,7 @@ RELIRE LE TITRE ET LES TAGS et retirer cette mention (itch-push.sh refuse de par
 
 ## Publication sur itch.io
 
-- **Titre :** Sillwalker 0.1.17 – overwhelming blows, golden chests and a corsair's fortune
+- **Titre :** Sillwalker 0.1.17 – overwhelming blows, golden chests and shimmering monsters
 - **Image de couverture :** steam/itch/cover-0.1.17.png (1920 × 1080 ; `ONLY=update-0.1.17 electron scripts/steam-capsules/make.js <dossier>`)
 - **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
   cozy game, gamedev
@@ -19,7 +19,7 @@ RELIRE LE TITRE ET LES TAGS et retirer cette mention (itch-push.sh refuse de par
 
 ## Français
 
-**Titre :** Sillwalker 0.1.17 : coups démesurés, coffres dorés et fortune du corsaire
+**Titre :** Sillwalker 0.1.17 : coups démesurés, coffres dorés et monstres chatoyants
 
 Éditions parues depuis la 0.1.16 (nuit du 1er au 2 décembre, it. 3650-3672) :
 - 259·0 coup démesuré (« Pulvérisé ! » à 10 fois les PV, « Anéanti ! » à 100 fois, le monstre projeté) ; 259·1 succès Démolisseur et compteurs.
@@ -39,4 +39,4 @@ avec les éditions du 2 décembre.
 
 Liste prête (it. 3692) : docs/release-0117.json (éditions 259·0, 260·0, 261·0, 263·0, 262·0, 265·0, 264·0, 260·1, 260·2, 259·1 ; 10 langues).
 
-Couverture (make.js, entrée update-0.1.17) : tags proposés « Overwhelming blows|Golden chests|A corsair's set|Fairer quests ».
+Couverture (make.js, entrée update-0.1.17) : tags « Overwhelming blows|Golden chests|Shimmering monsters|A corsair's set » (it. 3707).
