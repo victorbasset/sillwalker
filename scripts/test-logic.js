@@ -1228,6 +1228,19 @@ test("quête série de critiques (it. 3823) : objectif selon le taux, progressio
   assert.ok(g.S.quests.slots[0].progress >= 5, "série de 5 : objectif atteint");
 });
 
+test("Lame en cascade (it. 3832) : un critique gagne 3 % par critique déjà enchaîné, 10 au plus", () => {
+  assert.ok(POWER_INDEX.p_cascade && POWER_INDEX.p_cascade.eff.chainCrit === 3);
+  const g = new Game(freshState()); const it = g.newItem(4); it.power = "p_cascade"; g.S.equip[it.slot] = it; g.invalidateStats();
+  const hs = g.stats(); assert.equal(hs.chainCrit, 3);
+  const hit = (chain) => { const m = Object.assign(g.makeMonster(false), { hp: 1e15, max: 1e15, mech: null, affix: null, shell: 0, phaseT: 0, dodgeT: 0 });
+    g.R.critChain = chain; g.R.events.hawkeye = 30; g.R.eclipse = 0; let d = 0; const h = ({ dmg }) => { d = dmg; };
+    g.on("heroAttack", h); g.heroStrike(m, { ...hs, iai: 0, combo: 0, execute: 0, firstStrike: 0, bossDmg: 0, poison: 0, burn: 0, lifesteal: 0 }, false, false); return d; };
+  const avg = (c) => { let t = 0; for (let i = 0; i < 300; i++) t += hit(c); return t / 300; }; // ±10 % d'un coup à l'autre
+  const base = avg(0), ten = avg(10), twenty = avg(20);
+  assert.ok(ten / base > 1.2 && ten / base < 1.4, "10 enchaînés : ≈ +30 % (" + (ten / base).toFixed(2) + ")");
+  assert.ok(twenty / base < 1.4, "plafonné à 10 (" + (twenty / base).toFixed(2) + ")");
+});
+
 test("série de critiques (it. 3814) : record retenu, fêté aux paliers seulement, remis à zéro par un coup ordinaire", () => {
   const g = new Game(freshState()); const seen = []; g.on("critChain", ({ n }) => seen.push(n));
   for (const c of [true, true, false, true, true, true, true, false, true, true, true]) g.critChainStep(c);

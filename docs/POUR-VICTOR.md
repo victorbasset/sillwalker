@@ -12,6 +12,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   Annoncée par la pastille de zone (« 🎁 zone 60 » quand elle approche), le mode mini et le héros (it. 3805-3813).
 - Série de critiques : les critiques d'affilée sont comptés ; records fêtés aux paliers 3, 5, 10, 20, 50… (au plus une annonce par 15 s),
   meilleure série dans les Statistiques (it. 3814-3817).
+- 35e pouvoir légendaire, la Lame en cascade : +3 % de dégâts par critique d'affilée (10 au plus), +5 % de critiques (it. 3832).
 - Brouillon du devlog : docs/devlog-0.1.18.md (it. 3818).
 - Reste à voir : débordement intermittent des Panoplies (fr 1920, vu une fois, non reproduit).
 

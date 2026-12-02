@@ -40,6 +40,8 @@ export const POWERS = [
   { id: "p_anvil",   name: "Marteau du maître",  eff: { preforge: 25, atkPct: 10 } },
   // (it. 3782) monstres chatoyants (un sur 400, collection du Bestiaire : +2 % d'or par espèce) deux fois plus fréquents
   { id: "p_prism",   name: "Prisme chatoyant",   eff: { shimmer: 100, gold: 10 } },
+  // (it. 3832) série de critiques (it. 3814) : chaque critique d'affilée renforce les critiques suivants (+3 %, 10 au plus : +30 %)
+  { id: "p_cascade", name: "Lame en cascade",    eff: { chainCrit: 3, crit: 5 } },
 ];
 export const POWER_INDEX = Object.fromEntries(POWERS.map((p) => [p.id, p]));
 

@@ -46,6 +46,7 @@ export const EFFECTS = {
   events:      { label: "événements rares", unit: "%" }, // (it. 1485) le Grillon
   lavish:      { label: "de chances en plus qu’une élite soit un Prodigue", unit: "%" }, // (it. 3534) Corne du Prodigue
   shimmer:     { label: "de chances en plus de croiser un monstre chatoyant", unit: "%" }, // (it. 3782) Prisme chatoyant
+  chainCrit:   { label: "de dégâts par critique d’affilée (10 critiques max)", unit: "%" }, // (it. 3832) Lame en cascade
   preforge:    { label: "de chances qu’un objet trouvé arrive forgé d’un cran", unit: "%" }, // (it. 3584) Marteau du maître
   surge:       { label: "de délai en plus pour prolonger un déferlement", unit: "%" }, // (it. 3502) Sablier du torrent
   purity:      { label: "de résistance à la Malédiction et au venin des boss (durée réduite)", unit: "%" },

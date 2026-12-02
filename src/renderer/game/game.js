@@ -1111,6 +1111,8 @@ export class Game {
     const crit = iai || (this.R.events.hawkeye || 0) > 0 || rand() < hs.crit / 100; // Œil du faucon : critiques garantis
     let dmg = hs.atk * rnd(0.9, 1.1) * (crit ? this.critMul(m, hs) : 1);
     if (iai) dmg *= 1 + hs.iai / 100;
+    // (it. 3832) Lame en cascade : un critique gagne +chainCrit % par critique déjà enchaîné (10 au plus)
+    if (crit && hs.chainCrit > 0) dmg *= 1 + hs.chainCrit / 100 * Math.min(this.R.critChain || 0, 10);
     if (m.boss) dmg *= 1 + hs.bossDmg / 100;
     if (hs.execute > 0 && m.hp < m.max * 0.3) dmg *= 1 + hs.execute / 100;
     if (first && hs.firstStrike > 0) dmg *= 1 + hs.firstStrike;

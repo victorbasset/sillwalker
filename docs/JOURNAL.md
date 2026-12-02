@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3832) 35e pouvoir légendaire, la « Lame en cascade » (p_cascade : chainCrit 3 = +3 % de dégâts d'un critique par critique déjà enchaîné,
+  10 au plus ; crit +5) ; effet chainCrit (talents.js, rules.js plafonné à 10, game.js heroStrike). La série de critiques compte enfin en combat.
+  Test (moyennes sur 300 coups : ×1,2-1,4 à 10 enchaînés, plafonné) ; README, Pour Victor ; 10 langues. lang-overflow all : aucun défaut ;
+  npm test 490, autotest 351/351.
 - 2026-12-02 (it. 3831) REVUE GÉNÉRALE (nombres « ⚡N » de la série, it. 3828) : partie d'une semaine à 1280 px, hud-probe « HPROBE 0 / 235 », float-probe
   « nombres 148 · sur bulle/boss 0 · paires 8 » (repères B 0-1, P 5-18). Bilan de la soirée (it. 3812-3830) : prime de record dans la pastille et son
   astuce ; série de critiques (paliers fêtés, Statistiques, répliques, compte sur les nombres, succès Déluge critique, quête et sa bulle), défaut du
