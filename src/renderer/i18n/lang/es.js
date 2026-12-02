@@ -2716,5 +2716,7 @@ export default {
   3841: "El Gran intendente señala los hallazgos de las expediciones que recoge.",
   3842: "Haz clic para volver a ver todo el Bestiario.",
   3843: "Haz clic para mostrar solo las especies tornasoladas.",
-  3844: "¡Tornasolado inédito!"
+  3844: "¡Tornasolado inédito!",
+  3845: "Bestiario: un clic en el contador de tornasolados muestra solo tu colección.",
+  3846: "Un tornasolado de una especie que falta en tu colección se anuncia «¡Tornasolado inédito!»."
 };

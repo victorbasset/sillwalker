@@ -2716,5 +2716,7 @@ export default {
   3841: "Wielki zarządca zgłasza znaleziska z wypraw, które odbiera.",
   3842: "Kliknij, aby znów zobaczyć cały Bestiariusz.",
   3843: "Kliknij, aby pokazać tylko lśniące gatunki.",
-  3844: "Nowy lśniący gatunek!"
+  3844: "Nowy lśniący gatunek!",
+  3845: "Bestiariusz: kliknięcie licznika lśniących pokazuje tylko twoją kolekcję.",
+  3846: "Lśniący potwór z gatunku, którego brakuje w twojej kolekcji, zapowiada się: „Nowy lśniący gatunek!”."
 };

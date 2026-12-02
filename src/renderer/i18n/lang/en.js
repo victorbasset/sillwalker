@@ -2716,5 +2716,7 @@ export default {
   3841: "The Grand Steward reports the lucky finds of the expeditions it collects.",
   3842: "Click to see the whole Bestiary again.",
   3843: "Click to show only the shimmering species.",
-  3844: "New shimmering species!"
+  3844: "New shimmering species!",
+  3845: "Bestiary: a click on the shimmering counter shows only your collection.",
+  3846: "A shimmering monster of a species missing from your collection announces itself “New shimmering species!”."
 };

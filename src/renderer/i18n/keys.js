@@ -3846,5 +3846,7 @@ export const KEYS = [
   "Le Grand intendant signale les trouvailles des expéditions qu’il récupère.",
   "Clique pour revoir tout le Bestiaire.",
   "Clique pour ne montrer que les espèces chatoyantes.",
-  "Chatoyant inédit !"
+  "Chatoyant inédit !",
+  "Bestiaire : un clic sur le compteur des chatoyants ne montre que ta collection.",
+  "Un chatoyant d’une espèce qui manque à ta collection s’annonce « Chatoyant inédit ! »."
 ];

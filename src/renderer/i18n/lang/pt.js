@@ -2716,5 +2716,7 @@ export default {
   3841: "O Grande intendente aponta os achados das expedições que recolhe.",
   3842: "Clique para rever todo o Bestiário.",
   3843: "Clique para mostrar só as espécies cintilantes.",
-  3844: "Cintilante inédito!"
+  3844: "Cintilante inédito!",
+  3845: "Bestiário: um clique no contador de cintilantes mostra só a sua coleção.",
+  3846: "Um cintilante de uma espécie que falta na sua coleção se anuncia “Cintilante inédito!”."
 };

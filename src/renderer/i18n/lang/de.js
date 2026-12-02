@@ -2716,5 +2716,7 @@ export default {
   3841: "Der Große Verwalter meldet die Funde der Expeditionen, die er einsammelt.",
   3842: "Klicke, um wieder das ganze Bestiarium zu sehen.",
   3843: "Klicke, um nur die schimmernden Arten zu zeigen.",
-  3844: "Neue schimmernde Art!"
+  3844: "Neue schimmernde Art!",
+  3845: "Bestiarium: Ein Klick auf den Zähler der Schimmernden zeigt nur deine Sammlung.",
+  3846: "Ein schimmerndes Monster einer Art, die dir noch fehlt, kündigt sich mit „Neue schimmernde Art!“ an."
 };

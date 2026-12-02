@@ -40,6 +40,7 @@ RELIRE LE TITRE ET LES TAGS et retirer cette mention (itch-push.sh refuse de par
 - 273·0 collection des chatoyants : +2 % d'or par espèce ; 273·1 le héros les remarque, le familier s'en réjouit.
 - 274·0 cible de quête annoncée ; 274·1 succès Prisme vivant.
 - 275·0 aurore dans le ciel ; 275·1 son de la cible ; 275·2 trouvailles du Grand intendant.
+- 276·0 filtre de la collection (Bestiaire) ; 276·1 « Chatoyant inédit ! ».
 
 Proposition de sélection (≤ 10 lignes) : 1 coup démesuré (259·0), 2 multiplicateur et record (260·0), 3 coffre doré (261·0, avec 263·0 : premier coffre doré et garantie), 4 panoplie du
 corsaire (262·0), 5 quête Pulvériser (260·1), 6 quêtes plus justes (260·2) ; succès (Démolisseur, Trésor doré) dans l'accroche. Compléter
