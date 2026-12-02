@@ -53,6 +53,7 @@ import { makeQuest } from "../src/renderer/game/quests.js";
 import * as M_skilltree_js from "../src/renderer/game/skilltree.js";
 import { nextHint, markHint } from "../src/renderer/ui/hints.js";
 import { fmt as fmtN, fmtShort as fmtS, fmtFull as fmtFullF, durText, unit as unitF, countdown, eventHudText } from "../src/renderer/game/format.js";
+import { EXPEDITION_FIND } from "../src/renderer/game/pets.js";
 import { Game, journeyZoneStep, OVERKILL } from "../src/renderer/game/game.js";
 import { PACK_ARTS as PACK_ARTS1904 } from "../src/renderer/game/game.js";
 import { bossHpFactor as bossHpFactor2058 } from "../src/renderer/game/story.js";
@@ -2889,6 +2890,20 @@ test("expéditions : « Emmener » rappelle un familier en route, sans butin (de
   // expédition déjà terminée : le butin est récupéré, rien n'est perdu
   g.S.pets.exp.owl = { kind: "short", start: now - 9e6, end: now - 1000 };
   assert.ok(g.setPet("owl", true)); assert.equal(g.S.pets.active, "owl"); assert.ok(g.S.gold > gold0, "butin récupéré");
+});
+
+test("trouvaille d'expédition (it. 3682) : quatre fois l'or et un coffre", () => {
+  const run = (chance) => {
+    const keep = EXPEDITION_FIND.chance; EXPEDITION_FIND.chance = chance;
+    try {
+      const g = new Game(freshState()); g.S.autoSell = {}; g.S.pets.owned = { cat: { lvl: 1, xp: 0 }, fox: { lvl: 1, xp: 0 } }; g.S.pets.active = "cat";
+      g.S.pets.exp = { fox: { kind: "short", start: 0, end: 1000 } }; const c0 = g.S.stats.chests || 0; const r = g.claimExpedition("fox", 2000);
+      return { gold: r.gold, find: r.find, chests: (g.S.stats.chests || 0) - c0, finds: +g.S.stats.petFinds || 0 };
+    } finally { EXPEDITION_FIND.chance = keep; }
+  };
+  const a = run(0), b = run(1);
+  assert.equal(a.find, false); assert.equal(a.chests, 0); assert.equal(b.find, true); assert.equal(b.chests, 1, "un coffre"); assert.equal(b.finds, 1);
+  assert.ok(Math.abs(b.gold / a.gold - EXPEDITION_FIND.gold) < 0.01, "quatre fois l'or : " + b.gold / a.gold);
 });
 
 test("expéditions des familiers", () => {

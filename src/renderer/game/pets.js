@@ -68,6 +68,8 @@ export function rollPet(rand) {
  */
 /** (it. 3346) Durée d'une expédition en minutes (Jour des voyages : deux fois plus courte). */
 export const expeditionMin = (S, ex) => ex.min * ((S && activeDayMod(S)?.expedition) || 1);
+/** (it. 3682) Trouvaille : une expédition sur 12 revient avec quatre fois l'or et un coffre au trésor (qui peut être doré). */
+export const EXPEDITION_FIND = { chance: 1 / 12, gold: 4 };
 export const EXPEDITIONS = {
   short: { name: "Balade",            min: 30,  gold: 40,  xp: 40,  egg: 0.04, item: 0.25, minRarity: 1 },
   long:  { name: "Voyage",            min: 120, gold: 200, xp: 160, egg: 0.12, item: 0.6,  minRarity: 2 },

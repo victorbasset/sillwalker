@@ -2661,5 +2661,8 @@ export default {
   3786: "Nuevo logro, «Tesoro dorado (un cofre dorado)».",
   3787: "Cofre dorado garantizado",
   3788: "≤ {n} cofre|≤ {n} cofres",
-  3789: "Cofres dorados: el primer cofre de una partida siempre es dorado, y luego un cofre dorado está garantizado como mucho en el 25.º cofre (la cuenta está en las Estadísticas)."
+  3789: "Cofres dorados: el primer cofre de una partida siempre es dorado, y luego un cofre dorado está garantizado como mucho en el 25.º cofre (la cuenta está en las Estadísticas).",
+  3790: "{0} desenterró un tesoro por el camino: ¡cuatro veces el oro y un cofre!",
+  3791: "¡Hallazgo! {0} trae un tesoro: +{1} de oro",
+  3792: "{0} desenterró un tesoro por el camino"
 };

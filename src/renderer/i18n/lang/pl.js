@@ -2661,5 +2661,8 @@ export default {
   3786: "Nowe osiągnięcie, „Złoty skarb (złota skrzynia)”.",
   3787: "Złota skrzynia gwarantowana",
   3788: "≤ {n} skrzynia|≤ {n} skrzynie|≤ {n} skrzyń",
-  3789: "Złote skrzynie: pierwsza skrzynia w grze jest zawsze złota, a potem złota skrzynia jest gwarantowana najpóźniej przy 25. skrzyni (odliczanie jest w Statystykach)."
+  3789: "Złote skrzynie: pierwsza skrzynia w grze jest zawsze złota, a potem złota skrzynia jest gwarantowana najpóźniej przy 25. skrzyni (odliczanie jest w Statystykach).",
+  3790: "{0} znajduje po drodze skarb: czterokrotne złoto i skrzynia!",
+  3791: "Znalezisko! {0} przynosi skarb: +{1} złota",
+  3792: "{0} znajduje po drodze skarb"
 };

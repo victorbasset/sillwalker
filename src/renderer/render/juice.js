@@ -252,8 +252,10 @@ export class Juice {
     // (it. 3622) retour d'expédition d'un familier : bannière et pièces (une toutes les 2 s : le Nid douillet en ramène plusieurs d'un coup)
     g.on("expedition", (o) => {
       if (!o || !o.pet) return;
-      const now = performance.now(); if (now - (this.expBannerT || 0) < 2000) return; this.expBannerT = now;
-      this.banner(`🐾 ${tx("{0} revient d’expédition : +{1} or !", { 0: o.pet.name, 1: fmt(o.gold) })}`, "#f0c987", this.s.heroX + 70, false);
+      const now = performance.now(); if (!o.find && now - (this.expBannerT || 0) < 2000) return; this.expBannerT = now;
+      // (it. 3682) trouvaille : une bannière à part, en grand
+      if (o.find) this.banner(`🐾 ${tx("Trouvaille ! {0} rapporte un trésor : +{1} or", { 0: o.pet.name, 1: fmt(o.gold) })}`, "#ffe27a", this.s.heroX + 70, true, this.s.heroX + 6); // le coffre suit : finie avant sa pluie de pièces
+      else this.banner(`🐾 ${tx("{0} revient d’expédition : +{1} or !", { 0: o.pet.name, 1: fmt(o.gold) })}`, "#f0c987", this.s.heroX + 70, false);
       this.coins(this.s.heroX + 18, this.ground() - 20, 10, false);
     });
     // (it. 3579) objet forgé au maximum (+10)
@@ -769,7 +771,7 @@ export class Juice {
       node.style.opacity = p.t > 2.6 ? String(Math.max(0, 1 - (p.t - 2.6) / 0.4)) : "";
       return p.t < 3;
     });
-    this.banner(golden ? `✦ ${tx("Coffre doré ! +{0} or", { 0: fmt(gold) })}` : `${tx("Coffre au trésor ! +{0} or", { 0: fmt(gold) })}`, golden ? "#ffe27a" : "#ffd34d", x, true, golden ? x - 40 : null); // doré : finie avant la pluie de pièces, qui masquait le montant
+    this.banner(golden ? `✦ ${tx("Coffre doré ! +{0} or", { 0: fmt(gold) })}` : `${tx("Coffre au trésor ! +{0} or", { 0: fmt(gold) })}`, golden ? "#ffe27a" : "#ffd34d", x, true, x - 40); // finie avant la pluie de pièces, qui masquait le montant (doré, it. 3664 ; tous les coffres, it. 3682)
   }
 
   /* ---------- Étoile filante (cliquable) ---------- */

@@ -2661,5 +2661,8 @@ export default {
   3786: "Neuer Erfolg, „Goldschatz (eine goldene Truhe)“.",
   3787: "Goldene Truhe garantiert",
   3788: "≤ {n} Truhe|≤ {n} Truhen",
-  3789: "Goldene Truhen: Die allererste Truhe einer Partie ist immer golden, danach ist spätestens die 25. Truhe golden (der Countdown steht in der Statistik)."
+  3789: "Goldene Truhen: Die allererste Truhe einer Partie ist immer golden, danach ist spätestens die 25. Truhe golden (der Countdown steht in der Statistik).",
+  3790: "{0} hat unterwegs einen Schatz aufgestöbert: vierfaches Gold und eine Truhe!",
+  3791: "Fund! {0} bringt einen Schatz mit: +{1} Gold",
+  3792: "{0} hat unterwegs einen Schatz aufgestöbert"
 };

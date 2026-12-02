@@ -3791,5 +3791,8 @@ export const KEYS = [
   "Nouveau succès, « Trésor doré (un coffre doré) ».",
   "Coffre doré garanti",
   "≤ {n} coffre|≤ {n} coffres",
-  "Coffres dorés : le tout premier coffre d’une partie est toujours doré, puis un coffre doré est garanti au plus tard au 25e coffre (l’échéance est dans les Statistiques)."
+  "Coffres dorés : le tout premier coffre d’une partie est toujours doré, puis un coffre doré est garanti au plus tard au 25e coffre (l’échéance est dans les Statistiques).",
+  "{0} a déniché un trésor en chemin : quatre fois l’or et un coffre !",
+  "Trouvaille ! {0} rapporte un trésor : +{1} or",
+  "{0} a déniché un trésor en chemin"
 ];

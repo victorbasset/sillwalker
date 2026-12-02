@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3682) Trouvaille d'expédition (pets.js EXPEDITION_FIND) : une expédition sur 12 revient avec quatre fois l'or et un coffre au trésor
+  (qui peut être doré) ; grande bannière « Trouvaille ! », ligne de journal classée (log.js), stats.petFinds. Un test (« pas une ligne par familier »)
+  a montré que la récolte groupée du Grand intendant affichait la ligne du coffre : openChest({ quiet }). Capture fr et pl à 1280 px : la pluie de
+  pièces masquait la fin des montants, AUSSI pour les coffres ordinaires (défaut ancien) → bannière du coffre toujours finie avant les pièces,
+  trouvaille aussi (endBefore). Test ; 10 langues. npm test 474, autotest 351/351.
 - 2026-12-02 (it. 3681) REVUE GÉNÉRALE : perf:linux bande 19,3 %, panneau 18,6 %, mini 5,3 %, icône 0,5 % (stables). Captures : Statistiques en thème clair
   et en allemand à 1366 px (« Goldene Truhe garantiert ≤ 6 Truhen » dans Wahrscheinlichkeiten, « Goldene Truhen 4 ») ; mode mini, moment du coffre
   doré. Équilibre revu à l'it. 3671. Jeu inchangé.

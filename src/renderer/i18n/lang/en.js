@@ -2661,5 +2661,8 @@ export default {
   3786: "New achievement, “Golden Hoard (a golden chest)”.",
   3787: "Golden chest guaranteed",
   3788: "≤ {n} chest|≤ {n} chests",
-  3789: "Golden chests: the very first chest of a game is always golden, then a golden chest is guaranteed by the 25th chest at the latest (the countdown is in the Statistics)."
+  3789: "Golden chests: the very first chest of a game is always golden, then a golden chest is guaranteed by the 25th chest at the latest (the countdown is in the Statistics).",
+  3790: "{0} dug up a treasure on the way: four times the gold and a chest!",
+  3791: "Lucky find! {0} brings back a treasure: +{1} gold",
+  3792: "{0} dug up a treasure on the way"
 };
