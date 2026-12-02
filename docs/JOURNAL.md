@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3851) REVUE GÉNÉRALE, jour de la sortie 0.1.18 : balance.mjs 12 v0.1.17 : 63,9 → 64,4 (+0,5, dans le bruit) avec tout ce que la
+  version ajoute (prime de record, série de critiques, Lame en cascade, quête). Aucun réglage aujourd'hui (jour de sortie). Jeu inchangé.
 - 2026-12-02 (it. 3850) fuzz FUZZ_DAYMOD=all (30 graines) après les changements de la soirée : « 600 parties, 0 bloquées ». Jeu inchangé.
 - 2026-12-02 (it. 3849) Contrôle de la pastille (it. 3848) validé à l'envers : sans « ✨ » dans strip.js (modification temporaire, restaurée), l'autotest
   échoue (« manque : Zone 98 … 🎁 zone 100 », 351/352). Jeu inchangé.
