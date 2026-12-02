@@ -10,7 +10,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 ## Version 0.1.17 (envoyée le 02/12 vers 17 h 17, it. 3793, devlog https://victor-basset.itch.io/sillwalker/devlog/1825836)
 
-- Fichiers dans Médias/dist-itch (SHA256-0.1.17.txt) ; les trois canaux itch.io en 0.1.17 (traitement en cours à l'envoi).
+- Fichiers dans Médias/dist-itch (SHA256-0.1.17.txt) ; les trois canaux itch.io en 0.1.17 (traités, vérifié à 17 h 20 par butler status).
 
 - Combat : coup démesuré (« Pulvérisé ! » à 10 fois les PV max, « Anéanti ! » à 100 fois : le monstre est projeté, avec son choc) ;
   86e succès, Démolisseur (1 000 monstres pulvérisés) ; record du plus gros coup fêté ; 28e sorte de quête (pulvériser N monstres).
