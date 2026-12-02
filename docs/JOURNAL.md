@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3771) REVUE GÉNÉRALE : perf:linux (copie neuve de dev-data) bande 19,4 %, panneau 18,7 %, mini 5,2 %, icône 0,5 % (charge 0,2) : inchangé
+  après l'aurore, les repères de quête et les compteurs (ce matin 19,2-19,6 %). Jeu inchangé.
 - 2026-12-02 (it. 3770) Autotest : « ciel des événements en mode mini » couvre aussi l'Aurore chatoyante (4 drapeaux de la clé de scène). Autotest 351/351.
 - 2026-12-02 (it. 3769) Mode mini : l'aurore de l'Aurore chatoyante y passe aussi (deux voiles, cuits avec le décor, sous les barres de vie). Autotest
   « ciel des événements en mode mini » : il lisait les 3 derniers drapeaux de la clé de scène ; un 4e s'ajoute à la fin : lu slice(-4, -1).
