@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3795) Équilibre 0.1.18, Gardien des étoiles (le plus fort : 70,4 en 12 h sur 7 graines) : bossDmg 20 → 10 seul, sans effet (70,7 :
+  74/74/69/71/62/74/71) ; attaque ×1,1 → ×1,0 : 66,1 (71/62/65/65/66/69/65), dans la moyenne des 20 héros (64,7 à 66,9 selon les mesures du jour).
+  Gardé (aucune demande de Victor sur ce héros). npm test 486.
 - 2026-12-02 (it. 3794) butler status : linux, mac et windows traités en 0.1.17 (builds 2573613, 2573616, 2573612). Jeu inchangé.
 - 2026-12-02 (it. 3793) SORTIE 0.1.17 envoyée à 17 h 17 : étiquette v0.1.17 ; itch-push.sh --dry-run puis envoi (correctifs windows 886 Kio, linux 10,7 Mio,
   mac 907 Kio) ; essai de l'AppImage : 2 monstres en 30 s ; Médias/dist-itch (SHA256-0.1.17.txt) ; devlog publié avec couverture
@@ -11392,7 +11395,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 - FAIT (it. 3492, barre étroite) P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
   entière (strip.js updateHudBars, monFits) alors qu'il manque ≈ 40 px. Piste : une barre du monstre plus étroite (texte seul, 140 px au plus bas)
   avant de la cacher ; vérifier avec hud-probe (partie neuve, dev-data, semaine) et les captures dans les 10 langues.
-- P2 (it. 3745 : toujours 70,4 sur 7 graines, 74/74/74/69/62/74/66, +5,7 sur la moyenne ; à régler APRÈS la sortie 0.1.17, en comparant
+- FAIT (it. 3795 : atk 1,1 → 1,0, 66,1 sur 7 graines) P2 (it. 3745 : toujours 70,4 sur 7 graines, 74/74/74/69/62/74/66, +5,7 sur la moyenne ; à régler APRÈS la sortie 0.1.17, en comparant
   l'ancien réglage sur 7 graines) P3 (it. 3481) Gardien des étoiles ≈ 70 en 12 h sur 7 graines, ≈ +5 zones sur la moyenne des héros (64,9) : le plus fort depuis l'it. 2609.
   (it. 3487, lecture de classes.js) Piste : il cumule trois passifs (bouclier 15 % des PV, +30 % contre les affaiblis, +20 % contre les boss) sur
   des multiplicateurs proches du guerrier (1,15 / 1,1 / 1,12) ; les records de 12 h butent sur des murs de BOSS, et +20 % contre les boss y
