@@ -197,6 +197,12 @@ export class StatsTab {
    */
   fitAch(el) {
     const ul = el && el.querySelector(".achlist"), p = document.getElementById("panel");
+    // (it. 3699) panneau redimensionné sans nouveau rendu (fenêtre, « Taille de l'interface ») : la hauteur est recalculée
+    this.fitEl = el;
+    if (!this.fitObs && p && typeof ResizeObserver === "function") {
+      let last = 0; this.fitObs = new ResizeObserver(() => { const h = p.clientHeight; if (h !== last) { last = h; requestAnimationFrame(() => { if (this.sec === "ach" && this.fitEl) this.fitAch(this.fitEl); }); } }); // image suivante : changer la mise en page dans le rappel fait boucler l'observateur
+      this.fitObs.observe(p);
+    }
     if (!ul || !p || this.sec !== "ach" || !ul.offsetParent) return;
     ul.classList.add("cols", "hsx"); ul.style.height = "0px";
     const cs = getComputedStyle(p), free = p.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - el.offsetHeight;

@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3699) Liste des succès en colonnes : panneau redimensionné sans nouveau rendu (fenêtre, « Taille de l'interface ») → hauteur recalculée
+  (ResizeObserver sur #panel). Premier essai : erreur « ResizeObserver loop completed with undelivered notifications » (la mise en page changée dans
+  le rappel) → recalcul à l'image suivante. Sonde zoom 130 % : hauteur réduite, 0 px de défilement, aucune erreur. npm test 476, autotest 351/351.
 - 2026-12-02 (it. 3698) Coût de fitAch (liste des succès en colonnes) : panneau ouvert sur Succès, 20 s : 1 rendu de l'onglet, 3 appels de fitAch, 11 ms au
   total (le panneau ne redessine que si le contenu change). Négligeable. Jeu inchangé.
 - 2026-12-02 (it. 3697) Liste des succès en colonnes : la molette (sans Maj) et le glisser la font défiler de côté quand elle déborde (hscroll.js, classe
