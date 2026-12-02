@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3704) Mode mini : contour doré du monstre chatoyant (mini.js, même chemin que le contour rose de Poupouce). Pas vu en capture : la mise
+  en scène qui force un monstre ne s'affiche pas en mode mini, et celle qui marque la file a perdu ses marqueurs quand la série a changé. À revoir
+  avec une meilleure mise en scène. npm test 477.
 - 2026-12-02 (it. 3703) Monstre chatoyant dans la file : trois étincelles dorées toutes les 0,9 s (strip.js draw, boucle d'images ; pas d'animation CSS ;
   « effets réduits » : rien). Sonde : 19 salves en 4 s avec toute la file forcée chatoyante, 31 étincelles créées (le plafond MAX_SPARKS = 24 des
   combats masquait la première mesure). npm test 477, autotest 351/351.
