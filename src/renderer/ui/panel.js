@@ -577,7 +577,7 @@ export class Panel {
       `<div class="modalwide offgrid"><div>
       <p>${tx("Ton héros a continué de farmer {0} pendant {1}.", { 0: esc(sum.zone).replace(/ ([+＋])/g, "\u00a0$1"), 1: esc(sum.duration) })}</p>
       <ul class="lines">
-        <li><span>${tx("Monstres vaincus")}</span><b data-count="${sum.kills}">${fmt(sum.kills)}</b></li>
+        <li><span>${tx("Monstres vaincus")}</span><b><span data-count="${sum.kills}">${fmt(sum.kills)}</span>${sum.shimmers ? ` <span class="tint" style="--c:#ffe27a" title="${esc(tx("Monstres chatoyants") + colon() + fmt(sum.shimmers) + (sum.shimmersNew ? " (" + txn(sum.shimmersNew, "{n} nouvelle espèce|{n} nouvelles espèces", { n: fmt(sum.shimmersNew) }) + ")" : ""))}">✦ ${fmt(sum.shimmers)}</span>` : "" /* (it. 3700) chatoyants : sur la ligne des victoires (une ligne de plus faisait déborder le résumé en russe) */}</b></li>
         ${sum.elites ? `<li><span>${tx("Élites vaincues")}</span><b>${fmt(sum.elites)}</b></li>` : ""}
         ${sum.champions ? `<li><span>${tx("Champions vaincus")}</span><b>${fmt(sum.champions)}${sum.champEpics > 0 ? ` <small>${txn(sum.champEpics, "(+{n} objet épique)|(+{n} objets épiques)")}</small>` : ""}</b></li>` : "" /* (it. 2943) chacun laisse son épique (it. 2905) : ceux vraiment rangés, comme Poupouce */}
         <li><span>${tx("Or gagné")}</span><b data-count="${sum.gold + (sum.petGold || 0)}" data-pre="+">+${fmt(sum.gold + (sum.petGold || 0))}</b></li>

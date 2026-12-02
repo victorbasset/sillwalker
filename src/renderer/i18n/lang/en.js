@@ -2677,5 +2677,7 @@ export default {
   3802: "Shimmering monsters: one monster in 400 glows with a golden outline; once defeated, it gives ten times the gold and its species joins a collection, marked with a ✦ in the Bestiary.",
   3803: "Shimmer Eye (10 shimmering species)",
   3804: "New achievement, “Shimmer Eye (10 shimmering species)”.",
-  3805: "Statistics > Achievements: the list is laid out in columns and always fits in the panel, however many achievements there are."
+  3805: "Statistics > Achievements: the list is laid out in columns and always fits in the panel, however many achievements there are.",
+  3806: "{n} new species|{n} new species",
+  3807: "Shimmering monsters"
 };

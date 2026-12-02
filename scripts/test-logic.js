@@ -1460,7 +1460,8 @@ test("coffre doré (it. 3674) : le tout premier coffre d'une partie est toujours
 test("coffre doré (it. 3665) : ceux trouvés pendant l'absence sont comptés dans le résumé", () => {
   const keep = GOLDEN_CHEST.chance; GOLDEN_CHEST.chance = 1;
   try {
-    const S = freshState(); S.best = S.zone = 30; S.lvl = 200; const g = new Game(S); const sum = g.applyOffline(12 * 3600);
+    // (it. 3700) indépendant du tirage : des absences jusqu'à trouver des coffres (les chatoyants ont décalé la suite aléatoire)
+    let sum = null; for (let i = 0; i < 8 && !(sum && sum.chests > 0); i++) { const S = freshState(); S.best = S.zone = 30; S.lvl = 200; sum = new Game(S).applyOffline(12 * 3600); }
     assert.ok(sum.chests > 0, "des coffres en 12 h : " + sum.chests); assert.equal(sum.goldenChests, sum.chests, "tous dorés ici");
   } finally { GOLDEN_CHEST.chance = keep; }
 });
@@ -1485,6 +1486,15 @@ test("monstre chatoyant (it. 3686) : dix fois l'or, compté et collectionné par
   b.g.R.mon = b.m; b.g.R.mode = "fight"; b.g.killMonster();
   const m2 = Object.assign(b.g.makeMonster(false), { shimmer: true, type: "slime" }); b.g.R.mon = m2; b.g.R.mode = "fight"; b.g.killMonster();
   assert.equal(b.g.S.stats.shimmers, 2); assert.equal(b.g.S.stats.shimmerSeen.slime, 2); assert.deepEqual(firsts, [true, false], "nouvelle espèce annoncée une fois");
+});
+
+test("monstres chatoyants pendant l'absence (it. 3700) : comptés, collection, nouvelles espèces dans le résumé", () => {
+  const keep = SHIMMER.chance; SHIMMER.chance = 0.05;
+  try {
+    const S = freshState(); S.best = S.zone = 30; S.lvl = 200; const g = new Game(S); const sum = g.applyOffline(4 * 3600);
+    assert.ok(sum.shimmers > 0, "des chatoyants : " + sum.shimmers); assert.equal(g.S.stats.shimmers, sum.shimmers);
+    const kinds = Object.keys(g.S.stats.shimmerSeen).length; assert.ok(sum.shimmersNew >= 1 && sum.shimmersNew === kinds, "nouvelles espèces " + sum.shimmersNew + " / " + kinds);
+  } finally { SHIMMER.chance = keep; }
 });
 
 test("succès Démolisseur (it. 3653) : 1 000 monstres pulvérisés", () => {

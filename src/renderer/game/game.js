@@ -1678,6 +1678,15 @@ export class Game {
     const px = S.zone >= POUPOUCE.minZone ? kills * POUPOUCE.chance * (activeDayMod(S)?.poupouce || 1) : 0;
     const poupouce = Math.floor(px) + (rand() < px % 1 ? 1 : 0);
     if (poupouce) S.stats.poupouce = (+S.stats.poupouce || 0) + poupouce;
+    // (it. 3700) monstres chatoyants pendant l'absence (un sur 400, dix fois l'or) : comptés, et leurs espèces entrent dans la collection
+    const sx = kills * SHIMMER.chance, shimmers = Math.floor(sx) + (rand() < sx % 1 ? 1 : 0);
+    let shimmersNew = 0;
+    if (shimmers) {
+      S.stats.shimmers = (+S.stats.shimmers || 0) + shimmers;
+      const col = (S.stats.shimmerSeen && typeof S.stats.shimmerSeen === "object") ? S.stats.shimmerSeen : (S.stats.shimmerSeen = {});
+      const zm = zoneDef(S.zone).monsters;
+      for (let i = 0; i < shimmers; i++) { const t = pick(zm); if (!(+col[t] > 0)) shimmersNew++; col[t] = (+col[t] || 0) + 1; }
+    }
     // (it. 882, 1348) élites rencontrées pendant l'absence, aux mêmes chances qu'en jeu (bénédiction du jour, Appât des champions,
     // Encens de chasse au prorata)
     const elites = this.offlineElites(kills, { ...hs, elites: (hs.elites || 0) + BUFF_EFFECTS.lure.elites * share("lure") });
@@ -1687,7 +1696,7 @@ export class Game {
     // (it. 2886) comptées vaincues mais payées comme des monstres ordinaires : une élite rapporte ×4 en or et ×3 en expérience en jeu,
     // un champion ×5 et ×4 de plus ; hors ligne, l'or ne valait que 22 à 46 % de celui d'une heure en jeu (victoires : 74 à 83 %)
     const eliteGold = elites * (ELITE.gold - 1) + champs * ELITE.gold * (CHAMPION.gold - 1), eliteXp = elites * (ELITE.xp - 1) + champs * ELITE.xp * (CHAMPION.xp - 1);
-    const gold = Math.round((kills + eliteGold + goblins * (MONSTERS.goblin.gold - 1) + poupouce * (POUPOUCE.gold - 1)) * b.gold * earlyPace(S) * (1 + hs.gold / 100 + BUFF_EFFECTS.fortune.gold / 100 * share("fortune")));
+    const gold = Math.round((kills + eliteGold + goblins * (MONSTERS.goblin.gold - 1) + poupouce * (POUPOUCE.gold - 1) + shimmers * (SHIMMER.gold - 1)) * b.gold * earlyPace(S) * (1 + hs.gold / 100 + BUFF_EFFECTS.fortune.gold / 100 * share("fortune")));
     if (goblins) { S.stats.goblins = (S.stats.goblins || 0) + goblins; this.questProgress("goblin", goblins); }
     S.stats.goldTotal = (S.stats.goldTotal || 0) + gold;
     S.stats.offlineTime = (S.stats.offlineTime || 0) + sec;
@@ -1814,7 +1823,7 @@ export class Game {
       kills, gold, petGold, questsDone: Math.max(0, S.quests.slots.filter(questDone).length - qDone0), xp, newLevel: S.lvl > lvl0 ? S.lvl : 0, kept: S.bag.filter((i) => !bagBefore.has(i.id)).length, best, feathers, chests, goldenChests: Math.max(0, (+S.stats.goldenChests || 0) - golden0),
       steps: (S.journey || []).slice(journey0),
       capped, capH: Math.round(this.offlineCapS() / 3600), bestItemId: bestItem ? bestItem.id : null, bestLostName: bestLost ? itemName(bestLost) : null, bestLostR: bestLost ? bestLost.r : -1, onGround, forged, anviled, transmuted, petWork, herbs, traded, spells, elites, champions: champs,
-      goblins, poupouce, poupouceLeg: ppLeg, champEpics: chEpic, // (it. 1780) ; (it. 1643) les gobelins n'arrivaient jamais jusqu'à la fenêtre (ligne prévue depuis l'it. 1452)
+      goblins, poupouce, poupouceLeg: ppLeg, champEpics: chEpic, shimmers, shimmersNew, // (it. 3700) // (it. 1780) ; (it. 1643) les gobelins n'arrivaient jamais jusqu'à la fenêtre (ligne prévue depuis l'it. 1452)
     };
     // (it. 1353) victoires accordées (« 1 monstres vaincus ») et virgule de la langue (« 、 » en japonais)
     this.log(tx("Pendant ") + summary.duration + colon() + txn(kills, "{n} monstre vaincu|{n} monstres vaincus") + csep() + "+" + tx("{0} or", { 0: fmt(gold) }) +

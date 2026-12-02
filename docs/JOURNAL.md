@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3700) Monstres chatoyants pendant l'absence (comme Poupouce : victoires × 1/400, arrondi au hasard, dix fois l'or ; espèces tirées dans la
+  zone, ajoutées à la collection) ; dans le résumé du retour, « ✦ N » sur la ligne des monstres vaincus (bulle : nombre et nouvelles espèces ; une ligne
+  à part faisait déborder le résumé au pire cas de 7 px en russe, 15 mesures) ; la ✦ hors de l'élément compté (l'animation remplace son texte). Test ;
+  le test des coffres dorés de l'absence dépendait du tirage (plus aucun coffre une fois la suite décalée) → absences répétées jusqu'à en trouver.
+  10 langues. lang-overflow ru (15 mesures) : aucun défaut ; npm test 477, autotest 351/351.
 - 2026-12-02 (it. 3699) Liste des succès en colonnes : panneau redimensionné sans nouveau rendu (fenêtre, « Taille de l'interface ») → hauteur recalculée
   (ResizeObserver sur #panel). Premier essai : erreur « ResizeObserver loop completed with undelivered notifications » (la mise en page changée dans
   le rappel) → recalcul à l'image suivante. Sonde zoom 130 % : hauteur réduite, 0 px de défilement, aucune erreur. npm test 476, autotest 351/351.

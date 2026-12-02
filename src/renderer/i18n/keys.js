@@ -3807,5 +3807,7 @@ export const KEYS = [
   "Monstres chatoyants : un monstre sur 400 brille d’un contour doré ; vaincu, il rapporte dix fois l’or et son espèce rejoint une collection, marquée d’une ✦ dans le Bestiaire.",
   "Œil chatoyant (10 espèces chatoyantes)",
   "Nouveau succès, « Œil chatoyant (10 espèces chatoyantes) ».",
-  "Statistiques > Succès : la liste est rangée en colonnes et tient toujours dans le panneau, quel que soit le nombre de succès."
+  "Statistiques > Succès : la liste est rangée en colonnes et tient toujours dans le panneau, quel que soit le nombre de succès.",
+  "{n} nouvelle espèce|{n} nouvelles espèces",
+  "Monstres chatoyants"
 ];

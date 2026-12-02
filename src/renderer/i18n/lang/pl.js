@@ -2677,5 +2677,7 @@ export default {
   3802: "Lśniące potwory: jeden potwór na 400 świeci złotym obrysem; pokonany daje dziesięciokrotne złoto, a jego gatunek trafia do kolekcji, oznaczonej ✦ w Bestiariuszu.",
   3803: "Lśniące oko (10 gatunków)",
   3804: "Nowe osiągnięcie, „Lśniące oko (10 gatunków)”.",
-  3805: "Statystyki > Osiągnięcia: lista jest ułożona w kolumny i zawsze mieści się w panelu, niezależnie od liczby osiągnięć."
+  3805: "Statystyki > Osiągnięcia: lista jest ułożona w kolumny i zawsze mieści się w panelu, niezależnie od liczby osiągnięć.",
+  3806: "{n} nowy gatunek|{n} nowe gatunki|{n} nowych gatunków",
+  3807: "Lśniące potwory"
 };

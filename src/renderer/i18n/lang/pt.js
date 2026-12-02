@@ -2677,5 +2677,7 @@ export default {
   3802: "Monstros cintilantes: um em cada 400 monstros brilha com um contorno dourado; derrotado, dá dez vezes o ouro e sua espécie entra numa coleção, marcada com uma ✦ no Bestiário.",
   3803: "Olho cintilante (10 espécies)",
   3804: "Nova conquista, “Olho cintilante (10 espécies)”.",
-  3805: "Estatísticas > Conquistas: a lista fica em colunas e sempre cabe no painel, seja qual for o número de conquistas."
+  3805: "Estatísticas > Conquistas: a lista fica em colunas e sempre cabe no painel, seja qual for o número de conquistas.",
+  3806: "{n} espécie nova|{n} espécies novas",
+  3807: "Monstros cintilantes"
 };

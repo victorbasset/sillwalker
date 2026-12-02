@@ -2677,5 +2677,7 @@ export default {
   3802: "Schimmernde Monster: Eines von 400 Monstern leuchtet mit goldenem Umriss; besiegt, gibt es zehnfaches Gold und seine Art kommt in eine Sammlung, im Bestiarium mit ✦ markiert.",
   3803: "Schimmerblick (10 schimmernde Arten)",
   3804: "Neuer Erfolg, „Schimmerblick (10 schimmernde Arten)“.",
-  3805: "Statistiken > Erfolge: Die Liste ist in Spalten angeordnet und passt immer ins Fenster, egal wie viele Erfolge es gibt."
+  3805: "Statistiken > Erfolge: Die Liste ist in Spalten angeordnet und passt immer ins Fenster, egal wie viele Erfolge es gibt.",
+  3806: "{n} neue Art|{n} neue Arten",
+  3807: "Schimmernde Monster"
 };
