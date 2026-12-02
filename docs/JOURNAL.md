@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3735) « Quoi de neuf » 272 (Aurore chatoyante ; compteurs des Statistiques), 10 langues. lang-overflow all : aucun défaut ;
+  npm test 482, autotest 351/351.
 - 2026-12-02 (it. 3734) 24e événement rare, l'« Aurore chatoyante » (30 s : un monstre ordinaire sur dix devient chatoyant, jamais une élite, un
   gobelin ni Poupouce ; la file le montre) : arpège scintillant, réplique du héros, bilan « N monstres chatoyants vaincus ». Page du magasin à
   24 événements (10 langues), checklist, README, Pour Victor ; 10 langues. Test (≈ 1 sur 10, aucune élite, bilan). Le test du Jour des trésors pendant

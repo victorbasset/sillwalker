@@ -2696,5 +2696,7 @@ export default {
   3821: "Aurora cintilante",
   3822: "Um em cada dez monstros é cintilante!",
   3823: "Tudo brilha! Fique de olho!",
-  3824: "{n} monstro cintilante derrotado|{n} monstros cintilantes derrotados"
+  3824: "{n} monstro cintilante derrotado|{n} monstros cintilantes derrotados",
+  3825: "Novo evento raro, a “Aurora cintilante”: por 30 segundos, um em cada dez monstros é cintilante.",
+  3826: "Estatísticas: monstros cintilantes derrotados, baús dourados e achados de expedição são contados."
 };

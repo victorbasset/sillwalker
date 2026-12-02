@@ -2696,5 +2696,7 @@ export default {
   3821: "Lśniąca zorza",
   3822: "Co dziesiąty potwór jest lśniący!",
   3823: "Wszystko lśni! Miej oczy otwarte!",
-  3824: "{n} lśniący potwór pokonany|{n} lśniące potwory pokonane|{n} lśniących potworów pokonanych"
+  3824: "{n} lśniący potwór pokonany|{n} lśniące potwory pokonane|{n} lśniących potworów pokonanych",
+  3825: "Nowe rzadkie wydarzenie, „Lśniąca zorza”: przez 30 sekund co dziesiąty potwór jest lśniący.",
+  3826: "Statystyki: liczone są pokonane lśniące potwory, złote skrzynie i znaleziska z wypraw."
 };

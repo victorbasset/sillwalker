@@ -2696,5 +2696,7 @@ export default {
   3821: "Shimmering Dawn",
   3822: "One monster in ten is shimmering!",
   3823: "Everything's sparkling! Keep your eyes open!",
-  3824: "{n} shimmering monster defeated|{n} shimmering monsters defeated"
+  3824: "{n} shimmering monster defeated|{n} shimmering monsters defeated",
+  3825: "New rare event, the “Shimmering Dawn”: for 30 seconds, one monster in ten is shimmering.",
+  3826: "Statistics: shimmering monsters defeated, golden chests and expedition finds are counted."
 };

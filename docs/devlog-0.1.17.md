@@ -36,6 +36,7 @@ RELIRE LE TITRE ET LES TAGS et retirer cette mention (itch-push.sh refuse de par
 - 269·0 tintement du monstre chatoyant ; 269·1 succès Orfèvre (5 coffres dorés).
 - 270·0 quêtes plus rapides (chatoyants et élites d'une sorte ×3 tant qu'elles attendent).
 - 271·0 coffre doré garanti annoncé un coffre à l'avance.
+- 272·0 événement rare « Aurore chatoyante » (24e) ; 272·1 compteurs des Statistiques.
 
 Proposition de sélection (≤ 10 lignes) : 1 coup démesuré (259·0), 2 multiplicateur et record (260·0), 3 coffre doré (261·0, avec 263·0 : premier coffre doré et garantie), 4 panoplie du
 corsaire (262·0), 5 quête Pulvériser (260·1), 6 quêtes plus justes (260·2) ; succès (Démolisseur, Trésor doré) dans l'accroche. Compléter
