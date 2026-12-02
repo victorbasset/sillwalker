@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3796) Berserker 12 h sur 7 graines : 67,9 (65/71/65/66/71/71/66) ; les 72,3 du tableau de l'it. 3751 (3 graines) étaient un saut de
+  palier. Chaman : 63,7 (65/62/62/62/65/65/65), aux murs 62 et 65, ≈ −2,5 sur la moyenne. Pas de réglage (écart toléré < 5). Jeu inchangé.
 - 2026-12-02 (it. 3795) Équilibre 0.1.18, Gardien des étoiles (le plus fort : 70,4 en 12 h sur 7 graines) : bossDmg 20 → 10 seul, sans effet (70,7 :
   74/74/69/71/62/74/71) ; attaque ×1,1 → ×1,0 : 66,1 (71/62/65/65/66/69/65), dans la moyenne des 20 héros (64,7 à 66,9 selon les mesures du jour).
   Gardé (aucune demande de Victor sur ce héros). npm test 486.
@@ -11374,7 +11376,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
   setFinisher sur dev-data (fr, 1920) ; regarder aussi la Fortune du corsaire, 11e panoplie (it. 3684-3696 : grille à 196 px).
   (it. 3784) Essai : dev-data fr 1920, quatre pièces de la Fortune du corsaire dans le sac (lien « 4 dans le sac » visible) : panneau 0 px de
   défilement, deux rangées de cartes et beaucoup de place libre. Non reproduit ; la mesure fautive dépendait d'un autre état du moment.
-- P2 (it. 3751) Écart des 20 héros à 11,0 zones en 12 h (graines 7/3/11) : chaman 61,3 (−5,5) → berserker 72,3 (+5,5) ; moyenne 66,9 (64,7 à
+- FAIT (it. 3795-3796 : Gardien des étoiles réglé ; berserker 67,9 et chaman 63,7 sur 7 graines, dans l'écart toléré) P2 (it. 3751) Écart des 20 héros à 11,0 zones en 12 h (graines 7/3/11) : chaman 61,3 (−5,5) → berserker 72,3 (+5,5) ; moyenne 66,9 (64,7 à
   l'it. 3711 : l'or du jour fait passer des murs, inégalement). Après la sortie : 7 graines sur chaman, berserker, gladiateur et gardien des étoiles
   avant tout réglage (paliers 62 / 65 / 69 / 74).
 - FAIT (it. 3713 : bruit, +1,3 sur 7 graines) P3 (it. 3711) Gladiateur 70,0 en 12 h (65/74/71, graines 7/3/11), +5,3 sur la moyenne des 20 héros (64,7) : au-dessus du seuil de 5. Vérifier sur
