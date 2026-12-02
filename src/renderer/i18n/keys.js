@@ -3869,5 +3869,7 @@ export const KEYS = [
   "Prochaine prime de record",
   "Un coffre pour la peine ? Je prends !",
   "Dix zones de plus, un coffre de plus !",
-  "🎁 dans la pastille de zone : chaque nouveau record de zone multiple de 10 t’offre un coffre au trésor !"
+  "🎁 dans la pastille de zone : chaque nouveau record de zone multiple de 10 t’offre un coffre au trésor !",
+  "Série de critiques record : ×{0} !",
+  "Meilleure série de critiques d’affilée"
 ];

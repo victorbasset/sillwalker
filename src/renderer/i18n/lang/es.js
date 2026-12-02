@@ -2739,5 +2739,7 @@ export default {
   3864: "Próxima prima de récord",
   3865: "¿Un cofre por las molestias? ¡Lo acepto!",
   3866: "¡Diez zonas más, un cofre más!",
-  3867: "🎁 en la insignia de zona: ¡cada nuevo récord de zona múltiplo de 10 te da un cofre del tesoro!"
+  3867: "🎁 en la insignia de zona: ¡cada nuevo récord de zona múltiplo de 10 te da un cofre del tesoro!",
+  3868: "¡Racha récord de críticos: ×{0}!",
+  3869: "Mejor racha de golpes críticos seguidos"
 };

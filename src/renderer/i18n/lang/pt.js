@@ -2739,5 +2739,7 @@ export default {
   3864: "Próximo prêmio de recorde",
   3865: "Um baú pelo esforço? Eu aceito!",
   3866: "Dez zonas a mais, um baú a mais!",
-  3867: "🎁 no selo da zona: cada novo recorde de zona múltiplo de 10 te dá um baú do tesouro!"
+  3867: "🎁 no selo da zona: cada novo recorde de zona múltiplo de 10 te dá um baú do tesouro!",
+  3868: "Sequência recorde de críticos: ×{0}!",
+  3869: "Melhor sequência de golpes críticos seguidos"
 };

@@ -255,6 +255,7 @@ export class Juice {
       if (first) setTimeout(() => this.banner("✦ " + tx("+{0} d’or pour toujours", { 0: SHIMMER_BONUS.gold + unit("%") }), "#ffe27a", this.s.heroX + 60, false, this.s.heroX + 6), 900); // finit avant le héros
     });
     // (it. 3657) record de coup démesuré battu par un anéantissement
+    g.on("critChain", ({ n }) => this.banner("⚡ " + tx("Série de critiques record : ×{0} !", { 0: n }), "#ffe066", this.s.monX(), true)); // (it. 3814)
     g.on("overkillRecord", ({ x }) => this.banner("💥 " + tx("Record d’anéantissement : ×{0} !", { 0: fmt(x) }), "#ff9a3d", this.s.heroX + 60, true));
     // (it. 3643) fin d'un événement rare : son bilan (Journal) aussi en petite bannière, de sa couleur
     g.on("eventEnd", ({ id, report }) => { const ev = EVENTS[id]; if (report && ev) this.banner(report, ev.color, this.s.heroX + 60, false); });

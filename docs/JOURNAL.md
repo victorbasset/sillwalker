@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3814) Série de critiques (sensation de combat) : critiques tirés au hasard d'affilée (ni Iaijutsu ni Œil du faucon), meilleure série dans
+  S.stats.critChain ; un record fêté aux paliers CRIT_CHAIN_STEPS (3, 5, 10, 20, 50, 100, 200, 500) : bannière « ⚡ Série de critiques record : ×N ! »,
+  moment du mode mini, son, joie du familier ; Statistiques : « Coups critiques … · ⚡×N » (bulle). Mesure 12 h : série record ×18 (samouraï) à
+  ×53 (rôdeur) ; à chaque record, cela faisait jusqu'à 50 annonces, d'où les paliers (4-5). Test ; max-save (critChain 999) ; 10 langues ; capture pl 1280.
+  lang-overflow all : aucun défaut ; npm test 488, autotest 351/351.
 - 2026-12-02 (it. 3813) Astuce « recordPrize » (une fois) : la première fois que « 🎁 zone N » s'annonce dans la pastille (it. 3812 ; zone ≥ 5, sur le front
   du record, à 3 zones ou moins), elle explique la prime de record (la pastille n'a pas de bulle : la bande laisse passer les clics). 10 langues.
   lang-overflow all (astuces sur trois lignes au plus) : aucun défaut ; npm test 487, autotest 351/351.

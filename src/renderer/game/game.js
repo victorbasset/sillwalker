@@ -109,6 +109,9 @@ export const OVERKILL = { smash: 10, annihilate: 100 };
 /** (it. 3720) Poids de la sorte d'élite demandée par une quête « Vaincre N élites X » en cours. */
 export const PREY_QUEST_BOOST = 3;
 
+/** (it. 3814) paliers fêtés de la série de critiques record */
+export const CRIT_CHAIN_STEPS = [3, 5, 10, 20, 50, 100, 200, 500];
+
 export class Game {
   constructor(state) {
     this.listeners = {};
@@ -1135,7 +1138,18 @@ export class Game {
     if (hs.lifesteal > 0 && !(this.R.cursed > 0)) this.R.hp = Math.min(hs.hp, this.R.hp + dmg * hs.lifesteal / 100);
     if (hs.burn > 0) { m.burnDps = hs.atk * hs.burn / 100; m.burnT = BURN_TIME; }
     if (crit) { this.S.stats.crits = (+this.S.stats.crits || 0) + 1; this.questProgress("crit", 1); }
+    this.critChainStep(crit && !iai && !((this.R.events.hawkeye || 0) > 0));
     this.emit("heroAttack", { dmg, crit, mon: m, extra, iai, first: first && hs.firstStrike > 0 });
+  }
+
+  /** (it. 3814) Série de critiques : critiques tirés au hasard d'affilée (ni ceux garantis du samouraï, ni l'Œil du faucon). La meilleure
+   *  série est retenue (S.stats.critChain) ; un record n'est fêté qu'à un palier (CRIT_CHAIN_STEPS) : en fin de partie, presque tout est
+   *  critique et la série monte à ×40-50 en 12 h (simulate.js) : une annonce par record en aurait fait cinquante. */
+  critChainStep(natural) {
+    const R = this.R, st = this.S.stats;
+    if (!natural) { R.critChain = 0; return; }
+    R.critChain = (R.critChain || 0) + 1;
+    if (R.critChain > (+st.critChain || 0)) { st.critChain = R.critChain; if (CRIT_CHAIN_STEPS.includes(R.critChain)) this.emit("critChain", { n: R.critChain }); }
   }
 
   drinkPotion(hs) {

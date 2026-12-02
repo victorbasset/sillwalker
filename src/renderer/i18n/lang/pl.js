@@ -2739,5 +2739,7 @@ export default {
   3864: "Następna premia za rekord",
   3865: "Skrzynia za fatygę? Biorę!",
   3866: "Dziesięć stref więcej, jedna skrzynia więcej!",
-  3867: "🎁 przy numerze strefy: każdy nowy rekord strefy będący wielokrotnością 10 daje ci skrzynię ze skarbem!"
+  3867: "🎁 przy numerze strefy: każdy nowy rekord strefy będący wielokrotnością 10 daje ci skrzynię ze skarbem!",
+  3868: "Rekordowa seria trafień krytycznych: ×{0}!",
+  3869: "Najdłuższa seria trafień krytycznych z rzędu"
 };

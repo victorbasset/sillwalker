@@ -1216,6 +1216,17 @@ test("record de déferlement (it. 3567) : fêté à la fin de la série qui le b
   assert.equal(g.S.stats.bestSurge, 15);
 });
 
+test("série de critiques (it. 3814) : record retenu, fêté aux paliers seulement, remis à zéro par un coup ordinaire", () => {
+  const g = new Game(freshState()); const seen = []; g.on("critChain", ({ n }) => seen.push(n));
+  for (const c of [true, true, false, true, true, true, true, false, true, true, true]) g.critChainStep(c);
+  assert.equal(g.S.stats.critChain, 4, "meilleure série : 4");
+  assert.deepEqual(seen, [3], "fêtée à 3 (palier), pas à 4 ni à la série suivante de 3 (pas un record)");
+  assert.equal(g.R.critChain, 3, "série en cours");
+  for (let i = 0; i < 10; i++) g.critChainStep(true);
+  assert.deepEqual(seen, [3, 5, 10], "paliers 5 et 10 franchis par la série en cours (13)");
+  assert.equal(g.S.stats.critChain, 13);
+});
+
 test("prime de record (it. 3802) : un coffre à chaque record de zone multiple de 10", () => {
   const g = new Game(freshState()); let chests = 0; g.on("chest", () => chests++);
   g.S.autoAdvance = true; g.S.zone = 9; g.S.best = 9;

@@ -2739,5 +2739,7 @@ export default {
   3864: "Nächste Rekordprämie",
   3865: "Eine Truhe für die Mühe? Gern!",
   3866: "Zehn Zonen mehr, eine Truhe mehr!",
-  3867: "🎁 im Zonenschild: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, schenkt dir eine Schatztruhe!"
+  3867: "🎁 im Zonenschild: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, schenkt dir eine Schatztruhe!",
+  3868: "Rekord-Kritserie: ×{0}!",
+  3869: "Längste Serie kritischer Treffer in Folge"
 };

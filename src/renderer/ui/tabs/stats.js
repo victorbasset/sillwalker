@@ -127,7 +127,8 @@ export class StatsTab {
         ${line(tx("Gobelins dorés attrapés"), fmt(st.goblins || 0))}
         ${line("K.O.", fmt(st.deaths))}
         ${line(tx("Coups au clic"), fmt(st.taps || 0))}
-        ${line(tx("Coups critiques"), fmt(+st.crits || 0))}
+        ${/* (it. 3814) meilleure série de critiques d'affilée (dès 3), expliquée au survol */ ""}
+        ${+st.critChain >= 3 ? `<li title="${esc(tx("Meilleure série de critiques d’affilée") + colon() + st.critChain)}"><span>${esc(tx("Coups critiques"))}</span><b>${fmt(+st.crits || 0)} · ⚡×${+st.critChain}</b></li>` : line(tx("Coups critiques"), fmt(+st.crits || 0))}
         ${line(tx("Sorts lancés"), segs(fmt(+st.spells || 0) + (+st.bestSpell > 0 ? ` · ${tx("record {0}", { 0: fmtShort(+st.bestSpell) })}` : "")))}
       </ul></article>
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("ws_gold", 3)}" alt="">${tx("Richesse et butin")}</span></h2><ul class="lines">
