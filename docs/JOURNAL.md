@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3849) Contrôle de la pastille (it. 3848) validé à l'envers : sans « ✨ » dans strip.js (modification temporaire, restaurée), l'autotest
+  échoue (« manque : Zone 98 … 🎁 zone 100 », 351/352). Jeu inchangé.
 - 2026-12-02 (it. 3848) Autotest : contrôle de la pastille de zone (« 🎁✨ » deux zones avant un grand palier, rien à cinq zones d'une prime ; événements
   écartés le temps du contrôle) : « doré rien ». 352 vérifications (CLAUDE.md). npm test 490, autotest 352/352.
 - 2026-12-02 (it. 3847) « Quoi de neuf » 284 (prime dorée des grands paliers, « 🎁✨ »), 10 langues ; liste de version 0.1.18 (1re nouveauté complétée,
