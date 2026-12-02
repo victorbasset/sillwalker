@@ -2702,5 +2702,6 @@ export default {
   3827: "Algo brilha ali… um cintilante!",
   3828: "Esse vale ouro!",
   3829: "Nova espécie cintilante: +{0} de ouro para sempre.",
-  3830: "Cada espécie cintilante derrotada dá +{0} de ouro para sempre."
+  3830: "Cada espécie cintilante derrotada dá +{0} de ouro para sempre.",
+  3831: "+{0} de ouro para sempre"
 };

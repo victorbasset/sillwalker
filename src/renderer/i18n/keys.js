@@ -3832,5 +3832,6 @@ export const KEYS = [
   "Ça brille là-bas… un chatoyant !",
   "Celui-là vaut de l’or !",
   "Nouvelle espèce chatoyante : +{0} d’or pour toujours.",
-  "Chaque espèce chatoyante vaincue donne +{0} d’or pour toujours."
+  "Chaque espèce chatoyante vaincue donne +{0} d’or pour toujours.",
+  "+{0} d’or pour toujours"
 ];

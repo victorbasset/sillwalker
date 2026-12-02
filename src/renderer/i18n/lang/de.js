@@ -2702,5 +2702,6 @@ export default {
   3827: "Da drüben glänzt was … ein schimmerndes!",
   3828: "Das ist Gold wert!",
   3829: "Neue schimmernde Art: +{0} Gold für immer.",
-  3830: "Jede besiegte schimmernde Art gibt +{0} Gold für immer."
+  3830: "Jede besiegte schimmernde Art gibt +{0} Gold für immer.",
+  3831: "+{0} Gold für immer"
 };

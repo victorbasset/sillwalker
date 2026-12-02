@@ -12,6 +12,7 @@ import { majorBoss, ECHO_OUTLINE } from "../game/relics.js";
 import { buildSpriteSet, buildHeroSprites, outlinedFrames, glowFrames, isDarkSprite } from "./sprites.js";
 import { heroVisual, visualKey } from "./equipvis.js";
 import { fmt, fmtFull, fmtShort, uS, uMin, durText, listJoin, unit, fmtRound } from "../game/format.js";
+import { SHIMMER_BONUS } from "../game/bestiary.js";
 import { CONSUMABLES } from "../game/shop.js";
 import { xpNeed } from "../game/rules.js";
 import { nextUnlock, unlockAvailable, recordZone } from "../game/unlocks.js";
@@ -75,6 +76,7 @@ export class MiniRenderer {
       if (nextGolden) this.showMoment("✦ " + tx("Le prochain coffre sera doré !")); // (it. 3728) annonce du coffre doré garanti
     });
     game.on("shimmer", ({ mon, first }) => this.showMoment("✦ " + (first ? tx("Monstre chatoyant : {0} rejoint la collection !", { 0: (mon && (mon.name || mon.type)) || "" }) : tx("Monstre chatoyant vaincu : dix fois l’or !")))); // (it. 3686)
+    game.on("shimmer", ({ first }) => { if (first) this.showMoment("✦ " + tx("+{0} d’or pour toujours", { 0: SHIMMER_BONUS.gold + unit("%") })); }); // (it. 3740) son bonus permanent
     game.on("expedition", (o) => { if (o && o.find && o.pet) this.showMoment("🐾 " + tx("Trouvaille ! {0} rapporte un trésor : +{1} or", { 0: o.pet.name, 1: fmt(o.gold) })); }); // (it. 3683)
     game.on("setBonus", ({ id, n }) => { if (SETS[id]) this.showMoment("◆ " + tx("{0} : bonus {1} pièces !", { 0: SETS[id].name, 1: n })); });
     game.on("bossNemesis", ({ name, fem, gender }) => this.showMoment(agreeDefeated(tx(fem ? "{0} enfin vaincue !" : "{0} enfin vaincu !", { 0: name }), gender)));

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3740) Nouvelle espèce chatoyante : son bonus « ✦ +2 % d’or pour toujours » en seconde bannière (0,9 s après, finit avant le héros) et en
+  moment du mode mini ; 10 langues. Capture ru 1280. npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3739) La collection des chatoyants rapporte : chaque espèce chatoyante vaincue donne +2 % d'or pour toujours (bestiary.js SHIMMER_BONUS,
   dans bestiaryEffects : le « Bonus actuel » du Bestiaire l'affiche ; une espèce inconnue ne compte pas), ligne de journal à chaque nouvelle espèce,
   bulle sur « ✦ Chatoyants : N / M » ; 10 langues. Test (deux espèces, sauvegarde abîmée, bonus aussitôt). npm test 483, autotest 351/351.

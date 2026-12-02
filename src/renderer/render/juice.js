@@ -16,7 +16,8 @@ import { RARITIES, LEGENDARY, POUPOUCE } from "../game/data.js";
 import { EVENTS } from "../game/events.js";
 import { BOSS_MECHANICS, agreeDefeated } from "../game/bosses.js";
 import { UNLOCK_INDEX } from "../game/unlocks.js";
-import { fmt, fmtFull, durText, fmtRound } from "../game/format.js";
+import { fmt, fmtFull, durText, fmtRound, unit } from "../game/format.js";
+import { SHIMMER_BONUS } from "../game/bestiary.js";
 import { GLOW_PER_SHARD } from "../game/prestige.js";
 import { itemIconURL, classPortraitURL, npcURL } from "./sprites.js";
 import { npcFor } from "../game/npcs.js";
@@ -250,6 +251,8 @@ export class Juice {
       const name = (mon && (mon.name || mon.type)) || "";
       this.banner("✦ " + (first ? tx("Monstre chatoyant : {0} rejoint la collection !", { 0: name }) : tx("Monstre chatoyant vaincu : dix fois l’or !")), "#ffe27a", this.s.heroX + 60, true);
       if (this.active) { this.sparkles(this.s.heroX + 70, this.ground() - 20, "#ffe27a", 24); this.coins(this.s.heroX + 70, this.ground() - 18, 30, true); }
+      // (it. 3740) nouvelle espèce : son bonus permanent (+2 % d'or, it. 3739) en seconde bannière, juste après
+      if (first) setTimeout(() => this.banner("✦ " + tx("+{0} d’or pour toujours", { 0: SHIMMER_BONUS.gold + unit("%") }), "#ffe27a", this.s.heroX + 60, false, this.s.heroX + 6), 900); // finit avant le héros
     });
     // (it. 3657) record de coup démesuré battu par un anéantissement
     g.on("overkillRecord", ({ x }) => this.banner("💥 " + tx("Record d’anéantissement : ×{0} !", { 0: fmt(x) }), "#ff9a3d", this.s.heroX + 60, true));

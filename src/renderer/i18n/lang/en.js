@@ -2702,5 +2702,6 @@ export default {
   3827: "Something's shining over there… a shimmering one!",
   3828: "That one's worth its weight in gold!",
   3829: "New shimmering species: +{0} gold forever.",
-  3830: "Each shimmering species defeated gives +{0} gold forever."
+  3830: "Each shimmering species defeated gives +{0} gold forever.",
+  3831: "+{0} gold forever"
 };
