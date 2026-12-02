@@ -756,7 +756,7 @@ test("sérialisation aller-retour", () => {
 });
 
 /* ---------- Contenu v4 ---------- */
-import { POWERS } from "../src/renderer/game/powers.js";
+import { POWERS, POWER_INDEX } from "../src/renderer/game/powers.js";
 import { PETS } from "../src/renderer/game/pets.js";
 import { CONSTELLATIONS, ASCEND_MIN_ZONE, constellationCost, shardsFor } from "../src/renderer/game/prestige.js";
 import { bestiaryEffects, SHIMMER_BONUS } from "../src/renderer/game/bestiary.js";
@@ -1557,6 +1557,14 @@ test("coffre doré annoncé un coffre à l'avance (it. 3727)", () => {
     g.openChest(); assert.equal(seen.at(-1).golden, true); assert.equal(seen.at(-1).nextGolden, false);
     g.S.stats.chestsSinceGolden = GOLDEN_CHEST.pity - 2; g.openChest({ quiet: true }); assert.equal(seen.at(-1).nextGolden, false, "absence : pas d'annonce");
   } finally { GOLDEN_CHEST.chance = keep; }
+});
+
+test("Prisme chatoyant (it. 3782) : pouvoir légendaire, chatoyants deux fois plus fréquents", () => {
+  const g = new Game(freshState()); g.S.quests.slots = [];
+  const base = g.shimmerChance();
+  const it = g.newItem(4); it.power = "p_prism"; g.S.equip[it.slot] = it; g.invalidateStats();
+  assert.ok(Math.abs(g.shimmerChance() - base * 2) < 1e-12, g.shimmerChance() + " / " + base);
+  assert.ok(POWER_INDEX.p_prism && POWER_INDEX.p_prism.eff.shimmer === 100);
 });
 
 test("chatoyants plus fréquents pendant leur quête (it. 3718)", () => {

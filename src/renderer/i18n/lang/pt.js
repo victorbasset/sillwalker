@@ -2725,5 +2725,7 @@ export default {
   3850: "O próximo vai ser dourado, eu sinto!",
   3851: "Estatísticas: a chance de um monstro cintilante aparece nas probabilidades (×3 durante a missão dele).",
   3852: "O modo mini também mostra a aurora da Aurora cintilante.",
-  3853: "Seu herói vibra com um baú dourado e pressente o próximo."
+  3853: "Seu herói vibra com um baú dourado e pressente o próximo.",
+  3854: "Prisma cintilante",
+  3855: "mais chance de encontrar um monstro cintilante"
 };

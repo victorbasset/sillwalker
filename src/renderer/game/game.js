@@ -1186,7 +1186,8 @@ export class Game {
   shimmerChance() {
     const slots = this.S.quests && Array.isArray(this.S.quests.slots) ? this.S.quests.slots : [];
     const hunting = slots.some((q) => q && q.kind === "shimmer" && !((+q.progress || 0) >= (+q.goal || 0)));
-    return SHIMMER.chance * (hunting ? SHIMMER.quest : 1);
+    // (it. 3782) Prisme chatoyant (pouvoir légendaire) : +N % de chances
+    return SHIMMER.chance * (hunting ? SHIMMER.quest : 1) * (1 + Math.max(0, +this.stats().shimmer || 0) / 100);
   }
 
   pickAffix() {

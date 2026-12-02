@@ -2725,5 +2725,7 @@ export default {
   3850: "Następna będzie złota, czuję to!",
   3851: "Statystyki: szansa na lśniącego potwora jest w prawdopodobieństwach (×3 podczas jego zadania).",
   3852: "Tryb mini też pokazuje zorzę Lśniącej zorzy.",
-  3853: "Twój bohater cieszy się ze złotej skrzyni i przeczuwa następną."
+  3853: "Twój bohater cieszy się ze złotej skrzyni i przeczuwa następną.",
+  3854: "Lśniący pryzmat",
+  3855: "większa szansa na lśniącego potwora"
 };

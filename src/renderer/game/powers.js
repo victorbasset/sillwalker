@@ -38,6 +38,8 @@ export const POWERS = [
   { id: "p_lavish",  name: "Corne du Prodigue",  eff: { lavish: 200, gold: 10 } },
   // (it. 3584) Forge : les objets trouvés au combat arrivent parfois déjà forgés d'un cran (+1 au-dessus de ce qu'ils auraient eu)
   { id: "p_anvil",   name: "Marteau du maître",  eff: { preforge: 25, atkPct: 10 } },
+  // (it. 3782) monstres chatoyants (un sur 400, collection du Bestiaire : +2 % d'or par espèce) deux fois plus fréquents
+  { id: "p_prism",   name: "Prisme chatoyant",   eff: { shimmer: 100, gold: 10 } },
 ];
 export const POWER_INDEX = Object.fromEntries(POWERS.map((p) => [p.id, p]));
 

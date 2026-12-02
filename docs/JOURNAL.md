@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3782) 33e pouvoir légendaire, le « Prisme chatoyant » (shimmer +100 % : chatoyants deux fois plus fréquents, cumulé au ×3 de leur quête ;
+  or +10 %) ; effet « shimmer » (talents.js, rules.js plafonné à 300 %, game.js shimmerChance) ; 10 langues. Test. lang-overflow all : aucun défaut ;
+  npm test 485, autotest 351/351.
 - 2026-12-02 (it. 3781) REVUE GÉNÉRALE : --dump-text en russe sur la partie d'une semaine (avec chatoyants, coffres dorés et trouvailles ; 31 139 lignes,
   tous onglets, sous-sections et bulles) : aucun mot latin hors noms propres, langues, touches et suffixes des grands nombres (Ud, Dd, Dc, Td, Sp).
   Jeu inchangé.

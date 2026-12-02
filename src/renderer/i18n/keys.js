@@ -3855,5 +3855,7 @@ export const KEYS = [
   "Le prochain sera doré, je le sens !",
   "Statistiques : la chance d’un monstre chatoyant figure dans les probabilités (×3 pendant sa quête).",
   "Le mode mini montre aussi l’aurore de l’Aurore chatoyante.",
-  "Ton héros s’exclame devant un coffre doré, et sent venir le suivant."
+  "Ton héros s’exclame devant un coffre doré, et sent venir le suivant.",
+  "Prisme chatoyant",
+  "de chances en plus de croiser un monstre chatoyant"
 ];
