@@ -428,6 +428,11 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   objet au niveau record peut être équipé tout seul par le Valet d'armes (il quitte le sac) : un contrôle qui suppose un objet ordinaire
   dans le sac force `r = 0`, `set = null`, `plus = 0` et un niveau 1. Contrôle instable : `SELFTEST_TIMES=1` et une mise en scène qui
   rejoue le cas 30 fois (it. 2216) trouvent la cause vite.
+- « À faire » (game.todoNow), ordre (it. 3759-3760) : il écarte les lignes dont l'onglet n'est pas prêt (tabReady) et trie sac, quêtes et déblocage
+  en tête ; le résumé d'absence n'en garde que 8 : une ligne précieuse placée loin disparaît (« Compléter la panoplie » était 15e sur 17). Un test
+  d'ordre doit ouvrir l'onglet (S.tabsOpen) et créer une ligne concurrente, puis échouer sur l'ancien code avant d'être gardé.
+- Ciel des événements : la bande et le mode mini cuisent chacun le leur (strip.js drawBase, mini.js sceneKey) ; un nouvel événement à ciel s'ajoute
+  aux deux, et l'autotest lit les drapeaux de la clé du mode mini (« ciel des événements en mode mini », it. 3769-3770).
 - « À faire » (game.todoNow) n'a pas de plafond (16 sortes de lignes) ; dev-data n'en a que ≈ 8 : un dépassement n'y apparaît
   que selon l'état du moment (« pl absence-pire=23 » intermittent, it. 2916-2927). Le résumé d'absence garde ce qui tient (8 au plus,
   moins si un libellé passe sur deux lignes ; panel.js, après l'affichage) et une note-lien ouvre la liste entière ; la carte du héros
