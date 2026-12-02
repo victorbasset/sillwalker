@@ -1,0 +1,10 @@
+{
+  "_note": "BROUILLON (it. 3836, 2 décembre au soir) : nouveautés majeures de la 0.1.18 tirées des éditions 280-283 ; à compléter avec celles du 3 décembre (10 au plus), traduire dans les 9 langues, puis RELEASE_0118 dans news.js (NEWS_RELEASES, after: 279) et retirer cette note.",
+  "fr": [
+    "Prime de record : chaque nouveau record de zone multiple de 10 offre un coffre au trésor (qui peut être doré) ; la pastille de zone l’annonce quand elle approche (🎁).",
+    "Série de critiques : les coups critiques d’affilée sont comptés, le compte s’affiche sur les nombres (⚡7, ⚡8…) et chaque nouveau record (3, 5, 10, 20…) est fêté.",
+    "Nouveau pouvoir légendaire, la Lame en cascade : chaque critique d’affilée renforce le suivant (+3 % chacun, jusqu’à +30 %).",
+    "Nouvelle quête : enchaîner des coups critiques d’affilée (objectif selon ton taux de critiques), et nouveau succès, Déluge critique (20 d’affilée).",
+    "Équilibre : le Gardien des étoiles, nettement au-dessus des autres héros, frappe un peu moins fort."
+  ]
+}

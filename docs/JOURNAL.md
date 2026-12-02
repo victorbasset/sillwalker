@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3836) Sortie 0.1.18 : brouillon de la liste de la fenêtre de version, docs/release-0118.json (fr, 5 nouveautés majeures des éditions
+  280-283, note « BROUILLON ») ; à compléter, traduire puis brancher (RELEASE_0118, after: 279) le 3 décembre. Jeu inchangé.
 - 2026-12-02 (it. 3835) hero-table HEROES=all 12 h (graines 7/3/11) après les ajouts de la soirée : moyenne 65,5, écart 7,3 (avant : 65,2 / 9,0) ;
   samouraï 69,0 et Gardien des étoiles 70,7 (+5,2) sur 3 graines. Sur 7 graines : samouraï 66,9 (65/65/65/71/66/65/71), Gardien 69,1
   (74/74/65/74/69/66/62 ; 66,1 après son réglage de l'it. 3795) : dans l'écart toléré (+3,6). Pas de réglage (sortie demain) ; Gardien à revoir

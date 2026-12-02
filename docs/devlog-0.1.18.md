@@ -30,3 +30,5 @@ Autres changements de la soirée, non annoncés à part : prime de record en mod
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).
 
 Pistes de titre : « Record bonuses and critical streaks ».
+
+Liste de la fenêtre de version (brouillon, fr seulement) : docs/release-0118.json (it. 3836), 5 nouveautés ; à compléter et traduire le 3 décembre.
