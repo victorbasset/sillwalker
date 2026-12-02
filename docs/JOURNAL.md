@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3805) Mode mini : un record de zone multiple de 10 annonce la prime (« 🎁 Prime de record : un coffre au trésor pour la zone N ! »,
+  clé existante) au lieu de « Nouveau record » ; zone multiple de 50 : « Cap franchi » inchangé. Mesuré en allemand : deux lignes (32 px), dans la scène.
+  npm test 487 ; autotest 349/351 puis 351/351 à la relance (échecs intermittents sans rapport, charge ≈ 3 : file du mode mini, bulle de musique
+  recouverte par une bulle de maîtrise).
 - 2026-12-02 (it. 3804) Statistiques > Records : la prochaine prime de record sur la ligne « Meilleure zone » (« 57 · 🎁 60 », « Prochaine prime de record :
   zone 60 » au survol) ; une ligne à part débordait au maximum (fr et pl 1280 : 14 px, ru 1920 : 7 px). 10 langues. lang-overflow all : aucun défaut ;
   npm test 487, autotest 351/351.
