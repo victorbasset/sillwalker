@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3789) Correction : le Prisme chatoyant est le 34e pouvoir légendaire (POWERS en compte 34), pas le 33e comme écrit à l'it. 3782
+  (journal, commit) ; README (34 pouvoirs, le Prisme cité) et Pour Victor corrigés ; l'édition 278 ne citait pas de numéro. Jeu inchangé.
 - 2026-12-02 (it. 3788) save-fuzz après le Prisme chatoyant : dev-data ok (1 288 corruptions), partie d'une semaine ok (1 295). Jeu inchangé.
 - 2026-12-02 (it. 3787) first-minutes suit aussi le premier coffre et le premier coffre doré : 334-377 s (≈ 6 min, 3 graines), toujours doré (it. 3674).
   Jeu inchangé.
