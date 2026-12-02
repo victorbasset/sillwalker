@@ -2736,5 +2736,7 @@ export default {
   3861: "Prêmio de recorde: um baú do tesouro pela zona {0}!",
   3862: "Prêmio de recorde: cada novo recorde de zona múltiplo de 10 dá um baú do tesouro (que pode ser dourado).",
   3863: "Equilíbrio: o Guardião das estrelas, bem acima dos outros heróis, bate um pouco mais fraco.",
-  3864: "Próximo prêmio de recorde"
+  3864: "Próximo prêmio de recorde",
+  3865: "Um baú pelo esforço? Eu aceito!",
+  3866: "Dez zonas a mais, um baú a mais!"
 };

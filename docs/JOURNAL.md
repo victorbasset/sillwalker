@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3810) Répliques du héros à la prime de record (record multiple de 10, SPEECH.recordPrize : « Un coffre pour la peine ? Je prends ! »,
+  « Dix zones de plus, un coffre de plus ! ») au lieu de celles d'un record ordinaire. 10 langues. npm test 487, autotest 351/351.
 - 2026-12-02 (it. 3809) first-minutes après la prime de record : premier coffre (doré) à 5 min 35-6 min 17 comme avant ; zone 10 atteinte vers la
   10e minute (graines 1 et 3 ; graine 2 en zone 9) : la prime de la zone 10 tombe juste après les dix premières minutes, au creux entre premier
   coffre et boutique. Rien à régler. Jeu inchangé.

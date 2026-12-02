@@ -3866,5 +3866,7 @@ export const KEYS = [
   "Prime de record : un coffre au trésor pour la zone {0} !",
   "Prime de record : chaque nouveau record de zone multiple de 10 offre un coffre au trésor (qui peut être doré).",
   "Équilibre : le Gardien des étoiles, nettement au-dessus des autres héros, frappe un peu moins fort.",
-  "Prochaine prime de record"
+  "Prochaine prime de record",
+  "Un coffre pour la peine ? Je prends !",
+  "Dix zones de plus, un coffre de plus !"
 ];

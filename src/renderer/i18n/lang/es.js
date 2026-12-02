@@ -2736,5 +2736,7 @@ export default {
   3861: "Prima de récord: ¡un cofre del tesoro por la zona {0}!",
   3862: "Prima de récord: cada nuevo récord de zona múltiplo de 10 da un cofre del tesoro (que puede ser dorado).",
   3863: "Equilibrio: el Guardián de las estrellas, muy por encima de los demás héroes, golpea un poco menos fuerte.",
-  3864: "Próxima prima de récord"
+  3864: "Próxima prima de récord",
+  3865: "¿Un cofre por las molestias? ¡Lo acepto!",
+  3866: "¡Diez zonas más, un cofre más!"
 };

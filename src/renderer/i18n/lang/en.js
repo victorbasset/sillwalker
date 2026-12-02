@@ -2736,5 +2736,7 @@ export default {
   3861: "Record bonus: a treasure chest for zone {0}!",
   3862: "Record bonus: each new zone record that is a multiple of 10 gives a treasure chest (which can be golden).",
   3863: "Balance: the Star Warden, well above the other heroes, hits a little less hard.",
-  3864: "Next record bonus"
+  3864: "Next record bonus",
+  3865: "A chest for my trouble? Don't mind if I do!",
+  3866: "Ten more zones, one more chest!"
 };

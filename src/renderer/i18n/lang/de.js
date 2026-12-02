@@ -2736,5 +2736,7 @@ export default {
   3861: "Rekordprämie: eine Schatztruhe für Zone {0}!",
   3862: "Rekordprämie: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, bringt eine Schatztruhe (die golden sein kann).",
   3863: "Balance: Der Sternenwächter, deutlich stärker als die anderen Helden, schlägt etwas weniger hart zu.",
-  3864: "Nächste Rekordprämie"
+  3864: "Nächste Rekordprämie",
+  3865: "Eine Truhe für die Mühe? Gern!",
+  3866: "Zehn Zonen mehr, eine Truhe mehr!"
 };

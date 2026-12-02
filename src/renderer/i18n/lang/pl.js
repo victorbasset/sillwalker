@@ -2736,5 +2736,7 @@ export default {
   3861: "Premia za rekord: skrzynia ze skarbem za strefę {0}!",
   3862: "Premia za rekord: każdy nowy rekord strefy będący wielokrotnością 10 daje skrzynię ze skarbem (może być złota).",
   3863: "Balans: Strażnik gwiazd, wyraźnie silniejszy od innych bohaterów, uderza nieco słabiej.",
-  3864: "Następna premia za rekord"
+  3864: "Następna premia za rekord",
+  3865: "Skrzynia za fatygę? Biorę!",
+  3866: "Dziesięć stref więcej, jedna skrzynia więcej!"
 };
