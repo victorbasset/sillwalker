@@ -3874,5 +3874,7 @@ export const KEYS = [
   "Meilleure série de critiques d’affilée",
   "Série de critiques : les coups critiques d’affilée sont comptés ; chaque nouveau record (3, 5, 10, 20, 50…) est fêté, la meilleure série est dans les Statistiques.",
   "La pastille de zone annonce la prochaine prime de record (🎁) quand elle approche, et le héros se réjouit de chaque coffre gagné ainsi.",
-  "Déluge critique (20 critiques d’affilée)"
+  "Déluge critique (20 critiques d’affilée)",
+  "Je suis en feu !",
+  "Personne ne m’arrête !"
 ];

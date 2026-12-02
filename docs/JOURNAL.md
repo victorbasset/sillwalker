@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3822) Répliques du héros à un record de série de critiques annoncé (SPEECH.critChain, « Je suis en feu ! », « Personne ne m'arrête ! »,
+  réplique urgente : au plus une annonce par 15 s, it. 3815). 10 langues (de : « Ich bin in Topform! »). npm test 488, autotest 351/351.
 - 2026-12-02 (it. 3821) REVUE GÉNÉRALE : texte affiché en russe (--dump-text, copie de dev-data avec une série de 25) : aucun mot latin hors noms
   propres, raccourcis et repères ; nouveautés de la soirée présentes en russe (« ⚡×25 », bulle de la série, « Следующая премия за рекорд : зона 60 »,
   succès « Критический ливень »). Jeu inchangé.

@@ -59,6 +59,7 @@ const SPEECH = {
   ko: [tx("Aïe… je reviens."), tx("Juste une égratignure."), tx("Je l’avais presque !")],
   record: [tx("Jamais allé aussi loin !"), tx("Terre inconnue !")],
   // (it. 3810) record multiple de 10 : la prime de record (un coffre, it. 3802)
+  critChain: [tx("Je suis en feu !"), tx("Personne ne m’arrête !")], // (it. 3822) record de série de critiques (it. 3814)
   recordPrize: [tx("Un coffre pour la peine ? Je prends !"), tx("Dix zones de plus, un coffre de plus !")],
   // (it. 1277) un champion vaincu (environ un monstre sur 200) : un moment rare, il le dit
   champion: [tx("Un champion de moins !"), tx("À genoux, champion !")],
@@ -266,6 +267,7 @@ export class StripRenderer {
     g.on("loot", ({ item }) => { if (item.r >= 4) this.say(SPEECH.legendary, true); });
     // Boss : la bannière « … approche ! » l'annonce déjà, et une bulle cacherait son nom (voir say()).
     g.on("heroDown", () => this.say(SPEECH.ko, true));
+    g.on("critChain", () => this.say(SPEECH.critChain, true));
     g.on("zoneUp", ({ zone, record }) => { if (record) this.say(zone % 10 === 0 ? SPEECH.recordPrize : SPEECH.record); });
     g.on("levelUp", () => { this.say(SPEECH.level); this.lvlFlash = g.R.time + 1.2; }); // (it. 1570) la jauge d'XP brille
     g.on("event", ({ id } = {}) => this.say(SPEECH["ev_" + id] || SPEECH.event));

@@ -2744,5 +2744,7 @@ export default {
   3869: "Melhor sequência de golpes críticos seguidos",
   3870: "Sequências de críticos: os golpes críticos seguidos são contados; cada novo recorde (3, 5, 10, 20, 50…) é comemorado, e sua melhor sequência fica nas Estatísticas.",
   3871: "O selo da zona anuncia o próximo prêmio de recorde (🎁) quando ele se aproxima, e o herói comemora cada baú ganho assim.",
-  3872: "Dilúvio crítico (20 críticos seguidos)"
+  3872: "Dilúvio crítico (20 críticos seguidos)",
+  3873: "Estou pegando fogo!",
+  3874: "Ninguém me para!"
 };
