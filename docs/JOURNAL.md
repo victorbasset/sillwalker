@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3763) --crawl après le filtre du Bestiaire (copie avec 6 espèces chatoyantes et une quête d'élites) : fr 478 clics, pl 473, en 19 s,
+  aucune erreur (moins de clics qu'à l'it. 3733 : le parcours active le filtre, le Bestiaire n'a plus que 6 cartes). Jeu inchangé.
 - 2026-12-02 (it. 3762) Bestiaire : « ✦ Chatoyants : N / M » devient un bouton qui ne montre que la collection (et un second clic, tout) ; style à part
   (.shimbtn : lien doré souligné, plein quand actif ; .linkbtn en faisait un bandeau pleine largeur) ; bulle 10 langues. Capture fr 1280 (6 espèces).
   lang-overflow all : aucun défaut ; npm test 484, autotest 351/351.
