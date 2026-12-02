@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3720) Quête « Vaincre N élites X » (prey) : 102-155 min en moyenne et des quêtes non finies depuis plus de 4 h (quest-pace 12 h). La
+  sorte demandée est tirée trois fois plus souvent parmi les élites tant que la quête attend (game.js pickAffix, PREY_QUEST_BOOST = 3 ; le nombre
+  d'élites ne change pas) : 52 min, 10 tirées / 10 accomplies. Test (part ≈ 3/17, retour à la normale, sorte inconnue tolérée). fuzz FUZZ_DAYMOD=all
+  0 bloquées ; npm test 480, autotest 351/351. À dire dans « Quoi de neuf » avec le ×3 des chatoyants.
 - 2026-12-02 (it. 3719) Carte de la quête des chatoyants : repère « ✦ ×3 » après la progression et bulle au survol (ils viennent trois fois plus souvent
   tant qu'elle attend, it. 3718) ; 10 langues. Capture ru 1280. lang-overflow all : aucun défaut ; npm test 479, autotest 351/351.
 - 2026-12-02 (it. 3718) quest-pace 12 h × 3 graines : la quête « Vaincre un monstre chatoyant » durait 128 min en moyenne (parmi les plus longues

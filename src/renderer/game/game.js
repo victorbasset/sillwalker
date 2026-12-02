@@ -106,6 +106,9 @@ const SET_KEEP_MAX = 6;
 /** (it. 3650) Coup démesuré : dépassement des PV max par le dernier coup (en multiples des PV max). */
 export const OVERKILL = { smash: 10, annihilate: 100 };
 
+/** (it. 3720) Poids de la sorte d'élite demandée par une quête « Vaincre N élites X » en cours. */
+export const PREY_QUEST_BOOST = 3;
+
 export class Game {
   constructor(state) {
     this.listeners = {};
@@ -1186,9 +1189,14 @@ export class Game {
 
   pickAffix() {
     const keys = Object.keys(ELITE_AFFIXES), w = 1 + Math.max(0, +this.stats().lavish || 0) / 100;
-    if (w <= 1) return pick(keys);
-    let r = rand() * (keys.length - 1 + w);
-    for (const k of keys) { r -= k === "lavish" ? w : 1; if (r < 0) return k; }
+    // (it. 3720) quête « Vaincre N élites X » : la sorte demandée tirée trois fois plus souvent tant qu'elle attend
+    // (quest-pace 12 h : 102-155 min, quêtes non finies depuis plus de 4 h) ; le nombre d'élites ne change pas
+    const slots = this.S.quests && Array.isArray(this.S.quests.slots) ? this.S.quests.slots : [];
+    const wanted = new Set(slots.filter((q) => q && q.kind === "prey" && ELITE_AFFIXES[q.type] && !((+q.progress || 0) >= (+q.goal || 0))).map((q) => q.type));
+    if (w <= 1 && !wanted.size) return pick(keys);
+    const weight = (k) => (k === "lavish" ? w : 1) * (wanted.has(k) ? PREY_QUEST_BOOST : 1);
+    let r = rand() * keys.reduce((t, k) => t + weight(k), 0);
+    for (const k of keys) { r -= weight(k); if (r < 0) return k; }
     return keys[keys.length - 1];
   }
 

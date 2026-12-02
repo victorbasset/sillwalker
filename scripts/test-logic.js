@@ -54,7 +54,7 @@ import * as M_skilltree_js from "../src/renderer/game/skilltree.js";
 import { nextHint, markHint } from "../src/renderer/ui/hints.js";
 import { fmt as fmtN, fmtShort as fmtS, fmtFull as fmtFullF, durText, unit as unitF, countdown, eventHudText } from "../src/renderer/game/format.js";
 import { EXPEDITION_FIND } from "../src/renderer/game/pets.js";
-import { Game, journeyZoneStep, OVERKILL } from "../src/renderer/game/game.js";
+import { Game, journeyZoneStep, OVERKILL, PREY_QUEST_BOOST } from "../src/renderer/game/game.js";
 import { PACK_ARTS as PACK_ARTS1904 } from "../src/renderer/game/game.js";
 import { bossHpFactor as bossHpFactor2058 } from "../src/renderer/game/story.js";
 import { climateGesture as climateGesture2023, gestureOf as gestureOf2024, gestureMotion as gestureMotion2025 } from "../src/renderer/render/monlife.js";
@@ -1499,6 +1499,18 @@ test("monstres chatoyants pendant l'absence (it. 3700) : comptés, collection, n
     assert.ok(sum.shimmers > 0, "des chatoyants : " + sum.shimmers); assert.equal(g.S.stats.shimmers, sum.shimmers);
     const kinds = Object.keys(g.S.stats.shimmerSeen).length; assert.ok(sum.shimmersNew >= 1 && sum.shimmersNew === kinds, "nouvelles espèces " + sum.shimmersNew + " / " + kinds);
   } finally { SHIMMER.chance = keep; }
+});
+
+test("élite demandée par une quête plus fréquente (it. 3720)", () => {
+  const g = new Game(freshState()); const n = Object.keys(ELITE_AFFIXES).length;
+  const share = () => { let c = 0; for (let i = 0; i < 6000; i++) if (g.pickAffix() === "frosty") c++; return c / 6000; };
+  g.S.quests.slots = []; const base = share();
+  g.S.quests.slots = [{ uid: 1, kind: "prey", type: "frosty", goal: 2, progress: 0, reward: {} }];
+  const boosted = share(), expect = PREY_QUEST_BOOST / (n - 1 + PREY_QUEST_BOOST);
+  assert.ok(Math.abs(base - 1 / n) < 0.025, "sans quête : " + base);
+  assert.ok(Math.abs(boosted - expect) < 0.03, "avec la quête : " + boosted + " attendu " + expect);
+  g.S.quests.slots[0].progress = 2; assert.ok(Math.abs(share() - 1 / n) < 0.025, "quête accomplie : retour à la normale");
+  g.S.quests.slots = [{ uid: 1, kind: "prey", type: "inconnu", goal: 2, progress: 0 }]; assert.ok(ELITE_AFFIXES[g.pickAffix()], "sorte inconnue tolérée");
 });
 
 test("chatoyants plus fréquents pendant leur quête (it. 3718)", () => {
