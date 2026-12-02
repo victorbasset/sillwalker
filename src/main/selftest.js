@@ -236,7 +236,8 @@ async function runSelfTest(strip) {
   for (const ev of ["bloodmoon", "starfall", "palemoon", null]) {
     await js(`(() => { const E = window.__game.R.events; E.bloodmoon = ${ev === "bloodmoon" ? 20 : 0}; E.starfall = ${ev === "starfall" ? 20 : 0}; E.palemoon = ${ev === "palemoon" ? 20 : 0}; })()`);
     await sleep(400);
-    mSky.push(await js("window.__mini.sceneKey.split(':').slice(-3).join(':')"));
+    // (it. 3769) la clé a un 4e drapeau à la fin (Aurore chatoyante) : on lit les trois d'avant
+    mSky.push(await js("window.__mini.sceneKey.split(':').slice(-4, -1).join(':')"));
   }
   check("mode mini : ciel de la Lune de sang, de la Nuée d’étoiles et de la Lune pâle", mSky.join(" ") === "true:false:false false:true:false false:false:true false:false:false", mSky.join(" "));
   // (it. 930) Bulle du mode mini : le prochain déblocage donne aussi le temps estimé au rythme actuel.

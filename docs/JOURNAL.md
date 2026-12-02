@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3769) Mode mini : l'aurore de l'Aurore chatoyante y passe aussi (deux voiles, cuits avec le décor, sous les barres de vie). Autotest
+  « ciel des événements en mode mini » : il lisait les 3 derniers drapeaux de la clé de scène ; un 4e s'ajoute à la fin : lu slice(-4, -1).
+  Capture agrandie (×4). npm test 484, autotest 351/351.
 - 2026-12-02 (it. 3768) Statistiques > Probabilités : ligne « Monstre chatoyant » (0,25 % par monstre ; « · ✦ ×3 » quand leur quête attend, plutôt que
   « aujourd’hui », qui désigne la bénédiction du jour), une fois le premier rencontré ; 10 langues. lang-overflow all (max compris) : aucun défaut ;
   npm test 484, autotest 351/351.

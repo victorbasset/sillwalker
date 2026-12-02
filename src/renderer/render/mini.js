@@ -198,7 +198,8 @@ export class MiniRenderer {
 
     // (it. 918) ciel des événements, comme sur la bande (it. 916-917) : Lune de sang rouge, Nuée d'étoiles constellée
     const blood = (R.events.bloodmoon || 0) > 0, starry = (R.events.starfall || 0) > 0, pale = (R.events.palemoon || 0) > 0;
-    const key = S.zone + ":" + this.cssDpr + ":" + blood + ":" + starry + ":" + pale;
+    const aurora = (R.events.shimmerstorm || 0) > 0; // (it. 3769) Aurore chatoyante, comme sur la bande (it. 3753)
+    const key = S.zone + ":" + this.cssDpr + ":" + blood + ":" + starry + ":" + pale + ":" + aurora;
     if (key !== this.sceneKey) {
       this.sceneKey = key;
       const ctx = this.base.ctx;
@@ -212,6 +213,12 @@ export class MiniRenderer {
         ctx.fillStyle = "rgba(200, 210, 235, 0.22)"; ctx.fillRect(0, 0, SCENE_W, GROUND);
         const cx = Math.round(SCENE_W * 0.3 / P) * P, cy = 3 * P;
         for (let y = -2; y <= 2; y++) for (let x = -2; x <= 2; x++) if (x * x + y * y <= 5) { ctx.fillStyle = x > 0 ? "#b9bfd6" : "#f2f4ff"; ctx.fillRect(cx + x * P, cy + y * P, P, P); }
+      }
+      if (aurora) { // deux voiles ondulants, vert d'eau puis or
+        for (const [col, row, ph] of [["rgba(120, 240, 200, 0.26)", 7, 0], ["rgba(255, 226, 122, 0.24)", 9, 1.7]]) {
+          ctx.fillStyle = col;
+          for (let x = 0; x < SCENE_W; x += P) ctx.fillRect(x, Math.round(row + Math.sin(x / P * 0.3 + ph)) * P, P, P * 2);
+        }
       }
       if (starry) {
         ctx.fillStyle = "rgba(11, 16, 48, 0.3)"; ctx.fillRect(0, 0, SCENE_W, GROUND);
