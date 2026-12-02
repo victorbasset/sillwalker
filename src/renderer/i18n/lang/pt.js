@@ -2681,5 +2681,6 @@ export default {
   3806: "{n} espécie nova|{n} espécies novas",
   3807: "Monstros cintilantes",
   3808: "Os monstros cintilantes também contam enquanto você está fora: na volta, um “✦” ao lado dos monstros derrotados, e suas espécies entram na coleção.",
-  3809: "Derrotar {n} monstro cintilante|Derrotar {n} monstros cintilantes"
+  3809: "Derrotar {n} monstro cintilante|Derrotar {n} monstros cintilantes",
+  3810: "Nova missão: derrotar um monstro cintilante (também avança enquanto você está fora)."
 };

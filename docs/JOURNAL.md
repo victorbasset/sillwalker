@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3712) « Quoi de neuf » 268 (quête des monstres chatoyants), 10 langues. lang-overflow all : aucun défaut ; npm test 478, autotest 351/351.
 - 2026-12-02 (it. 3711) REVUE GÉNÉRALE : perf:linux bande 19,6 %, panneau 19,1 %, mini 5,2 %, icône 0,6 % (stables). balance.mjs 12 v0.1.16 : graine 7 −1,5,
   3 +0,0, 11 −3,2 (moyenne −1,6 ; −0,7 à l'it. 3671, la graine 11 déjà à −3,2). hero-table HEROES=all 12 h 7/3/11 : moyenne 64,7 (it. 3685 : 65,6 ;
   it. 3646 : 65,8), écart 8,0 : nécromancien 62,0 (le mur 62 sur trois graines) → gladiateur 70,0 (+5,3 : idée P3). Les ajouts du jour ne

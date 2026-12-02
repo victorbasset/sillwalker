@@ -2681,5 +2681,6 @@ export default {
   3806: "{n} especie nueva|{n} especies nuevas",
   3807: "Monstruos tornasolados",
   3808: "Los monstruos tornasolados también cuentan durante tu ausencia: al volver, una «✦» junto a los monstruos vencidos, y sus especies se unen a la colección.",
-  3809: "Vencer {n} monstruo tornasolado|Vencer {n} monstruos tornasolados"
+  3809: "Vencer {n} monstruo tornasolado|Vencer {n} monstruos tornasolados",
+  3810: "Nueva misión: vencer a un monstruo tornasolado (también avanza durante tu ausencia)."
 };
