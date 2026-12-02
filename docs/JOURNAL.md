@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3804) Statistiques > Records : la prochaine prime de record sur la ligne « Meilleure zone » (« 57 · 🎁 60 », « Prochaine prime de record :
+  zone 60 » au survol) ; une ligne à part débordait au maximum (fr et pl 1280 : 14 px, ru 1920 : 7 px). 10 langues. lang-overflow all : aucun défaut ;
+  npm test 487, autotest 351/351.
 - 2026-12-02 (it. 3803) « Quoi de neuf » 280 (prime de record ; Gardien des étoiles un peu moins fort), 10 langues. Vérifié : l'absence ne fait pas avancer
   de zone (pas de record hors ligne, aucune prime perdue). lang-overflow all : aucun défaut ; npm test 487, autotest 351/351.
 - 2026-12-02 (it. 3802) Prime de record : chaque record de zone multiple de 10 offre un coffre au trésor (qui peut être doré ; ligne de journal

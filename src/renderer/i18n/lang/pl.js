@@ -2735,5 +2735,6 @@ export default {
   3860: "Nowy pupil: „Paw” – jego pióra przyciągają lśniące potwory (dwa razy więcej na poziomie 10).",
   3861: "Premia za rekord: skrzynia ze skarbem za strefę {0}!",
   3862: "Premia za rekord: każdy nowy rekord strefy będący wielokrotnością 10 daje skrzynię ze skarbem (może być złota).",
-  3863: "Balans: Strażnik gwiazd, wyraźnie silniejszy od innych bohaterów, uderza nieco słabiej."
+  3863: "Balans: Strażnik gwiazd, wyraźnie silniejszy od innych bohaterów, uderza nieco słabiej.",
+  3864: "Następna premia za rekord"
 };

@@ -2735,5 +2735,6 @@ export default {
   3860: "Novo mascote, o “Pavão”: suas penas atraem os monstros cintilantes (o dobro no nível 10).",
   3861: "Prêmio de recorde: um baú do tesouro pela zona {0}!",
   3862: "Prêmio de recorde: cada novo recorde de zona múltiplo de 10 dá um baú do tesouro (que pode ser dourado).",
-  3863: "Equilíbrio: o Guardião das estrelas, bem acima dos outros heróis, bate um pouco mais fraco."
+  3863: "Equilíbrio: o Guardião das estrelas, bem acima dos outros heróis, bate um pouco mais fraco.",
+  3864: "Próximo prêmio de recorde"
 };
