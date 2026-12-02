@@ -2690,5 +2690,7 @@ export default {
   3815: "Solange diese Quest offen ist, kommt diese Elite-Art dreimal so oft.",
   3816: "Schnellere Quests: Solange eine Quest für ein schimmerndes Monster oder für Eliten einer Art offen ist, kommen sie dreimal so oft (Markierung „×3“ auf der Karte).",
   3817: "Die nächste Truhe wird golden!",
-  3818: "Die garantierte goldene Truhe wird eine Truhe vorher angekündigt: „Die nächste Truhe wird golden!“, mit einem Klingen (auch im Mini-Modus)."
+  3818: "Die garantierte goldene Truhe wird eine Truhe vorher angekündigt: „Die nächste Truhe wird golden!“, mit einem Klingen (auch im Mini-Modus).",
+  3819: "Besiegte schimmernde Monster",
+  3820: "Expeditionsfunde"
 };

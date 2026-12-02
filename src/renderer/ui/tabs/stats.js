@@ -145,8 +145,12 @@ export class StatsTab {
         ${line(tx("Plumes du vent"), fmt(st.feathers || 0))}
         ${line(tx("Étoiles filantes attrapées"), fmt(st.stars || 0))}
         <li title="${esc(Object.values(EVENTS).map((e) => e.name).join(csep()))}"><span>${esc(tx("Événements rares"))}</span><b>${fmt(st.events || 0)}</b></li>
-        ${line(tx("Coffres au trésor"), fmt(st.chests || 0))}
-        ${+st.goldenChests > 0 ? line(tx("Coffres dorés"), fmt(+st.goldenChests)) : "" /* (it. 3664) */}
+        ${/* (it. 3664) coffres dorés ; (it. 3732) sur la ligne des coffres (« N · ✦ G », détail au survol) : le panneau débordait d'une ligne au maximum */ ""}
+        ${+st.goldenChests > 0
+          ? `<li title="${esc(tx("Coffres dorés") + colon() + fmt(+st.goldenChests))}"><span>${esc(tx("Coffres au trésor"))}</span><b>${fmt(st.chests || 0)} · <span class="tint" style="--c:#ffe27a">✦ ${fmt(+st.goldenChests)}</span></b></li>`
+          : line(tx("Coffres au trésor"), fmt(st.chests || 0))}
+        ${/* (it. 3732) monstres chatoyants (it. 3686) : leur compteur, visible dès le premier */ ""}
+        ${+st.shimmers > 0 ? `<li><span class="tint" style="--c:#ffe27a">✦ ${esc(tx("Monstres chatoyants vaincus"))}</span><b>${fmt(+st.shimmers)}</b></li>` : ""}
         ${(() => { const n = affixWins(st.affixesSeen && st.affixesSeen.fugitive); return n > 0 ? line(tx("Fugitifs attrapés"), fmt(n)) : ""; })() /* (it. 3630) succès Rattrapeur */}
         ${+st.smashes > 0 ? line(tx("Monstres pulvérisés"), fmt(+st.smashes)) : "" /* (it. 3650) coups démesurés */}
         ${+st.annihilations > 0 ? line(tx("Monstres anéantis"), fmt(+st.annihilations)) : "" /* (it. 3650) ≥ 100 fois leurs PV, sur sa ligne (polonais trop large à 1280 px avec un suffixe) */}
@@ -159,7 +163,10 @@ export class StatsTab {
           return `<li title="${esc(bonus + ks.map((k) => `${seen[k] ? "✓" : "·"} ${DAY_MODS[k].icon} ${DAY_MODS[k].name}`).join("\n"))}"><span>${n && tabReady(S, "bestiary") // (it. 1228) un clic : Bestiaire > Bénédictions du jour, comme les événements
             ? `<button class="linkbtn textlink" data-tab="bestiary" data-sec="blessings">${esc(tx("Bénédictions du jour"))} →</button>`
             : `${esc(tx("Bénédictions du jour"))} <span class="note help">ⓘ</span>`}</span><b>${n} / ${ks.length}</b></li>`; })()}
-        ${line(tx("Expéditions de familiers"), fmt(st.expeditions || 0))}
+        ${/* (it. 3732) trouvailles d'expédition (it. 3683) sur la même ligne (« N · ✦ T », détail au survol) */ ""}
+        ${+st.petFinds > 0
+          ? `<li title="${esc(tx("Trouvailles d’expédition") + colon() + fmt(+st.petFinds))}"><span>${esc(tx("Expéditions de familiers"))}</span><b>${fmt(st.expeditions || 0)} · <span class="tint" style="--c:#ffe27a">✦ ${fmt(+st.petFinds)}</span></b></li>`
+          : line(tx("Expéditions de familiers"), fmt(st.expeditions || 0))}
         ${line(tx("Héros libérés"), (S.classesUnlocked || ["warrior"]).length + " / " + Object.keys(CLASSES).length)}
       </ul></article>
       ${journeyHTML(S)}
