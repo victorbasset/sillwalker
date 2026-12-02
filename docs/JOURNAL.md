@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3681) REVUE GÉNÉRALE : perf:linux bande 19,3 %, panneau 18,6 %, mini 5,3 %, icône 0,5 % (stables). Captures : Statistiques en thème clair
+  et en allemand à 1366 px (« Goldene Truhe garantiert ≤ 6 Truhen » dans Wahrscheinlichkeiten, « Goldene Truhen 4 ») ; mode mini, moment du coffre
+  doré. Équilibre revu à l'it. 3671. Jeu inchangé.
 - 2026-12-02 (it. 3680) Avant la sortie, après coffres dorés, garantie, panoplie et quêtes conditionnelles : FUZZ_DAYMOD=all fuzz.mjs 30 : 600 parties, 0 bloquée ;
   stall-check : 120 parties, 0 figée. Jeu inchangé.
 - 2026-12-02 (it. 3679) Sortie 0.1.17, préparation : brouillon du devlog complété (édition 263) ; couverture steam/itch/cover-0.1.17.png (make.js update-0.1.17,
