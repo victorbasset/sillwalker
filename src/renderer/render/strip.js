@@ -1442,6 +1442,15 @@ export class StripRenderer {
     // Monstres en attente / combat en cours
     const cur = Math.min(S.kills, this.fights() - 1), line = game.lineup();
     const calmFx = S.settings.fullEffects === false;
+    // (it. 3703) monstre chatoyant dans la file : quelques étincelles dorées toutes les 0,9 s (dessinées par la boucle d'images, pas
+    // d'animation CSS permanente sur la bande) ; le contour seul était discret
+    if (!calmFx && this.active) {
+      this.shimT = (this.shimT || 0) - dt;
+      if (this.shimT <= 0) {
+        this.shimT = 0.9;
+        for (let k = cur; k < Math.min(line.length, this.slots.length); k++) { const a = this.slots[k]; if (line[k] && line[k].shimmer && a && a.x != null) this.juice.sparkles(a.x + a.w / 2, GROUND - a.h * 0.6, "#ffe27a", 3); }
+      }
+    }
     if (this.windZone !== S.zone) { this.windZone = S.zone; const Zw = game.zoneDef(); this.windy = WEATHER[Zw.src || Zw.name] === "feather"; }
     // (it. 1994) la série recommence (héros à terre, même série) : les monstres déjà vaincus reviennent en courant du bord
     if (this.prevKills != null && S.kills < this.prevKills && this.slotKey === line && !calmFx) {
