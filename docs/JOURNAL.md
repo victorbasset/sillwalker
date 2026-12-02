@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3826) quest-pace BASE=sixh ASCEND=1 (après une ascension) : critchain 4 tirées, 4 accomplies, 9 min en moyenne. Autres non finies
+  connues (forge et expédition : son joueur ne forge ni n'envoie, it. 3725 ; zone au record). Une chasse non finie depuis 707 min : à regarder à part
+  (une sur sept). Jeu inchangé.
 - 2026-12-02 (it. 3825) Série record en 12 h après le correctif du Iaijutsu (it. 3823) : guerrier 35, rôdeur 35, assassin 43, samouraï 45 (avant : 28, 53, 42,
   18 ; le samouraï, Iaijutsu de naissance, était le plus touché). Paliers fêtés 3, 5, 10, 20 : quatre annonces par course de 12 h ; Déluge critique
   (20) gagné par les quatre. Jeu inchangé.
