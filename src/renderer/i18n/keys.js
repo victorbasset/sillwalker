@@ -3848,5 +3848,6 @@ export const KEYS = [
   "Clique pour ne montrer que les espèces chatoyantes.",
   "Chatoyant inédit !",
   "Bestiaire : un clic sur le compteur des chatoyants ne montre que ta collection.",
-  "Un chatoyant d’une espèce qui manque à ta collection s’annonce « Chatoyant inédit ! »."
+  "Un chatoyant d’une espèce qui manque à ta collection s’annonce « Chatoyant inédit ! ».",
+  "Monstre chatoyant"
 ];

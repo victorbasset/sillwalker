@@ -2718,5 +2718,6 @@ export default {
   3843: "Kliknij, aby pokazać tylko lśniące gatunki.",
   3844: "Nowy lśniący gatunek!",
   3845: "Bestiariusz: kliknięcie licznika lśniących pokazuje tylko twoją kolekcję.",
-  3846: "Lśniący potwór z gatunku, którego brakuje w twojej kolekcji, zapowiada się: „Nowy lśniący gatunek!”."
+  3846: "Lśniący potwór z gatunku, którego brakuje w twojej kolekcji, zapowiada się: „Nowy lśniący gatunek!”.",
+  3847: "Lśniący potwór"
 };

@@ -2718,5 +2718,6 @@ export default {
   3843: "Haz clic para mostrar solo las especies tornasoladas.",
   3844: "¡Tornasolado inédito!",
   3845: "Bestiario: un clic en el contador de tornasolados muestra solo tu colección.",
-  3846: "Un tornasolado de una especie que falta en tu colección se anuncia «¡Tornasolado inédito!»."
+  3846: "Un tornasolado de una especie que falta en tu colección se anuncia «¡Tornasolado inédito!».",
+  3847: "Monstruo tornasolado"
 };

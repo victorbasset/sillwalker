@@ -2718,5 +2718,6 @@ export default {
   3843: "Click to show only the shimmering species.",
   3844: "New shimmering species!",
   3845: "Bestiary: a click on the shimmering counter shows only your collection.",
-  3846: "A shimmering monster of a species missing from your collection announces itself “New shimmering species!”."
+  3846: "A shimmering monster of a species missing from your collection announces itself “New shimmering species!”.",
+  3847: "Shimmering monster"
 };

@@ -10,7 +10,7 @@ import { ACHIEVEMENTS, earnedAchievements, ACH_PROGRESS, nearAchievements } from
 import { CLASSES } from "../../game/classes.js";
 import { codexCounts } from "../../game/codex.js";
 import { SET_KEYS, SETS } from "../../game/sets.js";
-import { EVENTS, FEATHER, STAR, CHEST, KILL_STEPS, goldenChestIn } from "../../game/events.js";
+import { EVENTS, FEATHER, STAR, CHEST, KILL_STEPS, goldenChestIn, SHIMMER } from "../../game/events.js";
 import { GOBLIN, ELITE, CHAMPION, POUPOUCE, affixWins } from "../../game/data.js";
 import { EGG_CHANCE } from "../../game/pets.js";
 import { activeDayMod, DAY_MODS, blessingsSeenEffects } from "../../game/daymods.js";
@@ -188,6 +188,8 @@ export class StatsTab {
         ${line(tx("Gobelin doré"), segs(pct(GOBLIN.chance) + tx(" par monstre") + today(GOBLIN.chance, dm?.goblin || 1)) + (goblinCatchable(S) ? "" : ` <span class="help" title="${esc(tx("ils s’enfuient : héros trop lent ici"))}">⚠</span>` /* (it. 1479) en bulle : la ligne ne tenait pas en russe à 1280 px */))}
         ${+st.poupouce > 0 ? line(POUPOUCE.name, segs(pct(POUPOUCE.chance) + tx(" par monstre") + today(POUPOUCE.chance, dm?.poupouce || 1))) : "" /* (it. 1590) une fois rencontré : sa chance */}
         ${line(tx("Élite"), segs(pct(ELITE.chance) + tx(" par monstre") + today(ELITE.chance, eliteMul)))}
+        ${/* (it. 3768) monstres chatoyants, une fois rencontrés : la chance du moment (×3 pendant leur quête, it. 3718) */ ""}
+        ${+st.shimmers > 0 ? line(tx("Monstre chatoyant"), segs(pct(SHIMMER.chance) + tx(" par monstre") + (this.game.shimmerChance() > SHIMMER.chance ? ` · ✦ ×${SHIMMER.quest}` : ""))) : ""}
         ${line(tx("Champion (butin épique, dès la zone {0})", { 0: CHAMPION.minZone }), segs(pct(CHAMPION.chance) + tx(" par monstre") + today(CHAMPION.chance, dm?.champion || 1)))}
         ${line(tx("Œuf"), segs(`${tx("boss {0} · élite {1}", { 0: pct(EGG_CHANCE.boss), 1: pct(EGG_CHANCE.elite) })}`))}
       </ul></article>
