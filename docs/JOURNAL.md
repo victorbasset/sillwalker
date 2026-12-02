@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3820) --crawl sur une copie de dev-data après les changements d'interface de la soirée : « CRAWL-FINI 516 clics en 17 s », aucune
+  erreur. Jeu inchangé.
 - 2026-12-02 (it. 3819) 91e succès, « Déluge critique (20 critiques d'affilée) » (CRIT_CHAIN_20 ; série record ×18-53 en 12 h selon le héros),
   progression x / 20, test (valeur abîmée comptée 0), icône (achicons s:ws_atk ; les autres icônes régénérées identiques), steam/achievements.md,
   checklist, README, Pour Victor ; 10 langues (pl : « trafień krytycznych », pas « krytyków »). lang-overflow all : aucun défaut ; npm test 488,
