@@ -2,8 +2,8 @@
 
 Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Reprend les éditions « Quoi de neuf » parues depuis la
 0.1.16 (259 et suivantes), réduites aux nouveautés majeures (NEWS_RELEASES, news.js : RELEASE_0117, after: 258).
-BROUILLON préparé dans la nuit du 1er au 2 décembre (it. 3673) : à compléter le 2 décembre avec les éditions parues dans la journée, puis
-RELIRE LE TITRE ET LES TAGS et retirer cette mention (itch-push.sh refuse de partir tant qu'elle reste, it. 3649).
+Préparé dans la nuit du 1er au 2 décembre (it. 3673), complété le 2 décembre (éditions 259 à 279) ; titre et tags relus le 2 décembre
+à 17 h (it. 3793), conformes à la version.
 
 ## Publication sur itch.io
 

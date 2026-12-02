@@ -5943,12 +5943,13 @@ test("notes de version : un joueur de la 0.1.2 voit celles de la 0.1.3, pas un l
   // (it. 3415) la plus récente est la 0.1.13 (distribuée avec l'édition 212) ; un joueur de la 0.1.12 (édition 202) la voit
   // (it. 3489) la plus récente est la 0.1.15 (distribuée avec l'édition 227) ; un joueur de la 0.1.14 (édition 220) la voit
   // (it. 3648) la plus récente est la 0.1.16 (distribuée avec l'édition 258) ; un joueur de la 0.1.15 (édition 227) la voit
-  assert.equal(releaseFor(227)?.version, "0.1.16", "dernière édition lue = 227 (0.1.15)");
-  assert.equal(releaseFor(220)?.version, "0.1.16", "0.1.14 : la version la plus récente");
-  assert.equal(releaseFor(32)?.version, "0.1.16", "plus ancien encore (0.1.2) : la version la plus récente");
-  assert.equal(releaseFor(228), null, "a déjà lu des éditions de la 0.1.16 : éditions normales");
+  // (it. 3793) la plus récente est la 0.1.17 (distribuée avec l'édition 279) ; un joueur de la 0.1.16 (édition 258) la voit
+  assert.equal(releaseFor(258)?.version, "0.1.17", "dernière édition lue = 258 (0.1.16)");
+  assert.equal(releaseFor(227)?.version, "0.1.17", "0.1.15 : la version la plus récente");
+  assert.equal(releaseFor(32)?.version, "0.1.17", "plus ancien encore (0.1.2) : la version la plus récente");
+  assert.equal(releaseFor(259), null, "a déjà lu des éditions de la 0.1.17 : éditions normales");
   assert.equal(releaseFor(NEWS_ID), null, "à jour");
-  for (const v of [32, 58, 101, 114, 132, 152, 176, 183, 189, 195, 202, 212, 220, 227]) assert(releaseFor(v).items.length >= 6 && releaseFor(v).items.length <= 12, "une liste courte et choisie");
+  for (const v of [32, 58, 101, 114, 132, 152, 176, 183, 189, 195, 202, 212, 220, 227, 258]) assert(releaseFor(v).items.length >= 6 && releaseFor(v).items.length <= 12, "une liste courte et choisie");
 });
 
 test("mise à jour : une partie de la 0.1.2 se charge sans rien perdre (it. 1148)", () => {
@@ -5967,7 +5968,7 @@ test("mise à jour : une partie de la 0.1.2 se charge sans rien perdre (it. 1148
   assert(g.stats().atk > 0 && isFinite(power(g.stats())), "statistiques calculables");
   const { newsDue, releaseFor } = M_news_js;
   assert(newsDue(S), "nouveautés à annoncer");
-  assert.equal(releaseFor(S.settings.newsSeen || 0)?.version, "0.1.16", "fenêtre de la version la plus récente (0.1.16 depuis l’it. 3648)");
+  assert.equal(releaseFor(S.settings.newsSeen || 0)?.version, "0.1.17", "fenêtre de la version la plus récente (0.1.17 depuis l’it. 3793)");
 });
 
 test("coréen : particule après un guillemet fermant (it. 1155)", () => {

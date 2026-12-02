@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3793) SORTIE 0.1.17 (préparation) : package.json 0.1.17 ; RELEASE_0117 (docs/release-0117.json, 10 nouveautés) et NEWS_RELEASES
+  (after: 258) ; tests des notes de version (releaseFor 258 → 0.1.17) ; CLAUDE.md (la 0.1.18 prendra after: 279) ; steam/itch/devlog-0.1.17.html
+  (10 × 10) ; mention BROUILLON retirée, titre et tags relus. lang-overflow all (fenêtre de version comprise) : aucun défaut ; npm test 486,
+  autotest 351/351.
 - 2026-12-02 (it. 3792) fuzz FUZZ_DAYMOD=all après le Prisme chatoyant et le Paon : 1200 parties, 0 bloquées. Jeu inchangé.
 - 2026-12-02 (it. 3791) REVUE GÉNÉRALE (mesures de l'après-midi : perf 3771, mémoire 3774, robustesse 3752/3777/3788, textes russes 3781, lang-overflow
   3785) ; « Quoi de neuf » 279 (le Paon), 10 langues. lang-overflow all : aucun défaut ; npm test 486, autotest 351/351.
