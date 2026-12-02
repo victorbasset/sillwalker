@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3840) Gardien des étoiles, d'où vient la hausse (7 graines, 12 h) : 66,1 au commit 54463e9a (avant la soirée), 71,0 juste avant la Lame en
+  cascade (f72f8d46~1), 69,1 maintenant. Donc avant la Lame : la prime de record (coffres) le plus probablement ; il est juste sous le mur de la
+  zone 74 (74 sur 3-4 graines sur 7) : un petit gain fait franchir le palier ; la moyenne des 20 héros n'a bougé que de +0,3. Décision après la
+  sortie (idée P3 de l'it. 3835 complétée). Jeu inchangé.
 - 2026-12-02 (it. 3839) Prime de record d'un grand palier (zone 50, 100, 150…, déjà fêtés par « Cap franchi ») : coffre DORÉ garanti (openChest({ golden }),
   qui remet aussi la garantie du 25e coffre à zéro). Test (zone 50). À annoncer dans « Quoi de neuf » avec les nouveautés du 3 décembre.
   npm test 490, autotest 351/351.
@@ -11496,6 +11500,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 - P3 (it. 3835) Gardien des étoiles remonté à 69,1 sur 7 graines (66,1 après l'it. 3795 ; moyenne 65,5) : après la sortie 0.1.18, chercher ce qui le
   relève (Lame en cascade ? prime de record ?) et régler s'il dépasse +5.
+  (it. 3840) Cause : avant la Lame en cascade (71,0 juste avant) ; la prime de record le fait passer le mur de la zone 74 sur la moitié des graines.
 - P2 (it. 3783) lang-overflow intermittent : « fr 1920 : bestiary-sets=10 » une fois, puis rien au passage suivant (fr 1920 seul). Hypothèse : la partie
   avance pendant la mesure et une panoplie devient complétable (lien « Compléter avec les pièces du sac » sur une carte). Reproduire en forçant
   setFinisher sur dev-data (fr, 1920) ; regarder aussi la Fortune du corsaire, 11e panoplie (it. 3684-3696 : grille à 196 px).
