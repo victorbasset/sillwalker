@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3773) README : monstres chatoyants et coffres dorés dans le contenu ; quêtes « pulvériser » et « vaincre un monstre chatoyant » dans
+  la liste des sortes. Jeu inchangé.
 - 2026-12-02 (it. 3772) Pour Victor : rubrique 0.1.17 réécrite avec les ajouts du jour (une ligne était tronquée), « À écouter » (quatre sons nouveaux)
   et l'équilibre à revoir après la sortie. Les coffres de quête restent hors des coffres dorés (autre système : objet garanti, fenêtre animée).
   Jeu inchangé.
