@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3745) Gardien des étoiles 12 h sur 7 graines : 70,4 (74/74/74/69/62/74/66), +5,7 sur la moyenne des 20 héros (64,7) : le plus fort,
+  comme à l'it. 3481. Idée relevée en P2, à régler après la sortie (pas de réglage le jour d'une sortie). Jeu inchangé.
 - 2026-12-02 (it. 3744) Prêtresse 12 h sur 7 graines (7/3/11/21/31/41/51) : 0.1.16 62,4 (le mur 62), actuel 65,1 (71/65/69/62/64/62/63), dans la
   moyenne des héros (64,7) : les gains d'or des derniers jours (coffres dorés, chatoyants, trouvailles) l'ont fait passer le mur. Idée P3 de l'it. 3646
   classée. Jeu inchangé.
@@ -11265,7 +11267,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 - FAIT (it. 3492, barre étroite) P3 (it. 3491) Bande à 1280 px, nom de boss long (français « Chapeau-Pourpre l'Éveillé », zone 57) : la barre de vie du monstre disparaît
   entière (strip.js updateHudBars, monFits) alors qu'il manque ≈ 40 px. Piste : une barre du monstre plus étroite (texte seul, 140 px au plus bas)
   avant de la cacher ; vérifier avec hud-probe (partie neuve, dev-data, semaine) et les captures dans les 10 langues.
-- P3 (it. 3481) Gardien des étoiles ≈ 70 en 12 h sur 7 graines, ≈ +5 zones sur la moyenne des héros (64,9) : le plus fort depuis l'it. 2609.
+- P2 (it. 3745 : toujours 70,4 sur 7 graines, 74/74/74/69/62/74/66, +5,7 sur la moyenne ; à régler APRÈS la sortie 0.1.17, en comparant
+  l'ancien réglage sur 7 graines) P3 (it. 3481) Gardien des étoiles ≈ 70 en 12 h sur 7 graines, ≈ +5 zones sur la moyenne des héros (64,9) : le plus fort depuis l'it. 2609.
   (it. 3487, lecture de classes.js) Piste : il cumule trois passifs (bouclier 15 % des PV, +30 % contre les affaiblis, +20 % contre les boss) sur
   des multiplicateurs proches du guerrier (1,15 / 1,1 / 1,12) ; les records de 12 h butent sur des murs de BOSS, et +20 % contre les boss y
   compte directement (déjà baissé à l'it. 585 : 69 contre 62). (it. 3488) ESSAYÉ, worktree, 7 graines : bossDmg 10 → records 74 74 66 74 65
