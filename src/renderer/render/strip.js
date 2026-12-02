@@ -53,7 +53,9 @@ import { q, FONT, mark, el, makeCanvas, sizeCanvas, drawText, drawPill, drawCoin
 const SPEECH = {
   idle: [tx("Encore un petit monstre…"), tx("Belle journée pour une balade."), tx("Il me faudrait un plus grand sac."),
     tx("Je sens de l’or par ici."), tx("Ces bottes me font mal aux pieds."), tx("Hmm… une odeur de dragon."),
-    tx("Un jour, j’écrirai mes mémoires."), tx("Tu regardes ? Je fais de mon mieux !")],
+    tx("Un jour, j’écrirai mes mémoires."), tx("Tu regardes ? Je fais de mon mieux !"),
+    // (it. 3857) prime de record et série de critiques (0.1.18)
+    tx("Encore quelques zones et un coffre m’attend…"), tx("Un critique, deux critiques… j’en veux d’autres !"), tx("Mon record ne tiendra pas longtemps.")],
   night: [tx("Il fait sombre…"), tx("Les étoiles sont belles ce soir."), tx("Je ne dors jamais, moi.")],
   legendary: [tx("Ça brille !"), tx("Légendaire ! Enfin !"), tx("Celui-là, je le garde.")],
   ko: [tx("Aïe… je reviens."), tx("Juste une égratignure."), tx("Je l’avais presque !")],

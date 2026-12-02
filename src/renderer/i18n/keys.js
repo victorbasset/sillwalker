@@ -3886,5 +3886,8 @@ export const KEYS = [
   "Lame en cascade",
   "Nouveau pouvoir légendaire, la Lame en cascade : chaque critique d’affilée renforce le suivant (+3 % chacun, jusqu’à +30 %).",
   "Pendant une série de critiques, les nombres des coups affichent le compte (⚡7, ⚡8…).",
-  "Aux grands paliers (zone 50, 100, 150…), la prime de record est toujours un coffre doré ; la pastille de zone l’annonce d’une étincelle (🎁✨)."
+  "Aux grands paliers (zone 50, 100, 150…), la prime de record est toujours un coffre doré ; la pastille de zone l’annonce d’une étincelle (🎁✨).",
+  "Encore quelques zones et un coffre m’attend…",
+  "Un critique, deux critiques… j’en veux d’autres !",
+  "Mon record ne tiendra pas longtemps."
 ];

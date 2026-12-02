@@ -2756,5 +2756,8 @@ export default {
   3881: "Lâmina em cascata",
   3882: "Novo poder lendário, a Lâmina em cascata: cada crítico seguido fortalece o próximo (+3 % cada, até +30 %).",
   3883: "Durante uma sequência de críticos, os números dos golpes mostram a contagem (⚡7, ⚡8…).",
-  3884: "Nos grandes marcos (zona 50, 100, 150…), o prêmio de recorde é sempre um baú dourado; o selo da zona o anuncia com um brilho (🎁✨)."
+  3884: "Nos grandes marcos (zona 50, 100, 150…), o prêmio de recorde é sempre um baú dourado; o selo da zona o anuncia com um brilho (🎁✨).",
+  3885: "Mais algumas zonas e um baú me espera…",
+  3886: "Um crítico, dois críticos… quero mais!",
+  3887: "Meu recorde não vai durar muito."
 };

@@ -2756,5 +2756,8 @@ export default {
   3881: "Kaskadenklinge",
   3882: "Neue legendäre Kraft, die Kaskadenklinge: Jeder Krit in Folge verstärkt den nächsten (+3 % pro Krit, bis zu +30 %).",
   3883: "Während einer Kritserie zeigen die Trefferzahlen den Zähler (⚡7, ⚡8…).",
-  3884: "An großen Meilensteinen (Zone 50, 100, 150…) ist die Rekordprämie immer eine goldene Truhe; das Zonenschild kündigt sie mit einem Funkeln an (🎁✨)."
+  3884: "An großen Meilensteinen (Zone 50, 100, 150…) ist die Rekordprämie immer eine goldene Truhe; das Zonenschild kündigt sie mit einem Funkeln an (🎁✨).",
+  3885: "Noch ein paar Zonen, dann wartet eine Truhe…",
+  3886: "Ein Krit, zwei Krits… ich will mehr!",
+  3887: "Mein Rekord hält nicht mehr lange."
 };
