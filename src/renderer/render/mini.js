@@ -308,7 +308,7 @@ export class MiniRenderer {
       const Zn = this.game.zoneDef(), bossNext = line.length > 0 && nk === line.length, mbn = bossNext && majorBoss(S.zone), finN = bossNext && isFinalZone(S.zone);
       // (it. 1987) élite / champion : son contour doré / violet, comme sur la bande
       const nType = bossNext ? Zn.boss : nx && !nx.goblin && !nx.poupouce ? nx.type : null;
-      const nKey = nType ? nk + ":" + nType + (bossNext ? ":b" : nx.champion ? ":c" : nx.elite ? ":e" : "") : "";
+      const nKey = nType ? nk + ":" + nType + (bossNext ? ":b" : nx.champion ? ":c" : nx.elite ? ":e" : nx.shimmer ? ":s" : "") : "";
       // (it. 2071, signalé par Victor : « on voit l'ancien monstre, c'est pas smooth ») le monstre qui attendait est celui que le
       // héros va combattre : il reste à sa place jusqu'à ce que son combat commence (la victoire précédente fait avancer la file
       // aussitôt, il disparaissait pendant la marche), puis le combattant part de cette place (fromNext) au lieu de surgir plus loin
@@ -328,7 +328,8 @@ export class MiniRenderer {
         if (set) {
           // boss : même contour que pendant son combat (écho : spectral ; boss ordinaire : pâle, avec sa couronne)
           const frames = bossNext ? outlinedFrames(set.normal, mbn && mbn.echo ? ECHO_OUTLINE : "rgba(232, 238, 255, 0.55)", this.dpr)
-            : nx.elite ? outlinedFrames(set.normal, nx.champion ? "#c08cff" : "#ffd34d", this.dpr) : set.normal;
+            : nx.elite ? outlinedFrames(set.normal, nx.champion ? "#c08cff" : "#ffd34d", this.dpr)
+            : nx.shimmer ? outlinedFrames(set.normal, "#ffe27a", this.dpr) : set.normal; // (it. 3705) chatoyant qui attend : contour doré aussi
           const b = new Actor(this.stage, frames); b.fly = set.fly; if (bossNext && !finN && !(mbn && mbn.art)) b.addCrown(); b.alpha(0.5); this.nextActor = b;
         }
       }

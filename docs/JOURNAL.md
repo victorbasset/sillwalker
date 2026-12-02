@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3705) Mode mini, chatoyant : VÉRIFIÉ en capture (contour doré autour du contour sombre ; mise en scène qui remplace makeMonster, attendre
+  un nouveau monstre : le combat en cours datait d'avant). Le monstre suivant, qui attend au fond, a aussi son contour doré (nKey « :s », sinon le
+  dessin d'un monstre ordinaire). npm test 477.
 - 2026-12-02 (it. 3704) Mode mini : contour doré du monstre chatoyant (mini.js, même chemin que le contour rose de Poupouce). Pas vu en capture : la mise
   en scène qui force un monstre ne s'affiche pas en mode mini, et celle qui marque la file a perdu ses marqueurs quand la série a changé. À revoir
   avec une meilleure mise en scène. npm test 477.
