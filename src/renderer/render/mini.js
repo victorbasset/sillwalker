@@ -457,6 +457,8 @@ export class MiniRenderer {
       // Bulle d'aide sur toute la zone d'infos (la barre d'objectif ne fait que 2 px) : record et prochain déblocage.
       if (ev) tip.push(EVENTS[ev[0]].name + colon() + EVENTS[ev[0]].text, tx("Zone ") + S.zone + " · " + Math.min(S.kills, this.game.lineup().length) + "/" + this.game.lineup().length);
       if (S.zone < rec) tip.push(tx("Meilleure zone (toutes courses)") + colon() + rec);
+      // (it. 3859) prochaine prime de record (it. 3802 ; doré aux grands paliers, it. 3839), comme la pastille de la bande
+      { const nxt = (Math.floor(Math.max(S.zone, rec) / 10) + 1) * 10; tip.push((nxt % 50 === 0 ? "🎁✨ " : "🎁 ") + tx("Prochaine prime de record") + colon() + tx("zone {0}", { 0: nxt })); }
       // (it. 1573) la fine barre violette du bas : l'expérience vers le niveau suivant
       tip.push(tx("Expérience") + colon() + Math.min(99, Math.floor((100 * S.xp) / xpNeed(S.lvl))) + unit("%"));
       const dm = activeDayMod(S); // (it. 1234) la bénédiction du jour, lisible aussi depuis le mode mini

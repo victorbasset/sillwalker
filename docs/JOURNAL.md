@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3859) Mode mini : la bulle d'aide nomme la prochaine prime de record (« 🎁 Prochaine prime de record : zone 60 », « 🎁✨ » aux grands
+  paliers ; clés existantes), comme la pastille de la bande. Autotest (bulle du mode mini) : « 🎁 Next record bonus: zone 60 … ». npm test 490,
+  autotest 352/352.
 - 2026-12-03 (it. 3858) Astuce « critChain » (une fois, dès une série de 5) : « ⚡7 sur un nombre : ta série de coups critiques d'affilée… ». 10 langues.
   lang-overflow all (astuces sur trois lignes au plus) : aucun défaut ; npm test 490, autotest 352/352.
 - 2026-12-03 (it. 3857) Trois répliques au repos du héros sur les nouveautés de la 0.1.18 (« Encore quelques zones et un coffre m'attend… », « Un critique,
