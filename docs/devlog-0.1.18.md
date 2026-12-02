@@ -33,5 +33,6 @@ astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, mom
 Pistes de titre : « Record bonuses and critical streaks ».
 Couverture (it. 3853) : steam/itch/cover-0.1.18.png, tags « Record bonuses|Critical streaks|Cascading Blade|A new quest » (make.js, update-0.1.18) ;
 à refaire si les nouveautés du 3 décembre changent les thèmes.
+Accroches (it. 3854) : steam/itch/intros-0.1.18.json, 10 langues ; à relire si les nouveautés du 3 décembre changent le propos.
 
 Liste de la fenêtre de version (brouillon, fr seulement) : docs/release-0118.json (it. 3836), 5 nouveautés ; à compléter et traduire le 3 décembre.

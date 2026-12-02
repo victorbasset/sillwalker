@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3854) Accroches du devlog 0.1.18 : steam/itch/intros-0.1.18.json, 10 langues (prime de record, coffre doré des grands paliers,
+  série de critiques ; pouvoir, quête et succès). Jeu inchangé.
 - 2026-12-03 (it. 3853) Couverture du devlog 0.1.18 : entrée update-0.1.18 de make.js (« Record bonuses | Critical streaks | Cascading Blade | A new quest »),
   image 1920 × 1080 vérifiée, copiée en steam/itch/cover-0.1.18.png. Jeu inchangé.
 - 2026-12-03 (it. 3852) README : prime de record (coffre doré aux grands paliers, pastille « 🎁 »/« 🎁✨ ») et série de critiques (compte, paliers,
