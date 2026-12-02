@@ -929,6 +929,16 @@ export class StripRenderer {
         ctx.fillStyle = x > 0 ? "#b9bfd6" : "#f2f4ff"; ctx.fillRect(cx + x * P, cy + y * P, P, P);
       }
     }
+    if (this.auroraSky) { // (it. 3753) Aurore chatoyante : deux voiles ondulants en pixels (vert d'eau, puis or), cuits dans le décor
+      const bands = [["rgba(120, 240, 200, 0.24)", 10, 0.045, 0], ["rgba(255, 226, 122, 0.22)", 13, 0.06, 1.7]]; // sous la rangée d'informations
+      for (const [col, row, k, ph] of bands) {
+        ctx.fillStyle = col;
+        for (let x = 0; x < this.W; x += P) {
+          const y = Math.round((row + Math.sin(x / P * k * 6 + ph) * 1.2) ) * P;
+          ctx.fillRect(x, y, P, P * 2);
+        }
+      }
+    }
     if (this.starSky) { // (it. 917) Nuée d'étoiles : ciel assombri et constellé (toutes les étoiles, même de jour)
       ctx.fillStyle = "#0b1030"; ctx.globalAlpha = 0.3; ctx.fillRect(0, 0, this.W, GROUND); ctx.globalAlpha = 1;
       this.drawStars(ctx, 0.85, 1);
@@ -1438,6 +1448,8 @@ export class StripRenderer {
     if (starry !== !!this.starSky) { this.starSky = starry; this.drawBase(); this.fadeT = 0.5; }
     const pale = (R.events.palemoon || 0) > 0; // (it. 1244) Lune pâle, même principe
     if (pale !== !!this.paleSky) { this.paleSky = pale; this.drawBase(); this.fadeT = 0.5; }
+    const aurora = (R.events.shimmerstorm || 0) > 0; // (it. 3753) Aurore chatoyante, même principe
+    if (aurora !== !!this.auroraSky) { this.auroraSky = aurora; this.drawBase(); this.fadeT = 0.5; }
     this.updateFx(dt);
     this.juice.update(dt);
     // Tremblement de la scène (boss vaincu, coup dévastateur, légendaire, coffre) : par pas de 3 px.

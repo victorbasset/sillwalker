@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3753) Aurore chatoyante : une aurore dans le ciel de la bande (deux voiles ondulants en pixels, vert d'eau et or, sous la rangée
+  d'informations), cuite dans le décor comme la Lune de sang (aucun coût par image), fondu à l'entrée et à la sortie. Première version trop haute
+  (cachée par la rangée) : descendue. Capture fr 1280. npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3752) Robustesse après l'Aurore chatoyante, le bonus de collection et les annonces : fuzz FUZZ_DAYMOD=all 1200 parties, 0 bloquées ;
   save-fuzz ok (1 288 corruptions) ; stall-check 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-02 (it. 3751) REVUE GÉNÉRALE : hero-table HEROES=all 12 h graines 7/3/11 : moyenne 66,9 (it. 3711 : 64,7), écart 11,0 : chaman 61,3, mage
