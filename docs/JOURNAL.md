@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3806) Autotest plus stable : les deux contrôles de bulle de musique (nouvelle tranche, zone 200) figent le combat (R.devFreeze) ; une bulle
+  de maîtrise née du combat passait devant dans la file et faisait échouer le contrôle (it. 3805). npm test 487, autotest 351/351.
 - 2026-12-02 (it. 3805) Mode mini : un record de zone multiple de 10 annonce la prime (« 🎁 Prime de record : un coffre au trésor pour la zone N ! »,
   clé existante) au lieu de « Nouveau record » ; zone multiple de 50 : « Cap franchi » inchangé. Mesuré en allemand : deux lignes (32 px), dans la scène.
   npm test 487 ; autotest 349/351 puis 351/351 à la relance (échecs intermittents sans rapport, charge ≈ 3 : file du mode mini, bulle de musique
