@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3724) Contrôle des traductions : --dump-text de la fin de partie en russe (28 653 lignes, tous les onglets, sous-sections et bulles)
+  après les ajouts du jour : aucun mot latin hors noms propres, langues, touches et suffixes des grands nombres (Qa, Qi) ; « attributs » est le
+  séparateur de l'outil (main.js). Quête « zone » longue en fin de 12 h (quest-pace) : le héros simulé bute sur un mur sans ascension ni déblocage ;
+  un vrai joueur ascensionne : laissée telle quelle. Jeu inchangé.
 - 2026-12-02 (it. 3723) « Quoi de neuf » 270 (quêtes des chatoyants et d'élites d'une sorte : ×3 tant qu'elles attendent), 10 langues. lang-overflow all :
   aucun défaut ; npm test 480, autotest 351/351.
 - 2026-12-02 (it. 3722) Carte de la quête « Vaincre N élites X » : repère « ×3 » et bulle (la sorte vient trois fois plus souvent, it. 3720 ; l'astuce de
