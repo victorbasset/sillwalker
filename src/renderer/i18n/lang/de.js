@@ -2732,5 +2732,6 @@ export default {
   3857: "Rückkehr: Die Übersicht zeigt auch das Gold, das neue schimmernde Arten für immer bringen.",
   3858: "Pfau",
   3859: "Seine Federn schimmern in der Sonne: Schimmernde Monster kommen öfter.",
-  3860: "Neuer Begleiter: „Pfau“ – seine Federn locken schimmernde Monster an (doppelt so viele auf Stufe 10)."
+  3860: "Neuer Begleiter: „Pfau“ – seine Federn locken schimmernde Monster an (doppelt so viele auf Stufe 10).",
+  3861: "Rekordprämie: eine Schatztruhe für Zone {0}!"
 };

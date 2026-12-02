@@ -1216,6 +1216,15 @@ test("record de déferlement (it. 3567) : fêté à la fin de la série qui le b
   assert.equal(g.S.stats.bestSurge, 15);
 });
 
+test("prime de record (it. 3802) : un coffre à chaque record de zone multiple de 10", () => {
+  const g = new Game(freshState()); let chests = 0; g.on("chest", () => chests++);
+  g.S.autoAdvance = true; g.S.zone = 9; g.S.best = 9;
+  g.R.mon = Object.assign(g.makeMonster(true), { hp: 0 }); g.R.mode = "fight"; g.S.kills = g.lineup().length; g.killMonster();
+  assert.equal(g.S.zone, 10, "zone franchie"); assert.equal(chests, 1, "un coffre");
+  g.S.zone = 10; g.S.best = 12; g.R.mon = Object.assign(g.makeMonster(true), { hp: 0 }); g.R.mode = "fight"; g.killMonster();
+  assert.equal(chests, 1, "pas de record (zone 11 déjà atteinte) : pas de coffre");
+});
+
 test("Paon (it. 3790) : au niveau 10, chatoyants deux fois plus fréquents", () => {
   const g = new Game(freshState()); g.S.quests.slots = []; const base = g.shimmerChance();
   g.S.pets.owned.peacock = { lvl: 10, xp: 0 }; g.S.pets.active = "peacock"; g.invalidateStats();

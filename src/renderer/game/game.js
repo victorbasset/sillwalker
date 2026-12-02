@@ -1525,6 +1525,8 @@ export class Game {
         if (S.zone > S.best) R.wallDeaths = []; // il avance : plus bloqué (fin de l'alerte, demande 22)
         S.best = Math.max(S.best, S.zone);
         this.emit("zoneUp", { zone: S.zone, record });
+        // (it. 3802) prime de record : chaque record de zone multiple de 10 offre un coffre au trésor (qui peut être doré)
+        if (record && S.zone % 10 === 0) { this.log(tx("Prime de record : un coffre au trésor pour la zone {0} !", { 0: S.zone })); this.openChest(); }
         this.surgeStep(gold);
         this.caughtUpCheck();
         // Carnet : record tous les 5 zones jusqu'à 50, puis tous les 10 (sinon 40 entrées d'ici la zone 200).

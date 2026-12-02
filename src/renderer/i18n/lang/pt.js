@@ -2732,5 +2732,6 @@ export default {
   3857: "Ao voltar: o resumo também mostra o ouro ganho para sempre com as novas espécies cintilantes.",
   3858: "Pavão",
   3859: "Suas penas cintilam ao sol: os monstros cintilantes aparecem com mais frequência.",
-  3860: "Novo mascote, o “Pavão”: suas penas atraem os monstros cintilantes (o dobro no nível 10)."
+  3860: "Novo mascote, o “Pavão”: suas penas atraem os monstros cintilantes (o dobro no nível 10).",
+  3861: "Prêmio de recorde: um baú do tesouro pela zona {0}!"
 };

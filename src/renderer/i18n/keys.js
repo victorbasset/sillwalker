@@ -3862,5 +3862,6 @@ export const KEYS = [
   "Retour d’absence : le résumé dit aussi l’or gagné pour toujours avec les nouvelles espèces chatoyantes.",
   "Paon",
   "Ses plumes chatoient au soleil : les monstres chatoyants viennent plus souvent.",
-  "Nouveau familier, le « Paon » : ses plumes attirent les monstres chatoyants (deux fois plus au niveau 10)."
+  "Nouveau familier, le « Paon » : ses plumes attirent les monstres chatoyants (deux fois plus au niveau 10).",
+  "Prime de record : un coffre au trésor pour la zone {0} !"
 ];
