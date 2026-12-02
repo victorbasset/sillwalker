@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3766) Sortie 0.1.17 préparée sans risque : la fenêtre des nouveautés de la 0.1.17 (docs/release-0117.json, 10 lignes) mesurée dans un
+  git worktree (RELEASE_0117 et NEWS_RELEASES ajoutés là seulement) : lang-overflow all, aucun défaut (showRelease montre la dernière version déclarée,
+  « version=N » mesurée dans chaque langue). Dépôt inchangé.
 - 2026-12-02 (it. 3765) « Quoi de neuf » 276 (filtre de la collection dans le Bestiaire ; « Chatoyant inédit ! »), 10 langues (le compteur nommé sans
   guillemets : « ✦ Chatoyants » n'est pas un libellé tel quel). lang-overflow all : aucun défaut ; npm test 484, autotest 351/351.
 - 2026-12-02 (it. 3764) Anticipation : un chatoyant d'une espèce pas encore dans la collection s'annonce « ✦ Chatoyant inédit ! » (bonus d'or permanent à
