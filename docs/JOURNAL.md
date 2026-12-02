@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3711) REVUE GÉNÉRALE : perf:linux bande 19,6 %, panneau 19,1 %, mini 5,2 %, icône 0,6 % (stables). balance.mjs 12 v0.1.16 : graine 7 −1,5,
+  3 +0,0, 11 −3,2 (moyenne −1,6 ; −0,7 à l'it. 3671, la graine 11 déjà à −3,2). hero-table HEROES=all 12 h 7/3/11 : moyenne 64,7 (it. 3685 : 65,6 ;
+  it. 3646 : 65,8), écart 8,0 : nécromancien 62,0 (le mur 62 sur trois graines) → gladiateur 70,0 (+5,3 : idée P3). Les ajouts du jour ne
+  donnent que de l'or : sauts de palier, pas de baisse de puissance. Pas de réglage le jour d'une sortie. Jeu inchangé.
 - 2026-12-02 (it. 3710) Test de la quête des chatoyants renforcé (la quête précise est retrouvée, progression ≥ 2 après l'absence). Validé : sans
   questProgress de l'absence, il échoue (« pendant l'absence : 1 ») ; game.js restauré à l'identique. npm test 478.
 - 2026-12-02 (it. 3709) 29e sorte de quête, « Vaincre un monstre chatoyant » (≈ un toutes les 50 min de jeu ; avance aussi pendant l'absence ; icône étoile).
@@ -11159,6 +11163,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3711) Gladiateur 70,0 en 12 h (65/74/71, graines 7/3/11), +5,3 sur la moyenne des 20 héros (64,7) : au-dessus du seuil de 5. Vérifier sur
+  7 graines contre la 0.1.16 avant tout réglage (sauts de palier probables) ; pas de réglage le jour d'une sortie.
 - FAIT (it. 3695 : colonnes de hauteur fixe) P2 (it. 3690) Statistiques > Succès : à 88 succès, la liste touche le bas du panneau. Chaque ajout depuis le 01/12 (it. 3613, 3653, 3668,
   3689) a demandé un raccourci de traduction ou un interligne plus serré (1,08 jusqu'à 1855 px, la marge est épuisée). AVANT le prochain succès :
   une solution de fond (succès obtenus repliés en une ligne d'icônes, regroupement par catégorie, ou rangée qui défile comme les Familiers),
