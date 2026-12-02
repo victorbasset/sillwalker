@@ -526,6 +526,8 @@ export class Sound {
         break;
       case "event": [NOTES.G5, NOTES.C6, NOTES.G6].forEach((f, i) => this.tone(f, i * 0.06, 0.18, "triangle", 0.25)); break;
       case "star": [NOTES.E6, NOTES.G6, NOTES.C6, NOTES.G6].forEach((f, i) => this.tone(f * 1.0, i * 0.05, 0.2, "sine", 0.3)); break;
+      // (it. 3714) monstre chatoyant qui entre au combat : un tintement discret et aigu, trois notes qui montent (différent de l'étoile)
+      case "shimmer": [NOTES.G6, NOTES.C6 * 2, NOTES.E6 * 2].forEach((f, i) => this.tone(f, i * 0.07, 0.18, "sine", 0.12)); break;
       case "chest": this.noise(0, 0.08, 0.2); [NOTES.C5, NOTES.G5, NOTES.C6, NOTES.E6, NOTES.G6].forEach((f, i) => this.tone(f, 0.12 + i * 0.06, 0.16, "square", 0.2)); break;
       case "codex": if (this.throttle(id, 1500)) { this.tone(NOTES.G5, 0, 0.08, "sine", 0.2); this.tone(NOTES.D6, 0.07, 0.14, "sine", 0.2); } break;
       case "ko": this.tone(330, 0, 0.5, "triangle", 0.3, 0.4); break;
@@ -553,6 +555,7 @@ export class Sound {
     const N = NOTES;
     // (it. 1734) Poupouce arrive : un miaulement (pas par `on` : sa limite compterait chaque monstre qui apparaît)
     game.on("spawn", (m) => { if (m && m.poupouce && this.enabled && this.ensure()) this.meow(); });
+    game.on("spawn", (m) => { if (m && m.shimmer) this.play("shimmer"); }); // (it. 3714)
     on("dodge", 400, () => this.whoosh(0, 0.18, 900, 2600, 0.25, 1.5)); // esquive : souffle bref qui monte
     on("bossDodge", 400, () => this.whoosh(0, 0.18, 2200, 800, 0.2, 1.5)); // le boss esquive : souffle qui descend
     on("riposte", 300, () => { this.tone(2900, 0, 0.05, "square", 0.04); this.tone(1900, 0.02, 0.12, "triangle", 0.08, 0.9); }); // parade : clac métallique
