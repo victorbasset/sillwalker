@@ -3849,5 +3849,8 @@ export const KEYS = [
   "Chatoyant inédit !",
   "Bestiaire : un clic sur le compteur des chatoyants ne montre que ta collection.",
   "Un chatoyant d’une espèce qui manque à ta collection s’annonce « Chatoyant inédit ! ».",
-  "Monstre chatoyant"
+  "Monstre chatoyant",
+  "Un coffre doré ! Quelle chance !",
+  "Tout brille là-dedans !",
+  "Le prochain sera doré, je le sens !"
 ];

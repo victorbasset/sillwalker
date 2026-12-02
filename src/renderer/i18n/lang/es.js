@@ -2719,5 +2719,8 @@ export default {
   3844: "¡Tornasolado inédito!",
   3845: "Bestiario: un clic en el contador de tornasolados muestra solo tu colección.",
   3846: "Un tornasolado de una especie que falta en tu colección se anuncia «¡Tornasolado inédito!».",
-  3847: "Monstruo tornasolado"
+  3847: "Monstruo tornasolado",
+  3848: "¡Un cofre dorado! ¡Qué suerte!",
+  3849: "¡Ahí dentro todo brilla!",
+  3850: "¡El próximo será dorado, lo presiento!"
 };

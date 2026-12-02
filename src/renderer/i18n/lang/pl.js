@@ -2719,5 +2719,8 @@ export default {
   3844: "Nowy lśniący gatunek!",
   3845: "Bestiariusz: kliknięcie licznika lśniących pokazuje tylko twoją kolekcję.",
   3846: "Lśniący potwór z gatunku, którego brakuje w twojej kolekcji, zapowiada się: „Nowy lśniący gatunek!”.",
-  3847: "Lśniący potwór"
+  3847: "Lśniący potwór",
+  3848: "Złota skrzynia! Co za szczęście!",
+  3849: "Tam w środku wszystko lśni!",
+  3850: "Następna będzie złota, czuję to!"
 };

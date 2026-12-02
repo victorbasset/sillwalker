@@ -111,6 +111,8 @@ const SPEECH = {
   graphOpen: [tx("Tout un monde autour de la fleur…")],
   graphFull: [tx("Plus un seul chemin à tracer !")],
   shimmer: [tx("Ça brille là-bas… un chatoyant !"), tx("Celui-là vaut de l’or !")], // (it. 3737)
+  golden: [tx("Un coffre doré ! Quelle chance !"), tx("Tout brille là-dedans !")], // (it. 3775) coffre doré
+  nextGolden: [tx("Le prochain sera doré, je le sens !")], // (it. 3775) coffre doré garanti au suivant
   freed: [tx("Un nouvel allié !"), tx("Libre, enfin ! Merci !")],
   egg: [tx("Un œuf ! Qu’est-ce qui va en sortir ?"), tx("Tiens, un œuf…")],
   bag: [tx("Mon sac déborde !"), tx("Plus de place dans le sac…"), tx("Il faudrait vider le sac !")],
@@ -479,6 +481,8 @@ export class StripRenderer {
       }
     });
     g.on("chest", () => this.shake(0.2));
+    // (it. 3775) le héros commente un coffre doré, et l'annonce du suivant (répliques non forcées : 45 s entre deux)
+    g.on("chest", (e) => { if (e && e.golden) this.say(SPEECH.golden); else if (e && e.nextGolden) setTimeout(() => this.say(SPEECH.nextGolden), 1200); });
     g.on("heroHurt", ({ dmg }) => { this.flash = 0.12; this.float(this.heroX + 16, 44, "-" + fmt(Math.round(dmg)), "#ff7a6b", false, true); });
     g.on("kill", ({ mon, gold, smash, over }) => {
       if (mon.boss || mon.champion) this.shake(0.35);

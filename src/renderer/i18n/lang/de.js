@@ -2719,5 +2719,8 @@ export default {
   3844: "Neue schimmernde Art!",
   3845: "Bestiarium: Ein Klick auf den Zähler der Schimmernden zeigt nur deine Sammlung.",
   3846: "Ein schimmerndes Monster einer Art, die dir noch fehlt, kündigt sich mit „Neue schimmernde Art!“ an.",
-  3847: "Schimmerndes Monster"
+  3847: "Schimmerndes Monster",
+  3848: "Eine goldene Truhe! Was für ein Glück!",
+  3849: "Da drin glänzt alles!",
+  3850: "Die nächste wird golden, ich spüre es!"
 };
