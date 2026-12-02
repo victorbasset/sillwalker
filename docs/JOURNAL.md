@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3729) Son : l'annonce du coffre doré garanti tinte (le tintement doré des chatoyants, avec la seconde bannière). Vérifié au passage :
+  « réduire les animations » coupe les étincelles des chatoyants (app.js : fullEffects désactivés, étincelles seulement avec les effets complets).
+  npm test 481, autotest 351/351.
 - 2026-12-02 (it. 3728) Mode mini : l'annonce « ✦ Le prochain coffre sera doré ! » y passe aussi (moment, file des moments). Capture de (après une
   trouvaille d'expédition déjà en file). npm test 481, autotest 351/351.
 - 2026-12-02 (it. 3727) Anticipation : quand le coffre suivant est garanti doré (24 coffres sans coffre doré), le jeu l'annonce (ligne de journal,

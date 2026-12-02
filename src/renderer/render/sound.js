@@ -556,6 +556,8 @@ export class Sound {
     // (it. 1734) Poupouce arrive : un miaulement (pas par `on` : sa limite compterait chaque monstre qui apparaît)
     game.on("spawn", (m) => { if (m && m.poupouce && this.enabled && this.ensure()) this.meow(); });
     game.on("spawn", (m) => { if (m && m.shimmer) this.play("shimmer"); }); // (it. 3714)
+    // (it. 3729) annonce du coffre doré garanti : le même tintement doré, avec la seconde bannière (0,9 s après le coffre)
+    game.on("chest", (e) => { if (e && e.nextGolden) setTimeout(() => this.play("shimmer"), 900); });
     on("dodge", 400, () => this.whoosh(0, 0.18, 900, 2600, 0.25, 1.5)); // esquive : souffle bref qui monte
     on("bossDodge", 400, () => this.whoosh(0, 0.18, 2200, 800, 0.2, 1.5)); // le boss esquive : souffle qui descend
     on("riposte", 300, () => { this.tone(2900, 0, 0.05, "square", 0.04); this.tone(1900, 0.02, 0.12, "triangle", 0.08, 0.9); }); // parade : clac métallique
