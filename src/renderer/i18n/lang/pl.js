@@ -2705,5 +2705,6 @@ export default {
   3830: "Każdy pokonany lśniący gatunek daje +{0} złota na zawsze.",
   3831: "+{0} złota na zawsze",
   3832: "Kolekcja lśniących się opłaca: każdy pokonany lśniący gatunek daje +2 % złota na zawsze.",
-  3833: "Twój bohater zauważa lśniące potwory, a twój pupil cieszy się, gdy jednego pokonasz."
+  3833: "Twój bohater zauważa lśniące potwory, a twój pupil cieszy się, gdy jednego pokonasz.",
+  3834: "Cel zadania!"
 };

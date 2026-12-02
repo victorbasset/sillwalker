@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3746) Anticipation : une élite de la sorte demandée par une quête « Vaincre N élites X » en cours s'annonce à son entrée en combat
+  (« 🎯 Cible de quête ! » au-dessus d'elle, strip.js) ; 10 langues. Capture ru 1280. Idées P3 de l'it. 3087 (ligne du duo) et 3575 (prix du
+  Marchand) relues : elles attendent Victor ou une mesure. npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3745) Gardien des étoiles 12 h sur 7 graines : 70,4 (74/74/74/69/62/74/66), +5,7 sur la moyenne des 20 héros (64,7) : le plus fort,
   comme à l'it. 3481. Idée relevée en P2, à régler après la sortie (pas de réglage le jour d'une sortie). Jeu inchangé.
 - 2026-12-02 (it. 3744) Prêtresse 12 h sur 7 graines (7/3/11/21/31/41/51) : 0.1.16 62,4 (le mur 62), actuel 65,1 (71/65/69/62/64/62/63), dans la

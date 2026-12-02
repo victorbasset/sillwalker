@@ -2705,5 +2705,6 @@ export default {
   3830: "Jede besiegte schimmernde Art gibt +{0} Gold für immer.",
   3831: "+{0} Gold für immer",
   3832: "Die Sammlung der Schimmernden lohnt sich: Jede besiegte schimmernde Art gibt +2 % Gold für immer.",
-  3833: "Dein Held bemerkt schimmernde Monster, und dein Begleiter freut sich, wenn du eines besiegst."
+  3833: "Dein Held bemerkt schimmernde Monster, und dein Begleiter freut sich, wenn du eines besiegst.",
+  3834: "Questziel!"
 };

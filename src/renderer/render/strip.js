@@ -452,6 +452,13 @@ export class StripRenderer {
     g.on("mirrorHit", ({ dmg }) => { this.flash = Math.max(this.flash, 0.08); this.float(this.heroX + 16, 44, "-" + fmt(Math.round(dmg)), "#e0d8ff", false, true); });
     g.on("kill", ({ mon }) => { if (mon && mon.affix === "fugitive") this.float(this.monX() + 14, 40, tx("Attrapé !"), "#7fe0ff", true); }); // (it. 3608) Fugitif vaincu à temps
     // (it. 3686) monstre chatoyant : annoncé quand il entre au combat
+    // (it. 3746) élite de la sorte demandée par une quête en cours : repère au-dessus d'elle (anticipation)
+    g.on("spawn", (m) => {
+      if (!m || !m.elite || !m.affix) return;
+      const slots = g.S.quests && Array.isArray(g.S.quests.slots) ? g.S.quests.slots : [];
+      if (slots.some((q) => q && q.kind === "prey" && q.type === m.affix && !((+q.progress || 0) >= (+q.goal || 0))))
+        this.float(this.monX() + 14, 50, "🎯 " + tx("Cible de quête !"), "#ffcf6a", true);
+    });
     g.on("spawn", (m) => { if (m && m.shimmer) { this.float(this.monX() + 14, 36, "✦ " + tx("Chatoyant !"), SHIMMER_GOLD, true); this.say(SPEECH.shimmer); } }); // (it. 3737) le héros le remarque
     g.on("fleeSoon", () => this.float(this.monX() + 14, 40, tx("Il va filer !"), "#7fe0ff", true)); // (it. 3605) Fugitif : 5 s avant sa fuite
     g.on("flee", ({ mon }) => {

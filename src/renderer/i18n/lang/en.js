@@ -2705,5 +2705,6 @@ export default {
   3830: "Each shimmering species defeated gives +{0} gold forever.",
   3831: "+{0} gold forever",
   3832: "The shimmering collection pays off: each shimmering species defeated gives +2% gold forever.",
-  3833: "Your hero notices shimmering monsters, and your pet cheers when you take one down."
+  3833: "Your hero notices shimmering monsters, and your pet cheers when you take one down.",
+  3834: "Quest target!"
 };
