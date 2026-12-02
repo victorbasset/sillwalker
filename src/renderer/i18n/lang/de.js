@@ -2713,5 +2713,7 @@ export default {
   3838: "{n} Fund|{n} Funde",
   3839: "Während der Schimmernden Morgenröte wogt ein Polarlicht über den Himmel des Streifens.",
   3840: "Ein Questziel kündigt sich jetzt auch mit einem Klang an.",
-  3841: "Der Große Verwalter meldet die Funde der Expeditionen, die er einsammelt."
+  3841: "Der Große Verwalter meldet die Funde der Expeditionen, die er einsammelt.",
+  3842: "Klicke, um wieder das ganze Bestiarium zu sehen.",
+  3843: "Klicke, um nur die schimmernden Arten zu zeigen."
 };

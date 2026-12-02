@@ -690,6 +690,11 @@ button.primary { background: var(--accent); color: var(--panel); border-color: v
 details.more summary { cursor: pointer; color: var(--muted); margin: 6px 0 2px; }
 details.more summary:hover { color: var(--accent); }
 .linkbtn.warn { border-color: var(--bad); color: var(--bad); }
+/* (it. 3762) « ✦ Chatoyants : N / M » du Bestiaire : un bouton qui se lit comme un lien doré (filtre la collection) ; enfoncé, il reste doré et souligné */
+.shimbtn, .shimbtn[aria-pressed="true"] { display: inline; background: none; border: 0; box-shadow: none; padding: 0; font: inherit; cursor: pointer;
+  color: color-mix(in oklab, var(--c) var(--tintk), var(--ink)); text-decoration: underline dotted; text-underline-offset: 3px; }
+.shimbtn[aria-pressed="true"] { text-decoration: underline solid; }
+.shimbtn:active:not(:disabled) { transform: none; }
 /* Colonne Objet : équipement porté */
 .eqview { display: flex; gap: 10px; align-items: flex-start; }
 .eqview .heroport { position: static; width: 72px; flex: none; }

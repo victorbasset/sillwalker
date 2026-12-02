@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3762) Bestiaire : « ✦ Chatoyants : N / M » devient un bouton qui ne montre que la collection (et un second clic, tout) ; style à part
+  (.shimbtn : lien doré souligné, plein quand actif ; .linkbtn en faisait un bandeau pleine largeur) ; bulle 10 langues. Capture fr 1280 (6 espèces).
+  lang-overflow all : aucun défaut ; npm test 484, autotest 351/351.
 - 2026-12-02 (it. 3761) REVUE GÉNÉRALE : captures en thème clair (fr 1280) des ajouts du jour : Statistiques (« ✦ Monstres chatoyants vaincus »,
   « 29 · ✦ 4 », « 176 · ✦ 8 ») et Quêtes (« ✦ ×3 », « ×3 ») lisibles, sans débordement. L'or des chatoyants (#ffe27a en .tint, 42 % en thème clair)
   semble pâle en petite police : contraste calculé ≈ 4,4:1 sur --panel (seuil du projet 3:1), comme les autres textes dorés. Jeu inchangé.

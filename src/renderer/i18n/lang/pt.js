@@ -2713,5 +2713,7 @@ export default {
   3838: "{n} achado|{n} achados",
   3839: "Durante a Aurora cintilante, uma aurora ondula no céu da faixa.",
   3840: "O alvo de uma missão também se anuncia com um som.",
-  3841: "O Grande intendente aponta os achados das expedições que recolhe."
+  3841: "O Grande intendente aponta os achados das expedições que recolhe.",
+  3842: "Clique para rever todo o Bestiário.",
+  3843: "Clique para mostrar só as espécies cintilantes."
 };

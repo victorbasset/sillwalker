@@ -2713,5 +2713,7 @@ export default {
   3838: "{n} hallazgo|{n} hallazgos",
   3839: "Durante la Aurora tornasolada, una aurora ondula en el cielo de la franja.",
   3840: "El objetivo de una misión también se anuncia con un sonido.",
-  3841: "El Gran intendente señala los hallazgos de las expediciones que recoge."
+  3841: "El Gran intendente señala los hallazgos de las expediciones que recoge.",
+  3842: "Haz clic para volver a ver todo el Bestiario.",
+  3843: "Haz clic para mostrar solo las especies tornasoladas."
 };

@@ -2713,5 +2713,7 @@ export default {
   3838: "{n} lucky find|{n} lucky finds",
   3839: "During the Shimmering Dawn, an aurora ripples across the sky of the strip.",
   3840: "A quest target also announces itself with a sound.",
-  3841: "The Grand Steward reports the lucky finds of the expeditions it collects."
+  3841: "The Grand Steward reports the lucky finds of the expeditions it collects.",
+  3842: "Click to see the whole Bestiary again.",
+  3843: "Click to show only the shimmering species."
 };

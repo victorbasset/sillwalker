@@ -2713,5 +2713,7 @@ export default {
   3838: "{n} znalezisko|{n} znaleziska|{n} znalezisk",
   3839: "Podczas Lśniącej zorzy na niebie paska faluje zorza.",
   3840: "Cel zadania zapowiada się także dźwiękiem.",
-  3841: "Wielki zarządca zgłasza znaleziska z wypraw, które odbiera."
+  3841: "Wielki zarządca zgłasza znaleziska z wypraw, które odbiera.",
+  3842: "Kliknij, aby znów zobaczyć cały Bestiariusz.",
+  3843: "Kliknij, aby pokazać tylko lśniące gatunki."
 };

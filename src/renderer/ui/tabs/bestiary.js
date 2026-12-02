@@ -96,7 +96,9 @@ export class BestiaryTab {
     const keys = Object.keys(MONSTERS), seen = keys.filter((k) => B[k] > 0).length, travel = hasUnlock(S, "travelMap");
     // (it. 3687) collection des monstres chatoyants (it. 3686) : une ✦ dorée sur l'espèce, le compte dans l'introduction
     const SH = (S.stats.shimmerSeen && typeof S.stats.shimmerSeen === "object") ? S.stats.shimmerSeen : {}, shimN = keys.filter((k) => +SH[k] > 0).length;
-    const cards = keys.map((k) => {
+    // (it. 3762) un clic sur « ✦ Chatoyants » ne montre que la collection (et un second clic, tout)
+    const shimOnly = !!this.shimOnly && shimN > 0;
+    const cards = keys.filter((k) => !shimOnly || +SH[k] > 0).map((k) => {
       const n = B[k] || 0, known = n > 0, tier = bestiaryTier(n), next = BESTIARY_TIERS[tier];
       const pips = BESTIARY_TIERS.map((t, i) => `<i class="${i < tier ? "on" : ""}" title="${esc(tx("{0} victoires", { 0: fmt(t) }))}"></i>`).join("");
       // Fiche compacte (demande 18) : les zones où vit le monstre passent en infobulle (it. 2305 : aussi pour un monstre inconnu, un but).
@@ -112,7 +114,7 @@ export class BestiaryTab {
       </article>`;
     }).join("");
     const eff = bestiaryEffects(S);
-    const beasts = `<h2 class="codexh" id="bj-beasts">${tx("Bestiaire")}${(this.game.R.events.greathunt || 0) > 0 ? ` <span class="tint" style="--c:#d9a066">🏹 ${tx("Battue")} ×3</span>` /* (it. 3603) pendant une Battue : les victoires comptent triple */ : ""}</h2><p class="note tabintro">${seen} ${tx("/ {0} monstres rencontrés · {1} paliers atteints.\n      Chaque palier ({2} victoires) d’un monstre donne {3}.\n      Bonus actuel :", { 0: keys.length, 1: bestiaryTiersTotal(S), 2: BESTIARY_TIERS.map(fmt).join(csep()), 3: esc(describeEffects(BESTIARY_BONUS)) })} <b class="delta-p">${Object.keys(eff).length ? esc(describeEffects(eff)) : tx("aucun")}</b>${cend()}${shimN ? ` <span class="tint" style="--c:#ffe27a" title="${esc(tx("Chaque espèce chatoyante vaincue donne +{0} d’or pour toujours.", { 0: SHIMMER_BONUS.gold + unit("%") }))}">✦ ${esc(tx("Chatoyants : {0} / {1}", { 0: shimN, 1: keys.length }))}</span>` : ""}</p>
+    const beasts = `<h2 class="codexh" id="bj-beasts">${tx("Bestiaire")}${(this.game.R.events.greathunt || 0) > 0 ? ` <span class="tint" style="--c:#d9a066">🏹 ${tx("Battue")} ×3</span>` /* (it. 3603) pendant une Battue : les victoires comptent triple */ : ""}</h2><p class="note tabintro">${seen} ${tx("/ {0} monstres rencontrés · {1} paliers atteints.\n      Chaque palier ({2} victoires) d’un monstre donne {3}.\n      Bonus actuel :", { 0: keys.length, 1: bestiaryTiersTotal(S), 2: BESTIARY_TIERS.map(fmt).join(csep()), 3: esc(describeEffects(BESTIARY_BONUS)) })} <b class="delta-p">${Object.keys(eff).length ? esc(describeEffects(eff)) : tx("aucun")}</b>${cend()}${shimN ? ` <button class="shimbtn tint" style="--c:#ffe27a" data-action="b-shim" aria-pressed="${shimOnly}" title="${esc(tx("Chaque espèce chatoyante vaincue donne +{0} d’or pour toujours.", { 0: SHIMMER_BONUS.gold + unit("%") }) + "\n" + (shimOnly ? tx("Clique pour revoir tout le Bestiaire.") : tx("Clique pour ne montrer que les espèces chatoyantes.")))}">✦ ${esc(tx("Chatoyants : {0} / {1}", { 0: shimN, 1: keys.length }))}</button>` : ""}</p>
       <div class="beastgrid hscroll" data-hs="beasts">${cards}</div>`;
     return beasts;
   }
@@ -215,6 +217,7 @@ ${names}">◆ ${tx("{n} dans le sac", { n: bagN })}</button>`
   onAction(a, b) {
     if (a === "b-jump") this.sec = b.dataset.to.replace(/^bj-/, ""); // le panneau se redessine ensuite
     else if (a === "b-setfin") this.game.finishSet(b.dataset.id);
+    else if (a === "b-shim") this.shimOnly = !this.shimOnly; // (it. 3762) collection des chatoyants seule
     else if (a === "b-go" && hasUnlock(this.game.S, "travelMap")) this.game.setZone(+b.dataset.z); // (it. 1437)
   }
   // (it. 936) un événement en cours : le compte à rebours de sa carte avance (sous-onglet des événements seulement)

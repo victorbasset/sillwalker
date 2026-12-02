@@ -3843,5 +3843,7 @@ export const KEYS = [
   "{n} trouvaille|{n} trouvailles",
   "Pendant l’Aurore chatoyante, une aurore ondule dans le ciel de la bande.",
   "La cible d’une quête s’annonce aussi au son.",
-  "Le Grand intendant signale les trouvailles des expéditions qu’il récupère."
+  "Le Grand intendant signale les trouvailles des expéditions qu’il récupère.",
+  "Clique pour revoir tout le Bestiaire.",
+  "Clique pour ne montrer que les espèces chatoyantes."
 ];
