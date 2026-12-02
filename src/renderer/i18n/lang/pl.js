@@ -2710,5 +2710,8 @@ export default {
   3835: "Żywy pryzmat (25 gatunków)",
   3836: "Elita poszukiwana przez zadanie zapowiada się przy przybyciu: „🎯 Cel zadania!” (także w trybie mini).",
   3837: "Nowe osiągnięcie: „Żywy pryzmat (25 gatunków)”.",
-  3838: "{n} znalezisko|{n} znaleziska|{n} znalezisk"
+  3838: "{n} znalezisko|{n} znaleziska|{n} znalezisk",
+  3839: "Podczas Lśniącej zorzy na niebie paska faluje zorza.",
+  3840: "Cel zadania zapowiada się także dźwiękiem.",
+  3841: "Wielki zarządca zgłasza znaleziska z wypraw, które odbiera."
 };

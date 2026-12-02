@@ -3840,5 +3840,8 @@ export const KEYS = [
   "Prisme vivant (25 espèces chatoyantes)",
   "Une élite recherchée par une quête s’annonce à son arrivée : « 🎯 Cible de quête ! » (aussi en mode mini).",
   "Nouveau succès, « Prisme vivant (25 espèces chatoyantes) ».",
-  "{n} trouvaille|{n} trouvailles"
+  "{n} trouvaille|{n} trouvailles",
+  "Pendant l’Aurore chatoyante, une aurore ondule dans le ciel de la bande.",
+  "La cible d’une quête s’annonce aussi au son.",
+  "Le Grand intendant signale les trouvailles des expéditions qu’il récupère."
 ];

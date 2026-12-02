@@ -2710,5 +2710,8 @@ export default {
   3835: "Lebendes Prisma (25 schimmernde Arten)",
   3836: "Eine von einer Quest gesuchte Elite kündigt sich bei ihrer Ankunft an: „🎯 Questziel!“ (auch im Mini-Modus).",
   3837: "Neuer Erfolg: „Lebendes Prisma (25 schimmernde Arten)“.",
-  3838: "{n} Fund|{n} Funde"
+  3838: "{n} Fund|{n} Funde",
+  3839: "Während der Schimmernden Morgenröte wogt ein Polarlicht über den Himmel des Streifens.",
+  3840: "Ein Questziel kündigt sich jetzt auch mit einem Klang an.",
+  3841: "Der Große Verwalter meldet die Funde der Expeditionen, die er einsammelt."
 };

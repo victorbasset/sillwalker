@@ -2710,5 +2710,8 @@ export default {
   3835: "Prisma vivo (25 espécies)",
   3836: "Uma elite procurada por uma missão se anuncia ao chegar: “🎯 Alvo da missão!” (também no modo mini).",
   3837: "Nova conquista, “Prisma vivo (25 espécies)”.",
-  3838: "{n} achado|{n} achados"
+  3838: "{n} achado|{n} achados",
+  3839: "Durante a Aurora cintilante, uma aurora ondula no céu da faixa.",
+  3840: "O alvo de uma missão também se anuncia com um som.",
+  3841: "O Grande intendente aponta os achados das expedições que recolhe."
 };

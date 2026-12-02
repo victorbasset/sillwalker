@@ -3184,6 +3184,10 @@ export class Game {
     const q = autoQ ? S.quests.slots.filter((x) => questDone(x) && x.reward && x.reward.chest && this.bagFull()).length : this.questsReady();
     if (q) out.push({ id: "quests", n: q, tab: "quests" });
     if (this.hasUpgradeCached()) out.push({ id: "upgrade", n: 1, tab: "adventure" });
+    // (it. 3759) panoplie à compléter d'un clic : juste après l'amélioration d'équipement (15e sur 17 avant : le résumé d'absence, qui garde
+    // 8 lignes au plus, la perdait souvent ; échec intermittent de l'autotest « pièce qui complète une panoplie »)
+    const fin = this.setFinisher();
+    if (fin) out.push({ id: "setFinish", n: fin.items.length, tab: "adventure", name: SETS[fin.set].name, itemId: fin.items[0].id });
     const tp = this.talentPointsFree();
     if (tp > 0) out.push({ id: "talents", n: tp, tab: "talents" });
     const mp = this.pendingMasteryPicks().length;
@@ -3213,8 +3217,6 @@ export class Game {
     // pas en même temps que « Agrandir le sac » (même endroit ; une ligne de plus faisait défiler le résumé d'absence au pire cas)
     if (hasUnlock(S, "workshop") && !out.some((t) => t.id === "bagUp")) { const W = S.workshop || {}, prices = WORKSHOP.filter((w) => !(w.max && (W[w.id] || 0) >= w.max)).map((w) => workshopPrice(w, S));
       if (prices.length && Math.min(...prices) * 100 <= S.gold) out.push({ id: "workshop", n: 1, tab: "shop", sec: "workshop" }); }
-    const fin = this.setFinisher();
-    if (fin) out.push({ id: "setFinish", n: fin.items.length, tab: "adventure", name: SETS[fin.set].name, itemId: fin.items[0].id });
     const stewardOn = hasUnlock(S, "steward") && S.settings.autoPets !== false; // (it. 909) il récupère les expéditions seul
     const ex = stewardOn ? 0 : this.expeditionsReady(now).length;
     if (ex) out.push({ id: "expeditions", n: ex, tab: "pets" });

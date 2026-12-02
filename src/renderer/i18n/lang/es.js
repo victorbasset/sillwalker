@@ -2710,5 +2710,8 @@ export default {
   3835: "Prisma viviente (25 especies)",
   3836: "Una élite buscada por una misión se anuncia al llegar: «🎯 ¡Objetivo de misión!» (también en el modo mini).",
   3837: "Nuevo logro, «Prisma viviente (25 especies)».",
-  3838: "{n} hallazgo|{n} hallazgos"
+  3838: "{n} hallazgo|{n} hallazgos",
+  3839: "Durante la Aurora tornasolada, una aurora ondula en el cielo de la franja.",
+  3840: "El objetivo de una misión también se anuncia con un sonido.",
+  3841: "El Gran intendente señala los hallazgos de las expediciones que recoge."
 };

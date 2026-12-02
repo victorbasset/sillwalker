@@ -2710,5 +2710,8 @@ export default {
   3835: "Living Prism (25 shimmering species)",
   3836: "An elite sought by a quest announces itself when it arrives: “🎯 Quest target!” (in mini mode too).",
   3837: "New achievement, “Living Prism (25 shimmering species)”.",
-  3838: "{n} lucky find|{n} lucky finds"
+  3838: "{n} lucky find|{n} lucky finds",
+  3839: "During the Shimmering Dawn, an aurora ripples across the sky of the strip.",
+  3840: "A quest target also announces itself with a sound.",
+  3841: "The Grand Steward reports the lucky finds of the expeditions it collects."
 };
