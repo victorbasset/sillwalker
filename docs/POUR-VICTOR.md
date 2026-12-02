@@ -14,6 +14,12 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   meilleure série dans les Statistiques (it. 3814-3817).
 - 35e pouvoir légendaire, la Lame en cascade : +3 % de dégâts par critique d'affilée (10 au plus), +5 % de critiques (it. 3832).
 - Brouillon du devlog : docs/devlog-0.1.18.md (it. 3818).
+- Prime de record des grands paliers (zone 50, 100, 150…) : toujours un coffre doré (it. 3839).
+- Quête « enchaîner des coups critiques d'affilée » (30e sorte, it. 3823) et succès Déluge critique (CRIT_CHAIN_20, it. 3819).
+- **À écouter** (rendu sans erreur par l'autotest) : le son du record de série de critiques, trois coups secs qui montent puis un éclat aigu (it. 3842).
+- Steam (si déjà saisi) : page du magasin à 30 sortes de quêtes (it. 3823).
+- Équilibre, à décider après la sortie : Gardien des étoiles à 69,1 sur 7 graines (moyenne 65,5), juste sous le mur de la zone 74 que la prime de record
+  lui fait franchir sur la moitié des graines (it. 3835, 3840).
 - Reste à voir : débordement intermittent des Panoplies (fr 1920, vu une fois, non reproduit).
 
 ## Version 0.1.17 (envoyée le 02/12 vers 17 h 17, it. 3793, devlog https://victor-basset.itch.io/sillwalker/devlog/1825836)
