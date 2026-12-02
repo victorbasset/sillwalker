@@ -455,7 +455,10 @@ export class StripRenderer {
     // (it. 3686) monstre chatoyant : annoncé quand il entre au combat
     // (it. 3746) élite de la sorte demandée par une quête en cours : repère au-dessus d'elle (anticipation)
     g.on("spawn", (m) => { if (isQuestTarget(g.S, m)) this.float(this.monX() + 14, 50, "🎯 " + tx("Cible de quête !"), "#ffcf6a", true); });
-    g.on("spawn", (m) => { if (m && m.shimmer) { this.float(this.monX() + 14, 36, "✦ " + tx("Chatoyant !"), SHIMMER_GOLD, true); this.say(SPEECH.shimmer); } }); // (it. 3737) le héros le remarque
+    g.on("spawn", (m) => { if (m && m.shimmer) {
+      // (it. 3764) espèce pas encore dans la collection (bonus d'or permanent à gagner) : dit « inédit »
+      const col = g.S.stats && g.S.stats.shimmerSeen, fresh = !(col && typeof col === "object" && +col[m.type] > 0);
+      this.float(this.monX() + 14, 36, "✦ " + (fresh ? tx("Chatoyant inédit !") : tx("Chatoyant !")), SHIMMER_GOLD, true); this.say(SPEECH.shimmer); } }); // (it. 3737) le héros le remarque
     g.on("fleeSoon", () => this.float(this.monX() + 14, 40, tx("Il va filer !"), "#7fe0ff", true)); // (it. 3605) Fugitif : 5 s avant sa fuite
     g.on("flee", ({ mon }) => {
       this.float(this.monX() + 14, 40, tx("Il s’enfuit !"), "#ffd34d", true);

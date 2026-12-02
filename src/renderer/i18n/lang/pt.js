@@ -2715,5 +2715,6 @@ export default {
   3840: "O alvo de uma missão também se anuncia com um som.",
   3841: "O Grande intendente aponta os achados das expedições que recolhe.",
   3842: "Clique para rever todo o Bestiário.",
-  3843: "Clique para mostrar só as espécies cintilantes."
+  3843: "Clique para mostrar só as espécies cintilantes.",
+  3844: "Cintilante inédito!"
 };

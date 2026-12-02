@@ -2715,5 +2715,6 @@ export default {
   3840: "Ein Questziel kündigt sich jetzt auch mit einem Klang an.",
   3841: "Der Große Verwalter meldet die Funde der Expeditionen, die er einsammelt.",
   3842: "Klicke, um wieder das ganze Bestiarium zu sehen.",
-  3843: "Klicke, um nur die schimmernden Arten zu zeigen."
+  3843: "Klicke, um nur die schimmernden Arten zu zeigen.",
+  3844: "Neue schimmernde Art!"
 };

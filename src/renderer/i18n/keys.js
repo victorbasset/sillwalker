@@ -3845,5 +3845,6 @@ export const KEYS = [
   "La cible d’une quête s’annonce aussi au son.",
   "Le Grand intendant signale les trouvailles des expéditions qu’il récupère.",
   "Clique pour revoir tout le Bestiaire.",
-  "Clique pour ne montrer que les espèces chatoyantes."
+  "Clique pour ne montrer que les espèces chatoyantes.",
+  "Chatoyant inédit !"
 ];

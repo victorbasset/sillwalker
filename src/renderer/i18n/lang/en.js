@@ -2715,5 +2715,6 @@ export default {
   3840: "A quest target also announces itself with a sound.",
   3841: "The Grand Steward reports the lucky finds of the expeditions it collects.",
   3842: "Click to see the whole Bestiary again.",
-  3843: "Click to show only the shimmering species."
+  3843: "Click to show only the shimmering species.",
+  3844: "New shimmering species!"
 };

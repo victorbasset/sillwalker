@@ -2715,5 +2715,6 @@ export default {
   3840: "El objetivo de una misión también se anuncia con un sonido.",
   3841: "El Gran intendente señala los hallazgos de las expediciones que recoge.",
   3842: "Haz clic para volver a ver todo el Bestiario.",
-  3843: "Haz clic para mostrar solo las especies tornasoladas."
+  3843: "Haz clic para mostrar solo las especies tornasoladas.",
+  3844: "¡Tornasolado inédito!"
 };
