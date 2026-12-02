@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3748) perf:linux sur la partie d'une semaine (PERF_SAVE=week-save) après les effets du jour : bande 26,4 % (repère it. 2984 ≈ 26 %),
+  panneau 28,0 %, mini 6,7 %, icône 0,9 % ; charge ≈ 1,9. Stable. Jeu inchangé.
 - 2026-12-02 (it. 3747) Mode mini : l'élite recherchée par une quête s'annonce aussi (« 🎯 Cible de quête ! », file des moments). Capture fr.
   npm test 483, autotest 351/351.
 - 2026-12-02 (it. 3746) Anticipation : une élite de la sorte demandée par une quête « Vaincre N élites X » en cours s'annonce à son entrée en combat
