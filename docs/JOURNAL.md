@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3718) quest-pace 12 h × 3 graines : la quête « Vaincre un monstre chatoyant » durait 128 min en moyenne (parmi les plus longues
+  pour un seul monstre). Chance des chatoyants triplée tant qu'elle attend (SHIMMER.quest = 3, game.js shimmerChance, en jeu et pendant l'absence) :
+  46 min. Test (quête accomplie : chance normale ; sauvegarde abîmée). npm test 479, autotest 351/351.
 - 2026-12-02 (it. 3717) « Quoi de neuf » 269 (tintement des chatoyants, succès Orfèvre), 10 langues. lang-overflow all : aucun défaut ; npm test 478,
   autotest 351/351.
 - 2026-12-02 (it. 3716) 89e succès, « Orfèvre (5 coffres dorés) » (GOLDEN_CHESTS_5 ; la suite du premier coffre doré, ≈ deux jours de jeu), progression

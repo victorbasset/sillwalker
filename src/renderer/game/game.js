@@ -205,7 +205,7 @@ export class Game {
           let affix = elite ? this.pickAffix() : null;
           for (let i = 0; champion && affix === "fugitive" && i < 20; i++) affix = this.pickAffix();
           // (it. 3686) monstre chatoyant (jamais une élite)
-          return elite || rand() >= SHIMMER.chance ? { type: draw(), elite, champion, affix } : { type: draw(), elite, champion, affix, shimmer: true };
+          return elite || rand() >= this.shimmerChance() ? { type: draw(), elite, champion, affix } : { type: draw(), elite, champion, affix, shimmer: true };
         })()));
       if ((R.events.bloodmoon || 0) > 0) this.bloodMoon(R.lineup, 0); // Lune de sang : la nouvelle série naît élite
       if ((R.events.goblinrush || 0) > 0) this.goblinRush(R.lineup, 0); // (it. 954) Ruée des gobelins
@@ -1177,6 +1177,13 @@ export class Game {
   }
 
   /** (it. 3534) Sorte d'élite tirée au hasard ; la Corne du Prodigue (effet `lavish`, %) rend le Prodigue plus fréquent. */
+  /** (it. 3718) Chance qu'un monstre soit chatoyant : triplée tant qu'une quête « Vaincre un monstre chatoyant » attend. */
+  shimmerChance() {
+    const slots = this.S.quests && Array.isArray(this.S.quests.slots) ? this.S.quests.slots : [];
+    const hunting = slots.some((q) => q && q.kind === "shimmer" && !((+q.progress || 0) >= (+q.goal || 0)));
+    return SHIMMER.chance * (hunting ? SHIMMER.quest : 1);
+  }
+
   pickAffix() {
     const keys = Object.keys(ELITE_AFFIXES), w = 1 + Math.max(0, +this.stats().lavish || 0) / 100;
     if (w <= 1) return pick(keys);
@@ -1680,7 +1687,7 @@ export class Game {
     const poupouce = Math.floor(px) + (rand() < px % 1 ? 1 : 0);
     if (poupouce) S.stats.poupouce = (+S.stats.poupouce || 0) + poupouce;
     // (it. 3700) monstres chatoyants pendant l'absence (un sur 400, dix fois l'or) : comptés, et leurs espèces entrent dans la collection
-    const sx = kills * SHIMMER.chance, shimmers = Math.floor(sx) + (rand() < sx % 1 ? 1 : 0);
+    const sx = kills * this.shimmerChance(), shimmers = Math.floor(sx) + (rand() < sx % 1 ? 1 : 0);
     let shimmersNew = 0;
     if (shimmers) {
       S.stats.shimmers = (+S.stats.shimmers || 0) + shimmers;

@@ -1501,6 +1501,15 @@ test("monstres chatoyants pendant l'absence (it. 3700) : comptés, collection, n
   } finally { SHIMMER.chance = keep; }
 });
 
+test("chatoyants plus fréquents pendant leur quête (it. 3718)", () => {
+  const g = new Game(freshState()); g.S.quests.slots = [];
+  assert.equal(g.shimmerChance(), SHIMMER.chance);
+  g.S.quests.slots = [{ uid: 1, kind: "shimmer", goal: 1, progress: 0, reward: {} }];
+  assert.equal(g.shimmerChance(), SHIMMER.chance * SHIMMER.quest);
+  g.S.quests.slots[0].progress = 1; assert.equal(g.shimmerChance(), SHIMMER.chance, "quête accomplie : chance normale");
+  g.S.quests.slots = "abîmé"; assert.equal(g.shimmerChance(), SHIMMER.chance);
+});
+
 test("quête « vaincre un monstre chatoyant » (it. 3709) : avance en jeu et pendant l'absence", () => {
   const g = new Game(freshState()); g.S.quests.slots = [{ uid: 9, kind: "shimmer", goal: 2, progress: 0, reward: { gold: 1 } }];
   const m = Object.assign(g.makeMonster(false), { shimmer: true }); g.R.mon = m; g.R.mode = "fight"; g.killMonster();
