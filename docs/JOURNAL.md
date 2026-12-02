@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3856) Autotest deux fois de suite (SELFTEST_TIMES=1) : 352/352 les deux fois, 162 s. Plus lents : « une proie en meute s'écarte du prédateur
+  voisin » 9,5 s, puis les trois attentes de la libération (≈ 4 s chacune) et la bannière près de la bulle (3,7 s). Jeu inchangé.
 - 2026-12-03 (it. 3855) --crawl sur la partie d'une semaine : « CRAWL-FINI 927 clics en 32 s », aucune erreur. Jeu inchangé.
 - 2026-12-03 (it. 3854) Accroches du devlog 0.1.18 : steam/itch/intros-0.1.18.json, 10 langues (prime de record, coffre doré des grands paliers,
   série de critiques ; pouvoir, quête et succès). Jeu inchangé.
