@@ -1465,6 +1465,13 @@ test("coffre doré (it. 3665) : ceux trouvés pendant l'absence sont comptés da
   } finally { GOLDEN_CHEST.chance = keep; }
 });
 
+test("succès Œil chatoyant (it. 3689) : 10 espèces vaincues en chatoyant", () => {
+  const S = freshState(); S.stats.shimmerSeen = Object.fromEntries(Object.keys(MONSTERS).slice(0, 9).map((k) => [k, 3]));
+  assert.ok(!reachedAchievements(S).includes("SHIMMER_10")); assert.deepEqual(ACH_PROGRESS.SHIMMER_10(S), [9, 10]);
+  S.stats.shimmerSeen[Object.keys(MONSTERS)[9]] = 1; assert.ok(reachedAchievements(S).includes("SHIMMER_10"));
+  S.stats.shimmerSeen = "abîmé"; assert.deepEqual(ACH_PROGRESS.SHIMMER_10(S), [0, 10], "sauvegarde abîmée : 0");
+});
+
 test("succès Trésor doré (it. 3668) : un premier coffre doré", () => {
   const S = freshState(); assert.ok(!reachedAchievements(S).includes("GOLDEN_CHEST"));
   S.stats.goldenChests = 1; assert.ok(reachedAchievements(S).includes("GOLDEN_CHEST"));

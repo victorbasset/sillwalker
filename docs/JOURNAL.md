@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3689) 88e succès, « Œil chatoyant (10 espèces chatoyantes) » (SHIMMER_10, shimmerKinds ; un à deux jours de jeu), progression, test
+  (sauvegarde abîmée comprise), icône (achicons s:eye), steam/achievements.md, checklist, README, Pour Victor ; 10 langues. lang-overflow : la liste
+  des succès défilait d'une rangée en russe à 1600 px → interligne 1,08 jusqu'à 1855 px (avant : sous 1334 px seulement, it. 3668). Injection à
+  l'essai : ru 1600 16 → 0, pl et de 1 → 0. lang-overflow all : aucun défaut ; npm test 476, autotest 351/351.
 - 2026-12-02 (it. 3688) save-fuzz après stats.shimmerSeen : 1 288 corruptions, toutes « ok ». « Quoi de neuf » 265 (monstres chatoyants et leur
   collection), 10 langues. lang-overflow all : aucun défaut ; npm test 475, autotest 351/351.
 - 2026-12-02 (it. 3687) Bestiaire : collection des monstres chatoyants (✦ dorée sur l'espèce, bulle « Vaincu chatoyant » ; « ✦ Chatoyants : N / 84 » dans

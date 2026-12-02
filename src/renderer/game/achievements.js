@@ -32,6 +32,8 @@ const chronRead = (S) => CHRONICLES.filter((c) => c.id !== "dawn" && S.story && 
 
 const ULTIMATES = new Set(Object.values(TREES).flatMap((tree) => tree.flatMap((b) => b.talents.filter((t) => t.tier === 3).map((t) => t.id))));
 
+/** (it. 3689) Espèces vaincues en chatoyant (it. 3686). */
+export const shimmerKinds = (S) => { const c = S.stats && S.stats.shimmerSeen; return c && typeof c === "object" ? Object.values(c).filter((n) => +n > 0).length : 0; };
 export const ACHIEVEMENTS = [
   { id: "FIRST_BOSS",      name: "Premier boss",       test: (S) => S.stats.bosses >= 1 },
   { id: "LEVEL_10",        name: "Niveau 10",          test: (S) => S.lvl >= 10 },
@@ -104,6 +106,8 @@ export const ACHIEVEMENTS = [
   { id: "CHESTS_50",       name: "Pilleur de coffres (50 coffres)", test: (S) => (S.stats.chests || 0) >= 50 },
   // (it. 3668) coffre doré (un coffre sur 15, it. 3664) : ≈ un toutes les 9 à 10 h de jeu ; le premier fait découvrir la nouveauté
   { id: "GOLDEN_CHEST",    name: "Trésor doré (un coffre doré)", test: (S) => (+S.stats.goldenChests || 0) >= 1 },
+  // (it. 3689) monstres chatoyants (it. 3686, un sur 400) : dix espèces différentes, un à deux jours de jeu
+  { id: "SHIMMER_10",      name: "Œil chatoyant (10 espèces chatoyantes)", test: (S) => shimmerKinds(S) >= 10 },
   { id: "CODEX_HALF",      name: "Collectionneur (la moitié des objets)", test: (S) => { const c = codexCounts(S); return c.found * 2 >= c.total; } },
   { id: "CODEX_ALL",       name: "Grand collectionneur (tous les objets)", test: (S) => { const c = codexCounts(S); return c.found >= c.total; } },
   { id: "EXPEDITIONS_10",  name: "Explorateurs (10 expéditions)", test: (S) => (S.stats.expeditions || 0) >= 10 },
@@ -160,6 +164,7 @@ export const ACH_PROGRESS = {
   LAVISH_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.lavish)), 25],
   FUGITIVE_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.fugitive)), 25],
   SMASH_1000: (S) => [Math.min(1000, +(S.stats && S.stats.smashes) || 0), 1000],
+  SHIMMER_10: (S) => [Math.min(10, shimmerKinds(S)), 10],
   HEXER_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.hexer)), 25],
   ELITES_ALL: (S) => [affixesSeenCount(S), Object.keys(ELITE_AFFIXES).length],
   HEROES_10: (S) => [(S.classesUnlocked || []).length, 10],

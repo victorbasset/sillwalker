@@ -1693,7 +1693,8 @@ input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 12p
 @container panel (max-width: 1334px) { .achlist { grid-template-columns: repeat(auto-fill, minmax(164px, 1fr)); font-size: 12px; gap: 1px 8px; } }
 /* (it. 3668) 87 succès : la liste défilait de 13 px à 1280 px (es fin de partie, pl 1 h, 6 h, fin) ; interligne 1,15 → 1,08 (la progression
    des presque obtenus reste écrite ; la masquer aurait aussi suffi) */
-@container panel (max-width: 1334px) { .achlist { line-height: 1.08; } }
+/* (it. 3689) 88 succès : ru 1600 px défilait d'une rangée → même interligne jusqu'à 1855 px */
+@container panel (max-width: 1855px) { .achlist { line-height: 1.08; } }
 /* (it. 3393) 76 succès : sous 1334 px de panneau, la progression « (3 553 / 10 k) » seulement pour les trois presque obtenus (les autres en
    bulle) : elle faisait passer les noms sur deux lignes (pl, partie d'une heure, 11 px de défilement) */
 /* (it. 3653) à toutes les largeurs : 86 succès, l'espagnol défilait de 32 px à 1920 px ; la progression reste dans la bulle (it. 3393) */

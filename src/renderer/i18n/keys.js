@@ -3804,5 +3804,6 @@ export const KEYS = [
   "Monstre chatoyant vaincu",
   "Vaincu chatoyant",
   "Chatoyants : {0} / {1}",
-  "Monstres chatoyants : un monstre sur 400 brille d’un contour doré ; vaincu, il rapporte dix fois l’or et son espèce rejoint une collection, marquée d’une ✦ dans le Bestiaire."
+  "Monstres chatoyants : un monstre sur 400 brille d’un contour doré ; vaincu, il rapporte dix fois l’or et son espèce rejoint une collection, marquée d’une ✦ dans le Bestiaire.",
+  "Œil chatoyant (10 espèces chatoyantes)"
 ];

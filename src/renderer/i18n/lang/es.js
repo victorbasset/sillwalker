@@ -2674,5 +2674,6 @@ export default {
   3799: "Monstruo tornasolado vencido",
   3800: "Vencido tornasolado",
   3801: "Tornasolados: {0} / {1}",
-  3802: "Monstruos tornasolados: uno de cada 400 monstruos brilla con un contorno dorado; vencido, da diez veces el oro y su especie se une a una colección, marcada con una ✦ en el Bestiario."
+  3802: "Monstruos tornasolados: uno de cada 400 monstruos brilla con un contorno dorado; vencido, da diez veces el oro y su especie se une a una colección, marcada con una ✦ en el Bestiario.",
+  3803: "Ojo tornasolado (10 especies)"
 };
