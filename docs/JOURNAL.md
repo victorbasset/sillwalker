@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3809) first-minutes après la prime de record : premier coffre (doré) à 5 min 35-6 min 17 comme avant ; zone 10 atteinte vers la
+  10e minute (graines 1 et 3 ; graine 2 en zone 9) : la prime de la zone 10 tombe juste après les dix premières minutes, au creux entre premier
+  coffre et boutique. Rien à régler. Jeu inchangé.
 - 2026-12-02 (it. 3808) Après la prime de record (killMonster) : fuzz 60 graines « 1200 parties, 0 bloquées », stall-check « 120 parties, 0 figées ».
   Jeu inchangé.
 - 2026-12-02 (it. 3807) Autotest : « mode mini : le monstre suivant s'avance… » (échec isolé « true 18 null » à l'it. 3805 : le loup n'a jamais combattu
