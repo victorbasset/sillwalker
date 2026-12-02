@@ -33,6 +33,9 @@ const chronRead = (S) => CHRONICLES.filter((c) => c.id !== "dawn" && S.story && 
 const ULTIMATES = new Set(Object.values(TREES).flatMap((tree) => tree.flatMap((b) => b.talents.filter((t) => t.tier === 3).map((t) => t.id))));
 
 /** (it. 3689) Espèces vaincues en chatoyant (it. 3686). */
+/** (it. 3819) meilleure série de critiques d'affilée (game.js critChainStep), valeur abîmée comptée 0 */
+const critChainBest = (S) => { const v = +(S.stats && S.stats.critChain); return Number.isFinite(v) && v > 0 ? Math.floor(v) : 0; };
+
 export const shimmerKinds = (S) => { const c = S.stats && S.stats.shimmerSeen; return c && typeof c === "object" ? Object.values(c).filter((n) => +n > 0).length : 0; };
 export const ACHIEVEMENTS = [
   { id: "FIRST_BOSS",      name: "Premier boss",       test: (S) => S.stats.bosses >= 1 },
@@ -112,6 +115,8 @@ export const ACHIEVEMENTS = [
   { id: "SHIMMER_10",      name: "Œil chatoyant (10 espèces chatoyantes)", test: (S) => shimmerKinds(S) >= 10 },
   // (it. 3749) la suite, avec l'Aurore chatoyante et le bonus d'or de la collection (it. 3734, 3739) : 25 espèces sur 84
   { id: "SHIMMER_25",      name: "Prisme vivant (25 espèces chatoyantes)", test: (S) => shimmerKinds(S) >= 25 },
+  // (it. 3819) série de critiques (it. 3814) : 20 d'affilée, ×18 à ×53 en 12 h selon le héros (simulate.js)
+  { id: "CRIT_CHAIN_20",   name: "Déluge critique (20 critiques d’affilée)", test: (S) => critChainBest(S) >= 20 },
   { id: "CODEX_HALF",      name: "Collectionneur (la moitié des objets)", test: (S) => { const c = codexCounts(S); return c.found * 2 >= c.total; } },
   { id: "CODEX_ALL",       name: "Grand collectionneur (tous les objets)", test: (S) => { const c = codexCounts(S); return c.found >= c.total; } },
   { id: "EXPEDITIONS_10",  name: "Explorateurs (10 expéditions)", test: (S) => (S.stats.expeditions || 0) >= 10 },
@@ -170,6 +175,7 @@ export const ACH_PROGRESS = {
   SMASH_1000: (S) => [Math.min(1000, +(S.stats && S.stats.smashes) || 0), 1000],
   SHIMMER_10: (S) => [Math.min(10, shimmerKinds(S)), 10],
   SHIMMER_25: (S) => [Math.min(25, shimmerKinds(S)), 25],
+  CRIT_CHAIN_20: (S) => [Math.min(20, critChainBest(S)), 20],
   GOLDEN_CHESTS_5: (S) => [Math.min(5, Math.max(0, Math.floor(+S.stats.goldenChests || 0))), 5],
   HEXER_25: (S) => [Math.min(25, affixWins(S.stats && S.stats.affixesSeen && S.stats.affixesSeen.hexer)), 25],
   ELITES_ALL: (S) => [affixesSeenCount(S), Object.keys(ELITE_AFFIXES).length],

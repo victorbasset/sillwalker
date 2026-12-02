@@ -2743,5 +2743,6 @@ export default {
   3868: "Rekordowa seria trafień krytycznych: ×{0}!",
   3869: "Najdłuższa seria trafień krytycznych z rzędu",
   3870: "Serie trafień krytycznych: liczone są trafienia krytyczne z rzędu; każdy nowy rekord (3, 5, 10, 20, 50…) jest świętowany, a najlepsza seria trafia do Statystyk.",
-  3871: "Numer strefy zapowiada następną premię za rekord (🎁), gdy jest blisko, a bohater cieszy się z każdej tak zdobytej skrzyni."
+  3871: "Numer strefy zapowiada następną premię za rekord (🎁), gdy jest blisko, a bohater cieszy się z każdej tak zdobytej skrzyni.",
+  3872: "Krytyczna lawina (20 trafień krytycznych z rzędu)"
 };

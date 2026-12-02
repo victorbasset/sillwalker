@@ -2743,5 +2743,6 @@ export default {
   3868: "¡Racha récord de críticos: ×{0}!",
   3869: "Mejor racha de golpes críticos seguidos",
   3870: "Rachas de críticos: se cuentan los golpes críticos seguidos; cada nuevo récord (3, 5, 10, 20, 50…) se celebra y tu mejor racha está en las Estadísticas.",
-  3871: "La insignia de zona anuncia la próxima prima de récord (🎁) cuando se acerca, y el héroe celebra cada cofre ganado así."
+  3871: "La insignia de zona anuncia la próxima prima de récord (🎁) cuando se acerca, y el héroe celebra cada cofre ganado así.",
+  3872: "Diluvio crítico (20 críticos seguidos)"
 };

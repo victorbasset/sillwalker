@@ -2743,5 +2743,6 @@ export default {
   3868: "Record critical streak: ×{0}!",
   3869: "Best streak of critical hits in a row",
   3870: "Critical streaks: critical hits in a row are counted; every new record (3, 5, 10, 20, 50…) is celebrated, and your best streak is in the Statistics.",
-  3871: "The zone badge announces the next record bonus (🎁) as it gets close, and the hero cheers every chest won this way."
+  3871: "The zone badge announces the next record bonus (🎁) as it gets close, and the hero cheers every chest won this way.",
+  3872: "Critical Deluge (20 crits in a row)"
 };

@@ -1537,6 +1537,10 @@ test("succès Trésor doré (it. 3668) : un premier coffre doré", () => {
   assert.ok(!reachedAchievements(S).includes("GOLDEN_CHESTS_5")); assert.deepEqual(ACH_PROGRESS.GOLDEN_CHESTS_5(S), [1, 5]);
   S.stats.goldenChests = 5; assert.ok(reachedAchievements(S).includes("GOLDEN_CHESTS_5"));
   S.stats.goldenChests = "abîmé"; assert.deepEqual(ACH_PROGRESS.GOLDEN_CHESTS_5(S), [0, 5]);
+  // (it. 3819) Déluge critique : 20 critiques d'affilée
+  S.stats.critChain = 19; assert.ok(!reachedAchievements(S).includes("CRIT_CHAIN_20")); assert.deepEqual(ACH_PROGRESS.CRIT_CHAIN_20(S), [19, 20]);
+  S.stats.critChain = 20; assert.ok(reachedAchievements(S).includes("CRIT_CHAIN_20"));
+  S.stats.critChain = Infinity; assert.deepEqual(ACH_PROGRESS.CRIT_CHAIN_20(S), [0, 20]);
 });
 
 test("monstre chatoyant (it. 3686) : dix fois l'or, compté et collectionné par espèce ; jamais une élite", () => {

@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3819) 91e succès, « Déluge critique (20 critiques d'affilée) » (CRIT_CHAIN_20 ; série record ×18-53 en 12 h selon le héros),
+  progression x / 20, test (valeur abîmée comptée 0), icône (achicons s:ws_atk ; les autres icônes régénérées identiques), steam/achievements.md,
+  checklist, README, Pour Victor ; 10 langues (pl : « trafień krytycznych », pas « krytyków »). lang-overflow all : aucun défaut ; npm test 488,
+  autotest 351/351.
 - 2026-12-02 (it. 3818) Sortie 0.1.18 (3 décembre) préparée : brouillon docs/devlog-0.1.18.md (BROUILLON, itch-push.sh le refuse tant qu'il reste) avec
   les éditions 280-281 et les changements non annoncés de la soirée ; piste de titre. Jeu inchangé.
 - 2026-12-02 (it. 3817) Série de critiques et sauvegarde abîmée : une valeur infinie, illisible ou négative de stats.critChain est comptée 0 (avant,

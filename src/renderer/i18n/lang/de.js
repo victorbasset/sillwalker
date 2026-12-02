@@ -2743,5 +2743,6 @@ export default {
   3868: "Rekord-Kritserie: ×{0}!",
   3869: "Längste Serie kritischer Treffer in Folge",
   3870: "Kritserien: Kritische Treffer in Folge werden gezählt; jeder neue Rekord (3, 5, 10, 20, 50…) wird gefeiert, deine beste Serie steht in der Statistik.",
-  3871: "Das Zonenschild kündigt die nächste Rekordprämie (🎁) an, wenn sie näher rückt, und der Held freut sich über jede so gewonnene Truhe."
+  3871: "Das Zonenschild kündigt die nächste Rekordprämie (🎁) an, wenn sie näher rückt, und der Held freut sich über jede so gewonnene Truhe.",
+  3872: "Kritische Flut (20 Krits in Folge)"
 };
