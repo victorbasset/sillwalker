@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3776) i18n-names.mjs sur les noms du jour : de « der Schimmernden Morgenröte », « des Großen Verwalters » (déclinaisons) ; zh/ko suffixe
+  de la Fortune du corsaire « 海盗财运的 » / « 해적 행운의 » au lieu de nom + 的/의 (« 海盗的财运的 », « 해적의 행운의 » doubleraient la particule) :
+  faux positifs, rien à corriger. Jeu inchangé.
 - 2026-12-02 (it. 3775) Vie : le héros commente un coffre doré (« Un coffre doré ! Quelle chance ! », « Tout brille là-dedans ! ») et l'annonce du suivant
   (« Le prochain sera doré, je le sens ! », 1,2 s après) ; répliques non forcées (45 s entre deux) ; 10 langues. npm test 484, autotest 351/351.
 - 2026-12-02 (it. 3774) mem-watch 10 min panneau ouvert (MEM_ARGS=--open-panel) après les Statistiques et le Bestiaire du jour : 605-623 Mo, plat (repère
