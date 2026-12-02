@@ -44,7 +44,7 @@ import { PET_INDEX, PET_MAX_LVL, EGG_CHANCE, DUPLICATE_XP, petXpNeed, rollPet, E
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestigeEffects } from "./prestige.js";
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
-import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
+import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, goldenChestIn, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
 import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
@@ -2818,7 +2818,10 @@ export class Game {
     const x = rand(), item = this.newItem(golden ? (x < CHEST.legendary * GOLDEN_CHEST.legendary ? 4 : 3) : x < CHEST.legendary ? 4 : x < CHEST.epic ? 3 : 2);
     S.potions = Math.min(POTION_MAX, S.potions + (golden ? GOLDEN_CHEST.potions : 1));
     if (!quiet) this.log(golden ? tx("Coffre doré ! +{0} or, trois potions et {1}.", { 0: fmt(gold), 1: itemName(item) }) : `${tx("Coffre au trésor ! +{0} or, une potion et {1}.", { 0: fmt(gold), 1: itemName(item) })}`);
-    this.emit("chest", { gold, item, golden });
+    // (it. 3727) anticipation : le coffre suivant est garanti doré (24 coffres sans coffre doré) : on l'annonce
+    const nextGolden = !golden && goldenChestIn(S) <= 1;
+    if (nextGolden && !quiet) this.log(tx("Le prochain coffre sera doré !"));
+    this.emit("chest", { gold, item, golden, nextGolden: nextGolden && !quiet });
     // (it. 2956) PAS de place faite ici : demande 14 de Victor (it. 221), « sac plein : le butin reste au sol, perdu (plus de vente ni
     // d'échange automatique) » ; le coffre trouvé en chemin est du butin (l'it. 2947 l'avait fait vendre un objet : annulé)
     this.addToBag(item);

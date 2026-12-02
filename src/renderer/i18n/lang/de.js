@@ -2688,5 +2688,6 @@ export default {
   3813: "Neuer Erfolg: „Goldschmied (5 goldene Truhen)“.",
   3814: "Solange diese Quest offen ist, kommen schimmernde Monster dreimal so oft.",
   3815: "Solange diese Quest offen ist, kommt diese Elite-Art dreimal so oft.",
-  3816: "Schnellere Quests: Solange eine Quest für ein schimmerndes Monster oder für Eliten einer Art offen ist, kommen sie dreimal so oft (Markierung „×3“ auf der Karte)."
+  3816: "Schnellere Quests: Solange eine Quest für ein schimmerndes Monster oder für Eliten einer Art offen ist, kommen sie dreimal so oft (Markierung „×3“ auf der Karte).",
+  3817: "Die nächste Truhe wird golden!"
 };

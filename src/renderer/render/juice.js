@@ -311,7 +311,11 @@ export class Juice {
       if (this.full) this.flash("#ff4a4a", 0.15);
     });
     g.on("starMissed", () => this.removeStar());
-    g.on("chest", ({ gold, golden }) => this.chest(gold, golden));
+    g.on("chest", ({ gold, golden, nextGolden }) => {
+      this.chest(gold, golden);
+      // (it. 3727) le prochain coffre est garanti doré : une seconde bannière, juste après celle du coffre
+      if (nextGolden) setTimeout(() => this.banner(`✦ ${tx("Le prochain coffre sera doré !")}`, "#ffe27a", this.s.heroX + 46, false, this.s.heroX + 6), 900); // finit avant la pluie de pièces
+    });
     g.on("starCaught", ({ gold }) => {
       const p = this.starPos();
       this.removeStar();

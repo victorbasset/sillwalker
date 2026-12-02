@@ -2688,5 +2688,6 @@ export default {
   3813: "Nuevo logro, «Orfebre (5 cofres dorados)».",
   3814: "Mientras esta misión espera, los monstruos tornasolados aparecen tres veces más a menudo.",
   3815: "Mientras esta misión espera, este tipo de élite aparece tres veces más a menudo.",
-  3816: "Misiones más rápidas: mientras espera una misión de monstruo tornasolado o de élites de un tipo, aparecen tres veces más a menudo (marca «×3» en la tarjeta)."
+  3816: "Misiones más rápidas: mientras espera una misión de monstruo tornasolado o de élites de un tipo, aparecen tres veces más a menudo (marca «×3» en la tarjeta).",
+  3817: "¡El próximo cofre será dorado!"
 };

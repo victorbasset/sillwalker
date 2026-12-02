@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3727) Anticipation : quand le coffre suivant est garanti doré (24 coffres sans coffre doré), le jeu l'annonce (ligne de journal,
+  rangée « lg-rare », et seconde bannière « ✦ Le prochain coffre sera doré ! » 0,9 s après celle du coffre, finissant avant la pluie de pièces) ;
+  rien pendant l'absence. Test (annonce, puis coffre doré, absence muette). Captures fr et ru 1280. npm test 481, autotest 351/351.
 - 2026-12-02 (it. 3726) mem-watch 10 min (bande, son et musique) après les chatoyants (étincelles, tintement) et les quêtes ×3 : 573-587 Mo, plat
   (it. 3667 : 576-587). Jeu inchangé.
 - 2026-12-02 (it. 3725) quest-pace BASE=sixh ASCEND=1 12 h : pulvériser absente du tirage (héros pas assez fort tout de suite après l'ascension),

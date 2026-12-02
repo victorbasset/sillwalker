@@ -1513,6 +1513,18 @@ test("élite demandée par une quête plus fréquente (it. 3720)", () => {
   g.S.quests.slots = [{ uid: 1, kind: "prey", type: "inconnu", goal: 2, progress: 0 }]; assert.ok(ELITE_AFFIXES[g.pickAffix()], "sorte inconnue tolérée");
 });
 
+test("coffre doré annoncé un coffre à l'avance (it. 3727)", () => {
+  const g = new Game(freshState()); const keep = GOLDEN_CHEST.chance; GOLDEN_CHEST.chance = 0; const seen = [];
+  g.on("chest", (e) => seen.push(e));
+  try {
+    g.S.stats.chests = 5; g.S.stats.chestsSinceGolden = GOLDEN_CHEST.pity - 2;
+    g.openChest(); assert.equal(seen.at(-1).nextGolden, true, "24e coffre sans doré : le suivant est annoncé");
+    assert.ok(g.S.log.some((l) => /prochain coffre sera doré|next chest will be golden/i.test(String(l))), "ligne de journal : " + g.S.log.slice(0, 3).join(" / "));
+    g.openChest(); assert.equal(seen.at(-1).golden, true); assert.equal(seen.at(-1).nextGolden, false);
+    g.S.stats.chestsSinceGolden = GOLDEN_CHEST.pity - 2; g.openChest({ quiet: true }); assert.equal(seen.at(-1).nextGolden, false, "absence : pas d'annonce");
+  } finally { GOLDEN_CHEST.chance = keep; }
+});
+
 test("chatoyants plus fréquents pendant leur quête (it. 3718)", () => {
   const g = new Game(freshState()); g.S.quests.slots = [];
   assert.equal(g.shimmerChance(), SHIMMER.chance);

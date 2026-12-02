@@ -2688,5 +2688,6 @@ export default {
   3813: "Nova conquista, “Ourives (5 baús dourados)”.",
   3814: "Enquanto esta missão espera, os monstros cintilantes aparecem três vezes mais.",
   3815: "Enquanto esta missão espera, esse tipo de elite aparece três vezes mais.",
-  3816: "Missões mais rápidas: enquanto uma missão de monstro cintilante ou de elites de um tipo espera, eles aparecem três vezes mais (marca “×3” no cartão)."
+  3816: "Missões mais rápidas: enquanto uma missão de monstro cintilante ou de elites de um tipo espera, eles aparecem três vezes mais (marca “×3” no cartão).",
+  3817: "O próximo baú será dourado!"
 };

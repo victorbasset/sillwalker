@@ -2688,5 +2688,6 @@ export default {
   3813: "New achievement, “Goldsmith (5 golden chests)”.",
   3814: "While this quest is waiting, shimmering monsters come three times as often.",
   3815: "While this quest is waiting, this kind of elite comes three times as often.",
-  3816: "Faster quests: while a shimmering-monster quest or a quest for one kind of elite is waiting, they come three times as often (“×3” mark on the card)."
+  3816: "Faster quests: while a shimmering-monster quest or a quest for one kind of elite is waiting, they come three times as often (“×3” mark on the card).",
+  3817: "The next chest will be golden!"
 };
