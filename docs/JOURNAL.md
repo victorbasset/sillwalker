@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3752) Robustesse après l'Aurore chatoyante, le bonus de collection et les annonces : fuzz FUZZ_DAYMOD=all 1200 parties, 0 bloquées ;
+  save-fuzz ok (1 288 corruptions) ; stall-check 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-02 (it. 3751) REVUE GÉNÉRALE : hero-table HEROES=all 12 h graines 7/3/11 : moyenne 66,9 (it. 3711 : 64,7), écart 11,0 : chaman 61,3, mage
   63,7, rôdeur 64,0 … gladiateur 71,0, berserker 72,3. Les gains d'or du jour (coffres dorés, chatoyants, collection) font passer des murs aux
   héros déjà forts. Idée P2 notée pour après la sortie. Jeu inchangé.
