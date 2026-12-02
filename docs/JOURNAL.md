@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3845) Pastille de zone : « 🎁✨ zone 50 » quand la prochaine prime est celle d'un grand palier (coffre doré, it. 3839), « 🎁 zone N » sinon.
+  Capture 1280 px (zone 48). npm test 490, autotest 351/351.
 - 2026-12-02 (it. 3844) i18n-names (noms du jeu cités dans d'autres textes) après la Lame en cascade et Déluge critique : 38 écarts, tous anciens (déclinaisons
   allemandes, faux positifs connus) ; aucun dans les clés de la soirée (3861 et suivantes). Jeu inchangé.
 - 2026-12-02 (it. 3843) Pour Victor, section 0.1.18 : coffre doré des grands paliers, quête et succès de la série, son à écouter, page Steam à 30 sortes
