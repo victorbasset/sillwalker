@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3850) fuzz FUZZ_DAYMOD=all (30 graines) après les changements de la soirée : « 600 parties, 0 bloquées ». Jeu inchangé.
 - 2026-12-02 (it. 3849) Contrôle de la pastille (it. 3848) validé à l'envers : sans « ✨ » dans strip.js (modification temporaire, restaurée), l'autotest
   échoue (« manque : Zone 98 … 🎁 zone 100 », 351/352). Jeu inchangé.
 - 2026-12-02 (it. 3848) Autotest : contrôle de la pastille de zone (« 🎁✨ » deux zones avant un grand palier, rien à cinq zones d'une prime ; événements
