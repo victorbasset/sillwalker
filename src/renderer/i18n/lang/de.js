@@ -2748,5 +2748,7 @@ export default {
   3873: "Ich bin in Topform!",
   3874: "Niemand hält mich auf!",
   3875: "{0} kritische Treffer in Folge landen",
-  3876: "{n} kritischen Treffer in Folge landen|{n} kritische Treffer in Folge landen"
+  3876: "{n} kritischen Treffer in Folge landen|{n} kritische Treffer in Folge landen",
+  3877: "Neue Quest: kritische Treffer in Folge landen (ab 25 % Kritchance, Ziel nach deiner Rate).",
+  3878: "Neuer Erfolg: Kritische Flut (20 Krits in Folge)."
 };

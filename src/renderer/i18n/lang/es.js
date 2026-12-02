@@ -2748,5 +2748,7 @@ export default {
   3873: "¡Estoy que ardo!",
   3874: "¡Nadie me para!",
   3875: "Encadenar {0} golpes críticos seguidos",
-  3876: "Encadenar {n} golpe crítico seguido|Encadenar {n} golpes críticos seguidos"
+  3876: "Encadenar {n} golpe crítico seguido|Encadenar {n} golpes críticos seguidos",
+  3877: "Nueva misión: encadenar golpes críticos seguidos (desde un 25 % de críticos, objetivo según tu tasa).",
+  3878: "Nuevo logro: Diluvio crítico (20 críticos seguidos)."
 };

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3824) « Quoi de neuf » 282 (quête série de critiques ; succès Déluge critique), 10 langues ; brouillon du devlog 0.1.18 complété.
+  lang-overflow all : aucun défaut ; npm test 489, autotest 351/351.
 - 2026-12-02 (it. 3823) 30e sorte de quête, « Enchaîner N coups critiques d'affilée » (critchain) : dès 25 % de critiques, objectif selon le taux (série
   obtenue en moyenne en ≈ 600 coups, critChainGoal : 4 à 25 %, 17 à 75 %, 38 à 90 %), +1 par étoile, progression = plus longue série depuis le tirage ;
   icône (lame légendaire), test, pluriels pl/ru, store-page 30 sortes (10 langues). DÉFAUT TROUVÉ en la mesurant (quest-pace BASE=sixh : bloquée 704 min) :

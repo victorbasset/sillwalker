@@ -3878,5 +3878,7 @@ export const KEYS = [
   "Je suis en feu !",
   "Personne ne m’arrête !",
   "Enchaîner {0} coups critiques d’affilée",
-  "Enchaîner {n} coup critique d’affilée|Enchaîner {n} coups critiques d’affilée"
+  "Enchaîner {n} coup critique d’affilée|Enchaîner {n} coups critiques d’affilée",
+  "Nouvelle quête : enchaîner des coups critiques d’affilée (proposée dès 25 % de critiques, objectif selon ton taux).",
+  "Nouveau succès : Déluge critique (20 critiques d’affilée)."
 ];

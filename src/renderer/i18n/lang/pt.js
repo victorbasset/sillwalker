@@ -2748,5 +2748,7 @@ export default {
   3873: "Estou pegando fogo!",
   3874: "Ninguém me para!",
   3875: "Encadear {0} golpes críticos seguidos",
-  3876: "Encadear {n} golpe crítico seguido|Encadear {n} golpes críticos seguidos"
+  3876: "Encadear {n} golpe crítico seguido|Encadear {n} golpes críticos seguidos",
+  3877: "Nova missão: encadear golpes críticos seguidos (a partir de 25 % de críticos, objetivo conforme a sua taxa).",
+  3878: "Nova conquista: Dilúvio crítico (20 críticos seguidos)."
 };
