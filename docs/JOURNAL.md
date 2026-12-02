@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3692) Sortie 0.1.17, préparation : docs/release-0117.json, dix nouveautés majeures reprises des éditions 259-265 (traductions existantes,
+  10 langues, aucune manquante) pour RELEASE_0117. Solution de fond de la liste des succès (idée P2 de l'it. 3690) gardée pour après la sortie (interface
+  très visible). Jeu inchangé.
 - 2026-12-02 (it. 3691) REVUE GÉNÉRALE : perf:linux bande 19,5 %, panneau 19,5 %, mini 5,4 %, icône 0,5 % (stables ; un Electron de test éphémère au
   départ, disparu ensuite, chiffres inchangés). --dump-text ru (fin de partie avec chatoyants, trouvailles) : rien de non traduit. Équilibre : it. 3685
   (chatoyants ≈ +2 % d'or). Jeu inchangé.
