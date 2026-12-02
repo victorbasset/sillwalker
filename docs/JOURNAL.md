@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3761) REVUE GÉNÉRALE : captures en thème clair (fr 1280) des ajouts du jour : Statistiques (« ✦ Monstres chatoyants vaincus »,
+  « 29 · ✦ 4 », « 176 · ✦ 8 ») et Quêtes (« ✦ ×3 », « ×3 ») lisibles, sans débordement. L'or des chatoyants (#ffe27a en .tint, 42 % en thème clair)
+  semble pâle en petite police : contraste calculé ≈ 4,4:1 sur --panel (seuil du projet 3:1), comme les autres textes dorés. Jeu inchangé.
 - 2026-12-02 (it. 3760) Test : « Compléter la panoplie » passe avant les œufs à faire éclore dans « À faire » (seules les lignes que le tri met en tête la
   précèdent). Validé sur l'ancien game.js (échec : « upgrade eggs setFinish ») ; deux pièges du test : todoNow écarte les onglets fermés (tabsOpen)
   et trie sac, quêtes et déblocage en tête. game.js restauré à l'identique. npm test 484.
