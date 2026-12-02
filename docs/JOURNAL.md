@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3799) hero-table HEROES=all 12 h 7/3/11 après le Gardien des étoiles : moyenne 65,2, écart 9,0 (11,0 avant) : lancier 62,0 … gardien
+  des étoiles 69,0 (66,1 sur 7 graines), gladiateur 71,0 (68,0 sur 7 graines à l'it. 3713). Sur 3 graines, les extrêmes sont des sauts de palier ;
+  prochain à vérifier sur 7 graines : le lancier. Jeu inchangé.
 - 2026-12-02 (it. 3798) Prix du Marchand (idée P3 de l'it. 3575) : prix = 6 × sellValue, linéaire en niveau (rules.js) alors que l'or croît de ×1,25 par
   zone ; même cause que la revente (décision 8 bis de Pour Victor). Changer l'économie (et le Marchand attitré, achat automatique) est une décision
   de conception : proposé à Victor avec une recommandation, rien changé. Jeu inchangé.
