@@ -9,6 +9,10 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Équilibre : Gardien des étoiles ramené dans la moyenne (attaque ×1,1 → ×1,0 : 70,4 → 66,1 zones en 12 h sur 7 graines) ; berserker
   (67,9) et chaman (63,7) vérifiés sur 7 graines, dans l'écart toléré.
 - Prime de record : chaque record de zone multiple de 10 offre un coffre au trésor (it. 3802).
+  Annoncée par la pastille de zone (« 🎁 zone 60 » quand elle approche), le mode mini et le héros (it. 3805-3813).
+- Série de critiques : les critiques d'affilée sont comptés ; records fêtés aux paliers 3, 5, 10, 20, 50… (au plus une annonce par 15 s),
+  meilleure série dans les Statistiques (it. 3814-3817).
+- Brouillon du devlog : docs/devlog-0.1.18.md (it. 3818).
 - Reste à voir : débordement intermittent des Panoplies (fr 1920, vu une fois, non reproduit).
 
 ## Version 0.1.17 (envoyée le 02/12 vers 17 h 17, it. 3793, devlog https://victor-basset.itch.io/sillwalker/devlog/1825836)

@@ -1,0 +1,30 @@
+# Devlog itch.io : version 0.1.18 (BROUILLON)
+
+Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Reprend les éditions « Quoi de neuf » parues depuis la
+0.1.17 (280 et suivantes), réduites aux nouveautés majeures (NEWS_RELEASES, news.js : RELEASE_0118, after: 279).
+Brouillon commencé le 2 décembre au soir (it. 3818) ; à compléter avec les éditions du 3 décembre, puis retirer « BROUILLON »
+et relire titre et tags le jour même (it. 3649).
+
+## Publication sur itch.io
+
+- **Titre :** (à choisir le 3 décembre)
+- **Image de couverture :** steam/itch/cover-0.1.18.png (1920 × 1080 ; `ONLY=update-0.1.18 electron scripts/steam-capsules/make.js <dossier>`)
+- **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
+  cozy game, gamedev
+- **Langues du jeu :** English, French, Spanish, Portuguese (Brazil), German, Polish, Russian, Chinese (Simplified),
+  Japanese, Korean
+- **Texte :** steam/itch/devlog-0.1.18.html (`scripts/devlog-html.mjs 0.1.18 steam/itch/intros-0.1.18.json`)
+
+---
+
+## Français
+
+Éditions parues depuis la 0.1.17 (soir du 2 décembre, it. 3802-3815) :
+- 280·0 prime de record (chaque nouveau record de zone multiple de 10 offre un coffre, qui peut être doré) ; 280·1 Gardien des étoiles un peu moins fort.
+- 281·0 série de critiques (records fêtés aux paliers 3, 5, 10, 20, 50…, meilleure série dans les Statistiques) ; 281·1 🎁 de la pastille de zone
+  et répliques du héros.
+
+Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
+astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).
+
+Pistes de titre : « Record bonuses and critical streaks ».

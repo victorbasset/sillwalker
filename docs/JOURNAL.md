@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3818) Sortie 0.1.18 (3 décembre) préparée : brouillon docs/devlog-0.1.18.md (BROUILLON, itch-push.sh le refuse tant qu'il reste) avec
+  les éditions 280-281 et les changements non annoncés de la soirée ; piste de titre. Jeu inchangé.
 - 2026-12-02 (it. 3817) Série de critiques et sauvegarde abîmée : une valeur infinie, illisible ou négative de stats.critChain est comptée 0 (avant,
   Infinity bloquait le record à jamais et les Statistiques affichaient « ⚡×Infinity ») ; affichage par fmt(). Test (Infinity, "abc", −4).
   npm test 488, autotest 351/351.
