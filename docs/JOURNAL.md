@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3679) Sortie 0.1.17, préparation : brouillon du devlog complété (édition 263) ; couverture steam/itch/cover-0.1.17.png (make.js update-0.1.17,
+  « Overwhelming blows | Golden chests | A corsair's set | Fairer quests », à régénérer si la sélection change). Jeu inchangé.
 - 2026-12-02 (it. 3678) « Quoi de neuf » 263 (premier coffre doré, coffre doré garanti au 25e), 10 langues. lang-overflow all : aucun défaut ; npm test 473,
   autotest 351/351.
 - 2026-12-02 (it. 3677) save-fuzz après stats.chestsSinceGolden : dev-data 1 288 corruptions, semaine 1 295, toutes « ok ». Le compteur n'est pas dans ces

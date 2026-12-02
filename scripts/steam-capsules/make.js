@@ -26,6 +26,7 @@ const SIZES = [
   ["update-0.1.14", 1920, 1080, "update", { ver: "0.1.14", tags: "Gold nuggets|Streak chests|Power gains shown|Round levels" }], // (it. 3429, 3433, 3438)
   ["update-0.1.15", 1920, 1080, "update", { ver: "0.1.15", tags: "Perfect items|Big nuggets|Round victories|Prospector's Sieve" }], // (it. 3477)
   ["update-0.1.16", 1920, 1080, "update", { ver: "0.1.16", tags: "Surges|A runaway elite|A new rare event|The Master's Hammer" }], // (it. 3526) brouillon ; (it. 3625) étiquettes de la journée
+  ["update-0.1.17", 1920, 1080, "update", { ver: "0.1.17", tags: "Overwhelming blows|Golden chests|A corsair's set|Fairer quests" }], // (it. 3679) brouillon, à revoir le 2 décembre
 ].filter(([name]) => !process.env.ONLY || name === process.env.ONLY); // ONLY=<nom> : une seule image
 app.whenReady().then(async () => {
   fs.mkdirSync(OUT, { recursive: true });
