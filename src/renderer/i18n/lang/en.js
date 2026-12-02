@@ -2660,5 +2660,6 @@ export default {
   3785: "New set, “Corsair's Fortune”: more treasure chests (and so more golden chests) and more gold.",
   3786: "New achievement, “Golden Hoard (a golden chest)”.",
   3787: "Golden chest guaranteed",
-  3788: "≤ {n} chest|≤ {n} chests"
+  3788: "≤ {n} chest|≤ {n} chests",
+  3789: "Golden chests: the very first chest of a game is always golden, then a golden chest is guaranteed by the 25th chest at the latest (the countdown is in the Statistics)."
 };

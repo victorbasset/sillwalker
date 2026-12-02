@@ -3790,5 +3790,6 @@ export const KEYS = [
   "Nouvelle panoplie, « Fortune du corsaire » : plus de coffres au trésor (donc de coffres dorés) et plus d’or.",
   "Nouveau succès, « Trésor doré (un coffre doré) ».",
   "Coffre doré garanti",
-  "≤ {n} coffre|≤ {n} coffres"
+  "≤ {n} coffre|≤ {n} coffres",
+  "Coffres dorés : le tout premier coffre d’une partie est toujours doré, puis un coffre doré est garanti au plus tard au 25e coffre (l’échéance est dans les Statistiques)."
 ];

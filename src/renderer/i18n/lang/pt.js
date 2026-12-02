@@ -2660,5 +2660,6 @@ export default {
   3785: "Novo conjunto, “Fortuna do corsário”: mais baús do tesouro (e portanto mais baús dourados) e mais ouro.",
   3786: "Nova conquista, “Tesouro dourado (um baú dourado)”.",
   3787: "Baú dourado garantido",
-  3788: "≤ {n} baú|≤ {n} baús"
+  3788: "≤ {n} baú|≤ {n} baús",
+  3789: "Baús dourados: o primeiro baú de uma partida é sempre dourado, e depois um baú dourado é garantido no máximo no 25º baú (a contagem está nas Estatísticas)."
 };

@@ -2660,5 +2660,6 @@ export default {
   3785: "Neues Set, „Korsarenglück“: mehr Schatztruhen (also mehr goldene Truhen) und mehr Gold.",
   3786: "Neuer Erfolg, „Goldschatz (eine goldene Truhe)“.",
   3787: "Goldene Truhe garantiert",
-  3788: "≤ {n} Truhe|≤ {n} Truhen"
+  3788: "≤ {n} Truhe|≤ {n} Truhen",
+  3789: "Goldene Truhen: Die allererste Truhe einer Partie ist immer golden, danach ist spätestens die 25. Truhe golden (der Countdown steht in der Statistik)."
 };

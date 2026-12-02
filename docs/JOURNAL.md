@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3678) « Quoi de neuf » 263 (premier coffre doré, coffre doré garanti au 25e), 10 langues. lang-overflow all : aucun défaut ; npm test 473,
+  autotest 351/351.
 - 2026-12-02 (it. 3677) save-fuzz après stats.chestsSinceGolden : dev-data 1 288 corruptions, semaine 1 295, toutes « ok ». Le compteur n'est pas dans ces
   sauvegardes (non balayé) ; lu par +x || 0 : illisible = 0, énorme = échéance 1. Jeu inchangé.
 - 2026-12-02 (it. 3676) Coffre doré garanti au 25e coffre sans coffre doré (GOLDEN_CHEST.pity, stats.chestsSinceGolden, goldenChestIn) ; échéance

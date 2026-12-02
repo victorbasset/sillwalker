@@ -2660,5 +2660,6 @@ export default {
   3785: "Nowy zestaw, „Fortuna korsarza”: więcej skrzyń ze skarbem (a więc złotych skrzyń) i więcej złota.",
   3786: "Nowe osiągnięcie, „Złoty skarb (złota skrzynia)”.",
   3787: "Złota skrzynia gwarantowana",
-  3788: "≤ {n} skrzynia|≤ {n} skrzynie|≤ {n} skrzyń"
+  3788: "≤ {n} skrzynia|≤ {n} skrzynie|≤ {n} skrzyń",
+  3789: "Złote skrzynie: pierwsza skrzynia w grze jest zawsze złota, a potem złota skrzynia jest gwarantowana najpóźniej przy 25. skrzyni (odliczanie jest w Statystykach)."
 };

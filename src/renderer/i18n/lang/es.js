@@ -2660,5 +2660,6 @@ export default {
   3785: "Nuevo conjunto, «Fortuna del corsario»: más cofres del tesoro (y por tanto más cofres dorados) y más oro.",
   3786: "Nuevo logro, «Tesoro dorado (un cofre dorado)».",
   3787: "Cofre dorado garantizado",
-  3788: "≤ {n} cofre|≤ {n} cofres"
+  3788: "≤ {n} cofre|≤ {n} cofres",
+  3789: "Cofres dorados: el primer cofre de una partida siempre es dorado, y luego un cofre dorado está garantizado como mucho en el 25.º cofre (la cuenta está en las Estadísticas)."
 };
