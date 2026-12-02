@@ -15,6 +15,7 @@ for (const seed of [1, 2, 3]) {
   g.on("kill", ({ mon }) => { if (mon.boss) mark("boss"); if (mon.elite) mark("élite"); });
   g.on("levelUp", ({ lvl }) => mark("niv" + lvl));
   g.on("event", () => mark("événement"));
+  g.on("chest", ({ golden }) => { mark("coffre"); if (golden) mark("coffre doré"); }); // (it. 3787) le premier coffre est toujours doré (it. 3674)
   g.on("questDone", () => mark("quête"));
   g.on("tabOpen", ({ ids }) => ids.forEach((id) => mark("onglet " + id)));
   for (; t < 900; t += 1) { g.advance(1); if (t % 10 === 0) g.autoEquip(); if (g.S.pets.eggs) mark("œuf"); if (g.S.gold >= 300) mark("300 or (1er déblocage)"); }
