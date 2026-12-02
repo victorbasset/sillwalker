@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3837) stall-check STALL_DAYMOD=all après la Lame en cascade et la quête de série : « 120 parties, 0 figées ». Jeu inchangé.
 - 2026-12-02 (it. 3836) Sortie 0.1.18 : brouillon de la liste de la fenêtre de version, docs/release-0118.json (fr, 5 nouveautés majeures des éditions
   280-283, note « BROUILLON ») ; à compléter, traduire puis brancher (RELEASE_0118, after: 279) le 3 décembre. Jeu inchangé.
 - 2026-12-02 (it. 3835) hero-table HEROES=all 12 h (graines 7/3/11) après les ajouts de la soirée : moyenne 65,5, écart 7,3 (avant : 65,2 / 9,0) ;
