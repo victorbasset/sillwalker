@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3696) « Quoi de neuf » 266 (succès Œil chatoyant, liste des succès en colonnes), 10 langues. lang-overflow all : aucun défaut ; npm test 476,
+  autotest 351/351.
 - 2026-12-02 (it. 3695) Statistiques > Succès en colonnes de hauteur fixe (stats.js fitAch, .achlist.cols : columns 190 px, column-fill auto) : la liste
   prend la place qui reste dans le panneau ; au-delà, des colonnes s'ajoutent à droite (défilement horizontal), plus jamais l'onglet ne défile (idée P2
   de l'it. 3690). Calcul : hauteur 0, place libre, puis correction par le débordement mesuré (la barre des onglets ; premier essai : +40 px) ; appelé
