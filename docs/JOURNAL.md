@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3726) mem-watch 10 min (bande, son et musique) après les chatoyants (étincelles, tintement) et les quêtes ×3 : 573-587 Mo, plat
+  (it. 3667 : 576-587). Jeu inchangé.
 - 2026-12-02 (it. 3725) quest-pace BASE=sixh ASCEND=1 12 h : pulvériser absente du tirage (héros pas assez fort tout de suite après l'ascension),
   déferlement 1 min, chatoyants 31 min, élites d'une sorte 34 min, champions 115 min. Non finies : hunt 478 min (chasses, décision 3 de Pour Victor),
   expedition et forge (le joueur de quest-pace ne les fait jamais : noté dans CLAUDE.md). Jeu inchangé.
