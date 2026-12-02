@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-02 (it. 3785) lang-overflow all de nouveau : aucun défaut (le « fr 1920 bestiary-sets=10 » de l'it. 3783 ne revient pas : 1 cas sur 3 passages
+  complets aujourd'hui depuis). Jeu inchangé.
 - 2026-12-02 (it. 3784) Débordement intermittent « fr 1920 bestiary-sets=10 » : non reproduit en forçant une panoplie complétable (0 px, place libre
   abondante) ; idée P2 complétée. Jeu inchangé.
 - 2026-12-02 (it. 3783) « Quoi de neuf » 278 (Prisme chatoyant ; bonus des nouvelles espèces au retour d'absence), 10 langues (de : « Schimmerndes Prisma »
