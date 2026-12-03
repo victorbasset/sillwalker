@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3865) Construction à blanc avant la sortie (itch-push.sh --dry-run, code actuel étiqueté 0.1.17) : Windows, Linux, Mac signée ; essai de
+  l'AppImage « ok (2 monstres vaincus en 30 s) » ; rien envoyé. Le dossier temporaire de l'AppImage (134 Mo) que l'essai laisse dans /tmp, retiré
+  à la main. Panneau Probabilités : déjà la garantie du coffre doré, rien ajouté (panneau long). Jeu inchangé.
 - 2026-12-03 (it. 3864) « Quoi de neuf » 285 (son du record de série ; prochaine prime dans la bulle du mode mini ; primes comptées), 10 langues ; devlog.
   lang-overflow all : aucun défaut ; npm test 490, autotest 352/352.
 - 2026-12-03 (it. 3863) save-fuzz après la nouvelle donnée stats.recordPrizes (it. 3862) : « ok balayage (1288 corruptions) ». Jeu inchangé.
