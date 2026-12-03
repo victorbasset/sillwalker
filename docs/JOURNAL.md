@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3931) REVUE GÉNÉRALE : 12 h druide 62, samouraï 65, barde 65 ; perf bande 19,7 %, panneau 19,1 %, mini 5,6 %, icône 0,5 % ; captures
+  fr, en, ja (mode mini net) ; aucune erreur d'interface ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3930) lang-overflow fr 1920 lancé cinq fois de suite (défaut intermittent « bestiary-sets=10 » de l'it. 3783) : aucun défilement ;
   l'idée P2 passe en « non reproduit ». Jeu inchangé.
 - 2026-12-03 (it. 3929) Joueur totalement absent (IDLE=1, guerrier 12 h) : record 16, niveau 47, comme le repère (15-16) : le jeu avance seul. Niveaux ronds
