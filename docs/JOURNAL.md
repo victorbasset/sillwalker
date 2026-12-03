@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4036) stall-check après l'élite Héraut et l'événement garanti : « 120 parties, 0 figées ». Jeu inchangé.
 - 2026-12-03 (it. 4035) « Quoi de neuf » édition 300 : élite Héraut, succès Prodige sur prodige (et le compte dans les Statistiques) ; 10 langues ; devlog 0.1.19
   complété. npm test 497, lang-overflow all « aucun défilement ni mot coupé ».
 - 2026-12-03 (it. 4034) Héraut, finitions comme le Prodigue (it. 3524-3529) : réplique du héros à son arrivée (en grand tant qu'aucun n'est vaincu),
