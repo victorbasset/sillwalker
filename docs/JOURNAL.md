@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3893) Autres restes dans /tmp après le ménage de l'it. 3892 : seulement de petits dossiers (xvfb-run, electron-download, pulse : quelques Ko ;
+  un sw-ovf de lang-overflow, 7 Mo). Rien d'autre à corriger. Jeu inchangé.
 - 2026-12-03 (it. 3892) itch-push.sh : l'essai de l'AppImage s'extrait dans son dossier temporaire (TMPDIR="$TRY"), effacé ensuite ; avant, chaque essai laissait
   /tmp/appimage_extracted_* (288 Mo). Vérifié (extraction dans le dossier d'essai, rien dans /tmp). Ménage : 23 extractions et 11 AppImage d'anciens essais
   supprimées (≈ 8 Go). bash -n ok. Jeu inchangé.
