@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3911) REVUE GÉNÉRALE : 12 h guerrier 62, mage 62, rôdeur 65 (habituel) ; perf bande 19,2 %, panneau 18,9 %, mini 5,6 %, icône 0,4 % ;
+  captures Aventure, Héros, Statistiques et mode mini en fr, en, ja (prime 🎁 et ⚡×N des Statistiques en place, aucune erreur d'interface) ; texte
+  russe : seuls des noms propres et touches (Sillwalker, Poupouce, Esc, Shift). Rien à noter.
 - 2026-12-03 (it. 3910) Répétition, suite : devlog-html.mjs dans un worktree branché (release-wire-0118.py) écrit 7 nouveautés × 10 langues, sans
   « undefined ». Accroches corrigées : « un nouveau succès » → deux (Tempête critique, it. 3907), 10 langues ; notes du devlog à jour. Jeu inchangé.
 - 2026-12-03 (it. 3909) Répétition de la sortie 0.1.18 dans un git worktree : branchement complet par scripts/release-wire-0118.py (clés, 9 langues,
