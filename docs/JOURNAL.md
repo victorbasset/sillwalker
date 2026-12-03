@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3905) Texte affiché en polonais dans l'état maximal (27 713 lignes, bulles comprises) : aucun mot français des nouveautés (série, critique,
+  coffre, prime, record, affilée, doré, garanti, pastille, quête, succès, pouvoir, cascade…). Jeu inchangé.
 - 2026-12-03 (it. 3904) « Quoi de neuf » 287 (Cap franchi 🎁✨ ; la file sursaute ; coffre doré garanti dans la bulle du mode mini), 10 langues (libellé
   « Cap franchi » cité tel qu'il est traduit) ; devlog. lang-overflow all : aucun défaut ; npm test 491, autotest 353/353.
 - 2026-12-03 (it. 3903) Bannière « Cap franchi … 🎁✨ » (it. 3902) vue en capture, allemand 1280 px : « ✦ Meilenstein erreicht: Zone 100! 🎁✨ » (avec la scène
