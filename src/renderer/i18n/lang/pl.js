@@ -2778,5 +2778,6 @@ export default {
   3903: "Niezła seria! Jeszcze raz.",
   3904: "Szczęście się odwraca… na razie.",
   3905: "Podczas serii trafień krytycznych licznik dostaje iskrę, gdy tylko pobijesz swój rekord (⚡38✦).",
-  3906: "Bohater komentuje, gdy długa seria trafień krytycznych się urywa."
+  3906: "Bohater komentuje, gdy długa seria trafień krytycznych się urywa.",
+  3907: "Następne osiągnięcie: {0}"
 };

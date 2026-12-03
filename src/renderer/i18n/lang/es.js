@@ -2778,5 +2778,6 @@ export default {
   3903: "¡Buena racha! Otra vez.",
   3904: "La suerte cambia… por ahora.",
   3905: "Durante una racha de críticos, la cuenta lleva un destello en cuanto superas tu récord (⚡38✦).",
-  3906: "El héroe comenta cuando se rompe una racha larga de críticos."
+  3906: "El héroe comenta cuando se rompe una racha larga de críticos.",
+  3907: "Próximo logro: {0}"
 };

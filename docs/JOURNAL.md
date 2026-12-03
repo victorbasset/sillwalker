@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3932) Statistiques : la bulle de la ligne des coups critiques (meilleure série) donne aussi le prochain succès de série, « Prochain succès :
+  Tempête critique (50 critiques d’affilée) » (Déluge critique avant 20 ; rien au-delà de 50), 10 langues. Vu en russe (série 37). Raccourcis clavier
+  relus : complets. npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3931) REVUE GÉNÉRALE : 12 h druide 62, samouraï 65, barde 65 ; perf bande 19,7 %, panneau 19,1 %, mini 5,6 %, icône 0,5 % ; captures
   fr, en, ja (mode mini net) ; aucune erreur d'interface ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3930) lang-overflow fr 1920 lancé cinq fois de suite (défaut intermittent « bestiary-sets=10 » de l'it. 3783) : aucun défilement ;

@@ -2778,5 +2778,6 @@ export default {
   3903: "Schöne Serie! Noch mal.",
   3904: "Das Glück wendet sich… vorerst.",
   3905: "Während einer Kritserie bekommt der Zähler einen Funken, sobald du deinen Rekord übertriffst (⚡38✦).",
-  3906: "Der Held kommentiert, wenn eine lange Kritserie reißt."
+  3906: "Der Held kommentiert, wenn eine lange Kritserie reißt.",
+  3907: "Nächster Erfolg: {0}"
 };
