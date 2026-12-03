@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4062) save-fuzz FUZZ_BASE=semaine après les ajouts de la soirée (stats.eventCombos, Héraut et son événement, échéance de l'événement garanti) :
+  « ok balayage (1295 corruptions) ». Jeu inchangé.
 - 2026-12-03 (it. 4061) REVUE GÉNÉRALE : 12 h (graine 7) paladin 62, moine 65, gladiateur 74 (une graine : paliers 62 / 74 connus) ; perf bande 19,6 %, panneau 19,0 %,
   mini 5,7 %, icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-03 (it. 4060) Nombres sur la rangée à 1280 px pendant un événement (P3 des it. 4038-4039) : cause trouvée. Au début d'un événement, la pastille de
