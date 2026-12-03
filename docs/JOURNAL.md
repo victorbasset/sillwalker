@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4011) REVUE GÉNÉRALE : 12 h (graine 7) gardien des étoiles 74, lancier 71, artificier 65 (déjà notés : réglage après la sortie) ; perf bande 19,4 %,
+  panneau 18,8 %, mini 5,6 %, icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-03 (it. 4010) balance.mjs 12 h, 0.1.18 contre v0.1.17 (10 héros) : 64,4 contre 63,9, écart +0,5 zone (bruit : ±1,5) : primes de record, séries et Lame en
   cascade ne changent pas la progression d'ensemble. Jeu inchangé.
 - 2026-12-03 (it. 4009) 4 graines de plus (21, 31, 41, 51) pour 6 héros extrêmes : sur 7 graines, samouraï +3,6, gardien des étoiles +3,4, mage −3,3 à régler après la
