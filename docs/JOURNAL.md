@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3892) itch-push.sh : l'essai de l'AppImage s'extrait dans son dossier temporaire (TMPDIR="$TRY"), effacé ensuite ; avant, chaque essai laissait
+  /tmp/appimage_extracted_* (288 Mo). Vérifié (extraction dans le dossier d'essai, rien dans /tmp). Ménage : 23 extractions et 11 AppImage d'anciens essais
+  supprimées (≈ 8 Go). bash -n ok. Jeu inchangé.
 - 2026-12-03 (it. 3891) REVUE GÉNÉRALE : dépôt propre et poussé ; dossier de travail de la session ramené de 15 Go à 87 Mo (241 copies de dev-data des essais
   supprimées). Bilan de la nuit (it. 3852-3890) : halo doré et total des longues séries, astuces (⚡7, 🎁✨), bulle du mode mini (prime, coffre doré
   garanti), primes comptées, répliques ; contrôles de l'autotest pour la pastille et le halo (353), tous deux validés à l'envers ; quête de série dans
