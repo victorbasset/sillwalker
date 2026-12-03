@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3946) Liste de version 0.1.18 : 8e nouveauté « Objectifs en vue » (succès à portée ; 🎁 de la Carte), 10 langues (noms d'onglet tels que
+  traduits). Répétée branchée en worktree : npm test 492, lang-overflow all aucun défaut (fenêtre de version à 8 nouveautés comprise).
 - 2026-12-03 (it. 3945) « Quoi de neuf » 292 (succès à portée), 10 langues ; devlog. lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3944) Autotest : le contrôle « succès obtenu : une ligne dans le journal » vérifie aussi le succès à portée (it. 3942 ; boss 95 / 100, deux
   vérifications, une seule ligne « ☆ », succès noté : « 1 true »), état remis ensuite ; 353/353, même nombre de vérifications.
