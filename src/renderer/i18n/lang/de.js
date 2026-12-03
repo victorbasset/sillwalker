@@ -2818,5 +2818,7 @@ export default {
   3943: "Neue Elite, der „Herold“: keine zusätzliche Gefahr, und besiegt löst er ein seltenes Ereignis aus.",
   3944: "Neuer Erfolg, „Wunder über Wunder“: Erlebe 10 doppelte Wunder; ihre Zahl erscheint beim Überfahren der seltenen Ereignisse in den Statistiken.",
   3945: "Garantiertes seltenes Ereignis",
-  3946: "Ein Herold! Er verkündet: {0}!"
+  3946: "Ein Herold! Er verkündet: {0}!",
+  3947: "Gab es {0} Min. lang kein seltenes Ereignis, löst der nächste Sieg eines aus.",
+  3948: "Doppeltes Wunder: Ein Ereignis, das während eines anderen beginnt, verlängert beide um {0} s."
 };

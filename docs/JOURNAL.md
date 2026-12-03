@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4049) Bestiaire > Événements rares : l'événement garanti et le Double prodige expliqués au survol du titre (durées tirées de EVENT_PITY et
+  EVENT_COMBO ; rien de plus à l'écran) ; vérifié en jeu. 10 langues ; npm test 498, autotest 353/353.
 - 2026-12-03 (it. 4048) Devlog 0.1.19 (brouillon) et Pour Victor à jour des it. 4037-4047 (annonce du Héraut, échéance de l'événement garanti). Jeu inchangé.
 - 2026-12-03 (it. 4047) Mode mini : moment « ✨ Héraut : Pluie d'or » à l'arrivée d'un Héraut (effet de l'événement au survol) ; vérifié en jeu, fr et ru, texte
   entier. Quête « Vivre N événements rares » (5 min, la plus rapide, it. 4043) : 1 ou 2 événements, rythme du début presque inchangé (14 → 16,5 par heure) :

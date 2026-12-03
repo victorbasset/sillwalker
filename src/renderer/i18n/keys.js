@@ -3948,5 +3948,7 @@ export const KEYS = [
   "Nouvelle élite, le « Héraut » : aucun danger de plus, et vaincu, il déclenche un événement rare.",
   "Nouveau succès, « Prodige sur prodige » : vivre 10 Double prodiges ; leur nombre s’affiche au survol des événements rares dans les Statistiques.",
   "Événement rare garanti",
-  "Un Héraut ! Il annonce : {0} !"
+  "Un Héraut ! Il annonce : {0} !",
+  "Sans événement rare depuis {0} min, la victoire suivante en déclenche un.",
+  "Double prodige : un événement qui commence pendant un autre les prolonge tous les deux de {0} s."
 ];

@@ -7,7 +7,7 @@ import { BESTIARY_TIERS, BESTIARY_BONUS, bestiaryTier, bestiaryTiersTotal, besti
 import { describeEffects } from "../../game/talents.js";
 import { DAY_MODS, BLESSING_SEEN_BONUS, blessingsSeenEffects, dayModFor } from "../../game/daymods.js";
 import { fmt, esc, dec, unit, uS } from "../../game/format.js";
-import { EVENTS, EVENT_SEEN_BONUS, eventsSeenEffects } from "../../game/events.js";
+import { EVENTS, EVENT_SEEN_BONUS, eventsSeenEffects, EVENT_PITY, EVENT_COMBO } from "../../game/events.js";
 import { monsterURL, itemIconURL } from "../../render/sprites.js";
 import { CODEX_ENTRIES, CODEX_BONUS, codexCounts, codexEffects, POWER_CODEX_BONUS, powersFound, SET_CODEX_BONUS, CODEX_PERFECT_BONUS, perfectFound } from "../../game/codex.js";
 import { POWERS } from "../../game/powers.js";
@@ -172,7 +172,9 @@ ${names}">◆ ${tx("{n} dans le sac", { n: bagN })}</button>`
     const cur = describeEffects(eventsSeenEffects(S)) || "—"; // (it. 932) bonus de la collection
     // (it. 3305) total vécu (succès « Témoin des prodiges »)
     const tot = (S.stats && S.stats.events) || 0;
-    return `<h2 class="codexh" id="bj-events">${tx("Événements rares")} (${n} / ${ent.length})${tot ? ` <small>${esc(txn(tot, "{n} vécu|{n} vécus", { n: fmt(tot) }))}</small>` : ""}</h2>
+    // (it. 4049) l'événement garanti (it. 4024) et le Double prodige (it. 4023), au survol du titre (rien de plus à l'écran)
+    const evTip = ` title="${esc(tx("Sans événement rare depuis {0} min, la victoire suivante en déclenche un.", { 0: Math.round(EVENT_PITY.gap / 60) }) + "\n" + tx("Double prodige : un événement qui commence pendant un autre les prolonge tous les deux de {0} s.", { 0: EVENT_COMBO.extra }))}"`;
+    return `<h2 class="codexh" id="bj-events"${evTip}>${tx("Événements rares")} (${n} / ${ent.length})${tot ? ` <small>${esc(txn(tot, "{n} vécu|{n} vécus", { n: fmt(tot) }))}</small>` : ""}</h2>
       <p class="note tabintro">${tx("Chaque événement vécu donne {0} pour toujours. Bonus actuel : {1}.", { 0: esc(describeEffects(EVENT_SEEN_BONUS)), 1: esc(cur) })}</p>
       <div class="setgrid evgrid">${ent.map(([id, e]) => { const t = this.game.R.events[id] || 0; // (it. 936) en cours : encadré, secondes restantes
         return seen[id]

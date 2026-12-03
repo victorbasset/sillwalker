@@ -2818,5 +2818,7 @@ export default {
   3943: "Nueva élite, el «Heraldo»: sin peligro extra y, al ser derrotado, desencadena un evento raro.",
   3944: "Nuevo logro, «Prodigio tras prodigio»: vive 10 dobles prodigios; su número aparece al pasar el ratón por los eventos raros en Estadísticas.",
   3945: "Evento raro garantizado",
-  3946: "¡Un Heraldo! Anuncia: ¡{0}!"
+  3946: "¡Un Heraldo! Anuncia: ¡{0}!",
+  3947: "Sin evento raro durante {0} min, la siguiente victoria desencadena uno.",
+  3948: "Doble prodigio: un evento que empieza durante otro alarga ambos {0} s."
 };

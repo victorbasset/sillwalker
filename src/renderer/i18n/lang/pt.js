@@ -2818,5 +2818,7 @@ export default {
   3943: "Nova elite, o “Arauto”: nenhum perigo a mais e, quando derrotado, desencadeia um evento raro.",
   3944: "Nova conquista, “Prodígio sobre prodígio”: viva 10 prodígios duplos; o número deles aparece ao passar o mouse sobre os eventos raros nas Estatísticas.",
   3945: "Evento raro garantido",
-  3946: "Um Arauto! Ele anuncia: {0}!"
+  3946: "Um Arauto! Ele anuncia: {0}!",
+  3947: "Sem evento raro há {0} min, a próxima vitória desencadeia um.",
+  3948: "Prodígio duplo: um evento que começa durante outro prolonga os dois em {0} s."
 };

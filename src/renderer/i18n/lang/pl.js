@@ -2818,5 +2818,7 @@ export default {
   3943: "Nowa elita, „Herold”: bez dodatkowego zagrożenia, a pokonany wywołuje rzadkie wydarzenie.",
   3944: "Nowe osiągnięcie, „Cud za cudem”: przeżyj 10 podwójnych cudów; ich liczba pojawia się po najechaniu na rzadkie wydarzenia w Statystykach.",
   3945: "Gwarantowane rzadkie wydarzenie",
-  3946: "Herold! Zwiastuje: {0}!"
+  3946: "Herold! Zwiastuje: {0}!",
+  3947: "Bez rzadkiego wydarzenia przez {0} min następne zwycięstwo je wywołuje.",
+  3948: "Podwójny cud: wydarzenie, które zaczyna się w trakcie innego, przedłuża oba o {0} s."
 };
