@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3973) Gardien des étoiles : l'enquête était déjà faite (it. 3840, même résultat 69,1 ; cause : la prime de record et le mur de la zone 74) ;
+  l'idée en double fusionnée avec celle d'hier. Leçon : chercher dans le journal avant de mesurer. Jeu inchangé.
 - 2026-12-03 (it. 3972) Gardien des étoiles mesuré sur 7 graines (12 h) : 69,1 de moyenne, +3,3 sur les autres héros ; noté en P2 pour après la sortie
   (aucun équilibrage un jour de sortie). Jeu inchangé.
 - 2026-12-03 (it. 3971) REVUE GÉNÉRALE : 12 h arbalétrier 65, gardien des étoiles 74 (une graine ; 66,1 en moyenne sur 7 graines après son réglage de
@@ -11782,9 +11784,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P2 (it. 3971-3972, après la sortie) Gardien des étoiles, 12 h, graines 7, 3, 11, 21, 31, 41, 51 : 74, 65, 71, 66, 65, 69, 74 = 69,1 de moyenne
-  (66,1 après son réglage de l'it. 3836 ; moyenne des héros ≈ 65,8 : +3,3, à la limite). Chercher ce qui l'a relevé depuis (Lame en cascade ? séries
-  de critiques ?) avec balance.mjs contre le commit de l'it. 3836, puis hero-table sur 7 graines avant tout réglage.
+- P2 (it. 3971-3972, doublon de l'idée P3 des it. 3835/3840, même mesure : 69,1 sur 7 graines) Gardien des étoiles : la cause est déjà connue (it. 3840 :
+  la prime de record lui fait passer le mur de la zone 74 sur la moitié des graines) ; seule reste la décision, après la sortie.
 - P3 (it. 3906, après la sortie 0.1.18 : change la puissance, pas un jour de sortie) 12e panoplie autour des critiques (2 pièces : chances de critique ;
   4 pièces : chainCrit, comme la Lame en cascade), à mesurer sur 7 graines (samouraï et Gardien déjà à +3,6). Variante sans puissance : une 2e quête
   liée aux séries (« atteindre une série de N » sur la course) ou un succès Déluge critique II (50 d'affilée).
