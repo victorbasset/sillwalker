@@ -10,7 +10,7 @@ import { RELICS, majorBoss, hasRelic } from "../game/relics.js";
 import { relicIconURL } from "./shopart.js";
 import { SETS } from "../game/sets.js";
 import { itemName } from "../i18n/data.js";
-import { t as tx, txn, fsp } from "../i18n/index.js";
+import { t as tx, txn, fsp, colon } from "../i18n/index.js";
 import { CLASSES, duoSynergy } from "../game/classes.js";
 import { RARITIES, LEGENDARY, POUPOUCE } from "../game/data.js";
 import { EVENTS } from "../game/events.js";
@@ -311,6 +311,8 @@ export class Juice {
       this.banner(`✦ ${big ? tx("Grosse pépite ! +{0} or", { 0: fmt(gold) }) : tx("Pépite d’or ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", x, big);
     });
     g.on("spawn", (m) => {
+      // (it. 4058) Héraut : l'événement qu'il annonce, en bannière (la réplique du héros se tait faute de place à 1280 px)
+      if (m && m.affix === "herald" && EVENTS[m.heraldEv]) { const ev = EVENTS[m.heraldEv]; this.banner("✨ " + tx("Héraut") + colon() + ev.name, ev.color, this.s.monX() - 60); }
       if (!m.boss) return;
       this.banner(`${tx("⚔ {0} approche !", { 0: m.name || tx("Boss") })}`, "#ff7a6b", this.s.monX() - 120, true);
       // Ses capacités, en petit dessous : le joueur sait ce qui l'attend sans ouvrir le panneau.
