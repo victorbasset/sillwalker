@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3992) Pour Victor, section 0.1.18 : ajouts de l'après-midi (clic ☆, étincelles, mode mini, son, liste à 9). Jeu inchangé.
 - 2026-12-03 (it. 3991) REVUE GÉNÉRALE : 12 h mage 62, nécromancien 62, druide 62 ; perf bande 19,3 %, panneau 19,0 %, mini 5,4 %, icône 0,8 % ; captures sans
   erreur ni avertissement ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3990) Liste de version 0.1.18 : 9e nouveauté, le mode mini qui fête succès, reliques, anéantissement, quêtes et sorts (texte de l'édition 297,

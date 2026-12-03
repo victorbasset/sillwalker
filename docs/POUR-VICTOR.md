@@ -29,6 +29,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Midi du 3 décembre : petit son du succès à portée (it. 3952), astuce du 🎁 de la Carte (it. 3953), succès le plus proche dans la bulle du mode mini
   (it. 3955), ☆ sur les valeurs des Statistiques proches de leur prochain succès (it. 3959-3960), succès les plus proches en tête de leur liste
   (it. 3963), bordure verte des quêtes presque accomplies (it. 3965). Construction à blanc réussie à 11 h (it. 3958).
+- Après-midi du 3 décembre : clic sur une valeur ☆ des Statistiques → liste des succès (it. 3982) ; étincelles dorées d'un succès obtenu (it. 3985) ;
+  le mode mini fête enfin les succès obtenus (avant : aucun signe à l'écran), reliques, records d'anéantissement, quêtes accomplies et nouveaux sorts
+  (it. 3986-3988) ; son des pièces : plus de partiel au-delà de 18 kHz (it. 3974). Liste de version : 9 nouveautés (it. 3990).
 - Sortie préparée d'avance : couverture (steam/itch/cover-0.1.18.png), accroches (intros-0.1.18.json), liste de la fenêtre de version traduite
   (docs/release-0118.json), brouillon du devlog ; construction à blanc réussie à 1 h 38 (it. 3865).
 - **À écouter** (rendu sans erreur par l'autotest) : le petit son du « succès à portée », deux notes douces qui montent (it. 3952) ; le son du record de série de critiques, trois coups secs qui montent puis un éclat aigu (it. 3842).
