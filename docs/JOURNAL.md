@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4053) --crawl sur une copie de dev-data après les retouches de la soirée (Bestiaire, Statistiques, mode mini) : « CRAWL-FINI 539 clics en
+  18 s », aucune erreur ni avertissement. Jeu inchangé.
 - 2026-12-03 (it. 4052) Quête « Franchir N paliers du Bestiaire » (2 sur 4 non finies à l'it. 4043) : quest-pace 12 h × 6 graines : 7 sur 8 accomplies, 21 min en
   moyenne (comme l'it. 3660) ; une seule non finie (160 min, vraisemblablement contre un mur de zone ; changer de quête reste d'un clic). Jeu inchangé.
 - 2026-12-03 (it. 4051) REVUE GÉNÉRALE : 12 h (graine 7) guerrier 65, rôdeur 62, assassin 67 ; perf bande 19,7 %, panneau 19,4 %, mini 5,6 %, icône 0,5 % ;
