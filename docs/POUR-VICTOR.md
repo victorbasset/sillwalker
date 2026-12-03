@@ -47,7 +47,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Équilibre (après la sortie) : écart des héros à 11 zones en 12 h (chaman 61 → berserker 72) ; Gardien des étoiles +5,7 sur 7 graines. À régler
   demain, sur 7 graines.
 - Steam (si déjà saisi) : page du magasin à 24 événements rares, 29 sortes de quêtes et les monstres chatoyants à collectionner.
-- Steam (si déjà saisi) : créer les succès SMASH_1000, GOLDEN_CHEST, GOLDEN_CHESTS_5, SHIMMER_10, SHIMMER_25 et CRIT_CHAIN_20 (91 succès) et téléverser leurs icônes.
+- Steam (si déjà saisi) : créer les succès SMASH_1000, GOLDEN_CHEST, GOLDEN_CHESTS_5, SHIMMER_10, SHIMMER_25, CRIT_CHAIN_20 et CRIT_CHAIN_50 (92 succès) et téléverser leurs icônes.
 
 ## Version 0.1.16 (envoyée le 01/12 vers 17 h 48, it. 3648, devlog https://victor-basset.itch.io/sillwalker/devlog/1823057)
 

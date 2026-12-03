@@ -2771,5 +2771,6 @@ export default {
   3896: "Wskazówka dotycząca numeru strefy wyjaśnia też 🎁✨, złotą skrzynię wielkich progów.",
   3897: "„Kamień milowy” (strefa 50, 100…) pokazuje teraz 🎁✨: ta premia za rekord to złota skrzynia.",
   3898: "Rekord serii trafień krytycznych płoszy potwory czekające na swoją kolej.",
-  3899: "Tryb mini: dymek podpowiedzi pokazuje też, kiedy wypada gwarantowana złota skrzynia."
+  3899: "Tryb mini: dymek podpowiedzi pokazuje też, kiedy wypada gwarantowana złota skrzynia.",
+  3900: "Krytyczna burza (50 trafień krytycznych z rzędu)"
 };

@@ -2771,5 +2771,6 @@ export default {
   3896: "A dica do selo da zona também explica 🎁✨, o baú dourado dos grandes marcos.",
   3897: "“Marco alcançado” (zona 50, 100…) agora mostra um 🎁✨: esse prêmio de recorde é um baú dourado.",
   3898: "Um recorde de sequência de críticos assusta os monstros que esperam a vez.",
-  3899: "Modo mini: a dica também mostra quando vem o baú dourado garantido."
+  3899: "Modo mini: a dica também mostra quando vem o baú dourado garantido.",
+  3900: "Tempestade crítica (50 críticos seguidos)"
 };

@@ -3901,5 +3901,6 @@ export const KEYS = [
   "L’astuce de la pastille de zone explique aussi 🎁✨, le coffre doré des grands paliers.",
   "« Cap franchi » (zone 50, 100…) rappelle d’un 🎁✨ que la prime de record est un coffre doré.",
   "Un record de série de critiques fait sursauter les monstres qui attendent leur tour.",
-  "Mode mini : la bulle d’aide donne aussi l’échéance du coffre doré garanti."
+  "Mode mini : la bulle d’aide donne aussi l’échéance du coffre doré garanti.",
+  "Tempête critique (50 critiques d’affilée)"
 ];

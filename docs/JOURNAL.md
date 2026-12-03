@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3907) 92e succès, « Tempête critique (50 critiques d'affilée) » (CRIT_CHAIN_50, objectif lointain : série record 35-45 en 12 h ; sans effet
+  sur la puissance), progression x / 50, test, icône (achicons s:hammer ; autres identiques), steam/achievements.md, checklist, README, Pour Victor ;
+  10 langues. lang-overflow all : aucun défaut ; npm test 491, autotest 353/353.
 - 2026-12-03 (it. 3906) Autotest : les trois attentes de la libération (≈ 4 s chacune) sondent déjà ; leur durée vient de la cinématique (1,5 s au moins) et de
   sa fermeture : rien à gagner. Idées d'après la sortie notées (panoplie des critiques, quête ou succès de série). Jeu inchangé.
 - 2026-12-03 (it. 3905) Texte affiché en polonais dans l'état maximal (27 713 lignes, bulles comprises) : aucun mot français des nouveautés (série, critique,

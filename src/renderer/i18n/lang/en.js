@@ -2771,5 +2771,6 @@ export default {
   3896: "The zone badge tip now also explains 🎁✨, the golden chest of major milestones.",
   3897: "“Milestone reached” (zone 50, 100…) now shows a 🎁✨: that record bonus is a golden chest.",
   3898: "A critical streak record startles the monsters waiting their turn.",
-  3899: "Mini mode: the tooltip also shows when the guaranteed golden chest is due."
+  3899: "Mini mode: the tooltip also shows when the guaranteed golden chest is due.",
+  3900: "Critical Storm (50 crits in a row)"
 };

@@ -2771,5 +2771,6 @@ export default {
   3896: "El consejo de la insignia de zona también explica 🎁✨, el cofre dorado de los grandes hitos.",
   3897: "«Hito alcanzado» (zona 50, 100…) muestra ahora un 🎁✨: esa prima de récord es un cofre dorado.",
   3898: "Un récord de racha de críticos sobresalta a los monstruos que esperan su turno.",
-  3899: "Modo mini: la ayuda también indica cuándo llega el cofre dorado garantizado."
+  3899: "Modo mini: la ayuda también indica cuándo llega el cofre dorado garantizado.",
+  3900: "Tormenta crítica (50 críticos seguidos)"
 };

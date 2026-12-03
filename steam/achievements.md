@@ -1,6 +1,6 @@
 # Succès Steam : noms dans les 10 langues
 
-Généré par `scripts/steam-achievements.mjs` (91 succès). À recopier dans Steamworks → Stats & Achievements.
+Généré par `scripts/steam-achievements.mjs` (92 succès). À recopier dans Steamworks → Stats & Achievements.
 
 | Identifiant | fr | en | es | pt | de | pl | ru | zh | ja | ko |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -72,6 +72,7 @@ Généré par `scripts/steam-achievements.mjs` (91 succès). À recopier dans St
 | `SHIMMER_10` | Œil chatoyant (10 espèces chatoyantes) | Shimmer Eye (10 shimmering species) | Ojo tornasolado (10 especies) | Olho cintilante (10 espécies) | Schimmerblick (10 schimmernde Arten) | Lśniące oko (10 gatunków) | Мерцающий глаз (10 видов) | 闪光之眼（10 种闪光怪物） | きらめきの目（きらめく種族10種） | 반짝이는 눈 (반짝이는 종 10종) |
 | `SHIMMER_25` | Prisme vivant (25 espèces chatoyantes) | Living Prism (25 shimmering species) | Prisma viviente (25 especies) | Prisma vivo (25 espécies) | Lebendes Prisma (25 schimmernde Arten) | Żywy pryzmat (25 gatunków) | Живая призма (25 видов) | 活棱镜（25 种闪光怪物） | 生きたプリズム（きらめく種族25種） | 살아 있는 프리즘 (반짝이는 종 25종) |
 | `CRIT_CHAIN_20` | Déluge critique (20 critiques d’affilée) | Critical Deluge (20 crits in a row) | Diluvio crítico (20 críticos seguidos) | Dilúvio crítico (20 críticos seguidos) | Kritische Flut (20 Krits in Folge) | Krytyczna lawina (20 trafień krytycznych z rzędu) | Критический ливень (20 критов подряд) | 暴击洪流（连续 20 次暴击） | クリティカルの嵐（20連続クリティカル） | 치명타 폭풍 (치명타 20연속) |
+| `CRIT_CHAIN_50` | Tempête critique (50 critiques d’affilée) | Critical Storm (50 crits in a row) | Tormenta crítica (50 críticos seguidos) | Tempestade crítica (50 críticos seguidos) | Kritischer Sturm (50 Krits in Folge) | Krytyczna burza (50 trafień krytycznych z rzędu) | Критическая буря (50 критов подряд) | 暴击风暴（连续 50 次暴击） | クリティカルの暴風（50連続クリティカル） | 치명타 태풍 (치명타 50연속) |
 | `CODEX_HALF` | Collectionneur (la moitié des objets) | Collector (half of the items) | Coleccionista (la mitad de los objetos) | Colecionador (metade dos itens) | Sammler (die Hälfte der Gegenstände) | Kolekcjoner (połowa przedmiotów) | Коллекционер (половина предметов) | 收藏家（一半物品） | コレクター（アイテムの半分） | 수집가 (아이템 절반) |
 | `CODEX_ALL` | Grand collectionneur (tous les objets) | Grand Collector (all items) | Gran coleccionista (todos los objetos) | Grande colecionador (todos os itens) | Großer Sammler (alle Gegenstände) | Wielki kolekcjoner (wszystkie przedmioty) | Великий коллекционер (все предметы) | 大收藏家（全部物品） | 大コレクター（全アイテム） | 위대한 수집가 (모든 아이템) |
 | `EXPEDITIONS_10` | Explorateurs (10 expéditions) | Explorers (10 expeditions) | Exploradores (10 expediciones) | Exploradores (10 expedições) | Entdecker (10 Expeditionen) | Odkrywcy (10 wypraw) | Исследователи (10 экспедиций) | 探险家（10 次探险） | 探検家（遠征 10 回） | 탐험가 (원정 10회) |

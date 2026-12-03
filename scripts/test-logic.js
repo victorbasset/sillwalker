@@ -1590,6 +1590,9 @@ test("succès Trésor doré (it. 3668) : un premier coffre doré", () => {
   S.stats.critChain = 19; assert.ok(!reachedAchievements(S).includes("CRIT_CHAIN_20")); assert.deepEqual(ACH_PROGRESS.CRIT_CHAIN_20(S), [19, 20]);
   S.stats.critChain = 20; assert.ok(reachedAchievements(S).includes("CRIT_CHAIN_20"));
   S.stats.critChain = Infinity; assert.deepEqual(ACH_PROGRESS.CRIT_CHAIN_20(S), [0, 20]);
+  // (it. 3907) Tempête critique : 50 d'affilée
+  S.stats.critChain = 49; assert.ok(!reachedAchievements(S).includes("CRIT_CHAIN_50")); assert.deepEqual(ACH_PROGRESS.CRIT_CHAIN_50(S), [49, 50]);
+  S.stats.critChain = 50; assert.ok(reachedAchievements(S).includes("CRIT_CHAIN_50"));
 });
 
 test("monstre chatoyant (it. 3686) : dix fois l'or, compté et collectionné par espèce ; jamais une élite", () => {
