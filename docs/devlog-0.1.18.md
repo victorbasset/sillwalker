@@ -7,7 +7,7 @@ et relire titre et tags le jour même (it. 3649).
 
 ## Publication sur itch.io
 
-- **Titre :** (à choisir le 3 décembre)
+- **Titre :** Sillwalker 0.1.18 – record bonuses, critical streaks and a cascading blade (proposé à l'it. 3898 ; à confirmer ce soir avec les nouveautés du jour)
 - **Image de couverture :** steam/itch/cover-0.1.18.png (1920 × 1080 ; `ONLY=update-0.1.18 electron scripts/steam-capsules/make.js <dossier>`)
 - **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
   cozy game, gamedev
@@ -32,7 +32,7 @@ et relire titre et tags le jour même (it. 3649).
 Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).
 
-Pistes de titre : « Record bonuses and critical streaks ».
+Titre français (pour mémoire) : Sillwalker 0.1.18 : primes de record, séries de critiques et lame en cascade.
 Couverture (it. 3853) : steam/itch/cover-0.1.18.png, tags « Record bonuses|Critical streaks|Cascading Blade|A new quest » (make.js, update-0.1.18) ;
 à refaire si les nouveautés du 3 décembre changent les thèmes.
 Accroches (it. 3854) : steam/itch/intros-0.1.18.json, 10 langues ; à relire si les nouveautés du 3 décembre changent le propos.

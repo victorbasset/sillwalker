@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3898) Devlog 0.1.18 : titre proposé « Sillwalker 0.1.18 – record bonuses, critical streaks and a cascading blade » (BROUILLON gardé, à
+  confirmer ce soir). Jeu inchangé.
 - 2026-12-03 (it. 3897) Page du magasin Steam : un point de plus dans « Une vraie progression » (« Des récompenses qui tombent souvent : primes de record,
   coffres dorés, séries de coups critiques fêtées »), sans chiffre (steam-store-check vérifie les nombres de cette liste), 10 langues ; Pour Victor.
   npm test 491. Jeu inchangé.
