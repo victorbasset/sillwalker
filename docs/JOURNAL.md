@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3867) Carte de la quête « série de critiques » (absente de dev-data, donc jamais mesurée par lang-overflow) imposée dans une copie
+  (3 étoiles, objectif 38, quatre récompenses) à 1280 px en de, pl, ru : aucun élément qui déborde, l'onglet ne défile pas. Jeu inchangé.
 - 2026-12-03 (it. 3866) itch-push.sh --dry-run efface désormais le dossier temporaire de l'AppImage (≈ 134 Mo laissés dans /tmp à chaque essai,
   it. 3865). bash -n ok. Jeu inchangé.
 - 2026-12-03 (it. 3865) Construction à blanc avant la sortie (itch-push.sh --dry-run, code actuel étiqueté 0.1.17) : Windows, Linux, Mac signée ; essai de
