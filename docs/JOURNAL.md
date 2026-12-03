@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4038) hud-probe avec événements forcés (nouveau scripts/stage/hud-probe-events.js : Pluie d'or puis Frénésie, Double prodige, puis Sagesse) :
+  les bannières des événements ne touchent jamais la rangée. Sans événement, semaine 1280 / 1920 : 0 (4 mesures). Avec : à 1920 px, le nom du boss
+  (« Ignivore, mère des wyver… ») touchait la pastille de droite 2 fois sur 3 (Frénésie : le boss recule plus souvent, le nom glisse de 9 px) ; marge 14 → 22 px
+  (strip.js placeBossName) : 0 / 4. À 1280 px, nombres « ⚡10 … » et icônes de sorts en haut sous la pastille de gauche 1 fois sur 3 : noté en P2. Autotest 353/353.
 - 2026-12-03 (it. 4037) Anticipation : échéance de l'événement rare garanti (game.js eventPityIn, minutes au plus, rien pendant un événement) dans la bulle
   du mode mini et dans celle de « Événements rares » des Statistiques (pas de nouvelle ligne : l'onglet ne défile pas) ; vérifié en jeu (« 🌠 Événement rare
   garanti : ≤ 7 min » aux deux endroits). 10 langues ; test ; npm test 498, autotest 353/353.
@@ -11906,6 +11910,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P2 (it. 4038) Bande à 1280 px, partie d'une semaine, pendant une Frénésie (attaques ×2) face au boss : 1 mesure sur 3 de scripts/stage/hud-probe-events.js
+  montre des nombres grands (« ⚡10 20,49 Md », « ⚡15✦ … ») et des icônes de sorts à y 0-23 vers x 430 (sous la pastille de gauche, hudLRight ≈ 480 pendant un
+  événement : la pastille s'élargit avec le nom de l'événement). Piste : nearBoss impose y ≥ 46 avant underHud ; vérifier freeSpot (seconde recherche sous la
+  rangée) et iconTop quand la pastille grandit pendant la vie du nombre. Sans événement : 0 sur 4.
 - CLOS (it. 4032 : 30 min de jeu en mode mini, ×10, dev-data : 21 moments, aucun perdu ; seulement la rafale du lancement) P3 (it. 4030) Mode mini : la file des moments (mini.js showMoment, 3 au plus, it. 2782) jette tout nouveau moment quand elle est pleine, même
   un moment rare (Double prodige, relique) derrière des moments courants. Piste : un moment rare remplace le plus ancien moment courant de la file. Vu
   seulement juste après le lancement (légendaire et série de critiques en file) ; à mesurer en jeu avant d'agir.

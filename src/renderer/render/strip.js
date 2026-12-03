@@ -2027,8 +2027,9 @@ export class StripRenderer {
     const t = this.bossTag;
     if (!t || !t.isConnected) return;
     let off = 40;
-    // (it. 3165) marge 8 → 14 px avant la pastille de droite : le boss bouge un peu après le placement, le nom la touchait de 2 à 6 px
-    if (!this.centerHud && this.hudRLeft) off -= Math.max(0, this.fightX(this.fights()) + this.bossW / 2 + off - (this.hudRLeft - 14));
+    // (it. 3165) marge 8 → 14 px avant la pastille de droite : le boss bouge un peu après le placement, le nom la touchait de 2 à 6 px ;
+    // (it. 4038) 14 → 22 px : pendant une Frénésie (attaques ×2), le boss recule plus souvent et le nom glissait de 9 px (hud-probe, semaine, 1920 px)
+    if (!this.centerHud && this.hudRLeft) off -= Math.max(0, this.fightX(this.fights()) + this.bossW / 2 + off - (this.hudRLeft - 22));
     // (it. 2635) informations au milieu sur un écran étroit (réglage) : le nom passait sous les boutons ; décalé vers la
     // droite pour commencer après eux, sans sortir de la bande (largeur mesurée une fois par nom)
     else if (this.centerHud && this.hudSpan) {
