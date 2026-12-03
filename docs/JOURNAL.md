@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3888) Série de critiques en début de partie (guerrier neuf, joueur qui n'achète rien, graine 7) : 5 % de critiques ; premier record ×3 à 59 min,
+  meilleure série 3 en 1 h. Mécanique de milieu et de fin de partie, comme voulu (les dix premières minutes ont leurs propres récompenses). Jeu inchangé.
 - 2026-12-03 (it. 3887) Mode mini : la bulle d'aide donne aussi l'échéance du coffre doré garanti (« ✦ Coffre doré garanti : ≤ 22 coffres », clés existantes,
   dès le premier coffre). Bouton des chatoyants du Bestiaire : déjà « ✦ Chatoyants : N / 84 ». npm test 490, autotest 353/353.
 - 2026-12-03 (it. 3886) Liste de la fenêtre de version 0.1.18 : la série de critiques mentionne aussi le halo doré (au-delà de 10), 10 langues. Jeu inchangé.
