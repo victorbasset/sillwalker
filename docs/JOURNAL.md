@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3880) CLAUDE.md, pièges connus : critiques garantis neutres pour la série (it. 3823) ; quêtes à texte variable au pire cas dans max-save
+  (it. 3868-3869). Jeu inchangé.
 - 2026-12-03 (it. 3879) mem-watch 10 min en mode mini (MEM_ARGS=--mode=mini) : réel 511-530 Mo, plat (524 à 9 min 30 ; repère it. 2293 : 505-518). Jeu inchangé.
 - 2026-12-03 (it. 3878) quest-pace BASE=semaine 6 h (3 graines) : aucune quête de série tirée (poids 1 sur une trentaine de sortes) ; la mesure directe
   de l'it. 3823 sur cette partie (75 % de critiques, objectif 17, meilleure série 30 en 1 h) tient lieu. Autres quêtes accomplies, sauf forge (son joueur

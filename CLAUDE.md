@@ -444,6 +444,12 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   onglet en erreur était redessiné à chaque image) ; boucle d'image : simulation, dessin et panneau protégés chacun (app.js guard, une erreur par minute et par étape, it. 3010) ; journal errors.log : un même message une fois par minute (main.js logError) ; page arrêtée : 3 rechargements par minute au plus (it. 3012). Une
   erreur SIMULÉE pour un contrôle porte `simulated: true` et part en console.warn (sinon « aucune erreur de l'interface » échoue) ;
   window.__offlineFail (dev) force l'échec de la progression hors ligne. Nouvelle étape du démarrage : la mettre dans soft().
+- Série de critiques (it. 3814-3832, game.js critChainStep) : un critique GARANTI (Iaijutsu, que le grand graphe donne aussi à d'autres héros ;
+  Œil du faucon) ne compte pas et ne casse pas la série ; avant l'it. 3823 il la remettait à zéro tous les quatre coups (séries plafonnées à 8-10
+  pour 80 % de critiques, quête bloquée 704 min). Tout nouvel effet « critique garanti » passe par le même chemin. Mesure : scratch cc-probe (série
+  record d'une partie avancée en 1 h) ou quest-pace BASE=sixh.
+- Quête dont le texte varie beaucoup (objectif selon un taux, it. 3823) : la mettre au pire cas dans max-save.mjs (it. 3868 : quatre récompenses au
+  plus, vérifié sur 20 000 tirages, it. 3869), sinon lang-overflow ne la voit jamais (aucune sauvegarde de test ne l'a).
 - Panneau, clics (it. 1082) : `panel.onClick` traite d'abord tout élément `[data-tab]` comme un lien vers un onglet ; ne jamais mettre `data-tab` sur un bouton d'action (le PNJ ne parlait plus : `data-npc`).
 - Accessibilité (it. 2422-2499) : l'autotest vérifie dans tous les onglets que chaque bouton grisé a une bulle (« Maximum » excepté),
   que tout texte coupé (…) garde une bulle, que tout élément cliquable hors bouton a un tabindex (SVG exclus), que chaque bouton
