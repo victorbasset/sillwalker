@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3928) Pour Victor, section 0.1.18 : les ajouts de la matinée (records entre paliers, Journal, ⚡N✦, réplique, Tempête critique, répétition
+  de la sortie). Jeu inchangé.
 - 2026-12-03 (it. 3927) Autotest : le contrôle du halo des longues séries vérifie aussi le compte des nombres, « ⚡12✦ » au-delà du record (it. 3920)
   et « ⚡12 » sinon (« true true true true ») ; 353/353, même nombre de vérifications. Écarté : un succès « 25 primes de record » doublerait les succès de
   zone (une prime par dizaine de zones de record). Jeu inchangé.

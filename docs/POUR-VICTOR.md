@@ -18,6 +18,10 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Quête « enchaîner des coups critiques d'affilée » (30e sorte, it. 3823) et succès Déluge critique (CRIT_CHAIN_20, it. 3819).
 - Nuit du 2 au 3 décembre : halo doré derrière le héros pendant une série de 10 critiques ou plus (it. 3872), astuce du « ⚡7 » (it. 3858), prochaine
   prime de record dans la bulle du mode mini (it. 3859), primes comptées (bulle de la ligne des coffres, it. 3862), trois répliques au repos (it. 3857).
+- Matinée du 3 décembre : un record de série battu entre deux paliers est fêté quand la série se brise (it. 3912) et inscrit au Journal (it. 3915) ;
+  au-delà du record, le compte prend une étincelle « ⚡38✦ » (it. 3920) ; le héros commente une longue série brisée (it. 3922) ; 92e succès,
+  Tempête critique (50 d'affilée, CRIT_CHAIN_50, it. 3907). Sortie répétée dans un worktree (it. 3909-3910) : la liste de version, trop courte
+  pour le test (5 au lieu de 6 au moins), est passée à 7 nouveautés ; branchement par scripts/release-wire-0118.py.
 - Sortie préparée d'avance : couverture (steam/itch/cover-0.1.18.png), accroches (intros-0.1.18.json), liste de la fenêtre de version traduite
   (docs/release-0118.json), brouillon du devlog ; construction à blanc réussie à 1 h 38 (it. 3865).
 - **À écouter** (rendu sans erreur par l'autotest) : le son du record de série de critiques, trois coups secs qui montent puis un éclat aigu (it. 3842).
