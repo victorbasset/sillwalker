@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4006) Astuce « mapPrize » (it. 3953) : bien proposée sur dev-data (record 57, Carte ouverte), dans la file après achnear, skillpath et recordPrize
+  (une astuce à la fois). Jeu inchangé.
 - 2026-12-03 (it. 4005) Répétition de la sortie, autotest dans un worktree branché (0.1.18, 9 nouveautés, état de l'après-midi) : 353/353. Jeu inchangé.
 - 2026-12-03 (it. 4004) --crawl fin de partie en allemand (lignes ☆ cliquables comprises), tous les avertissements gardés : 730 clics en 26 s, aucun autre message. Jeu inchangé.
 - 2026-12-03 (it. 4003) Mémoire du mode mini, 10 min, après ses nouveaux moments : réel 511-531 Mo, 517 en fin (comme la veille : 511-530) : plat. Jeu inchangé.
