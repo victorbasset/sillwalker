@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3980) Autotest : le contrôle des quêtes (it. 927) vérifie aussi la bordure « presque accomplie » (quête d'or portée à 94 % : « 2 0 1 », une seule
+  carte almost) ; 353/353, même nombre de vérifications.
 - 2026-12-03 (it. 3979) CLAUDE.md, pièges : succès à portée (S.achNear, lancement silencieux, 3 s), sons au-delà de 18 kHz, répétition de la sortie en worktree.
 - 2026-12-03 (it. 3978) Sauvegarde de la 0.1.2, 40 s, tous les avertissements gardés : aucun ; migrée (v 8), 4 succès déjà à portée notés sans annonce au lancement
   (pas de rafale), série de critiques record 10. Jeu inchangé.
