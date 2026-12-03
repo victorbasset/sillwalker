@@ -3894,5 +3894,6 @@ export const KEYS = [
   "Primes de record",
   "Un record de série de critiques a maintenant son propre son.",
   "Mode mini : la bulle d’aide nomme la prochaine prime de record.",
-  "Statistiques : le nombre de primes de record gagnées apparaît au survol de la ligne des coffres."
+  "Statistiques : le nombre de primes de record gagnées apparaît au survol de la ligne des coffres.",
+  "🎁 dans la pastille de zone : chaque nouveau record de zone multiple de 10 t’offre un coffre au trésor ; 🎁✨ : un coffre doré (zones 50, 100…) !"
 ];

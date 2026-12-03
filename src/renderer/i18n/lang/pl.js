@@ -2764,5 +2764,6 @@ export default {
   3889: "Premie za rekord",
   3890: "Rekord serii trafień krytycznych ma teraz własny dźwięk.",
   3891: "Tryb mini: dymek podpowiedzi podaje następną premię za rekord.",
-  3892: "Statystyki: liczba zdobytych premii za rekord pojawia się po najechaniu na wiersz skrzyń."
+  3892: "Statystyki: liczba zdobytych premii za rekord pojawia się po najechaniu na wiersz skrzyń.",
+  3893: "🎁 przy numerze strefy: każdy nowy rekord strefy będący wielokrotnością 10 daje ci skrzynię ze skarbem; 🎁✨: złota skrzynia (strefy 50, 100…)!"
 };

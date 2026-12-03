@@ -2764,5 +2764,6 @@ export default {
   3889: "Prêmios de recorde",
   3890: "Um recorde de sequência de críticos agora tem seu próprio som.",
   3891: "Modo mini: a dica mostra o próximo prêmio de recorde.",
-  3892: "Estatísticas: o número de prêmios de recorde ganhos aparece ao passar o mouse sobre a linha dos baús."
+  3892: "Estatísticas: o número de prêmios de recorde ganhos aparece ao passar o mouse sobre a linha dos baús.",
+  3893: "🎁 no selo da zona: cada novo recorde de zona múltiplo de 10 te dá um baú do tesouro; 🎁✨: um baú dourado (zonas 50, 100…)!"
 };

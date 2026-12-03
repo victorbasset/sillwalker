@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3882) Astuce de la pastille : explique aussi « 🎁✨ » (coffre doré des zones 50, 100…). Nouvelle clé (3893), l'ancienne inutilisée ; 10 langues.
+  lang-overflow all (astuces sur trois lignes au plus) : aucun défaut ; npm test 490, autotest 353/353.
 - 2026-12-03 (it. 3881) REVUE GÉNÉRALE, outils de la sortie du soir : devlog-html.mjs relancé sur la 0.1.17 refait steam/itch/devlog-0.1.17.html à l'identique
   (10 nouveautés × 10 langues) ; construction à blanc réussie (it. 3865) ; couverture, accroches, liste traduite prêtes (it. 3836-3854). Reste pour ce
   soir : nouveautés du jour, RELEASE_0118 (after: 279), version 0.1.18, tests, devlog sans BROUILLON, itch-push.sh. Jeu inchangé.

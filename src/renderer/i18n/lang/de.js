@@ -2764,5 +2764,6 @@ export default {
   3889: "Rekordprämien",
   3890: "Ein Kritserien-Rekord hat jetzt einen eigenen Klang.",
   3891: "Mini-Modus: Der Tooltip nennt die nächste Rekordprämie.",
-  3892: "Statistik: Die Zahl der gewonnenen Rekordprämien erscheint beim Überfahren der Truhenzeile."
+  3892: "Statistik: Die Zahl der gewonnenen Rekordprämien erscheint beim Überfahren der Truhenzeile.",
+  3893: "🎁 im Zonenschild: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, schenkt dir eine Schatztruhe; 🎁✨: eine goldene Truhe (Zonen 50, 100…)!"
 };

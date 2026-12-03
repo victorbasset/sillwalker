@@ -106,7 +106,7 @@ export const HINTS = [
   { id: "logimp", tab: "stats", sec: "log", text: tx("Le Journal défile vite ? Coche « Lignes importantes seulement » (Statistiques > Journal) : il ne garde que le butin rare, les événements, les quêtes et les chutes du héros."),
     when: (g) => tabOpen(g.S, "stats") && (g.S.stats.kills || 0) >= 2000 && !g.S.settings.logImportant },
   // (it. 3813) « 🎁 zone 60 » dans la pastille de zone (it. 3812) : la prime de record (it. 3802) expliquée la première fois qu'elle s'annonce
-  { id: "recordPrize", tab: null, text: tx("🎁 dans la pastille de zone : chaque nouveau record de zone multiple de 10 t’offre un coffre au trésor !"),
+  { id: "recordPrize", tab: null, text: tx("🎁 dans la pastille de zone : chaque nouveau record de zone multiple de 10 t’offre un coffre au trésor ; 🎁✨ : un coffre doré (zones 50, 100…) !"), // (it. 3882) avec le 🎁✨ des grands paliers (it. 3845)
     when: (g) => { const z = g.S.zone, p = (Math.floor(z / 10) + 1) * 10; return z >= 5 && z >= recordZone(g.S) && p - z <= 3; } },
   // (it. 3858) « ⚡7 » sur les nombres (it. 3828) : la série de critiques expliquée la première fois qu'elle atteint 5
   { id: "critChain", tab: null, text: tx("⚡7 sur un nombre : ta série de coups critiques d’affilée. Chaque nouveau record de série est fêté, et la meilleure est dans les Statistiques."),

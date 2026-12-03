@@ -2764,5 +2764,6 @@ export default {
   3889: "Record bonuses",
   3890: "A critical streak record now has its own sound.",
   3891: "Mini mode: the tooltip names the next record bonus.",
-  3892: "Statistics: the number of record bonuses won appears when hovering the chests line."
+  3892: "Statistics: the number of record bonuses won appears when hovering the chests line.",
+  3893: "🎁 in the zone badge: every new zone record that is a multiple of 10 gives you a treasure chest; 🎁✨: a golden chest (zones 50, 100…)!"
 };
