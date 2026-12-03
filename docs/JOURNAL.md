@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4019) Idées P2 des it. 4008-4009 (samouraï +3,6, Gardien des étoiles +3,4, mage −3,3 sur 7 graines) CLOSES sans réglage : la tolérance
+  décidée à l'it. 3889 est ±5 zones sur 7 graines (même mesure alors : samouraï et Gardien +3,6). Leçon (encore) : chercher le journal avant de noter une idée.
 - 2026-12-03 (it. 4018) SORTIE 0.1.18 envoyée sur itch.io (19 h 05) : canaux windows, linux, mac (butler), fichiers et sha256 dans Médias, devlog publié
   (https://victor-basset.itch.io/sillwalker/devlog/1828791, couverture envoyée). POUR-VICTOR : section 0.1.18 et prochaine 0.1.19.
 - 2026-12-03 (it. 4017) Sortie 0.1.18 : itch-push.sh --dry-run sur v0.1.18 réussi (trois constructions, Mac signée, AppImage essayée 30 s : 1 monstre vaincu). Envoi vers 19 h 30.
@@ -11859,11 +11861,6 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P2 (it. 4009, après la sortie : à traiter en premier) 7 graines (7, 3, 11, 21, 31, 41, 51), 12 h : samouraï 69,3 (+3,6), gardien des étoiles 69,1 (+3,4),
-  gladiateur 68,1, lancier 67,1, paladin 66,1, druide 64,0, mage 62,4 (−3,3) ; moyenne ≈ 65,7. À régler : samouraï, gardien des étoiles (haut), mage (bas) ;
-  lancier et paladin étaient des graines chanceuses.
-- P2 (it. 4008, après la sortie) Tableau des 20 héros sur l'état de la 0.1.18 (12 h, graines 7/3/11) : moyenne 65,7, écart 8,0 (druide 62,0, mage 62,7 →
-  gardien des étoiles 70,0, lancier 69,3, paladin 69,3, gladiateur 69,0, samouraï 68,7). Confirmer sur 7 graines avant tout réglage (hier : écart 6,3 sur 7).
 - P2 (it. 3971-3972, doublon de l'idée P3 des it. 3835/3840, même mesure : 69,1 sur 7 graines) Gardien des étoiles : la cause est déjà connue (it. 3840 :
   la prime de record lui fait passer le mur de la zone 74 sur la moitié des graines) ; seule reste la décision, après la sortie.
 - P3 (it. 3906, après la sortie 0.1.18 : change la puissance, pas un jour de sortie) 12e panoplie autour des critiques (2 pièces : chances de critique ;

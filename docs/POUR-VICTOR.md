@@ -6,8 +6,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 ## Prochaine version 0.1.19 (en préparation)
 
-- À traiter d'abord (P2 du journal, it. 4008-4009) : samouraï (+3,6 zones) et Gardien des étoiles (+3,4) un peu trop forts, mage (−3,3) un peu faible
-  (12 h, 7 graines). Aucun réglage le jour de la sortie.
+- Équilibre vérifié (it. 4009, 12 h, 7 graines) : les 20 héros dans ±5 zones de la moyenne (samouraï +3,6, Gardien des étoiles +3,4, mage −3,3) ; pas de réglage.
 
 ## Version 0.1.18 (envoyée le 03/12 vers 19 h 05, it. 4018, devlog https://victor-basset.itch.io/sillwalker/devlog/1828791)
 
