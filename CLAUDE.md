@@ -159,6 +159,8 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   Rangée d'informations de la bande (it. 3040) : `--width=1280 --stage=scripts/stage/hud-probe.js --exit-after=22` sur une copie,
   « HPROBE 0 / N » attendu (nombres, icônes de sorts, bannières passés sur la rangée en 15 s ; à 1280 px le héros combat sous la pastille
   de gauche) ; partie neuve, dev-data et partie d'une semaine. Trois défauts trouvés ainsi (it. 3035, 3037, 3039).
+  Les événements rares (Frénésie : attaques ×2, pastille élargie par le nom de l'événement) changent la donne : `scripts/stage/hud-probe-events.js`
+  (même sonde, deux événements forcés pendant la mesure ; it. 4038 : nom du boss sur la pastille de droite 2 fois sur 3, invisible sans événement).
   Textes rognés par un cadre (it. 3070) : `--open-panel --width=1280 --stage=scripts/stage/clip-probe.js --exit-after=40`, « CPROBE 0 »
   attendu (tous les onglets ; lang-overflow ne voit que ce qui fait défiler, pas un texte coupé par son cadre : it. 3069, Carte). Validée
   sur l'ancien défaut (1 cas) ; partie d'une semaine en fr, de, ru, pl, ja et dev-data en ru : 0. Depuis l'it. 3084, aussi le texte qu'un
@@ -457,6 +459,9 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
 - Sortie, répétition (it. 3909) : brancher la version dans un git worktree (scripts/release-wire-0118.py pour la 0.1.18 : clés, traductions,
   NEWS_RELEASES, package.json, tests de version) puis npm test et lang-overflow : la répétition du matin a trouvé une liste trop courte (5 nouveautés,
   le test en exige 6) qui aurait bloqué la sortie du soir. Faire de même le matin de chaque sortie.
+- Collections dans les scripts de test (it. 4021) : POWERS, PETS, ACHIEVEMENTS, CODEX_ENTRIES… sont des TABLEAUX, `Object.keys` y donne des indices
+  (« 0 », « 1 »…) : max-save ne marquait aucun pouvoir découvert, la grille des pouvoirs du Bestiaire n'a jamais été mesurée pleine. MONSTERS, ELITE_AFFIXES,
+  CLASSES, EVENTS sont des objets. Toujours `.map((p) => p.id)` pour un tableau.
 - Quête dont le texte varie beaucoup (objectif selon un taux, it. 3823) : la mettre au pire cas dans max-save.mjs (it. 3868 : quatre récompenses au
   plus, vérifié sur 20 000 tirages, it. 3869), sinon lang-overflow ne la voit jamais (aucune sauvegarde de test ne l'a).
 - Panneau, clics (it. 1082) : `panel.onClick` traite d'abord tout élément `[data-tab]` comme un lien vers un onglet ; ne jamais mettre `data-tab` sur un bouton d'action (le PNJ ne parlait plus : `data-npc`).
