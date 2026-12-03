@@ -15,6 +15,8 @@ const LOG_KEYS = [
   ["lg-rare", ["Champion vaincu : {0} or et un butin épique !", "Coffre au trésor ! +{0} or", "Coffre doré ! +{0} or", "Le prochain coffre sera doré !", "Monstre chatoyant vaincu", "{0} a déniché un trésor en chemin", "Étoile filante attrapée ! +{0} or",
     "Étoile filante attrapée : +{0} or !", ": +{0} % de vitesse de déplacement, pour toujours (total +{1} %).", ": +{0} % de vitesse pour toujours ! (+{1} %)",
     "Plume du vent",
+    // (it. 3915) record de série de critiques
+    "Série de critiques record : ×{0} !",
     // (it. 1836) événements : bilan de fin, découverte d'un nouvel événement ou d'une nouvelle sorte d'élite
     "{0} · bilan : {1}", "Événement découvert : {0} pour toujours ({1} / {2}).", "Nouvelle sorte d’élite vaincue : {0} ({1} / {2}), {3} pour toujours."], []],
   // (it. 1837) étapes de la partie : reliques, ascensions, héros libérés, déblocages, sorts, bénédictions, panoplies

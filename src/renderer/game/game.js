@@ -1156,7 +1156,7 @@ export class Game {
       if ((R.critChain || 0) >= 15) this.emit("critChainEnd", { n: R.critChain });
       // (it. 3912) une série qui a battu le record entre deux paliers (21 à 49…) n'était jamais fêtée : son total l'est quand elle se brise
       if (R.critChainNew && R.critChain >= 10 && !CRIT_CHAIN_STEPS.includes(R.critChain) && R.time - (R.critChainT ?? -1e9) >= 15) {
-        R.critChainT = R.time; this.emit("critChain", { n: R.critChain });
+        this.critChainRecord(R.critChain);
       }
       R.critChain = 0; R.critChainNew = false; return;
     }
@@ -1168,8 +1168,15 @@ export class Game {
     if (!(Number.isFinite(+st.critChain) && +st.critChain >= 0)) st.critChain = 0;
     if (R.critChain > +st.critChain) {
       st.critChain = R.critChain; R.critChainNew = true;
-      if (CRIT_CHAIN_STEPS.includes(R.critChain) && R.time - (R.critChainT ?? -1e9) >= 15) { R.critChainT = R.time; this.emit("critChain", { n: R.critChain }); }
+      if (CRIT_CHAIN_STEPS.includes(R.critChain) && R.time - (R.critChainT ?? -1e9) >= 15) this.critChainRecord(R.critChain);
     }
+  }
+
+  /** (it. 3915) record de série fêté : bannière, son, réplique (événement) et une ligne du Journal, qui en garde la trace. */
+  critChainRecord(n) {
+    this.R.critChainT = this.R.time;
+    this.log(tx("Série de critiques record : ×{0} !", { 0: n }));
+    this.emit("critChain", { n });
   }
 
   drinkPotion(hs) {

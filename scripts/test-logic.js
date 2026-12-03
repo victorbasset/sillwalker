@@ -1248,6 +1248,7 @@ test("série de critiques (it. 3912) : un record battu entre deux paliers est f�
   assert.deepEqual(seen, [], "31 à 37 : aucun palier, rien pendant la série");
   g.critChainStep(false);
   assert.deepEqual(seen, [37], "la série se brise : son total est fêté comme record");
+  assert(g.S.log.some((l) => /×37/.test(l.t ?? l.text ?? l)), "(it. 3915) et inscrit au Journal");
   g.R.time += 100;
   for (let i = 0; i < 12; i++) g.critChainStep(true);
   g.critChainStep(false);
