@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3948) Perf, partie d'une semaine, actuel contre it. 3935 (avant les succès à portée), alternés deux fois : bande 25,3 / 25,7 contre
+  25,4 / 25,9 % ; panneau 26,9 / 28,0 contre 26,8 / 27,6 ; mini 6,5 / 6,7 contre 6,7 / 6,9 ; icône 0,87 partout : dans le bruit. Jeu inchangé.
 - 2026-12-03 (it. 3947) Succès à portée (it. 3942) : checkAchievements tourne à chaque image après un changement ; le calcul des ~60 progressions est
   désormais limité à une fois toutes les 3 s (au lancement : tout de suite ; autotest : sans délai). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3946) Liste de version 0.1.18 : 8e nouveauté « Objectifs en vue » (succès à portée ; 🎁 de la Carte), 10 langues (noms d'onglet tels que
