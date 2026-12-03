@@ -7,7 +7,8 @@ et relire titre et tags le jour même (it. 3649).
 
 ## Publication sur itch.io
 
-- **Titre :** Sillwalker 0.1.18 – record bonuses, critical streaks and a cascading blade (proposé à l'it. 3898 ; à confirmer ce soir avec les nouveautés du jour)
+- **Titre :** Sillwalker 0.1.18 – record bonuses, critical streaks and a cascading blade
+  (titre proposé à l'it. 3898 ; à confirmer ce soir avec les nouveautés du jour)
 - **Image de couverture :** steam/itch/cover-0.1.18.png (1920 × 1080 ; `ONLY=update-0.1.18 electron scripts/steam-capsules/make.js <dossier>`)
 - **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
   cozy game, gamedev
