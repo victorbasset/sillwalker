@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3924) --crawl avant la sortie : partie d'une semaine en polonais, 929 clics en 32 s ; fin de partie en japonais, 702 clics en 25 s ;
+  aucune CRAWL-ERREUR ni erreur d'interface. Jeu inchangé.
 - 2026-12-03 (it. 3923) « Quoi de neuf » 289 (⚡N✦ au-delà du record ; le héros commente une longue série brisée), 10 langues ; devlog (et sa note sur la
   liste de version, périmée : 7 nouveautés traduites, script de branchement). lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3922) Une longue série de critiques brisée (20 ou plus) sans record : le héros la commente (« Belle série ! On remet ça. », « La chance
