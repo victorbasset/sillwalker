@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3961) REVUE GÉNÉRALE : 12 h berserker 65, cryomancien 67, danseur de lames 65 ; perf bande 19,5 %, panneau 19,2 %, mini 5,6 %, icône 0,5 % ;
+  captures fr, en, ja sans erreur d'interface ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3960) Statistiques : la ligne des coups critiques (meilleure série) ressort aussi avec ☆ quand le succès de série est à 90 % (18 sur 20, 45
   sur 50) ; vu avec une série de 46 (classe statnear). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3959) Statistiques : une ligne dont le prochain succès est à 90 % ou plus voit sa valeur ressortir (« ☆ 48 » en --accent ; potions 48 / 50,
