@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3968) Accroches du devlog 0.1.18 (10 langues) : une phrase sur les objectifs en vue (« tout ce que tu es sur le point d’atteindre se voit
+  désormais d’un coup d’œil »). Constellations abordables : déjà visibles (bouton actif). Jeu inchangé.
 - 2026-12-03 (it. 3967) Pour Victor, section 0.1.18 : ajouts de midi (son, astuce, mode mini, ☆, succès en tête, quêtes presque accomplies, construction à blanc). Jeu inchangé.
 - 2026-12-03 (it. 3966) « Quoi de neuf » 295 (succès les plus proches en tête ; quêtes presque accomplies), 10 langues (chemin « Statistiques > Succès » tel que
   traduit) ; devlog. lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
