@@ -2814,5 +2814,7 @@ export default {
   3939: "Heraldo",
   3940: "Sin peligro extra: al ser derrotado, desencadena un evento raro.",
   3941: "¡Un Heraldo! ¿Qué anunciará?",
-  3942: "Un Heraldo… ¡Trae una sorpresa!"
+  3942: "Un Heraldo… ¡Trae una sorpresa!",
+  3943: "Nueva élite, el «Heraldo»: sin peligro extra y, al ser derrotado, desencadena un evento raro.",
+  3944: "Nuevo logro, «Prodigio tras prodigio»: vive 10 dobles prodigios; su número aparece al pasar el ratón por los eventos raros en Estadísticas."
 };

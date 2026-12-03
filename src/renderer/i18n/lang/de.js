@@ -2814,5 +2814,7 @@ export default {
   3939: "Herold",
   3940: "Keine zusätzliche Gefahr: Besiegt löst er ein seltenes Ereignis aus.",
   3941: "Ein Herold! Was er wohl verkündet?",
-  3942: "Ein Herold … Er bringt eine Überraschung!"
+  3942: "Ein Herold … Er bringt eine Überraschung!",
+  3943: "Neue Elite, der „Herold“: keine zusätzliche Gefahr, und besiegt löst er ein seltenes Ereignis aus.",
+  3944: "Neuer Erfolg, „Wunder über Wunder“: Erlebe 10 doppelte Wunder; ihre Zahl erscheint beim Überfahren der seltenen Ereignisse in den Statistiken."
 };

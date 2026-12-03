@@ -21,3 +21,4 @@ et relire titre et tags le jour même (it. 3649). Répétition le matin dans un 
 
 Éditions parues depuis la 0.1.18 (soir du 3 décembre, it. 4020-4025) :
 - 299·0 pouvoir légendaire Boussole des merveilles (36e) ; 299·1 Double prodige ; 299·2 événement rare garanti après 8 min sans événement.
+- 300·0 élite Héraut (16e sorte, déclenche un événement rare) ; 300·1 succès Prodige sur prodige (93e) et nombre de Double prodiges dans les Statistiques.

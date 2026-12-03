@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4035) « Quoi de neuf » édition 300 : élite Héraut, succès Prodige sur prodige (et le compte dans les Statistiques) ; 10 langues ; devlog 0.1.19
+  complété. npm test 497, lang-overflow all « aucun défilement ni mot coupé ».
 - 2026-12-03 (it. 4034) Héraut, finitions comme le Prodigue (it. 3524-3529) : réplique du héros à son arrivée (en grand tant qu'aucun n'est vaincu),
   « ✨ » sur son étiquette dans la file (vérifié dans le DOM : « ✨ Héraut ✦ »), étincelles roses à sa mort ; en mode mini, l'événement qu'il déclenche a déjà
   son moment. 10 langues ; npm test 497, autotest 353/353.
