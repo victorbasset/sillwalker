@@ -17,6 +17,9 @@ for (const seed of [1, 2, 3]) {
   g.on("event", () => mark("événement"));
   g.on("chest", ({ golden }) => { mark("coffre"); if (golden) mark("coffre doré"); }); // (it. 3787) le premier coffre est toujours doré (it. 3674)
   g.on("questDone", () => mark("quête"));
+  // (it. 3918) prime de record (zone 10, record) et première annonce de série de critiques
+  g.on("zoneUp", ({ zone, record }) => { if (record && zone % 10 === 0) mark("prime de record"); });
+  g.on("critChain", () => mark("série de critiques"));
   g.on("tabOpen", ({ ids }) => ids.forEach((id) => mark("onglet " + id)));
   for (; t < 900; t += 1) { g.advance(1); if (t % 10 === 0) g.autoEquip(); if (g.S.pets.eggs) mark("œuf"); if (g.S.gold >= 300) mark("300 or (1er déblocage)"); }
   console.log("graine", seed, "zone", g.S.best, "niv", g.S.lvl, JSON.stringify(first));
