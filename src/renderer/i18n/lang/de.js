@@ -2790,5 +2790,7 @@ export default {
   3915: "Statistiken: Ein Wert nahe an seinem nächsten Erfolg (90 %) hebt sich mit einem ☆ ab.",
   3916: "Statistiken > Erfolge: Die drei nächsten Erfolge stehen oben in der Liste.",
   3917: "Quests: Eine fast erledigte Quest (90 %) hat einen grünen Rahmen.",
-  3918: "Statistiken: Ein Klick auf einen mit ☆ markierten Wert öffnet die Erfolgsliste."
+  3918: "Statistiken: Ein Klick auf einen mit ☆ markierten Wert öffnet die Erfolgsliste.",
+  3919: "Ein errungener Erfolg lässt goldene Funken um den Helden sprühen.",
+  3920: "Mini-Modus: Errungene Erfolge, Relikte, Vernichtungsrekorde, erledigte Quests und neue Zauber werden dort endlich gefeiert."
 };

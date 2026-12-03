@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3989) « Quoi de neuf » 297 (étincelles d'un succès ; mode mini : succès, reliques, anéantissement, quêtes, sorts), 10 langues ; devlog.
+  lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3988) Mode mini : quête accomplie (« 📜 Quest abgeschlossen! ») et nouveau sort appris (« ✦ Neuer Zauber: Wirbelwind! », rang 1) y ont leur moment
   (seulement sur la bande jusqu'ici) ; vus en allemand. npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3987) Mode mini, moments forts fêtés seulement sur la bande (comparaison des événements de juice.js et mini.js) : relique obtenue (cinématique)

@@ -3920,5 +3920,7 @@ export const KEYS = [
   "Statistiques : une valeur proche de son prochain succès (90 %) ressort d’un ☆.",
   "Statistiques > Succès : les trois succès les plus proches passent en tête de la liste.",
   "Quêtes : une quête presque accomplie (90 %) a une bordure verte.",
-  "Statistiques : un clic sur une valeur marquée ☆ ouvre la liste des succès."
+  "Statistiques : un clic sur une valeur marquée ☆ ouvre la liste des succès.",
+  "Un succès obtenu fait jaillir des étincelles dorées autour du héros.",
+  "Mode mini : les succès obtenus, les reliques, les records d’anéantissement, les quêtes accomplies et les nouveaux sorts y sont enfin fêtés."
 ];

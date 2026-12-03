@@ -2790,5 +2790,7 @@ export default {
   3915: "Estadísticas: un valor cerca de su próximo logro (90 %) destaca con un ☆.",
   3916: "Estadísticas > Logros: los tres logros más cercanos pasan al principio de la lista.",
   3917: "Misiones: una misión casi cumplida (90 %) tiene un borde verde.",
-  3918: "Estadísticas: un clic en un valor marcado con ☆ abre la lista de logros."
+  3918: "Estadísticas: un clic en un valor marcado con ☆ abre la lista de logros.",
+  3919: "Un logro obtenido hace saltar chispas doradas alrededor del héroe.",
+  3920: "Modo mini: los logros obtenidos, las reliquias, los récords de aniquilación, las misiones cumplidas y los hechizos nuevos por fin se celebran ahí."
 };

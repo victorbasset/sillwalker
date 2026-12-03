@@ -39,6 +39,7 @@ et relire titre et tags le jour même (it. 3649).
 - 294·0 ☆ sur les valeurs des Statistiques proches de leur prochain succès.
 - 295·0 succès les plus proches en tête de la liste ; 295·1 bordure verte des quêtes presque accomplies.
 - 296·0 clic sur une valeur ☆ des Statistiques : la liste des succès.
+- 297·0 étincelles dorées d'un succès obtenu ; 297·1 mode mini : succès, reliques, anéantissement, quêtes, sorts fêtés.
 
 Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).
