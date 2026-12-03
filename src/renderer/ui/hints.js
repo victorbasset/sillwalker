@@ -7,6 +7,7 @@ import { ASCEND_MIN_ZONE } from "../game/prestige.js";
 import { skillPointsFree, skillSpendable } from "../game/skilltree.js";
 import { nextUnlock, hasUnlock, unlockAvailable, recordZone } from "../game/unlocks.js";
 import { fmt } from "../game/format.js";
+import { EVENT_PITY } from "../game/events.js";
 import { nearAchievements } from "../game/achievements.js";
 import { tabOpen, statsFull } from "../game/tabs.js";
 import { classSpells, spellPrice, spellRank } from "../game/spells.js";
@@ -114,6 +115,9 @@ export const HINTS = [
   // (it. 3953) le 🎁 de la Carte (it. 3936) expliqué une fois, Carte ouverte et record de 10 au moins (avant la fin de la carte)
   { id: "mapPrize", tab: "map", text: tx("Sur la Carte, 🎁 marque la zone de ta prochaine prime de record (🎁✨ : un coffre doré)."),
     when: (g) => tabOpen(g.S, "map") && recordZone(g.S) >= 10 && recordZone(g.S) < 200 },
+  // (it. 4066) l'événement garanti (it. 4024) et son échéance (it. 4037, au survol) : une fois, après quelques événements vécus
+  { id: "eventPity", tab: "stats", text: tx("Jamais plus de {0} min sans événement rare : l’échéance s’affiche au survol de « Événements rares » dans les Statistiques.", { 0: Math.round(EVENT_PITY.gap / 60) }),
+    when: (g) => statsFull(g.S) && (+g.S.stats.events || 0) >= 3 },
 ];
 
 /** Clé « déjà vu » : une fois pour toutes, ou une fois par course (perRun). */

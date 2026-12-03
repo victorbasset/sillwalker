@@ -2828,5 +2828,6 @@ export default {
   3953: "der Fanfare der Wunder",
   3954: "Neues Set, die „Fanfare der Wunder“: viel häufigere seltene Ereignisse, Gold und dann Erfahrung.",
   3955: "Der Herold wird mit einem Banner angekündigt, auch auf kleinen Bildschirmen sichtbar.",
-  3956: "Zwei Ereignisse gleichzeitig: Die Zonenplakette zeigt es an („Goldregen 38 s +1“)."
+  3956: "Zwei Ereignisse gleichzeitig: Die Zonenplakette zeigt es an („Goldregen 38 s +1“).",
+  3957: "Nie mehr als {0} Min. ohne seltenes Ereignis: Die Restzeit erscheint beim Überfahren von „Seltene Ereignisse“ in den Statistiken."
 };

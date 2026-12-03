@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4066) Astuce « eventPity » (hints.js) : « Jamais plus de 8 min sans événement rare : l'échéance s'affiche au survol de « Événements rares »
+  dans les Statistiques », une fois, Statistiques ouvertes et 3 événements vécus ; durée tirée d'EVENT_PITY ; libellé cité repris tel que traduit (10 langues).
+  npm test 499, lang-overflow all (astuces comprises) « aucun défilement ni mot coupé ».
 - 2026-12-04 (it. 4065) Sortie 0.1.19 : liste de version 6 → 7 nouveautés (panoplie Fanfare des merveilles, phrase de l'édition 302) et accroches citant la panoplie
   (10 langues). Répétition dans un worktree : branché (7 reprises), npm test 499.
 - 2026-12-04 (it. 4064) « Quoi de neuf » édition 302 : panoplie Fanfare des merveilles, bannière du Héraut, « +1 » des événements simultanés ; 10 langues

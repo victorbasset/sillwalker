@@ -2828,5 +2828,6 @@ export default {
   3953: "da Fanfarra das maravilhas",
   3954: "Novo conjunto, a “Fanfarra das maravilhas”: eventos raros bem mais frequentes, ouro e depois experiência.",
   3955: "O Arauto é anunciado por um banner, visível até em telas pequenas.",
-  3956: "Dois eventos ao mesmo tempo: o selo da zona mostra isso (“Chuva de ouro 38 s +1”)."
+  3956: "Dois eventos ao mesmo tempo: o selo da zona mostra isso (“Chuva de ouro 38 s +1”).",
+  3957: "Nunca mais de {0} min sem evento raro: a contagem aparece ao passar o mouse sobre “Eventos raros” nas Estatísticas."
 };

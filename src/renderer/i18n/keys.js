@@ -3958,5 +3958,6 @@ export const KEYS = [
   "de la Fanfare des merveilles",
   "Nouvelle panoplie, la « Fanfare des merveilles » : des événements rares bien plus fréquents, de l’or puis de l’expérience.",
   "Le Héraut est annoncé par une bannière, visible même sur les petits écrans.",
-  "Deux événements en même temps : la pastille de la zone le montre (« Pluie d’or 38 s +1 »)."
+  "Deux événements en même temps : la pastille de la zone le montre (« Pluie d’or 38 s +1 »).",
+  "Jamais plus de {0} min sans événement rare : l’échéance s’affiche au survol de « Événements rares » dans les Statistiques."
 ];
