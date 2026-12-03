@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3874) Contrôle du halo (it. 3873) validé à l'envers : halo coupé dans strip.js (temporaire, restauré), l'autotest échoue (« false true »,
+  352/353). Jeu inchangé.
 - 2026-12-03 (it. 3873) Autotest : contrôle du halo doré (série de 12 en combat : halo ; série à 0 : retiré) « true true ». 353 vérifications (CLAUDE.md).
   npm test 490, autotest 353/353.
 - 2026-12-03 (it. 3872) Bande : halo doré derrière le héros pendant une série de critiques de 10 ou plus en combat (.actor.critstreak, dégradé radial comme
