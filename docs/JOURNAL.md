@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4008) Tableau des 20 héros (12 h, 3 graines) comme référence d'après la sortie : moyenne 65,7, écart 8,0 ; noté en P2 (aucun réglage un jour
+  de sortie). Jeu inchangé.
 - 2026-12-03 (it. 4007) Sondes en japonais, 1280 px : clip-probe « CPROBE 0 », info-probe « IPROBE 0 ». Jeu inchangé.
 - 2026-12-03 (it. 4006) Astuce « mapPrize » (it. 3953) : bien proposée sur dev-data (record 57, Carte ouverte), dans la file après achnear, skillpath et recordPrize
   (une astuce à la fois). Jeu inchangé.
@@ -11842,6 +11844,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P2 (it. 4008, après la sortie) Tableau des 20 héros sur l'état de la 0.1.18 (12 h, graines 7/3/11) : moyenne 65,7, écart 8,0 (druide 62,0, mage 62,7 →
+  gardien des étoiles 70,0, lancier 69,3, paladin 69,3, gladiateur 69,0, samouraï 68,7). Confirmer sur 7 graines avant tout réglage (hier : écart 6,3 sur 7).
 - P2 (it. 3971-3972, doublon de l'idée P3 des it. 3835/3840, même mesure : 69,1 sur 7 graines) Gardien des étoiles : la cause est déjà connue (it. 3840 :
   la prime de record lui fait passer le mur de la zone 74 sur la moitié des graines) ; seule reste la décision, après la sortie.
 - P3 (it. 3906, après la sortie 0.1.18 : change la puissance, pas un jour de sortie) 12e panoplie autour des critiques (2 pièces : chances de critique ;
