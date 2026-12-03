@@ -2782,5 +2782,6 @@ export default {
   3907: "Następne osiągnięcie: {0}",
   3908: "Statystyki: po najechaniu na wiersz (bossowie, elity, skrzynie, zadania…) następne osiągnięcie i twój postęp.",
   3909: "Mapa: strefa następnej premii za rekord ma 🎁 (🎁✨ dla złotej skrzyni).",
-  3910: "Osiągnięcie w zasięgu: {0} ({1} / {2})"
+  3910: "Osiągnięcie w zasięgu: {0} ({1} / {2})",
+  3911: "Osiągnięcie w zasięgu (90 % celu) jest ogłaszane raz, na pasku i w trybie mini: „☆ Osiągnięcie w zasięgu”."
 };

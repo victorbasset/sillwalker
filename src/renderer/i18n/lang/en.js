@@ -2782,5 +2782,6 @@ export default {
   3907: "Next achievement: {0}",
   3908: "Statistics: hovering a line (bosses, elites, chests, quests…) shows the next achievement to earn and your progress.",
   3909: "Map: the zone of the next record bonus shows a 🎁 (🎁✨ for a golden chest).",
-  3910: "Achievement within reach: {0} ({1} / {2})"
+  3910: "Achievement within reach: {0} ({1} / {2})",
+  3911: "An achievement within reach (90% of its goal) is announced once, on the strip and in mini mode: “☆ Achievement within reach”."
 };

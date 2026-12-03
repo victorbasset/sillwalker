@@ -2782,5 +2782,6 @@ export default {
   3907: "Próximo logro: {0}",
   3908: "Estadísticas: al pasar el ratón por una línea (jefes, élites, cofres, misiones…), el próximo logro y tu progreso.",
   3909: "Mapa: la zona de la próxima prima de récord lleva un 🎁 (🎁✨ para un cofre dorado).",
-  3910: "Logro al alcance: {0} ({1} / {2})"
+  3910: "Logro al alcance: {0} ({1} / {2})",
+  3911: "Un logro al alcance (90 % de su objetivo) se anuncia una vez, en la franja y en modo mini: «☆ Logro al alcance»."
 };

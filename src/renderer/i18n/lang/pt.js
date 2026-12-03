@@ -2782,5 +2782,6 @@ export default {
   3907: "Próxima conquista: {0}",
   3908: "Estatísticas: ao passar o mouse numa linha (chefes, elites, baús, missões…), a próxima conquista e o seu progresso.",
   3909: "Mapa: a zona do próximo prêmio de recorde mostra um 🎁 (🎁✨ para um baú dourado).",
-  3910: "Conquista ao alcance: {0} ({1} / {2})"
+  3910: "Conquista ao alcance: {0} ({1} / {2})",
+  3911: "Uma conquista ao alcance (90 % do objetivo) é anunciada uma vez, na faixa e no modo mini: “☆ Conquista ao alcance”."
 };

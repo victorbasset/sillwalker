@@ -34,6 +34,7 @@ et relire titre et tags le jour même (it. 3649).
 - 289·0 ⚡N✦ au-delà du record ; 289·1 le héros commente une longue série brisée.
 - 290·0 Statistiques : prochain succès et progression au survol des lignes.
 - 291·0 Carte : 🎁 sur la zone de la prochaine prime de record.
+- 292·0 succès à portée (90 %) annoncé une fois, bande et mode mini.
 
 Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).
