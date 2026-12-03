@@ -26,6 +26,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   sur la Carte, « 🎁 60 » marque la zone de la prochaine prime de record (it. 3936-3937) ; un succès chiffré à 90 % est annoncé une fois, sur la bande
   ou en mode mini (« ☆ Succès à portée », it. 3942-3947). Liste de version : 8 nouveautés (it. 3946). Performance de la partie d'une semaine
   inchangée (it. 3948).
+- Midi du 3 décembre : petit son du succès à portée (it. 3952), astuce du 🎁 de la Carte (it. 3953), succès le plus proche dans la bulle du mode mini
+  (it. 3955), ☆ sur les valeurs des Statistiques proches de leur prochain succès (it. 3959-3960), succès les plus proches en tête de leur liste
+  (it. 3963), bordure verte des quêtes presque accomplies (it. 3965). Construction à blanc réussie à 11 h (it. 3958).
 - Sortie préparée d'avance : couverture (steam/itch/cover-0.1.18.png), accroches (intros-0.1.18.json), liste de la fenêtre de version traduite
   (docs/release-0118.json), brouillon du devlog ; construction à blanc réussie à 1 h 38 (it. 3865).
 - **À écouter** (rendu sans erreur par l'autotest) : le petit son du « succès à portée », deux notes douces qui montent (it. 3952) ; le son du record de série de critiques, trois coups secs qui montent puis un éclat aigu (it. 3842).
