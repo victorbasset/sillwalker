@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3909) Répétition de la sortie 0.1.18 dans un git worktree : branchement complet par scripts/release-wire-0118.py (clés, 9 langues,
+  RELEASE_0118 after: 279, package.json 0.1.18, tests de version). A trouvé un obstacle de ce soir : 5 nouveautés seulement, le test « une liste courte et
+  choisie » en demande 6 ; ajout de deux (mode mini ; Statistiques), 7 au total, 10 langues ; deux textes repris d'éditions gardent leur clé. Branché :
+  npm test 491, lang-overflow all aucun défaut (fenêtre de version comprise), autotest 353/353. Ce soir : `python3 scripts/release-wire-0118.py .`.
 - 2026-12-03 (it. 3908) Liste de la fenêtre de version 0.1.18 : la nouveauté « quête » cite les deux succès de série (Déluge critique 20, Tempête critique 50),
   noms repris des traductions du jeu, 10 langues. Jeu inchangé.
 - 2026-12-03 (it. 3907) 92e succès, « Tempête critique (50 critiques d'affilée) » (CRIT_CHAIN_50, objectif lointain : série record 35-45 en 12 h ; sans effet

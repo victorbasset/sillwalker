@@ -5,6 +5,8 @@
     "Série de critiques : les coups critiques d’affilée sont comptés, le compte s’affiche sur les nombres (⚡7, ⚡8…) et chaque nouveau record (3, 5, 10, 20…) est fêté. Au-delà de 10, un halo doré entoure le héros.",
     "Nouveau pouvoir légendaire, la Lame en cascade : chaque critique d’affilée renforce le suivant (+3 % chacun, jusqu’à +30 %).",
     "Nouvelle quête : enchaîner des coups critiques d’affilée (objectif selon ton taux de critiques), et deux nouveaux succès, Déluge critique (20 d’affilée) et Tempête critique (50).",
+    "Mode mini : les primes de record et les records de série s’y fêtent aussi, et la bulle d’aide annonce la prochaine prime et le prochain coffre doré garanti.",
+    "Statistiques : la meilleure série de critiques et la prochaine prime de record s’affichent, avec le nombre de primes gagnées au survol.",
     "Équilibre : le Gardien des étoiles, nettement au-dessus des autres héros, frappe un peu moins fort."
   ],
   "en": [
@@ -12,6 +14,8 @@
     "Critical streaks: critical hits in a row are counted, the count shows on hit numbers (⚡7, ⚡8…) and every new record (3, 5, 10, 20…) is celebrated. Beyond 10, a golden halo surrounds the hero.",
     "New legendary power, the Cascading Blade: each critical hit in a row strengthens the next one (+3% each, up to +30%).",
     "New quest: land critical hits in a row (goal based on your crit rate), and two new achievements, Critical Deluge (20 in a row) and Critical Storm (50).",
+    "Mini mode: record bonuses and streak records are celebrated there too, and the tooltip shows the next bonus and the next guaranteed golden chest.",
+    "Statistics: your best critical streak and the next record bonus are shown, with the number of bonuses won on hover.",
     "Balance: the Star Warden, well above the other heroes, hits a little less hard."
   ],
   "es": [
@@ -19,6 +23,8 @@
     "Rachas de críticos: se cuentan los golpes críticos seguidos, la cuenta aparece en los números (⚡7, ⚡8…) y cada nuevo récord (3, 5, 10, 20…) se celebra. A partir de 10, un halo dorado rodea al héroe.",
     "Nuevo poder legendario, la Hoja en cascada: cada crítico seguido refuerza el siguiente (+3 % cada uno, hasta +30 %).",
     "Nueva misión: encadenar golpes críticos seguidos (objetivo según tu tasa de críticos), y dos nuevos logros, Diluvio crítico (20 seguidos) y Tormenta crítica (50).",
+    "Modo mini: las primas de récord y los récords de racha también se celebran ahí, y la ayuda indica la próxima prima y el próximo cofre dorado garantizado.",
+    "Estadísticas: se muestran tu mejor racha de críticos y la próxima prima de récord, con el número de primas ganadas al pasar el ratón.",
     "Equilibrio: el Guardián de las estrellas, muy por encima de los demás héroes, golpea un poco menos fuerte."
   ],
   "pt": [
@@ -26,6 +32,8 @@
     "Sequências de críticos: os golpes críticos seguidos são contados, a contagem aparece nos números (⚡7, ⚡8…) e cada novo recorde (3, 5, 10, 20…) é comemorado. A partir de 10, um halo dourado envolve o herói.",
     "Novo poder lendário, a Lâmina em cascata: cada crítico seguido fortalece o próximo (+3 % cada, até +30 %).",
     "Nova missão: encadear golpes críticos seguidos (objetivo conforme a sua taxa de críticos), e duas novas conquistas, Dilúvio crítico (20 seguidos) e Tempestade crítica (50).",
+    "Modo mini: os prêmios de recorde e os recordes de sequência também são comemorados ali, e a dica mostra o próximo prêmio e o próximo baú dourado garantido.",
+    "Estatísticas: a sua melhor sequência de críticos e o próximo prêmio de recorde aparecem, com o número de prêmios ganhos ao passar o mouse.",
     "Equilíbrio: o Guardião das estrelas, bem acima dos outros heróis, bate um pouco mais fraco."
   ],
   "de": [
@@ -33,6 +41,8 @@
     "Kritserien: Kritische Treffer in Folge werden gezählt, der Zähler steht auf den Trefferzahlen (⚡7, ⚡8…) und jeder neue Rekord (3, 5, 10, 20…) wird gefeiert. Ab 10 umgibt den Helden ein goldener Schein.",
     "Neue legendäre Kraft, die Kaskadenklinge: Jeder Krit in Folge verstärkt den nächsten (+3 % pro Krit, bis zu +30 %).",
     "Neue Quest: kritische Treffer in Folge landen (Ziel nach deiner Kritrate), und zwei neue Erfolge, Kritische Flut (20 in Folge) und Kritischer Sturm (50).",
+    "Mini-Modus: Rekordprämien und Serienrekorde werden auch dort gefeiert, und der Tooltip zeigt die nächste Prämie und die nächste garantierte goldene Truhe.",
+    "Statistiken: Deine beste Kritserie und die nächste Rekordprämie werden angezeigt, die Zahl der gewonnenen Prämien beim Überfahren.",
     "Balance: Der Sternenwächter, deutlich stärker als die anderen Helden, schlägt etwas weniger hart zu."
   ],
   "pl": [
@@ -40,6 +50,8 @@
     "Serie trafień krytycznych: liczone są trafienia krytyczne z rzędu, licznik widać na liczbach ciosów (⚡7, ⚡8…), a każdy nowy rekord (3, 5, 10, 20…) jest świętowany. Od 10 bohatera otacza złota poświata.",
     "Nowa legendarna moc, Kaskadowe ostrze: każde trafienie krytyczne z rzędu wzmacnia następne (+3 % każde, do +30 %).",
     "Nowe zadanie: zadawaj trafienia krytyczne z rzędu (cel zależny od twojej szansy na trafienie krytyczne) i dwa nowe osiągnięcia, Krytyczna lawina (20 z rzędu) i Krytyczna burza (50).",
+    "Tryb mini: premie za rekord i rekordy serii też są tam świętowane, a dymek podpowiedzi pokazuje następną premię i następną gwarantowaną złotą skrzynię.",
+    "Statystyki: widać najlepszą serię trafień krytycznych i następną premię za rekord, a po najechaniu liczbę zdobytych premii.",
     "Balans: Strażnik gwiazd, wyraźnie silniejszy od innych bohaterów, uderza nieco słabiej."
   ],
   "ru": [
@@ -47,6 +59,8 @@
     "Серии критов: считаются критические удары подряд, счётчик виден на числах ударов (⚡7, ⚡8…), а каждый новый рекорд (3, 5, 10, 20…) празднуется. От 10 и выше героя окружает золотое сияние.",
     "Новая легендарная сила — Каскадный клинок: каждый крит подряд усиливает следующий (+3 % за каждый, до +30 %).",
     "Новое задание: нанести несколько критических ударов подряд (цель зависит от твоего шанса крита), и два новых достижения — Критический ливень (20 подряд) и Критическая буря (50).",
+    "Мини-режим: премии за рекорд и рекорды серий тоже отмечаются, а подсказка показывает следующую премию и следующий гарантированный золотой сундук.",
+    "Статистика: видны лучшая серия критов и следующая премия за рекорд, а при наведении — число полученных премий.",
     "Баланс: Страж звёзд, заметно сильнее других героев, теперь бьёт чуть слабее."
   ],
   "zh": [
@@ -54,6 +68,8 @@
     "暴击连击：会统计连续暴击次数，伤害数字上会显示连击数（⚡7、⚡8……），每个新纪录（3、5、10、20……）都会庆祝。达到 10 次后，英雄身边会出现金色光环。",
     "新传奇能力“连锁之刃”：每次连续暴击都会强化下一次（每次 +3%，最高 +30%）。",
     "新任务：连续打出暴击（目标取决于你的暴击率），以及两个新成就“暴击洪流”（连续 20 次）和“暴击风暴”（50 次）。",
+    "迷你模式：纪录奖励和连击纪录在这里也会庆祝，提示中会显示下一个纪录奖励和下一个必得金色宝箱。",
+    "统计：会显示最佳暴击连击和下一个纪录奖励，悬停可查看已获得的纪录奖励数量。",
     "平衡：明显强于其他英雄的星辰守卫，攻击力略微降低。"
   ],
   "ja": [
@@ -61,6 +77,8 @@
     "クリティカル連続：連続したクリティカルが数えられ、ダメージの数字に回数が表示され（⚡7、⚡8…）、新記録（3、5、10、20…）ごとに祝われる。10回を超えるとヒーローの周りに黄金のオーラが出る。",
     "新しい伝説の力「連鎖の刃」：連続クリティカルのたびに次のクリティカルが強くなる（1回ごとに+3%、最大+30%）。",
     "新クエスト：クリティカルを連続で出す（目標はクリティカル率に応じて変わる）。新実績「クリティカルの嵐」（20連続）と「クリティカルの暴風」（50連続）も追加。",
+    "ミニモード：記録ボーナスと連続記録がここでも祝われ、ツールチップに次の記録ボーナスと次の確定の黄金の宝箱が表示される。",
+    "統計：最高のクリティカル連続と次の記録ボーナスが表示され、マウスを乗せると獲得した記録ボーナスの数がわかる。",
     "バランス：他のヒーローより明らかに強かった星の守護者の攻撃力を少し下げた。"
   ],
   "ko": [
@@ -68,6 +86,8 @@
     "치명타 연속: 연속 치명타 횟수를 세어 피해 숫자에 표시하고(⚡7, ⚡8…), 새 기록(3, 5, 10, 20…)마다 축하한다. 10회를 넘으면 영웅 주위에 황금빛 후광이 생긴다.",
     "새 전설 능력 '연쇄의 칼날': 연속 치명타마다 다음 치명타가 강해진다 (회당 +3%, 최대 +30%).",
     "새 퀘스트: 치명타를 연속으로 내기 (목표는 치명타 확률에 따라 달라짐), 그리고 새 업적 '치명타 폭풍' (20연속)과 '치명타 태풍' (50연속).",
+    "미니 모드: 기록 보상과 연속 기록을 여기서도 축하하고, 도움말에 다음 기록 보상과 다음 확정 황금 상자가 표시된다.",
+    "통계: 최고 치명타 연속과 다음 기록 보상이 표시되고, 마우스를 올리면 받은 기록 보상 수를 볼 수 있다.",
     "밸런스: 다른 영웅보다 확연히 강했던 별의 수호자의 공격력이 조금 낮아졌다."
   ]
 }
