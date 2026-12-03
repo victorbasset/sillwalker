@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4060) Nombres sur la rangée à 1280 px pendant un événement (P3 des it. 4038-4039) : cause trouvée. Au début d'un événement, la pastille de
+  gauche s'élargit (son nom, « +1 » de l'it. 4059) et les nombres déjà en vol dessous n'étaient pas redescendus : reclampFloats (it. 3212) n'était appelé que
+  quand les barres de vie changeaient ; appelé aussi quand hudLRight grandit (strip.js drawHudLeft). hud-probe-events, semaine à 1280 px : 6 mesures sur 6 à
+  0 (avant : 1 sur 2-3 en défaut). npm test 498, autotest 353/353.
 - 2026-12-03 (it. 4059) Plusieurs événements en cours (Double prodige) : la pastille de la bande et le mode mini n'en montraient qu'un ; « +1 » après les secondes
   (« Pluie d'or 38 s +1 », passe par l'abréviation eventHudText) ; captures 1920 et 1280 px. npm test 498, autotest 353/353.
 - 2026-12-03 (it. 4058) Héraut à 1280 px : la réplique d'annonce était bien demandée (urgente) mais jamais affichée (la bulle se tait faute de place quand le héros
@@ -11958,7 +11962,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P3 (it. 4039 : remesuré après la marge du nom du boss, 5 mesures : 4 à 0, 1 avec un petit nombre « 4,22 Md » à y 22, soit 3-4 px sur la rangée ; une sonde
+- FAIT (it. 4060 : reclampFloats aussi quand la pastille de gauche s'élargit ; 6 mesures sur 6 à 0) P3 (it. 4039 : remesuré après la marge du nom du boss, 5 mesures : 4 à 0, 1 avec un petit nombre « 4,22 Md » à y 22, soit 3-4 px sur la rangée ; une sonde
   qui attrape chaque nombre sous une pastille n'en voit aucun en 3 essais ; rétrogradé) P2 (it. 4038) Bande à 1280 px, partie d'une semaine, pendant une Frénésie (attaques ×2) face au boss : 1 mesure sur 3 de scripts/stage/hud-probe-events.js
   montre des nombres grands (« ⚡10 20,49 Md », « ⚡15✦ … ») et des icônes de sorts à y 0-23 vers x 430 (sous la pastille de gauche, hudLRight ≈ 480 pendant un
   événement : la pastille s'élargit avec le nom de l'événement). Piste : nearBoss impose y ≥ 46 avant underHud ; vérifier freeSpot (seconde recherche sous la

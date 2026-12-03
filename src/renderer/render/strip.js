@@ -1917,7 +1917,11 @@ export class StripRenderer {
     // trop long, l'événement s'abrège en « ⏳ 30 s » à sa couleur (son nom reste dans l'annonce et dans le panneau)
     if (ev) recTxt = eventHudText(EVENTS[ev[0]].name, evT, (t) => ctx.measureText(t).width, Math.min(HUD_L_W, this.W) - 8 - (40 + lw0 + this.game.lineup().length * 9));
     const rw = recTxt ? ctx.measureText(recTxt).width + 10 : 0;
+    const lr0 = this.hudLRight;
     this.hudLRight = Math.min(HUD_L_W - 2, 14 + lw0 + 6 + this.game.lineup().length * 9 + 18 + rw); // bord droit de la pastille (bulle du héros)
+    // (it. 4060) pastille élargie (début d'un événement : son nom, « +1 ») : les nombres déjà en vol dessous redescendent sous la rangée
+    // (avant, seulement quand les barres de vie changeaient : hud-probe-events, semaine à 1280 px, nombres à y 0-14 vers x 430-450)
+    if (this.hudLRight > (lr0 || 0) + 1) this.reclampFloats();
     drawPill(ctx, 3, this.hudLRight, HUD_H);
     if (this.centerHud) { this.hudLX = Math.round(this.W / 2 - 6 - this.hudLRight); this.hudL.c.style.left = this.hudLX + "px"; this.placeTab(); }
     drawText(ctx, label, 10, 17, "#ffffff");
