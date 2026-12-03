@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4007) Sondes en japonais, 1280 px : clip-probe « CPROBE 0 », info-probe « IPROBE 0 ». Jeu inchangé.
 - 2026-12-03 (it. 4006) Astuce « mapPrize » (it. 3953) : bien proposée sur dev-data (record 57, Carte ouverte), dans la file après achnear, skillpath et recordPrize
   (une astuce à la fois). Jeu inchangé.
 - 2026-12-03 (it. 4005) Répétition de la sortie, autotest dans un worktree branché (0.1.18, 9 nouveautés, état de l'après-midi) : 353/353. Jeu inchangé.
