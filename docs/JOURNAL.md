@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3917) Résumé d'absence et primes de record : hors ligne, le héros reste dans sa zone (aucun record, donc aucune prime) : rien à dire.
+  Ligne du Journal des records de série (it. 3915) vue en russe, 1280 px : « Рекордная серия критов: ×29! », classe lg-rare (bleu, ✦). Jeu inchangé.
 - 2026-12-03 (it. 3916) « Quoi de neuf » 288 (record de série battu entre deux paliers ; records au Journal), 10 langues (chemin « Statistiques > Journal »
   tel que traduit) ; devlog. lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3915) Bulle de réplique et rangée d'informations : déjà évitées (pastilles, barres de vie, nom du boss ; elle se tait sans place), rien à faire.
