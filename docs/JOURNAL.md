@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3878) quest-pace BASE=semaine 6 h (3 graines) : aucune quête de série tirée (poids 1 sur une trentaine de sortes) ; la mesure directe
+  de l'it. 3823 sur cette partie (75 % de critiques, objectif 17, meilleure série 30 en 1 h) tient lieu. Autres quêtes accomplies, sauf forge (son joueur
+  ne forge pas, it. 3725). Jeu inchangé.
 - 2026-12-03 (it. 3877) Pour Victor, section 0.1.18 : ajouts de la nuit (halo, astuce, bulle du mode mini, primes comptées, répliques) et état de la
   préparation de la sortie. Jeu inchangé.
 - 2026-12-03 (it. 3876) Semaine simulée du mage après la 0.1.18 : dernières courses 347-350 (repère 350). Avec le guerrier (it. 3875) : fin de partie
