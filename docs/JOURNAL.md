@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4055) Sortie 0.1.19 préparée la veille : docs/release-0119.json (6 nouveautés tirées des éditions 299-301, traductions existantes reprises) et
+  scripts/release-wire-0119.py (after: 298, tests de version 0.1.19 ; lit « rien … » d'i18n-append quand toutes les phrases existent). Répétition dans un
+  worktree : branché, npm test 498. À compléter demain avec les nouveautés du 4 décembre.
 - 2026-12-03 (it. 4054) Son « herald » à l'arrivée d'un Héraut : sonnerie de trompe (deux brèves en do, une tenue en sol, triangle), plus grave que le carillon du
   Double prodige ; ajouté au rendu de l'autotest (« tous les sons… sans erreur, NaN ni saturation »). npm test 498, autotest 353/353.
 - 2026-12-03 (it. 4053) --crawl sur une copie de dev-data après les retouches de la soirée (Bestiaire, Statistiques, mode mini) : « CRAWL-FINI 539 clics en
