@@ -2774,5 +2774,7 @@ export default {
   3899: "Modo mini: la ayuda también indica cuándo llega el cofre dorado garantizado.",
   3900: "Tormenta crítica (50 críticos seguidos)",
   3901: "Un récord de racha de críticos batido entre dos hitos (de 21 a 49…) se celebra cuando la racha se rompe.",
-  3902: "Cada récord de racha de críticos queda anotado en «Estadísticas > Diario»."
+  3902: "Cada récord de racha de críticos queda anotado en «Estadísticas > Diario».",
+  3903: "¡Buena racha! Otra vez.",
+  3904: "La suerte cambia… por ahora."
 };

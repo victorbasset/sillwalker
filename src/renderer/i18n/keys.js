@@ -3904,5 +3904,7 @@ export const KEYS = [
   "Mode mini : la bulle d’aide donne aussi l’échéance du coffre doré garanti.",
   "Tempête critique (50 critiques d’affilée)",
   "Un record de série de critiques battu entre deux paliers (de 21 à 49…) est fêté quand la série se brise.",
-  "Chaque record de série de critiques est inscrit dans « Statistiques > Journal »."
+  "Chaque record de série de critiques est inscrit dans « Statistiques > Journal ».",
+  "Belle série ! On remet ça.",
+  "La chance tourne… pour l’instant."
 ];

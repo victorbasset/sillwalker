@@ -2774,5 +2774,7 @@ export default {
   3899: "Mini-Modus: Der Tooltip zeigt auch, wann die garantierte goldene Truhe fällig ist.",
   3900: "Kritischer Sturm (50 Krits in Folge)",
   3901: "Ein Kritserien-Rekord zwischen zwei Stufen (21 bis 49…) wird gefeiert, wenn die Serie reißt.",
-  3902: "Jeder Kritserien-Rekord wird in „Statistiken > Protokoll“ eingetragen."
+  3902: "Jeder Kritserien-Rekord wird in „Statistiken > Protokoll“ eingetragen.",
+  3903: "Schöne Serie! Noch mal.",
+  3904: "Das Glück wendet sich… vorerst."
 };

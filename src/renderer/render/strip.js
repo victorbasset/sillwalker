@@ -62,6 +62,7 @@ const SPEECH = {
   record: [tx("Jamais allé aussi loin !"), tx("Terre inconnue !")],
   // (it. 3810) record multiple de 10 : la prime de record (un coffre, it. 3802)
   critChain: [tx("Je suis en feu !"), tx("Personne ne m’arrête !")], // (it. 3822) record de série de critiques (it. 3814)
+  critChainEnd: [tx("Belle série ! On remet ça."), tx("La chance tourne… pour l’instant.")], // (it. 3922) longue série brisée (20 ou plus)
   recordPrize: [tx("Un coffre pour la peine ? Je prends !"), tx("Dix zones de plus, un coffre de plus !")],
   // (it. 1277) un champion vaincu (environ un monstre sur 200) : un moment rare, il le dit
   champion: [tx("Un champion de moins !"), tx("À genoux, champion !")],
@@ -275,7 +276,12 @@ export class StripRenderer {
     g.on("heroDown", () => this.say(SPEECH.ko, true));
     g.on("critChain", () => this.say(SPEECH.critChain, true));
     // (it. 3884) fin d'une série de 15 critiques ou plus : son total, au-dessus du héros
-    g.on("critChainEnd", ({ n }) => { if (this.active && this.juice.full) this.float(this.heroX + 6, 26, "⚡×" + n, "#d9c27a", false); });
+    g.on("critChainEnd", ({ n }) => {
+      if (this.active && this.juice.full) this.float(this.heroX + 6, 26, "⚡×" + n, "#d9c27a", false);
+      // (it. 3922) le héros commente une longue série brisée, sauf un record : annoncé juste après (it. 3912), sa réplique urgente serait
+      // bloquée par celle-ci (say : 6 s entre deux répliques)
+      if (n >= 20 && !this.game.R.critChainNew) this.say(SPEECH.critChainEnd);
+    });
     g.on("zoneUp", ({ zone, record }) => { if (record) this.say(zone % 10 === 0 ? SPEECH.recordPrize : SPEECH.record); });
     g.on("levelUp", () => { this.say(SPEECH.level); this.lvlFlash = g.R.time + 1.2; }); // (it. 1570) la jauge d'XP brille
     g.on("event", ({ id } = {}) => this.say(SPEECH["ev_" + id] || SPEECH.event));

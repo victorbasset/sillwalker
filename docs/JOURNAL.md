@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3922) Une longue série de critiques brisée (20 ou plus) sans record : le héros la commente (« Belle série ! On remet ça. », « La chance
+  tourne… pour l’instant. », 10 langues). Pas pour un record : annoncé juste après, sa réplique urgente serait bloquée (say : 6 s). Vu à 1920 px : réplique
+  de fin, puis réplique du record ; à 1280 px dev-data, aucune place entre barres et nom du boss : la bulle se tait (voulu). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3921) REVUE GÉNÉRALE : 12 h paladin 69, nécromancien 62, moine 66 ; perf bande 19,2 %, panneau 18,4 %, mini 5,4 %, icône 0,7 % ;
   captures fr, en, ja (bannière « Record critical streak: ×3 » et moment du mode mini en japonais : dev-data n'avait pas de record, attendu) ; aucune
   erreur d'interface ; texte russe propre. Rien à noter.
