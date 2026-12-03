@@ -2761,5 +2761,8 @@ export default {
   3886: "Ein Krit, zwei Krits… ich will mehr!",
   3887: "Mein Rekord hält nicht mehr lange.",
   3888: "⚡7 auf einer Zahl: deine Serie kritischer Treffer in Folge. Jeder neue Serienrekord wird gefeiert, die beste steht in der Statistik.",
-  3889: "Rekordprämien"
+  3889: "Rekordprämien",
+  3890: "Ein Kritserien-Rekord hat jetzt einen eigenen Klang.",
+  3891: "Mini-Modus: Der Tooltip nennt die nächste Rekordprämie.",
+  3892: "Statistik: Die Zahl der gewonnenen Rekordprämien erscheint beim Überfahren der Truhenzeile."
 };

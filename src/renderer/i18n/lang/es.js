@@ -2761,5 +2761,8 @@ export default {
   3886: "Un crítico, dos críticos… ¡quiero más!",
   3887: "Mi récord no durará mucho.",
   3888: "⚡7 en un número: tu racha de golpes críticos seguidos. Cada nuevo récord de racha se celebra, y la mejor está en las Estadísticas.",
-  3889: "Primas de récord"
+  3889: "Primas de récord",
+  3890: "Un récord de racha de críticos tiene ahora su propio sonido.",
+  3891: "Modo mini: la ayuda indica la próxima prima de récord.",
+  3892: "Estadísticas: el número de primas de récord obtenidas aparece al pasar el ratón por la línea de cofres."
 };

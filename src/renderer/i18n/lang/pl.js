@@ -2761,5 +2761,8 @@ export default {
   3886: "Jedno trafienie krytyczne, drugie… chcę więcej!",
   3887: "Mój rekord długo nie przetrwa.",
   3888: "⚡7 przy liczbie: twoja seria trafień krytycznych z rzędu. Każdy nowy rekord serii jest świętowany, a najlepsza seria jest w Statystykach.",
-  3889: "Premie za rekord"
+  3889: "Premie za rekord",
+  3890: "Rekord serii trafień krytycznych ma teraz własny dźwięk.",
+  3891: "Tryb mini: dymek podpowiedzi podaje następną premię za rekord.",
+  3892: "Statystyki: liczba zdobytych premii za rekord pojawia się po najechaniu na wiersz skrzyń."
 };

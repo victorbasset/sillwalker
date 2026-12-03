@@ -2761,5 +2761,8 @@ export default {
   3886: "One crit, two crits… I want more!",
   3887: "My record won't last long.",
   3888: "⚡7 on a number: your streak of critical hits in a row. Every new streak record is celebrated, and your best one is in the Statistics.",
-  3889: "Record bonuses"
+  3889: "Record bonuses",
+  3890: "A critical streak record now has its own sound.",
+  3891: "Mini mode: the tooltip names the next record bonus.",
+  3892: "Statistics: the number of record bonuses won appears when hovering the chests line."
 };

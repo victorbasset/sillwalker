@@ -3891,5 +3891,8 @@ export const KEYS = [
   "Un critique, deux critiques… j’en veux d’autres !",
   "Mon record ne tiendra pas longtemps.",
   "⚡7 sur un nombre : ta série de coups critiques d’affilée. Chaque nouveau record de série est fêté, et la meilleure est dans les Statistiques.",
-  "Primes de record"
+  "Primes de record",
+  "Un record de série de critiques a maintenant son propre son.",
+  "Mode mini : la bulle d’aide nomme la prochaine prime de record.",
+  "Statistiques : le nombre de primes de record gagnées apparaît au survol de la ligne des coffres."
 ];

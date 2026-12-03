@@ -2761,5 +2761,8 @@ export default {
   3886: "Um crítico, dois críticos… quero mais!",
   3887: "Meu recorde não vai durar muito.",
   3888: "⚡7 em um número: sua sequência de golpes críticos seguidos. Cada novo recorde de sequência é comemorado, e a melhor fica nas Estatísticas.",
-  3889: "Prêmios de recorde"
+  3889: "Prêmios de recorde",
+  3890: "Um recorde de sequência de críticos agora tem seu próprio som.",
+  3891: "Modo mini: a dica mostra o próximo prêmio de recorde.",
+  3892: "Estatísticas: o número de prêmios de recorde ganhos aparece ao passar o mouse sobre a linha dos baús."
 };
