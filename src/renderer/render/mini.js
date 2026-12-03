@@ -112,6 +112,7 @@ export class MiniRenderer {
     game.on("relic", ({ id }) => { if (RELICS[id]) this.showMoment("✦ " + tx("Relique obtenue : {0} !", { 0: tx(RELICS[id].name) })); });
     // (it. 3988) quête accomplie et nouveau sort : seulement sur la bande jusqu'ici (nombre flottant, bannière)
     game.on("questDone", () => this.showMoment("📜 " + tx("Quête accomplie !")));
+    game.on("egg", () => this.showMoment("🥚 " + tx("Un œuf !"))); // (it. 3993) un œuf trouvé : la collection des familiers avance
     game.on("spellLearned", ({ id, rank }) => { const sp = SPELL_INDEX[id]; if (sp && rank === 1) this.showMoment("✦ " + tx("Nouveau sort : {0} !", { 0: tr(sp.name) })); });
     game.on("overkillRecord", ({ x }) => this.showMoment("💥 " + tx("Record d’anéantissement : ×{0} !", { 0: fmt(x) }))); // (it. 3814)
     game.on("hitRecord", ({ dmg }) => this.showMoment("💥 " + tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })));
