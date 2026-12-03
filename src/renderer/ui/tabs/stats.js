@@ -145,8 +145,8 @@ export class StatsTab {
           // (it. 3932) le prochain succès de série en vue (Déluge critique 20, Tempête critique 50) : un objectif à portée
           const nx = ACHIEVEMENTS.find((a) => a.id === (cc < 20 ? "CRIT_CHAIN_20" : cc < 50 ? "CRIT_CHAIN_50" : ""));
           const ctip = tx("Meilleure série de critiques d’affilée") + colon() + fmt(cc) + (nx ? "\n" + tx("Prochain succès : {0}", { 0: nx.name }) : "");
-          return cc >= 3 ? `<li title="${esc(ctip)}"><span>${esc(tx("Coups critiques"))}</span><b>${fmt(+st.crits || 0)} · ⚡×${fmt(cc)}</b></li>` : line(tx("Coups critiques"), fmt(+st.crits || 0)); })()}
-        ${line(tx("Sorts lancés"), segs(fmt(+st.spells || 0) + (+st.bestSpell > 0 ? ` · ${tx("record {0}", { 0: fmtShort(+st.bestSpell) })}` : "")))}
+          return cc >= 3 ? `<li title="${esc(ctip)}"><span>${esc(tx("Coups critiques"))}</span><b>${fmt(+st.crits || 0)} · ⚡×${fmt(cc)}</b></li>` : line(tx("Coups critiques"), fmt(+st.crits || 0), ["CRITS_10000"]); })()}
+        ${line(tx("Sorts lancés"), segs(fmt(+st.spells || 0) + (+st.bestSpell > 0 ? ` · ${tx("record {0}", { 0: fmtShort(+st.bestSpell) })}` : "")), ["SPELLS_1000"])}
       </ul></article>
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("ws_gold", 3)}" alt="">${tx("Richesse et butin")}</span></h2><ul class="lines">
         ${line(tx("Or gagné au total"), fmt(st.goldTotal || 0), ["GOLD_MILLION"])}
@@ -164,7 +164,7 @@ export class StatsTab {
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("star", 3)}" alt="">${tx("Moments rares")}</span></h2><ul class="lines">
         ${line(tx("Plumes du vent"), fmt(st.feathers || 0))}
         ${line(tx("Étoiles filantes attrapées"), fmt(st.stars || 0))}
-        <li title="${esc(Object.values(EVENTS).map((e) => e.name).join(csep()))}"><span>${esc(tx("Événements rares"))}</span><b>${fmt(st.events || 0)}</b></li>
+        <li title="${esc((nextAch(["EVENTS_10", "EVENTS_100"]) ? nextAch(["EVENTS_10", "EVENTS_100"]) + "\n" : "") + Object.values(EVENTS).map((e) => e.name).join(csep()))}"><span>${esc(tx("Événements rares"))}</span><b>${fmt(st.events || 0)}</b></li>
         ${/* (it. 3664) coffres dorés ; (it. 3732) sur la ligne des coffres (« N · ✦ G », détail au survol) : le panneau débordait d'une ligne au maximum */ ""}
         ${/* (it. 3862) et les primes de record, dans la bulle seulement (« · 🎁 P » visible débordait au maximum : de, pl, ru 1280, es, ru 1920) */ ""}
         ${(() => { const gc = +st.goldenChests > 0 ? Math.floor(+st.goldenChests) : 0, rp = +st.recordPrizes > 0 ? Math.floor(+st.recordPrizes) : 0;
