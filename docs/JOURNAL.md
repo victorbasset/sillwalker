@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4003) Mémoire du mode mini, 10 min, après ses nouveaux moments : réel 511-531 Mo, 517 en fin (comme la veille : 511-530) : plat. Jeu inchangé.
 - 2026-12-03 (it. 4002) Répétition du texte du devlog avec la liste à 9 : devlog-html.mjs (worktree branché) écrit 9 nouveautés × 10 langues (90 éléments),
   sans « undefined », accroche des objectifs en vue présente. Jeu inchangé.
 - 2026-12-03 (it. 4001) REVUE GÉNÉRALE : 12 h paladin 69, samouraï 65, barde 65 ; perf bande 19,6 %, panneau 19,1 %, mini 5,3 %, icône 0,6 % ; captures sans
