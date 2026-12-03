@@ -2809,5 +2809,6 @@ export default {
   3934: "Nuevo poder legendario, la «Brújula de las maravillas»: los eventos raros llegan una vez y media más a menudo.",
   3935: "«¡Doble prodigio!»: un evento raro que empieza durante otro hace que ambos duren 10 s más.",
   3936: "Se acabaron las esperas largas: sin evento raro durante 8 minutos, la siguiente victoria desencadena uno.",
-  3937: "Dobles prodigios: {0}"
+  3937: "Dobles prodigios: {0}",
+  3938: "Prodigio tras prodigio (10 dobles prodigios)"
 };

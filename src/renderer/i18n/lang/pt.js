@@ -2809,5 +2809,6 @@ export default {
   3934: "Novo poder lendário, a “Bússola das maravilhas”: os eventos raros vêm uma vez e meia mais vezes.",
   3935: "“Prodígio duplo!”: um evento raro que começa durante outro faz os dois durarem 10 s a mais.",
   3936: "Chega de longas esperas: sem evento raro há 8 minutos, a próxima vitória desencadeia um.",
-  3937: "Prodígios duplos: {0}"
+  3937: "Prodígios duplos: {0}",
+  3938: "Prodígio sobre prodígio (10 prodígios duplos)"
 };

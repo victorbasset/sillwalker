@@ -1701,6 +1701,13 @@ test("événement garanti (it. 4024) : sans événement depuis EVENT_PITY.gap s,
   } finally { setRandom(seeded(4024)); }
 });
 
+test("succès Prodige sur prodige (it. 4029) : 10 Double prodiges", () => {
+  const S = freshState();
+  S.stats.eventCombos = 9; assert.ok(!reachedAchievements(S).includes("EVENT_COMBOS_10")); assert.deepEqual(ACH_PROGRESS.EVENT_COMBOS_10(S), [9, 10]);
+  S.stats.eventCombos = 10; assert.ok(reachedAchievements(S).includes("EVENT_COMBOS_10"));
+  S.stats.eventCombos = "abîmé"; assert.deepEqual(ACH_PROGRESS.EVENT_COMBOS_10(S), [0, 10]);
+});
+
 test("Boussole des merveilles (it. 4020) : pouvoir légendaire, événements rares +50 %", () => {
   const g = new Game(freshState()); g.S.quests.slots = [];
   const base = g.stats().events || 0;

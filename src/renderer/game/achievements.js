@@ -104,6 +104,7 @@ export const ACHIEVEMENTS = [
   { id: "FORGE_MAX_10",    name: "Maître de l’enclume (10 objets forgés à +10)", test: (S) => (+S.stats.forgeMax || 0) >= 10 }, // (it. 3582)
   { id: "EVENTS_10",       name: "Chanceux (10 événements rares)", test: (S) => (S.stats.events || 0) >= 10 },
   { id: "EVENTS_100",      name: "Témoin des prodiges (100 événements rares)", test: (S) => (S.stats.events || 0) >= 100 }, // (it. 3300)
+  { id: "EVENT_COMBOS_10", name: "Prodige sur prodige (10 Double prodiges)", test: (S) => (+S.stats.eventCombos || 0) >= 10 }, // (it. 4029)
   { id: "CHEST",           name: "Chasseur de trésors (un coffre)", test: (S) => (S.stats.chests || 0) >= 1 },
   // (it. 1430) 50 coffres au trésor (la Pie et le Jour des trésors y aident)
   { id: "CHESTS_50",       name: "Pilleur de coffres (50 coffres)", test: (S) => (S.stats.chests || 0) >= 50 },
@@ -217,6 +218,7 @@ export const ACH_PROGRESS = {
   FORGE_MAX_10: (S) => [Math.min(10, +S.stats.forgeMax || 0), 10],
   EVENTS_10: (S) => [S.stats.events || 0, 10],
   EVENTS_100: (S) => [Math.min(100, S.stats.events || 0), 100],
+  EVENT_COMBOS_10: (S) => [Math.min(10, +S.stats.eventCombos || 0), 10],
   CODEX_HALF: (S) => { const c = codexCounts(S); return [c.found, Math.ceil(c.total / 2)]; },
   CODEX_ALL: (S) => { const c = codexCounts(S); return [c.found, c.total]; },
   EXPEDITIONS_10: (S) => [S.stats.expeditions || 0, 10],

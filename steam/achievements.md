@@ -1,6 +1,6 @@
 # Succès Steam : noms dans les 10 langues
 
-Généré par `scripts/steam-achievements.mjs` (92 succès). À recopier dans Steamworks → Stats & Achievements.
+Généré par `scripts/steam-achievements.mjs` (93 succès). À recopier dans Steamworks → Stats & Achievements.
 
 | Identifiant | fr | en | es | pt | de | pl | ru | zh | ja | ko |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,6 +65,7 @@ Généré par `scripts/steam-achievements.mjs` (92 succès). À recopier dans St
 | `FORGE_MAX_10` | Maître de l’enclume (10 objets forgés à +10) | Master of the Anvil (10 items forged to +10) | Maestro del yunque (10 objetos forjados a +10) | Mestre da bigorna (10 itens forjados até +10) | Ambossmeister (10 Gegenstände auf +10) | Mistrz kowadła (10 razy +10) | Мастер наковальни (10 предметов на +10) | 铁砧大师（10 件物品锻造到 +10） | 金床の達人（+10 まで鍛えたアイテム 10 個） | 모루의 달인 (+10까지 강화한 아이템 10개) |
 | `EVENTS_10` | Chanceux (10 événements rares) | Lucky (10 rare events) | Afortunado (10 eventos raros) | Sortudo (10 eventos raros) | Glückspilz (10 seltene Ereignisse) | Szczęściarz (10 rzadkich zdarzeń) | Везунчик (10 редких событий) | 幸运儿（10 次稀有事件） | 幸運児（レアイベント 10 回） | 행운아 (희귀 이벤트 10회) |
 | `EVENTS_100` | Témoin des prodiges (100 événements rares) | Witness of Wonders (100 rare events) | Testigo de prodigios (100 eventos raros) | Testemunha de prodígios (100 eventos raros) | Zeuge der Wunder (100 seltene Ereignisse) | Świadek cudów (100 rzadkich zdarzeń) | Свидетель чудес (100 редких событий) | 奇迹见证者（100 次稀有事件） | 奇跡の目撃者（レアイベント 100 回） | 기적의 목격자 (희귀 이벤트 100회) |
+| `EVENT_COMBOS_10` | Prodige sur prodige (10 Double prodiges) | Wonder upon Wonder (10 Double wonders) | Prodigio tras prodigio (10 dobles prodigios) | Prodígio sobre prodígio (10 prodígios duplos) | Wunder über Wunder (10 doppelte Wunder) | Cud za cudem (10 podwójnych cudów) | Чудо за чудом (10 двойных чудес) | 奇观连奇观（10 次双重奇观） | 奇跡に次ぐ奇跡（ダブルの奇跡10回） | 기적 위의 기적 (이중 기적 10회) |
 | `CHEST` | Chasseur de trésors (un coffre) | Treasure Hunter (a chest) | Cazatesoros (un cofre) | Caçador de tesouros (um baú) | Schatzjäger (eine Truhe) | Łowca skarbów (skrzynia) | Охотник за сокровищами (сундук) | 寻宝者（宝箱） | トレジャーハンター（宝箱） | 보물 사냥꾼 (상자) |
 | `CHESTS_50` | Pilleur de coffres (50 coffres) | Chest Raider (50 chests) | Saqueador de cofres (50 cofres) | Saqueador de baús (50 baús) | Truhenplünderer (50 Truhen) | Łupieżca skrzyń (50 skrzyń) | Грабитель сундуков (50 сундуков) | 宝箱掠夺者（50 个宝箱） | 宝箱あらし（宝箱 50 個） | 상자 약탈자 (상자 50개) |
 | `GOLDEN_CHEST` | Trésor doré (un coffre doré) | Golden Hoard (a golden chest) | Tesoro dorado (un cofre dorado) | Tesouro dourado (um baú dourado) | Goldschatz (eine goldene Truhe) | Złoty skarb (złota skrzynia) | Золотой клад (золотой сундук) | 金色宝藏（一个金色宝箱） | 黄金の財宝（黄金の宝箱1つ） | 황금 보물 (황금 보물 상자 1개) |

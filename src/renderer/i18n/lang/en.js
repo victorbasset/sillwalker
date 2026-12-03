@@ -2809,5 +2809,6 @@ export default {
   3934: "New legendary power, the “Compass of Wonders”: rare events come one and a half times as often.",
   3935: "“Double wonder!”: a rare event that starts during another makes both last 10 s longer.",
   3936: "No more long waits: with no rare event for 8 minutes, the next victory triggers one.",
-  3937: "Double wonders: {0}"
+  3937: "Double wonders: {0}",
+  3938: "Wonder upon Wonder (10 Double wonders)"
 };

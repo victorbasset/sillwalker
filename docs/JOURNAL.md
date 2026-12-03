@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4029) 93e succès « Prodige sur prodige » (10 Double prodiges, EVENT_COMBOS_10 ; progression x / 10, valeur abîmée comptée 0) : test, icône
+  (achicons s:c_bolt ; les autres régénérées identiques), steam/achievements.md, checklist, README, Pour Victor ; 10 langues. npm test 496, autotest 353/353,
+  lang-overflow all « aucun défilement ni mot coupé ».
 - 2026-12-03 (it. 4028) Robustesse après les it. 4020-4027 : save-fuzz « ok balayage (1288 corruptions) », fuzz « 1200 parties, 0 bloquées ». Jeu inchangé.
 - 2026-12-03 (it. 4027) Statistiques : le nombre de Double prodiges (S.stats.eventCombos, it. 4023) dans la bulle de la ligne « Événements rares »
   (pas de nouvelle ligne : l'onglet ne défile pas) ; vérifié en jeu (« Double prodiges : 3 ») ; max-save le met au pire cas. 10 langues, npm test 495.
