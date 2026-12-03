@@ -2792,5 +2792,7 @@ export default {
   3917: "Zadania: prawie ukończone zadanie (90 %) ma zieloną ramkę.",
   3918: "Statystyki: kliknięcie wartości oznaczonej ☆ otwiera listę osiągnięć.",
   3919: "Zdobyte osiągnięcie sypie złotymi iskrami wokół bohatera.",
-  3920: "Tryb mini: zdobyte osiągnięcia, relikwie, rekordy unicestwienia, ukończone zadania i nowe czary są tam wreszcie świętowane."
+  3920: "Tryb mini: zdobyte osiągnięcia, relikwie, rekordy unicestwienia, ukończone zadania i nowe czary są tam wreszcie świętowane.",
+  3921: "Kolejne trofeum!",
+  3922: "To trafia do mojej kolekcji."
 };

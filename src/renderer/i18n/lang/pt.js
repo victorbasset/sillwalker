@@ -2792,5 +2792,7 @@ export default {
   3917: "Missões: uma missão quase concluída (90 %) tem uma borda verde.",
   3918: "Estatísticas: clicar num valor marcado com ☆ abre a lista de conquistas.",
   3919: "Uma conquista obtida faz saltar faíscas douradas ao redor do herói.",
-  3920: "Modo mini: conquistas obtidas, relíquias, recordes de aniquilação, missões concluídas e novos feitiços finalmente são comemorados ali."
+  3920: "Modo mini: conquistas obtidas, relíquias, recordes de aniquilação, missões concluídas e novos feitiços finalmente são comemorados ali.",
+  3921: "Mais um troféu!",
+  3922: "Esse vai para a minha coleção."
 };

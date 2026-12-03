@@ -2792,5 +2792,7 @@ export default {
   3917: "Quests: a nearly complete quest (90%) has a green border.",
   3918: "Statistics: clicking a value marked ☆ opens the achievement list.",
   3919: "An earned achievement sends golden sparks around the hero.",
-  3920: "Mini mode: earned achievements, relics, annihilation records, completed quests and new spells are finally celebrated there."
+  3920: "Mini mode: earned achievements, relics, annihilation records, completed quests and new spells are finally celebrated there.",
+  3921: "Another trophy!",
+  3922: "That one goes in my collection."
 };

@@ -397,6 +397,7 @@ async function boot() {
         sound.play("level");
         // (it. 3985) une gerbe d'étincelles dorées autour du héros (effets complets seulement ; plafonnées par MAX_SPARKS)
         if (strip.active && strip.juice.full) strip.juice.sparkles(strip.heroX + 14, strip.ground - 30, "#ffd34d", 16);
+        strip.sayAchievement?.(); // (it. 3995) réplique du héros (ordinaire : jamais sur le nom d'un boss)
       }
       // (it. 1000) une trace dans le journal : en mode mini ou en regardant ailleurs, le bandeau passait inaperçu
       if (!resync) for (const n of names) game.log(tx("🏆 Succès : {0}", { 0: n }) + cend());

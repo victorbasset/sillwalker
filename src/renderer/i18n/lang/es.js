@@ -2792,5 +2792,7 @@ export default {
   3917: "Misiones: una misión casi cumplida (90 %) tiene un borde verde.",
   3918: "Estadísticas: un clic en un valor marcado con ☆ abre la lista de logros.",
   3919: "Un logro obtenido hace saltar chispas doradas alrededor del héroe.",
-  3920: "Modo mini: los logros obtenidos, las reliquias, los récords de aniquilación, las misiones cumplidas y los hechizos nuevos por fin se celebran ahí."
+  3920: "Modo mini: los logros obtenidos, las reliquias, los récords de aniquilación, las misiones cumplidas y los hechizos nuevos por fin se celebran ahí.",
+  3921: "¡Otro trofeo!",
+  3922: "Ese va a mi colección."
 };

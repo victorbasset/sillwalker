@@ -3922,5 +3922,7 @@ export const KEYS = [
   "Quêtes : une quête presque accomplie (90 %) a une bordure verte.",
   "Statistiques : un clic sur une valeur marquée ☆ ouvre la liste des succès.",
   "Un succès obtenu fait jaillir des étincelles dorées autour du héros.",
-  "Mode mini : les succès obtenus, les reliques, les records d’anéantissement, les quêtes accomplies et les nouveaux sorts y sont enfin fêtés."
+  "Mode mini : les succès obtenus, les reliques, les records d’anéantissement, les quêtes accomplies et les nouveaux sorts y sont enfin fêtés.",
+  "Encore un trophée !",
+  "Celui-là, il va dans ma collection."
 ];

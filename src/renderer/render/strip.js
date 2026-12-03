@@ -63,6 +63,7 @@ const SPEECH = {
   // (it. 3810) record multiple de 10 : la prime de record (un coffre, it. 3802)
   critChain: [tx("Je suis en feu !"), tx("Personne ne m’arrête !")], // (it. 3822) record de série de critiques (it. 3814)
   critChainEnd: [tx("Belle série ! On remet ça."), tx("La chance tourne… pour l’instant.")], // (it. 3922) longue série brisée (20 ou plus)
+  achievement: [tx("Encore un trophée !"), tx("Celui-là, il va dans ma collection.")], // (it. 3995) succès obtenu
   recordPrize: [tx("Un coffre pour la peine ? Je prends !"), tx("Dix zones de plus, un coffre de plus !")],
   // (it. 1277) un champion vaincu (environ un monstre sur 200) : un moment rare, il le dit
   champion: [tx("Un champion de moins !"), tx("À genoux, champion !")],
@@ -572,7 +573,9 @@ export class StripRenderer {
   /** Retour du joueur après une absence : le héros l'accueille. */
   welcomeBack() { this.say(SPEECH.back); }
   /** (it. 1223) Bénédiction du jour qui commence : la réplique du héros (urgente : passe même après « Te revoilà ! »). */
-  dayLine(mod) { this.say(SPEECH["dm_" + mod], true); } // réplique ordinaire : jamais sur le nom d'un boss
+  dayLine(mod) { this.say(SPEECH["dm_" + mod], true); }
+  /** (it. 3995) Succès obtenu : le héros s'en réjouit (réplique ordinaire). */
+  sayAchievement() { this.say(SPEECH.achievement); } // réplique ordinaire : jamais sur le nom d'un boss
 
   say(list, urgent = false) {
     if (!this.active || this.game.S.settings.fullEffects === false || !list) return;
