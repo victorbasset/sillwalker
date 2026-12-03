@@ -2835,6 +2835,12 @@ export class Game {
     this.changed();
     return true;
   }
+  /** (it. 4037) Minutes au plus avant l'événement garanti (it. 4024) ; null pendant un événement (ou avant la première victoire). */
+  eventPityIn() {
+    const R = this.R;
+    if (R.evLast == null || Object.values(R.events).some((v) => v > 0)) return null;
+    return Math.max(1, Math.ceil((EVENT_PITY.gap - (R.time - R.evLast)) / 60));
+  }
   /** (it. 4024, 4033) Un événement permis et pas déjà en cours, tiré selon les chances de chacun (événement garanti, Héraut). */
   randomEvent() {
     const ok = Object.keys(EVENTS).filter((id) => (!EVENTS[id].req || EVENTS[id].req(this.S)) && !(this.R.events[id] > 0));

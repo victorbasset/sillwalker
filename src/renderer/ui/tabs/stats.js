@@ -173,7 +173,8 @@ export class StatsTab {
         ${line(tx("Plumes du vent"), fmt(st.feathers || 0))}
         ${line(tx("Étoiles filantes attrapées"), fmt(st.stars || 0))}
         <li title="${esc((nextAch(["EVENTS_10", "EVENTS_100"]) ? nextAch(["EVENTS_10", "EVENTS_100"]) + "\n" : "") + Object.values(EVENTS).map((e) => e.name).join(csep())
-          + (+st.eventCombos > 0 ? "\n" + tx("Double prodiges : {0}", { 0: fmt(+st.eventCombos) }) : ""))}"><span>${esc(tx("Événements rares"))}</span><b>${fmt(st.events || 0)}</b></li>
+          + (+st.eventCombos > 0 ? "\n" + tx("Double prodiges : {0}", { 0: fmt(+st.eventCombos) }) : "")
+          + ((pi) => (pi != null ? "\n🌠 " + tx("Événement rare garanti") + colon() + "≤ " + uMin(pi) : ""))(this.game.eventPityIn?.()))}"><span>${esc(tx("Événements rares"))}</span><b>${fmt(st.events || 0)}</b></li>
         ${/* (it. 3664) coffres dorés ; (it. 3732) sur la ligne des coffres (« N · ✦ G », détail au survol) : le panneau débordait d'une ligne au maximum */ ""}
         ${/* (it. 3862) et les primes de record, dans la bulle seulement (« · 🎁 P » visible débordait au maximum : de, pl, ru 1280, es, ru 1920) */ ""}
         ${(() => { const gc = +st.goldenChests > 0 ? Math.floor(+st.goldenChests) : 0, rp = +st.recordPrizes > 0 ? Math.floor(+st.recordPrizes) : 0;

@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4037) Anticipation : échéance de l'événement rare garanti (game.js eventPityIn, minutes au plus, rien pendant un événement) dans la bulle
+  du mode mini et dans celle de « Événements rares » des Statistiques (pas de nouvelle ligne : l'onglet ne défile pas) ; vérifié en jeu (« 🌠 Événement rare
+  garanti : ≤ 7 min » aux deux endroits). 10 langues ; test ; npm test 498, autotest 353/353.
 - 2026-12-03 (it. 4036) stall-check après l'élite Héraut et l'événement garanti : « 120 parties, 0 figées ». Jeu inchangé.
 - 2026-12-03 (it. 4035) « Quoi de neuf » édition 300 : élite Héraut, succès Prodige sur prodige (et le compte dans les Statistiques) ; 10 langues ; devlog 0.1.19
   complété. npm test 497, lang-overflow all « aucun défilement ni mot coupé ».

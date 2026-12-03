@@ -3946,5 +3946,6 @@ export const KEYS = [
   "Un Héraut ! Qu’annonce-t-il ?",
   "Un Héraut… Il porte une surprise !",
   "Nouvelle élite, le « Héraut » : aucun danger de plus, et vaincu, il déclenche un événement rare.",
-  "Nouveau succès, « Prodige sur prodige » : vivre 10 Double prodiges ; leur nombre s’affiche au survol des événements rares dans les Statistiques."
+  "Nouveau succès, « Prodige sur prodige » : vivre 10 Double prodiges ; leur nombre s’affiche au survol des événements rares dans les Statistiques.",
+  "Événement rare garanti"
 ];

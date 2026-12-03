@@ -471,6 +471,8 @@ export class MiniRenderer {
       { const nxt = (Math.floor(Math.max(S.zone, rec) / 10) + 1) * 10; tip.push((nxt % 50 === 0 ? "🎁✨ " : "🎁 ") + tx("Prochaine prime de record") + colon() + tx("zone {0}", { 0: nxt })); }
       // (it. 3887) échéance du coffre doré garanti (comme les Probabilités des Statistiques), dès le premier coffre
       if (+S.stats.chests > 0) { const gi = goldenChestIn(S); tip.push("✦ " + tx("Coffre doré garanti") + colon() + txn(gi, "≤ {n} coffre|≤ {n} coffres", { n: fmt(gi) })); }
+      // (it. 4037) échéance de l'événement rare garanti (it. 4024) : l'anticipation
+      { const pi = this.game.eventPityIn?.(); if (pi != null) tip.push("🌠 " + tx("Événement rare garanti") + colon() + "≤ " + uMin(pi)); }
       // (it. 3955) le succès le plus proche (60 % au moins), recalculé toutes les 5 s au plus
       if (!this._nearAt || Date.now() - this._nearAt > 5000) {
         this._nearAt = Date.now(); this._nearTxt = "";

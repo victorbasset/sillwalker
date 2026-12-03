@@ -1708,6 +1708,15 @@ test("succès Prodige sur prodige (it. 4029) : 10 Double prodiges", () => {
   S.stats.eventCombos = "abîmé"; assert.deepEqual(ACH_PROGRESS.EVENT_COMBOS_10(S), [0, 10]);
 });
 
+test("échéance de l'événement garanti (it. 4037) : minutes au plus, rien pendant un événement", () => {
+  const g = new Game(freshState()); g.S.quests.slots = [];
+  assert.equal(g.eventPityIn(), null, "avant la première victoire");
+  g.R.evLast = 0; g.R.time = 60;
+  assert.equal(g.eventPityIn(), Math.ceil((EVENT_PITY.gap - 60) / 60));
+  g.R.time = EVENT_PITY.gap + 30; assert.equal(g.eventPityIn(), 1, "délai dépassé : 1 min au plus, jamais 0");
+  g.startEvent("goldrain"); assert.equal(g.eventPityIn(), null, "pendant un événement");
+});
+
 test("élite Héraut (it. 4033) : vaincu, il déclenche un événement rare", () => {
   const g = new Game(freshState()); g.S.quests.slots = []; g.openChest = () => {};
   const active = () => Object.keys(g.R.events).filter((k) => g.R.events[k] > 0);
