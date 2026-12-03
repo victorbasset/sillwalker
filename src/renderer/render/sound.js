@@ -541,6 +541,8 @@ export class Sound {
       case "achNear": this.tone(NOTES.E5, 0, 0.18, "sine", 0.1); this.tone(NOTES.A5, 0.12, 0.3, "sine", 0.09); break;
       // (it. 4023) Double prodige : carillon de trois notes, après le son de l'événement qui vient de commencer
       case "evCombo": [NOTES.G5, NOTES.C6, NOTES.E6].forEach((f, i) => this.tone(f, 0.5 + i * 0.09, 0.2, "sine", 0.08)); break;
+      // (it. 4054) arrivée d'un Héraut : sonnerie de trompe (deux brèves, une tenue), triangle plus grave que le carillon du Double prodige
+      case "herald": this.tone(NOTES.C5, 0, 0.09, "triangle", 0.1); this.tone(NOTES.C5, 0.12, 0.09, "triangle", 0.1); this.tone(NOTES.G5, 0.24, 0.42, "triangle", 0.11); break;
       case "chest": this.noise(0, 0.08, 0.2); [NOTES.C5, NOTES.G5, NOTES.C6, NOTES.E6, NOTES.G6].forEach((f, i) => this.tone(f, 0.12 + i * 0.06, 0.16, "square", 0.2)); break;
       case "codex": if (this.throttle(id, 1500)) { this.tone(NOTES.G5, 0, 0.08, "sine", 0.2); this.tone(NOTES.D6, 0.07, 0.14, "sine", 0.2); } break;
       case "ko": this.tone(330, 0, 0.5, "triangle", 0.3, 0.4); break;
@@ -569,6 +571,7 @@ export class Sound {
     // (it. 1734) Poupouce arrive : un miaulement (pas par `on` : sa limite compterait chaque monstre qui apparaît)
     game.on("spawn", (m) => { if (m && m.poupouce && this.enabled && this.ensure()) this.meow(); });
     game.on("spawn", (m) => { if (m && m.shimmer) this.play("shimmer"); }); // (it. 3714)
+    game.on("spawn", (m) => { if (m && m.affix === "herald") this.play("herald"); }); // (it. 4054)
     // (it. 3756) élite recherchée par une quête « Vaincre N élites X » en cours
     game.on("spawn", (m) => { if (isQuestTarget(game.S, m)) this.play("target"); });
     // (it. 3729) annonce du coffre doré garanti : le même tintement doré, avec la seconde bannière (0,9 s après le coffre)

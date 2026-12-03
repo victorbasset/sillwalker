@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4054) Son « herald » à l'arrivée d'un Héraut : sonnerie de trompe (deux brèves en do, une tenue en sol, triangle), plus grave que le carillon du
+  Double prodige ; ajouté au rendu de l'autotest (« tous les sons… sans erreur, NaN ni saturation »). npm test 498, autotest 353/353.
 - 2026-12-03 (it. 4053) --crawl sur une copie de dev-data après les retouches de la soirée (Bestiaire, Statistiques, mode mini) : « CRAWL-FINI 539 clics en
   18 s », aucune erreur ni avertissement. Jeu inchangé.
 - 2026-12-03 (it. 4052) Quête « Franchir N paliers du Bestiaire » (2 sur 4 non finies à l'it. 4043) : quest-pace 12 h × 6 graines : 7 sur 8 accomplies, 21 min en
