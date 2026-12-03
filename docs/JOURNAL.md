@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3982) Statistiques : une ligne ☆ (succès à 90 %) mène d'un clic à la liste des succès (st-sec, role button, tabindex, curseur main) ;
+  vu : clic sur « Potions bues 48 » → onglet Succès, « Dix héros libérés (9 / 10) » en tête. npm test 492, autotest 353/353 (accessibilité comprise).
 - 2026-12-03 (it. 3981) REVUE GÉNÉRALE : 12 h guerrier 62, moine 66, prêtresse 64 ; perf bande 19,5 %, panneau 19,6 %, mini 5,7 %, icône 0,5 % ; captures
   sans erreur ni avertissement ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3980) Autotest : le contrôle des quêtes (it. 927) vérifie aussi la bordure « presque accomplie » (quête d'or portée à 94 % : « 2 0 1 », une seule

@@ -83,6 +83,8 @@ export class StatsTab {
     // (it. 978) toute valeur texte à « · » passe par segs() (« Sorts lancés » avait été oublié : chevauchement en russe)
     // (it. 3933) une ligne liée à des succès chiffrés : sa bulle donne le prochain à obtenir et où l'on en est (objectif en vue)
     let earned0 = null, nearLine = false; // calculé une fois par rendu, au premier besoin
+    // (it. 3982) une ligne ☆ (succès à 90 %) mène d'un clic à la liste des succès (où les plus proches sont en tête, it. 3963)
+    const NEAR_ATTRS = ` class="statnear" data-action="st-sec" data-to="ach" role="button" tabindex="0"`;
     const nextAch = (ids) => {
       for (const id of ids || []) {
         if ((earned0 ||= earnedAchievements(S)).has(id) || !ACH_PROGRESS[id]) continue;
@@ -97,7 +99,7 @@ export class StatsTab {
       return "";
     };
     const line = (label, value, ach) => { nearLine = false; const tip = nextAch(ach);
-      return `<li${tip ? ` title="${esc(tip)}"` : ""}${nearLine ? ` class="statnear"` : ""}><span>${esc(label)}</span><b>${typeof value === "string" && value.includes(" · ") && !value.includes("<") ? segs(value) : value}</b></li>`; };
+      return `<li${tip ? ` title="${esc(tip)}"` : ""}${nearLine ? NEAR_ATTRS : ""}><span>${esc(label)}</span><b>${typeof value === "string" && value.includes(" · ") && !value.includes("<") ? segs(value) : value}</b></li>`; };
     // (it. 893) taux du jour quand il diffère de la base (bénédiction du jour, Appât des champions) : « 6 % · aujourd'hui 18 % »
     const dm = activeDayMod(S), today = (base, mul) => (mul !== 1 ? " · " + tx("aujourd’hui {0}", { 0: pct(base * mul) }) : "");
     const eliteMul = (dm?.elite || 1) * (1 + (this.game.stats().elites || 0) / 100);
@@ -151,7 +153,7 @@ export class StatsTab {
           const ctip = tx("Meilleure série de critiques d’affilée") + colon() + fmt(cc) + (nx ? "\n" + tx("Prochain succès : {0}", { 0: nx.name }) : "");
           // (it. 3960) succès de série à 90 % : la valeur ressort, comme les autres lignes (it. 3959)
           const cnear = nx && cc >= (nx.id === "CRIT_CHAIN_20" ? 18 : 45);
-          return cc >= 3 ? `<li title="${esc(ctip)}"${cnear ? ` class="statnear"` : ""}><span>${esc(tx("Coups critiques"))}</span><b>${fmt(+st.crits || 0)} · ⚡×${fmt(cc)}</b></li>` : line(tx("Coups critiques"), fmt(+st.crits || 0), ["CRITS_10000"]); })()}
+          return cc >= 3 ? `<li title="${esc(ctip)}"${cnear ? NEAR_ATTRS : ""}><span>${esc(tx("Coups critiques"))}</span><b>${fmt(+st.crits || 0)} · ⚡×${fmt(cc)}</b></li>` : line(tx("Coups critiques"), fmt(+st.crits || 0), ["CRITS_10000"]); })()}
         ${line(tx("Sorts lancés"), segs(fmt(+st.spells || 0) + (+st.bestSpell > 0 ? ` · ${tx("record {0}", { 0: fmtShort(+st.bestSpell) })}` : "")), ["SPELLS_1000"])}
       </ul></article>
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("ws_gold", 3)}" alt="">${tx("Richesse et butin")}</span></h2><ul class="lines">
