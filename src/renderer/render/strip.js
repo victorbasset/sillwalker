@@ -1810,6 +1810,9 @@ export class StripRenderer {
     // (it. 3554) Déferlement de 10 zones ou plus en cours : halo bleu derrière le héros (dégradé radial, pas de filtre ; les autres halos l'emportent)
     const surging = (R.surge || 0) >= 10 && !!surgeHud(R, surgeGap(game.stats().surge));
     if (this.hero.el.classList.contains("surging") !== surging) { this.hero.el.classList.toggle("surging", surging); mark("surge"); }
+    // (it. 3872) série de critiques de 10 ou plus en combat : halo doré (dégradé radial, classe changée seulement au franchissement)
+    const streak = R.mode === "fight" && (R.critChain || 0) >= 10 && S.settings.fullEffects !== false;
+    if (this.hero.el.classList.contains("critstreak") !== streak) { this.hero.el.classList.toggle("critstreak", streak); mark("critstreak"); }
     if (this.pet) {
       const pf = this.pet.frames[0], moving = R.mode === "walk";
       this.pet.show(Math.floor(R.time * (moving ? 5 : 2)) % 2);

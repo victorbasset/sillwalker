@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3872) Bande : halo doré derrière le héros pendant une série de critiques de 10 ou plus en combat (.actor.critstreak, dégradé radial comme
+  le déferlement, qui l'emporte ; classe changée au franchissement seulement ; pas avec « Effets complets » coupés). Capture 1280 px (série forcée à 12).
+  perf:linux semaine : bande 25,2 % (24,9 à l'it. 3841), panneau 26,1, mini 6,9 : pas de surcoût mesurable. npm test 490, autotest 352/352.
 - 2026-12-03 (it. 3871) REVUE GÉNÉRALE : texte affiché en japonais dans l'état maximal (max-save, avec la quête de série ; 27 733 lignes, bulles comprises) :
   mots latins = abréviations d'usage (HP, Lv, pt), suffixes des grands nombres (Qa, Qi, Sxd, Dd), noms propres et touches ; la quête s'affiche
   « クリティカルを60回連続で出す ». Jeu inchangé.

@@ -503,6 +503,8 @@ button.primary { background: var(--accent); color: var(--panel); border-color: v
 .star { pointer-events: auto; width: 26px; height: 26px; padding: 0; border: 0; background: none; box-shadow: none; cursor: pointer; }
 .star i { position: absolute; left: 7px; top: 7px; width: 12px; height: 12px; background: #fff6c8; box-shadow: 0 0 0 2px #ffd34d, 0 0 14px 6px rgba(255, 246, 200, .8), 22px -10px 0 -3px rgba(255, 246, 200, .6), 40px -18px 0 -4px rgba(255, 246, 200, .35); transform: rotate(45deg); }
 /* (it. 3554) Déferlement en cours (10 zones ou plus) : placé avant les autres halos, qui l'emportent */
+/* (it. 3872) série de critiques de 10 ou plus : halo doré (avant .surging, qui l'emporte s'ils coïncident) */
+.actor.critstreak { background: radial-gradient(farthest-side, color-mix(in srgb, #ffe066 40%, transparent) 55%, transparent); }
 .actor.surging { background: radial-gradient(farthest-side, color-mix(in srgb, #7fd8ff 45%, transparent) 55%, transparent); }
 .actor.frenzy { background: radial-gradient(farthest-side, color-mix(in srgb, #ff4a4a 50%, transparent) 55%, transparent); }
 .actor.hawkeye { background: radial-gradient(farthest-side, color-mix(in srgb, #ff9f43 50%, transparent) 55%, transparent); }
