@@ -2768,5 +2768,8 @@ export default {
   3893: "🎁 przy numerze strefy: każdy nowy rekord strefy będący wielokrotnością 10 daje ci skrzynię ze skarbem; 🎁✨: złota skrzynia (strefy 50, 100…)!",
   3894: "Podczas serii 10 lub więcej trafień krytycznych bohatera otacza złota poświata.",
   3895: "Gdy długa seria trafień krytycznych się urywa, jej długość pojawia się nad bohaterem (⚡×23).",
-  3896: "Wskazówka dotycząca numeru strefy wyjaśnia też 🎁✨, złotą skrzynię wielkich progów."
+  3896: "Wskazówka dotycząca numeru strefy wyjaśnia też 🎁✨, złotą skrzynię wielkich progów.",
+  3897: "„Kamień milowy” (strefa 50, 100…) pokazuje teraz 🎁✨: ta premia za rekord to złota skrzynia.",
+  3898: "Rekord serii trafień krytycznych płoszy potwory czekające na swoją kolej.",
+  3899: "Tryb mini: dymek podpowiedzi pokazuje też, kiedy wypada gwarantowana złota skrzynia."
 };

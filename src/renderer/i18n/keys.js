@@ -3898,5 +3898,8 @@ export const KEYS = [
   "🎁 dans la pastille de zone : chaque nouveau record de zone multiple de 10 t’offre un coffre au trésor ; 🎁✨ : un coffre doré (zones 50, 100…) !",
   "Pendant une série de 10 critiques ou plus, un halo doré entoure le héros.",
   "Quand une longue série de critiques se brise, son total s’affiche au-dessus du héros (⚡×23).",
-  "L’astuce de la pastille de zone explique aussi 🎁✨, le coffre doré des grands paliers."
+  "L’astuce de la pastille de zone explique aussi 🎁✨, le coffre doré des grands paliers.",
+  "« Cap franchi » (zone 50, 100…) rappelle d’un 🎁✨ que la prime de record est un coffre doré.",
+  "Un record de série de critiques fait sursauter les monstres qui attendent leur tour.",
+  "Mode mini : la bulle d’aide donne aussi l’échéance du coffre doré garanti."
 ];

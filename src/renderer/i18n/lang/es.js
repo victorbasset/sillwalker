@@ -2768,5 +2768,8 @@ export default {
   3893: "🎁 en la insignia de zona: cada nuevo récord de zona múltiplo de 10 te da un cofre del tesoro; 🎁✨: un cofre dorado (zonas 50, 100…).",
   3894: "Durante una racha de 10 críticos o más, un halo dorado rodea al héroe.",
   3895: "Cuando una racha larga de críticos se rompe, su total aparece sobre el héroe (⚡×23).",
-  3896: "El consejo de la insignia de zona también explica 🎁✨, el cofre dorado de los grandes hitos."
+  3896: "El consejo de la insignia de zona también explica 🎁✨, el cofre dorado de los grandes hitos.",
+  3897: "«Hito alcanzado» (zona 50, 100…) muestra ahora un 🎁✨: esa prima de récord es un cofre dorado.",
+  3898: "Un récord de racha de críticos sobresalta a los monstruos que esperan su turno.",
+  3899: "Modo mini: la ayuda también indica cuándo llega el cofre dorado garantizado."
 };

@@ -2768,5 +2768,8 @@ export default {
   3893: "🎁 in the zone badge: every new zone record that is a multiple of 10 gives you a treasure chest; 🎁✨: a golden chest (zones 50, 100…)!",
   3894: "During a streak of 10 or more crits, a golden halo surrounds the hero.",
   3895: "When a long critical streak breaks, its total appears above the hero (⚡×23).",
-  3896: "The zone badge tip now also explains 🎁✨, the golden chest of major milestones."
+  3896: "The zone badge tip now also explains 🎁✨, the golden chest of major milestones.",
+  3897: "“Milestone reached” (zone 50, 100…) now shows a 🎁✨: that record bonus is a golden chest.",
+  3898: "A critical streak record startles the monsters waiting their turn.",
+  3899: "Mini mode: the tooltip also shows when the guaranteed golden chest is due."
 };
