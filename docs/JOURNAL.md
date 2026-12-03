@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4017) Sortie 0.1.18 : itch-push.sh --dry-run sur v0.1.18 réussi (trois constructions, Mac signée, AppImage essayée 30 s : 1 monstre vaincu). Envoi vers 19 h 30.
 - 2026-12-03 (it. 4015-4016) Sortie 0.1.18 : notes branchées (release-wire-0118.py), npm test 492, autotest 353/353 (164 s, aucun avertissement), lang-overflow
   10 langues « aucun défilement ni mot coupé » ; devlog sans « BROUILLON », texte 10 langues (9 nouveautés), étiquette v0.1.18.
 - 2026-12-03 (it. 4014) Gel : butler connecté, canaux windows / linux / mac en 0.1.17 (prêts pour la 0.1.18) ; session web itch.io présente. Jeu inchangé.
