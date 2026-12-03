@@ -1349,7 +1349,7 @@ export class StripRenderer {
         const af = ELITE_AFFIXES[line[k].affix];
         // (it. 947) ✦ : sorte jamais vaincue (elle compte pour la collection du Bestiaire et le succès « Tueur d'élites »)
         const fresh = af && !((this.game.S.stats && this.game.S.stats.affixesSeen) || {})[line[k].affix] ? " ✦" : "";
-        if (line[k].champion) { const tag = el("div", "affix champ", a.el); tag.textContent = (af ? upFirst(tx("Champion {0}", { 0: af.name.toLowerCase() })) : tx("Champion")) + fresh + (wantChamp || preyAffixes.has(line[k].affix) || huntTypes.has(line[k].type) ? " ◆" : ""); }
+        if (line[k].champion) { const tag = el("div", "affix champ", a.el); tag.textContent = (af ? (line[k].affix === "herald" ? tx("Champion héraut") /* (it. 4069) un nom, pas un adjectif : « Herolder Champion » en allemand */ : upFirst(tx("Champion {0}", { 0: af.name.toLowerCase() }))) : tx("Champion")) + fresh + (wantChamp || preyAffixes.has(line[k].affix) || huntTypes.has(line[k].type) ? " ◆" : ""); }
         else if (af) { const tag = el("div", "affix", a.el); tag.textContent = (line[k].affix === "lavish" ? "💰 " : line[k].affix === "herald" ? "✨ " : "") /* (it. 3529) Prodigue : une promesse de butin ; (it. 4034) Héraut : une surprise */ + af.name + fresh + (preyAffixes.has(line[k].affix) || huntTypes.has(line[k].type) ? " ◆" : ""); tag.style.color = af.color; }
       }
       if (!boss && line[k].goblin) a.el.classList.add("goblin");

@@ -2829,5 +2829,6 @@ export default {
   3954: "New set, the “Fanfare of Wonders”: much more frequent rare events, gold, then experience.",
   3955: "The Herald is announced by a banner, visible even on small screens.",
   3956: "Two events at once: the zone badge shows it (“Rain of Gold 38 s +1”).",
-  3957: "Never more than {0} min without a rare event: the countdown shows when hovering “Rare events” in Statistics."
+  3957: "Never more than {0} min without a rare event: the countdown shows when hovering “Rare events” in Statistics.",
+  3958: "Herald champion"
 };

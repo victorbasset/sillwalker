@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4069) Étiquette du champion Héraut : le gabarit « Champion {0} » attend un adjectif (de « {0}er Champion » → « Herolder Champion », pl et ru bancals) ;
+  clé propre « Champion héraut » (de « Herold-Champion », ru « Чемпион-глашатай »…), vérifiée en jeu en allemand. 10 langues ; npm test 499, autotest 353/353.
+  À retenir : une nouvelle élite au nom de NOM (pas d'adjectif) demande la même chose.
 - 2026-12-04 (it. 4068) Tableau des 20 héros après les nouveautés des événements (12 h, graines 7/3/11) : moyenne 65,8 (65,7 à l'it. 4008), écart 9,0 (prêtresse 62,0
   → gladiateur 71,0, +5,2). Gladiateur sur 7 graines (+ 21/31/41/51 : 65, 74, 65, 65) : 68,9, +3,1, dans la tolérance (paliers 65 / 74). Jeu inchangé.
 - 2026-12-04 (it. 4067) Astuce « eventPity » proposée sur dev-data (13 événements vécus), en file après achnear, skillpath, recordPrize, critChain et mapPrize

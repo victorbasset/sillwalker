@@ -2829,5 +2829,6 @@ export default {
   3954: "Nuevo conjunto, la «Fanfarria de las maravillas»: eventos raros mucho más frecuentes, oro y luego experiencia.",
   3955: "El Heraldo se anuncia con un cartel, visible incluso en pantallas pequeñas.",
   3956: "Dos eventos a la vez: la insignia de la zona lo muestra («Lluvia de oro 38 s +1»).",
-  3957: "Nunca más de {0} min sin evento raro: la cuenta atrás aparece al pasar el ratón por «Eventos raros» en Estadísticas."
+  3957: "Nunca más de {0} min sin evento raro: la cuenta atrás aparece al pasar el ratón por «Eventos raros» en Estadísticas.",
+  3958: "Campeón heraldo"
 };
