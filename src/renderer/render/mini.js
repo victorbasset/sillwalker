@@ -7,7 +7,7 @@ import { t as tx, txn, fsp, colon, csep, wsp } from "../i18n/index.js";
 import { itemName } from "../i18n/data.js";
 import { todoLabel } from "../ui/todo.js";
 import { SETS } from "../game/sets.js";
-import { EVENTS, surgeHud, surgeGap } from "../game/events.js";
+import { EVENTS, surgeHud, surgeGap, goldenChestIn } from "../game/events.js";
 import { PIXEL as P } from "./art.js";
 import { majorBoss, ECHO_OUTLINE } from "../game/relics.js";
 import { buildSpriteSet, buildHeroSprites, outlinedFrames, glowFrames, isDarkSprite } from "./sprites.js";
@@ -459,6 +459,8 @@ export class MiniRenderer {
       if (S.zone < rec) tip.push(tx("Meilleure zone (toutes courses)") + colon() + rec);
       // (it. 3859) prochaine prime de record (it. 3802 ; doré aux grands paliers, it. 3839), comme la pastille de la bande
       { const nxt = (Math.floor(Math.max(S.zone, rec) / 10) + 1) * 10; tip.push((nxt % 50 === 0 ? "🎁✨ " : "🎁 ") + tx("Prochaine prime de record") + colon() + tx("zone {0}", { 0: nxt })); }
+      // (it. 3887) échéance du coffre doré garanti (comme les Probabilités des Statistiques), dès le premier coffre
+      if (+S.stats.chests > 0) { const gi = goldenChestIn(S); tip.push("✦ " + tx("Coffre doré garanti") + colon() + txn(gi, "≤ {n} coffre|≤ {n} coffres", { n: fmt(gi) })); }
       // (it. 1573) la fine barre violette du bas : l'expérience vers le niveau suivant
       tip.push(tx("Expérience") + colon() + Math.min(99, Math.floor((100 * S.xp) / xpNeed(S.lvl))) + unit("%"));
       const dm = activeDayMod(S); // (it. 1234) la bénédiction du jour, lisible aussi depuis le mode mini
