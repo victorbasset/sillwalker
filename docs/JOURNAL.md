@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3939) Devlog 0.1.18 relu (titre, tags, langues : à jour). Bannières « Cap franchi » et coffre doré simultanées aux zones 50, 100… : déjà rangées
+  sur des lignes distinctes (juice.js banner, slots ; une grande fait descendre les autres). Jeu inchangé.
 - 2026-12-03 (it. 3938) « Quoi de neuf » 291 (🎁 de la prochaine prime sur la Carte), 10 langues ; devlog. lang-overflow all : aucun défaut ; npm test 492,
   autotest 353/353.
 - 2026-12-03 (it. 3937) Carte : la bulle de la zone de la prochaine prime ajoute « 🎁 Prochaine prime de record » (clé existante) ; vu en japonais
