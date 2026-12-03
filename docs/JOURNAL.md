@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4012) Gel des nouveautés (16 h 30) ; état de départ de la sortie vérifié : dépôt propre, pas encore de v0.1.18, paquet 0.1.17, dernière édition 298,
+  devlog encore « BROUILLON » (à retirer ce soir), liste de version, script de branchement, accroches et couverture présents. Boucle ralentie (25 min) jusqu'à 18 h 30.
 - 2026-12-03 (it. 4011) REVUE GÉNÉRALE : 12 h (graine 7) gardien des étoiles 74, lancier 71, artificier 65 (déjà notés : réglage après la sortie) ; perf bande 19,4 %,
   panneau 18,8 %, mini 5,6 %, icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-03 (it. 4010) balance.mjs 12 h, 0.1.18 contre v0.1.17 (10 héros) : 64,4 contre 63,9, écart +0,5 zone (bruit : ±1,5) : primes de record, séries et Lame en
