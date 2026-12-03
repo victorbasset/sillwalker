@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4041) REVUE GÉNÉRALE (après le Héraut et l'événement garanti) : 12 h (graine 7) samouraï 71, barde 65, chaman 65 ; perf bande 19,2 %,
+  panneau 18,9 %, mini 5,9 %, icône 0,4 % ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-03 (it. 4040) CLAUDE.md : hud-probe-events.js (sonde de la rangée avec événements forcés, it. 4038) et le piège `Object.keys` sur les tableaux de
   données des scripts de test (it. 4021). Jeu inchangé.
 - 2026-12-03 (it. 4039) Nombres à 1280 px pendant une Frénésie (P2 de l'it. 4038) : hud-probe-events, 5 mesures sur la semaine, 4 à 0 et 1 petit nombre à 3-4 px
