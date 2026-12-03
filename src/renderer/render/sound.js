@@ -94,6 +94,9 @@ export class Sound {
   }
 
   tone(freq, start, dur, type = "square", gain = 0.5, slide = 0) {
+    // (it. 3974) au-delà de 18 kHz : inaudible, et au-delà de la moitié de la fréquence d'échantillonnage le navigateur la ramène à la limite
+    // (avertissement à l'autotest) ; le partiel ×5,4 de la plus haute pièce d'une longue série de victoires y montait (2 637 × 2 × 5,4 ≈ 28 kHz)
+    if (!(freq > 0) || freq > 18000) return;
     const ctx = this.ctx, t = ctx.currentTime + start;
     const o = ctx.createOscillator(), g = ctx.createGain();
     o.type = type;

@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3974) Son : avertissement de l'autotest « Oscillator.frequency … 23918.1 outside nominal range » : le partiel ×5,4 de la plus haute pièce
+  d'une longue série de victoires (coin, semis 12 : 2 637 × 2 × 5,4 ≈ 28 kHz) dépassait la moitié de la fréquence d'échantillonnage. tone() ignore désormais
+  toute note au-delà de 18 kHz (inaudible ; aucun appelant n'utilise sa valeur de retour). Autotest : avertissement disparu ; npm test 492, 353/353.
 - 2026-12-03 (it. 3973) Gardien des étoiles : l'enquête était déjà faite (it. 3840, même résultat 69,1 ; cause : la prime de record et le mur de la zone 74) ;
   l'idée en double fusionnée avec celle d'hier. Leçon : chercher dans le journal avant de mesurer. Jeu inchangé.
 - 2026-12-03 (it. 3972) Gardien des étoiles mesuré sur 7 graines (12 h) : 69,1 de moyenne, +3,3 sur les autres héros ; noté en P2 pour après la sortie
