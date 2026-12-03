@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4051) REVUE GÉNÉRALE : 12 h (graine 7) guerrier 65, rôdeur 62, assassin 67 ; perf bande 19,7 %, panneau 19,4 %, mini 5,6 %, icône 0,5 % ;
+  captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-03 (it. 4050) « Quoi de neuf » édition 301 : annonce du Héraut, échéance de l'événement garanti, règles au survol du Bestiaire ; 10 langues ; devlog
   0.1.19 à jour. npm test 498, lang-overflow all « aucun défilement ni mot coupé ».
 - 2026-12-03 (it. 4049) Bestiaire > Événements rares : l'événement garanti et le Double prodige expliqués au survol du titre (durées tirées de EVENT_PITY et
