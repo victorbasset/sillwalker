@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4043) quest-pace 12 h × 3 graines après les nouveautés des événements : « event » 8 tirées, 8 accomplies, 5 min en moyenne (la plus rapide) ;
+  kill 11, loot 7, boss 8 min… ; « spend » 0 / 3 (682 min) : le joueur simulé n'achète rien (même angle mort que forge et expedition, noté dans CLAUDE.md) ;
+  « zone » 281 min (pas d'ascension dans quest-pace). Jeu inchangé.
 - 2026-12-03 (it. 4042) Sondes après les textes de la soirée, 1280 px : clip-probe russe sur la partie d'une semaine « CPROBE 0 », info-probe polonais sur dev-data
   « IPROBE 0 ». Jeu inchangé.
 - 2026-12-03 (it. 4041) REVUE GÉNÉRALE (après le Héraut et l'événement garanti) : 12 h (graine 7) samouraï 71, barde 65, chaman 65 ; perf bande 19,2 %,
