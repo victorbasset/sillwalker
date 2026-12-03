@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3955) Mode mini : la bulle d'aide donne aussi le succès le plus proche (60 % au moins), « ☆ Prochain succès : Alchimiste (50 potions bues)
+  (48 / 50) », recalculé toutes les 5 s au plus. npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3954) Texte affiché en japonais, état maximal (bulles comprises, après les ajouts du jour) : seuls des mots latins attendus (HP, Lv, pt, suffixes
   des grands nombres, touches, noms propres, noms des langues). Jeu inchangé.
 - 2026-12-03 (it. 3953) Astuce « mapPrize » : le 🎁 de la Carte expliqué une fois (onglet Carte ouvert, record 10 à 199 ; clic : la Carte), 10 langues.

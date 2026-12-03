@@ -16,6 +16,7 @@ import { fmt, fmtFull, fmtShort, uS, uMin, durText, listJoin, unit, fmtRound } f
 import { SHIMMER_BONUS } from "../game/bestiary.js";
 import { CONSUMABLES } from "../game/shop.js";
 import { xpNeed } from "../game/rules.js";
+import { nearAchievements, ACHIEVEMENTS, ACH_PROGRESS } from "../game/achievements.js";
 import { nextUnlock, unlockAvailable, recordZone } from "../game/unlocks.js";
 import { SPELL_INDEX } from "../game/spells.js";
 import { spellIconURL, relicIconURL } from "./shopart.js";
@@ -461,6 +462,15 @@ export class MiniRenderer {
       { const nxt = (Math.floor(Math.max(S.zone, rec) / 10) + 1) * 10; tip.push((nxt % 50 === 0 ? "🎁✨ " : "🎁 ") + tx("Prochaine prime de record") + colon() + tx("zone {0}", { 0: nxt })); }
       // (it. 3887) échéance du coffre doré garanti (comme les Probabilités des Statistiques), dès le premier coffre
       if (+S.stats.chests > 0) { const gi = goldenChestIn(S); tip.push("✦ " + tx("Coffre doré garanti") + colon() + txn(gi, "≤ {n} coffre|≤ {n} coffres", { n: fmt(gi) })); }
+      // (it. 3955) le succès le plus proche (60 % au moins), recalculé toutes les 5 s au plus
+      if (!this._nearAt || Date.now() - this._nearAt > 5000) {
+        this._nearAt = Date.now(); this._nearTxt = "";
+        try {
+          const n = nearAchievements(S, 0.6)[0], a = n && ACHIEVEMENTS.find((x) => x.id === n[0]), p = a && ACH_PROGRESS[a.id](S);
+          if (a && Array.isArray(p)) this._nearTxt = "☆ " + tx("Prochain succès : {0}", { 0: a.name }) + ` (${fmt(p[0])} / ${fmt(p[1])})`;
+        } catch { this._nearTxt = ""; }
+      }
+      if (this._nearTxt) tip.push(this._nearTxt);
       // (it. 1573) la fine barre violette du bas : l'expérience vers le niveau suivant
       tip.push(tx("Expérience") + colon() + Math.min(99, Math.floor((100 * S.xp) / xpNeed(S.lvl))) + unit("%"));
       const dm = activeDayMod(S); // (it. 1234) la bénédiction du jour, lisible aussi depuis le mode mini
