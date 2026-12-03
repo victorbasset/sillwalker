@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3885) « Quoi de neuf » 286 (halo doré ; total d'une série qui se brise ; astuce du 🎁✨), 10 langues ; devlog. lang-overflow all : aucun
+  défaut ; npm test 490, autotest 353/353.
 - 2026-12-03 (it. 3884) Fin d'une série de 15 critiques ou plus : son total « ⚡×23 » flotte au-dessus du héros (événement critChainEnd, or pâle ; pas avec
   « Effets complets » coupés). Test (14 : rien ; 16 : annoncée). hud-probe sur la semaine à 1280 px avec 10 fins de série forcées : « HPROBE 0 / 246 ».
   npm test 490, autotest 353/353.

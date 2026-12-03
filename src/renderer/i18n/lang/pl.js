@@ -2765,5 +2765,8 @@ export default {
   3890: "Rekord serii trafień krytycznych ma teraz własny dźwięk.",
   3891: "Tryb mini: dymek podpowiedzi podaje następną premię za rekord.",
   3892: "Statystyki: liczba zdobytych premii za rekord pojawia się po najechaniu na wiersz skrzyń.",
-  3893: "🎁 przy numerze strefy: każdy nowy rekord strefy będący wielokrotnością 10 daje ci skrzynię ze skarbem; 🎁✨: złota skrzynia (strefy 50, 100…)!"
+  3893: "🎁 przy numerze strefy: każdy nowy rekord strefy będący wielokrotnością 10 daje ci skrzynię ze skarbem; 🎁✨: złota skrzynia (strefy 50, 100…)!",
+  3894: "Podczas serii 10 lub więcej trafień krytycznych bohatera otacza złota poświata.",
+  3895: "Gdy długa seria trafień krytycznych się urywa, jej długość pojawia się nad bohaterem (⚡×23).",
+  3896: "Wskazówka dotycząca numeru strefy wyjaśnia też 🎁✨, złotą skrzynię wielkich progów."
 };

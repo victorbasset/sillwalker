@@ -2765,5 +2765,8 @@ export default {
   3890: "Un récord de racha de críticos tiene ahora su propio sonido.",
   3891: "Modo mini: la ayuda indica la próxima prima de récord.",
   3892: "Estadísticas: el número de primas de récord obtenidas aparece al pasar el ratón por la línea de cofres.",
-  3893: "🎁 en la insignia de zona: cada nuevo récord de zona múltiplo de 10 te da un cofre del tesoro; 🎁✨: un cofre dorado (zonas 50, 100…)."
+  3893: "🎁 en la insignia de zona: cada nuevo récord de zona múltiplo de 10 te da un cofre del tesoro; 🎁✨: un cofre dorado (zonas 50, 100…).",
+  3894: "Durante una racha de 10 críticos o más, un halo dorado rodea al héroe.",
+  3895: "Cuando una racha larga de críticos se rompe, su total aparece sobre el héroe (⚡×23).",
+  3896: "El consejo de la insignia de zona también explica 🎁✨, el cofre dorado de los grandes hitos."
 };

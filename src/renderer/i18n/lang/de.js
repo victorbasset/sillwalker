@@ -2765,5 +2765,8 @@ export default {
   3890: "Ein Kritserien-Rekord hat jetzt einen eigenen Klang.",
   3891: "Mini-Modus: Der Tooltip nennt die nächste Rekordprämie.",
   3892: "Statistik: Die Zahl der gewonnenen Rekordprämien erscheint beim Überfahren der Truhenzeile.",
-  3893: "🎁 im Zonenschild: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, schenkt dir eine Schatztruhe; 🎁✨: eine goldene Truhe (Zonen 50, 100…)!"
+  3893: "🎁 im Zonenschild: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, schenkt dir eine Schatztruhe; 🎁✨: eine goldene Truhe (Zonen 50, 100…)!",
+  3894: "Während einer Serie von 10 oder mehr Krits umgibt den Helden ein goldener Schein.",
+  3895: "Reißt eine lange Kritserie ab, erscheint ihre Länge über dem Helden (⚡×23).",
+  3896: "Der Tipp zum Zonenschild erklärt jetzt auch 🎁✨, die goldene Truhe der großen Meilensteine."
 };

@@ -2765,5 +2765,8 @@ export default {
   3890: "Um recorde de sequência de críticos agora tem seu próprio som.",
   3891: "Modo mini: a dica mostra o próximo prêmio de recorde.",
   3892: "Estatísticas: o número de prêmios de recorde ganhos aparece ao passar o mouse sobre a linha dos baús.",
-  3893: "🎁 no selo da zona: cada novo recorde de zona múltiplo de 10 te dá um baú do tesouro; 🎁✨: um baú dourado (zonas 50, 100…)!"
+  3893: "🎁 no selo da zona: cada novo recorde de zona múltiplo de 10 te dá um baú do tesouro; 🎁✨: um baú dourado (zonas 50, 100…)!",
+  3894: "Durante uma sequência de 10 críticos ou mais, um halo dourado envolve o herói.",
+  3895: "Quando uma longa sequência de críticos se quebra, o total aparece acima do herói (⚡×23).",
+  3896: "A dica do selo da zona também explica 🎁✨, o baú dourado dos grandes marcos."
 };

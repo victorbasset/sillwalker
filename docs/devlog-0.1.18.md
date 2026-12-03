@@ -27,6 +27,7 @@ et relire titre et tags le jour même (it. 3649).
 - 283·0 pouvoir légendaire Lame en cascade (35e) ; 283·1 compte de la série sur les nombres des coups (⚡7, ⚡8…).
 - 284·0 prime de record dorée aux grands paliers (zone 50, 100…), annoncée par « 🎁✨ ».
 - 285·0 son du record de série ; 285·1 prochaine prime dans la bulle du mode mini ; 285·2 primes de record comptées (bulle des coffres).
+- 286·0 halo doré des longues séries ; 286·1 total d'une série qui se brise ; 286·2 astuce du 🎁✨.
 
 Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).
