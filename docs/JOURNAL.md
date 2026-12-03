@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4061) REVUE GÉNÉRALE : 12 h (graine 7) paladin 62, moine 65, gladiateur 74 (une graine : paliers 62 / 74 connus) ; perf bande 19,6 %, panneau 19,0 %,
+  mini 5,7 %, icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-03 (it. 4060) Nombres sur la rangée à 1280 px pendant un événement (P3 des it. 4038-4039) : cause trouvée. Au début d'un événement, la pastille de
   gauche s'élargit (son nom, « +1 » de l'it. 4059) et les nombres déjà en vol dessous n'étaient pas redescendus : reclampFloats (it. 3212) n'était appelé que
   quand les barres de vie changeaient ; appelé aussi quand hudLRight grandit (strip.js drawHudLeft). hud-probe-events, semaine à 1280 px : 6 mesures sur 6 à
