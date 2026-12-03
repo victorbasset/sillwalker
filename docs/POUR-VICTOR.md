@@ -22,6 +22,10 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   au-delà du record, le compte prend une étincelle « ⚡38✦ » (it. 3920) ; le héros commente une longue série brisée (it. 3922) ; 92e succès,
   Tempête critique (50 d'affilée, CRIT_CHAIN_50, it. 3907). Sortie répétée dans un worktree (it. 3909-3910) : la liste de version, trop courte
   pour le test (5 au lieu de 6 au moins), est passée à 7 nouveautés ; branchement par scripts/release-wire-0118.py.
+- Fin de matinée du 3 décembre, « objectifs en vue » : au survol de 21 lignes des Statistiques, le prochain succès et la progression (it. 3932-3940) ;
+  sur la Carte, « 🎁 60 » marque la zone de la prochaine prime de record (it. 3936-3937) ; un succès chiffré à 90 % est annoncé une fois, sur la bande
+  ou en mode mini (« ☆ Succès à portée », it. 3942-3947). Liste de version : 8 nouveautés (it. 3946). Performance de la partie d'une semaine
+  inchangée (it. 3948).
 - Sortie préparée d'avance : couverture (steam/itch/cover-0.1.18.png), accroches (intros-0.1.18.json), liste de la fenêtre de version traduite
   (docs/release-0118.json), brouillon du devlog ; construction à blanc réussie à 1 h 38 (it. 3865).
 - **À écouter** (rendu sans erreur par l'autotest) : le son du record de série de critiques, trois coups secs qui montent puis un éclat aigu (it. 3842).
