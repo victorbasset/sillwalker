@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3971) REVUE GÉNÉRALE : 12 h arbalétrier 65, gardien des étoiles 74 (une graine ; 66,1 en moyenne sur 7 graines après son réglage de
+  l'it. 3836 : à revérifier sur 7 graines après la sortie, pas d'équilibrage un jour de sortie), rôdeur 65 ; perf bande 19,5 %, panneau 19,1 %, mini
+  5,6 %, icône 0,5 % ; captures sans erreur ; texte russe propre.
 - 2026-12-03 (it. 3969) Sondes après les ajouts du jour, dev-data en allemand, 1280 px : clip-probe « CPROBE 0 » (aucun texte rogné), info-probe « IPROBE 0 » (aucun ⓘ caché). Jeu inchangé.
 - 2026-12-03 (it. 3968) Accroches du devlog 0.1.18 (10 langues) : une phrase sur les objectifs en vue (« tout ce que tu es sur le point d’atteindre se voit
   désormais d’un coup d’œil »). Constellations abordables : déjà visibles (bouton actif). Jeu inchangé.
@@ -11777,6 +11780,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3971, après la sortie) Gardien des étoiles à 74 en 12 h sur la graine 7 (autres héros 65) : refaire hero-table sur 7 graines ; s'il dépasse
+  encore la moyenne de plus de 3 zones, l'ajuster (it. 3836 l'avait ramené à 66,1).
 - P3 (it. 3906, après la sortie 0.1.18 : change la puissance, pas un jour de sortie) 12e panoplie autour des critiques (2 pièces : chances de critique ;
   4 pièces : chainCrit, comme la Lame en cascade), à mesurer sur 7 graines (samouraï et Gardien déjà à +3,6). Variante sans puissance : une 2e quête
   liée aux séries (« atteindre une série de N » sur la course) ou un succès Déluge critique II (50 d'affilée).
