@@ -2805,5 +2805,8 @@ export default {
   3930: "Cele w zasięgu wzroku: osiągnięcie w zasięgu (90 %) jest ogłaszane, a Mapa oznacza 🎁 strefę następnej premii za rekord.",
   3931: "Kompas cudów",
   3932: "Podwójny cud: {0} wydarzenia naraz, każde trwa o {1} s dłużej!",
-  3933: "Podwójny cud!"
+  3933: "Podwójny cud!",
+  3934: "Nowa legendarna moc, „Kompas cudów”: rzadkie wydarzenia przychodzą półtora raza częściej.",
+  3935: "„Podwójny cud!”: rzadkie wydarzenie, które zaczyna się w trakcie innego, przedłuża oba o 10 s.",
+  3936: "Koniec z długim czekaniem: bez rzadkiego wydarzenia przez 8 minut następne zwycięstwo je wywołuje."
 };

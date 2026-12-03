@@ -2805,5 +2805,8 @@ export default {
   3930: "Goals in sight: an achievement within reach (90%) is announced, and the Map marks the zone of the next record bonus with a 🎁.",
   3931: "Compass of Wonders",
   3932: "Double wonder: {0} events at once, each lasts {1} s longer!",
-  3933: "Double wonder!"
+  3933: "Double wonder!",
+  3934: "New legendary power, the “Compass of Wonders”: rare events come one and a half times as often.",
+  3935: "“Double wonder!”: a rare event that starts during another makes both last 10 s longer.",
+  3936: "No more long waits: with no rare event for 8 minutes, the next victory triggers one."
 };

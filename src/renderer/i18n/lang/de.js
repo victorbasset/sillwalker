@@ -2805,5 +2805,8 @@ export default {
   3930: "Ziele in Sicht: Ein Erfolg in Reichweite (90 %) wird angekündigt, und die Karte markiert die Zone der nächsten Rekordprämie mit einem 🎁.",
   3931: "Kompass der Wunder",
   3932: "Doppeltes Wunder: {0} Ereignisse gleichzeitig, jedes dauert {1} s länger!",
-  3933: "Doppeltes Wunder!"
+  3933: "Doppeltes Wunder!",
+  3934: "Neue legendäre Kraft, der „Kompass der Wunder“: Seltene Ereignisse kommen anderthalbmal so oft.",
+  3935: "„Doppeltes Wunder!“: Ein seltenes Ereignis, das während eines anderen beginnt, verlängert beide um 10 s.",
+  3936: "Kein langes Warten mehr: Gab es 8 Minuten lang kein seltenes Ereignis, löst der nächste Sieg eines aus."
 };

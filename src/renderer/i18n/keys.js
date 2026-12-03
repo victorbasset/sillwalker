@@ -3935,5 +3935,8 @@ export const KEYS = [
   "Objectifs en vue : un succès à portée (90 %) est annoncé, et la Carte marque d’un 🎁 la zone de la prochaine prime de record.",
   "Boussole des merveilles",
   "Double prodige : {0} événements en même temps, chacun dure {1} s de plus !",
-  "Double prodige !"
+  "Double prodige !",
+  "Nouveau pouvoir légendaire, la « Boussole des merveilles » : les événements rares viennent une fois et demie plus souvent.",
+  "« Double prodige » : un événement rare qui commence pendant un autre les fait durer tous les deux 10 s de plus.",
+  "Plus de longues attentes : sans événement rare depuis 8 minutes, la victoire suivante en déclenche un."
 ];

@@ -2805,5 +2805,8 @@ export default {
   3930: "Objetivos a la vista: se anuncia un logro al alcance (90 %), y el Mapa marca con un 🎁 la zona de la próxima prima de récord.",
   3931: "Brújula de las maravillas",
   3932: "Doble prodigio: {0} eventos a la vez, ¡cada uno dura {1} s más!",
-  3933: "¡Doble prodigio!"
+  3933: "¡Doble prodigio!",
+  3934: "Nuevo poder legendario, la «Brújula de las maravillas»: los eventos raros llegan una vez y media más a menudo.",
+  3935: "«¡Doble prodigio!»: un evento raro que empieza durante otro hace que ambos duren 10 s más.",
+  3936: "Se acabaron las esperas largas: sin evento raro durante 8 minutos, la siguiente victoria desencadena uno."
 };

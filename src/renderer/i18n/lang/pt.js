@@ -2805,5 +2805,8 @@ export default {
   3930: "Objetivos à vista: uma conquista ao alcance (90 %) é anunciada, e o Mapa marca com um 🎁 a zona do próximo prêmio de recorde.",
   3931: "Bússola das maravilhas",
   3932: "Prodígio duplo: {0} eventos ao mesmo tempo, cada um dura {1} s a mais!",
-  3933: "Prodígio duplo!"
+  3933: "Prodígio duplo!",
+  3934: "Novo poder lendário, a “Bússola das maravilhas”: os eventos raros vêm uma vez e meia mais vezes.",
+  3935: "“Prodígio duplo!”: um evento raro que começa durante outro faz os dois durarem 10 s a mais.",
+  3936: "Chega de longas esperas: sem evento raro há 8 minutos, a próxima vitória desencadeia um."
 };
