@@ -48,6 +48,7 @@ echo "essai de la version construite : ok ($KILLS monstres vaincus en 30 s)"
 if [ "$DRY" = "--dry-run" ]; then
   echo "(essai : rien n'est envoyé)"
   for d in dist-itch/win-unpacked "$LIN" "dist-itch/Sillwalker-$VER-mac-arm64.zip"; do du -sh "$d"; done
+  rm -rf "$LIN"  # (it. 3866) l'essai laissait l'AppImage (≈ 134 Mo) dans un dossier temporaire à chaque construction à blanc
   exit 0
 fi
 "$BUTLER" push dist-itch/win-unpacked "$TARGET:windows" --userversion "$VER"

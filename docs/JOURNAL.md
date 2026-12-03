@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3866) itch-push.sh --dry-run efface désormais le dossier temporaire de l'AppImage (≈ 134 Mo laissés dans /tmp à chaque essai,
+  it. 3865). bash -n ok. Jeu inchangé.
 - 2026-12-03 (it. 3865) Construction à blanc avant la sortie (itch-push.sh --dry-run, code actuel étiqueté 0.1.17) : Windows, Linux, Mac signée ; essai de
   l'AppImage « ok (2 monstres vaincus en 30 s) » ; rien envoyé. Le dossier temporaire de l'AppImage (134 Mo) que l'essai laisse dans /tmp, retiré
   à la main. Panneau Probabilités : déjà la garantie du coffre doré, rien ajouté (panneau long). Jeu inchangé.
