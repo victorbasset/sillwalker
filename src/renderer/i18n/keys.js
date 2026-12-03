@@ -3913,5 +3913,6 @@ export const KEYS = [
   "Statistiques : au survol d’une ligne (boss, élites, coffres, quêtes…), le prochain succès à obtenir et où tu en es.",
   "Carte : la zone de la prochaine prime de record porte un 🎁 (🎁✨ pour un coffre doré).",
   "Succès à portée : {0} ({1} / {2})",
-  "Un succès à portée (90 % de son objectif) est annoncé une fois, sur la bande comme en mode mini : « ☆ Succès à portée »."
+  "Un succès à portée (90 % de son objectif) est annoncé une fois, sur la bande comme en mode mini : « ☆ Succès à portée ».",
+  "Sur la Carte, 🎁 marque la zone de ta prochaine prime de record (🎁✨ : un coffre doré)."
 ];

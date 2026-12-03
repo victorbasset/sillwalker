@@ -111,6 +111,9 @@ export const HINTS = [
   // (it. 3858) « ⚡7 » sur les nombres (it. 3828) : la série de critiques expliquée la première fois qu'elle atteint 5
   { id: "critChain", tab: null, text: tx("⚡7 sur un nombre : ta série de coups critiques d’affilée. Chaque nouveau record de série est fêté, et la meilleure est dans les Statistiques."),
     when: (g) => (g.R.critChain || 0) >= 5 },
+  // (it. 3953) le 🎁 de la Carte (it. 3936) expliqué une fois, Carte ouverte et record de 10 au moins (avant la fin de la carte)
+  { id: "mapPrize", tab: "map", text: tx("Sur la Carte, 🎁 marque la zone de ta prochaine prime de record (🎁✨ : un coffre doré)."),
+    when: (g) => tabOpen(g.S, "map") && recordZone(g.S) >= 10 && recordZone(g.S) < 200 },
 ];
 
 /** Clé « déjà vu » : une fois pour toutes, ou une fois par course (perRun). */

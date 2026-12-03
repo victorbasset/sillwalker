@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3953) Astuce « mapPrize » : le 🎁 de la Carte expliqué une fois (onglet Carte ouvert, record 10 à 199 ; clic : la Carte), 10 langues.
+  lang-overflow all (astuces comprises) : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3952) Succès à portée : son propre (« achNear », deux notes douces qui montent, en suspens ; le succès obtenu garde sa fanfare), rendu par
   l'autotest (« son : tous les sons » : ok). npm test 492, autotest 353/353. À écouter par Victor.
 - 2026-12-03 (it. 3951) REVUE GÉNÉRALE : 12 h gladiateur 68, chaman 62, lancier 71 ; perf bande 19,6 %, panneau 18,9 %, mini 5,4 %, icône 0,8 % ; captures
