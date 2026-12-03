@@ -2784,5 +2784,7 @@ export default {
   3909: "Mapa: a zona do próximo prêmio de recorde mostra um 🎁 (🎁✨ para um baú dourado).",
   3910: "Conquista ao alcance: {0} ({1} / {2})",
   3911: "Uma conquista ao alcance (90 % do objetivo) é anunciada uma vez, na faixa e no modo mini: “☆ Conquista ao alcance”.",
-  3912: "No Mapa, 🎁 marca a zona do seu próximo prêmio de recorde (🎁✨: um baú dourado)."
+  3912: "No Mapa, 🎁 marca a zona do seu próximo prêmio de recorde (🎁✨: um baú dourado).",
+  3913: "Uma conquista ao alcance tem seu próprio som: duas notas que sobem.",
+  3914: "Modo mini: a dica também mostra a conquista mais próxima e o seu progresso."
 };

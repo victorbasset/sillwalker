@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3956) « Quoi de neuf » 293 (son du succès à portée ; succès le plus proche en mode mini), 10 langues ; devlog. lang-overflow all : aucun défaut ;
+  npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3955) Mode mini : la bulle d'aide donne aussi le succès le plus proche (60 % au moins), « ☆ Prochain succès : Alchimiste (50 potions bues)
   (48 / 50) », recalculé toutes les 5 s au plus. npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3954) Texte affiché en japonais, état maximal (bulles comprises, après les ajouts du jour) : seuls des mots latins attendus (HP, Lv, pt, suffixes

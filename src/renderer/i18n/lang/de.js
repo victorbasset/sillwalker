@@ -2784,5 +2784,7 @@ export default {
   3909: "Karte: Die Zone der nächsten Rekordprämie trägt ein 🎁 (🎁✨ für eine goldene Truhe).",
   3910: "Erfolg in Reichweite: {0} ({1} / {2})",
   3911: "Ein Erfolg in Reichweite (90 % des Ziels) wird einmal angekündigt, auf der Leiste wie im Mini-Modus: „☆ Erfolg in Reichweite“.",
-  3912: "Auf der Karte markiert 🎁 die Zone deiner nächsten Rekordprämie (🎁✨: eine goldene Truhe)."
+  3912: "Auf der Karte markiert 🎁 die Zone deiner nächsten Rekordprämie (🎁✨: eine goldene Truhe).",
+  3913: "Ein Erfolg in Reichweite hat seinen eigenen kleinen Klang: zwei aufsteigende Töne.",
+  3914: "Mini-Modus: Der Tooltip zeigt auch den nächsten Erfolg und deinen Fortschritt."
 };
