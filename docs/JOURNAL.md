@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4056) Couverture du devlog 0.1.19 (make.js update-0.1.19 : Compass of Wonders, Double wonders, The Herald, Guaranteed events) vérifiée en capture,
+  copiée en steam/itch/cover-0.1.19.png ; titre proposé dans le brouillon. À revoir demain si les nouveautés du 4 décembre changent l'affiche.
 - 2026-12-03 (it. 4055) Sortie 0.1.19 préparée la veille : docs/release-0119.json (6 nouveautés tirées des éditions 299-301, traductions existantes reprises) et
   scripts/release-wire-0119.py (after: 298, tests de version 0.1.19 ; lit « rien … » d'i18n-append quand toutes les phrases existent). Répétition dans un
   worktree : branché, npm test 498. À compléter demain avec les nouveautés du 4 décembre.

@@ -7,7 +7,7 @@ et relire titre et tags le jour même (it. 3649). Répétition le matin dans un 
 
 ## Publication sur itch.io
 
-- **Titre :** Sillwalker 0.1.19 – (à choisir)
+- **Titre :** Sillwalker 0.1.19 – a compass of wonders, double wonders and the Herald (proposition du 3 décembre, à relire)
 - **Image de couverture :** steam/itch/cover-0.1.19.png (1920 × 1080 ; `ONLY=update-0.1.19 electron scripts/steam-capsules/make.js <dossier>`)
 - **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
   cozy game, gamedev
