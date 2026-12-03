@@ -408,6 +408,7 @@ async function boot() {
           const msg = tx("Succès à portée : {0} ({1} / {2})", { 0: a.name, 1: fmt(p[0]), 2: fmt(p[1]) });
           if (mode === "mini") mini.showMoment("☆ " + msg); // (it. 3943) en mode mini aussi
           else strip.juice.banner("☆ " + msg, "#d9c27a", strip.heroX + 80, false);
+          sound.play("achNear"); // (it. 3952)
           game.log("☆ " + msg + cend());
         }
       }

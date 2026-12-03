@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3952) Succès à portée : son propre (« achNear », deux notes douces qui montent, en suspens ; le succès obtenu garde sa fanfare), rendu par
+  l'autotest (« son : tous les sons » : ok). npm test 492, autotest 353/353. À écouter par Victor.
 - 2026-12-03 (it. 3951) REVUE GÉNÉRALE : 12 h gladiateur 68, chaman 62, lancier 71 ; perf bande 19,6 %, panneau 18,9 %, mini 5,4 %, icône 0,8 % ; captures
   fr, en, ja (moment du mode mini net) ; aucune erreur d'interface ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3950) hud-probe, allemand 1280 px, bannière « ☆ Erfolg in Reichweite: Bosstöter (100) (95 / 100) » toutes les 2 s : « HPROBE 0 / 90 ». Jeu inchangé.
