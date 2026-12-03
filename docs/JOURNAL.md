@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3994) Autotest : le contrôle du moment marquant du mode mini vérifie aussi que quête accomplie, œuf et record d'anéantissement (it. 3987-3993) se
+  mettent en file (« 📜 Quest completed! | 🥚 An egg! | 💥 Annihilation record: ×1,234! ») ; 353/353, même nombre de vérifications.
 - 2026-12-03 (it. 3993) Mode mini : un œuf trouvé a son moment (« 🥚 Un œuf ! », texte de la bande). Niveau d'un familier laissé à la bande (fréquent, petit
   nombre flottant). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3992) Pour Victor, section 0.1.18 : ajouts de l'après-midi (clic ☆, étincelles, mode mini, son, liste à 9). Jeu inchangé.

@@ -221,7 +221,12 @@ async function runSelfTest(strip) {
   // occupait le mode mini 2 s et ce moment attendait dans la file
   await js("(() => { const M = window.__mini; if (M) { M.momentQ = []; M.momentAt = 0; clearTimeout(M.momentNext); } window.__game.emit('zoneUp', { zone: 99, record: true }); })()");
   await sleep(200);
-  check("mode mini : moment marquant (record) affiché", await js("document.querySelector('#mini').classList.contains('moment') && !document.querySelector('#mini .minimoment').hidden && document.querySelector('#mini .minimoment').textContent.includes('99')"));
+  {
+    const shown = await js("document.querySelector('#mini').classList.contains('moment') && !document.querySelector('#mini .minimoment').hidden && document.querySelector('#mini .minimoment').textContent.includes('99')");
+    // (it. 3994) quête accomplie, œuf, record d'anéantissement (it. 3987-3993) : moments du mode mini, mis en file derrière le record affiché
+    const queued = await js("(() => { const M = window.__mini, G = window.__game; if (!M) return 'sans objet'; G.emit('questDone', { quest: {} }); G.emit('egg'); G.emit('overkillRecord', { x: 1234 }); const q = (M.momentQ || []).map((m) => m[0]).join(' | '); M.momentQ = []; return q; })()");
+    check("mode mini : moment marquant (record) affiché ; quête, œuf et anéantissement en file", shown && (/📜/.test(queued) && /🥚/.test(queued) && /💥/.test(queued) || queued === "sans objet"), String(shown) + " / " + queued);
+  }
   if (process.env.SELFTEST_SHOT4) require("fs").writeFileSync(process.env.SELFTEST_SHOT4, (await wc.capturePage()).toPNG());
   check("encart mini visible", await js("!document.getElementById('mini').hidden && document.getElementById('strip').hidden"));
   // Étoile filante en mode mini
