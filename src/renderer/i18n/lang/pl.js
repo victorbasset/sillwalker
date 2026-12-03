@@ -2780,5 +2780,6 @@ export default {
   3905: "Podczas serii trafień krytycznych licznik dostaje iskrę, gdy tylko pobijesz swój rekord (⚡38✦).",
   3906: "Bohater komentuje, gdy długa seria trafień krytycznych się urywa.",
   3907: "Następne osiągnięcie: {0}",
-  3908: "Statystyki: po najechaniu na wiersz (bossowie, elity, skrzynie, zadania…) następne osiągnięcie i twój postęp."
+  3908: "Statystyki: po najechaniu na wiersz (bossowie, elity, skrzynie, zadania…) następne osiągnięcie i twój postęp.",
+  3909: "Mapa: strefa następnej premii za rekord ma 🎁 (🎁✨ dla złotej skrzyni)."
 };

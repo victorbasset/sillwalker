@@ -2780,5 +2780,6 @@ export default {
   3905: "Durante una racha de críticos, la cuenta lleva un destello en cuanto superas tu récord (⚡38✦).",
   3906: "El héroe comenta cuando se rompe una racha larga de críticos.",
   3907: "Próximo logro: {0}",
-  3908: "Estadísticas: al pasar el ratón por una línea (jefes, élites, cofres, misiones…), el próximo logro y tu progreso."
+  3908: "Estadísticas: al pasar el ratón por una línea (jefes, élites, cofres, misiones…), el próximo logro y tu progreso.",
+  3909: "Mapa: la zona de la próxima prima de récord lleva un 🎁 (🎁✨ para un cofre dorado)."
 };

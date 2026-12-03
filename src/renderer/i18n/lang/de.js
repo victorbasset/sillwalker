@@ -2780,5 +2780,6 @@ export default {
   3905: "Während einer Kritserie bekommt der Zähler einen Funken, sobald du deinen Rekord übertriffst (⚡38✦).",
   3906: "Der Held kommentiert, wenn eine lange Kritserie reißt.",
   3907: "Nächster Erfolg: {0}",
-  3908: "Statistiken: Beim Überfahren einer Zeile (Bosse, Elite, Truhen, Quests…) der nächste Erfolg und dein Fortschritt."
+  3908: "Statistiken: Beim Überfahren einer Zeile (Bosse, Elite, Truhen, Quests…) der nächste Erfolg und dein Fortschritt.",
+  3909: "Karte: Die Zone der nächsten Rekordprämie trägt ein 🎁 (🎁✨ für eine goldene Truhe)."
 };

@@ -2780,5 +2780,6 @@ export default {
   3905: "During a critical streak, the count gets a sparkle once you pass your record (⚡38✦).",
   3906: "The hero comments when a long critical streak breaks.",
   3907: "Next achievement: {0}",
-  3908: "Statistics: hovering a line (bosses, elites, chests, quests…) shows the next achievement to earn and your progress."
+  3908: "Statistics: hovering a line (bosses, elites, chests, quests…) shows the next achievement to earn and your progress.",
+  3909: "Map: the zone of the next record bonus shows a 🎁 (🎁✨ for a golden chest)."
 };
