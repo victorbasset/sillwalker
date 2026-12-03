@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3891) REVUE GÉNÉRALE : dépôt propre et poussé ; dossier de travail de la session ramené de 15 Go à 87 Mo (241 copies de dev-data des essais
+  supprimées). Bilan de la nuit (it. 3852-3890) : halo doré et total des longues séries, astuces (⚡7, 🎁✨), bulle du mode mini (prime, coffre doré
+  garanti), primes comptées, répliques ; contrôles de l'autotest pour la pastille et le halo (353), tous deux validés à l'envers ; quête de série dans
+  l'état maximal ; 20 héros sur 7 graines dans l'écart ; sortie 0.1.18 préparée (couverture, accroches, liste traduite, construction à blanc). Jeu inchangé.
 - 2026-12-03 (it. 3890) Test du correctif de l'it. 3823 (critique garanti neutre pour la série, par heroStrike : Œil du faucon → série inchangée ; puis critique
   tiré → +1 ; coup ordinaire → 0). Validé à l'envers : avec l'ancienne ligne (temporaire, restaurée), il échoue (« série inchangée »). npm test 491.
 - 2026-12-03 (it. 3889) hero-table HEROES=all 12 h sur 7 graines (7/3/11 de l'it. 3835 + 21/31/41/51) : moyenne 65,8, écart 6,3 ; tous dans ±5 : prêtresse 63,1
