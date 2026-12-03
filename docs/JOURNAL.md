@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4001) REVUE GÉNÉRALE : 12 h paladin 69, samouraï 65, barde 65 ; perf bande 19,6 %, panneau 19,1 %, mini 5,3 %, icône 0,6 % ; captures sans
+  erreur ni avertissement ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 4000) Coup d'œil avant le gel : bande de la partie d'une semaine en anglais, 1280 px (zone 353, compagnon, file, boss au nom traduit, bulle placée
   entre la pastille et le nom du boss) : aucune erreur. Jeu inchangé.
 - 2026-12-03 (it. 3999) Texte affiché en coréen, état maximal, après les ajouts de l'après-midi : seuls des mots latins attendus (HP, Lv, suffixes des grands nombres
