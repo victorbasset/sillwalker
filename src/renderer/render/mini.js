@@ -80,6 +80,8 @@ export class MiniRenderer {
     game.on("shimmer", ({ mon, first }) => this.showMoment("✦ " + (first ? tx("Monstre chatoyant : {0} rejoint la collection !", { 0: (mon && (mon.name || mon.type)) || "" }) : tx("Monstre chatoyant vaincu : dix fois l’or !")))); // (it. 3686)
     // (it. 3747) élite recherchée par une quête « Vaincre N élites X » en cours : annoncée aussi en mode mini (it. 3746 pour la bande)
     game.on("spawn", (m) => { if (isQuestTarget(game.S, m)) this.showMoment("🎯 " + tx("Cible de quête !")); });
+    // (it. 4047) Héraut : l'événement qu'il annonce (sur la bande, c'est la réplique du héros)
+    game.on("spawn", (m) => { if (m && m.affix === "herald" && ELITE_AFFIXES.herald && EVENTS[m.heraldEv]) this.showMoment("✨ " + ELITE_AFFIXES.herald.name + colon() + EVENTS[m.heraldEv].name, EVENTS[m.heraldEv].text); });
     game.on("shimmer", ({ first }) => { if (first) this.showMoment("✦ " + tx("+{0} d’or pour toujours", { 0: SHIMMER_BONUS.gold + unit("%") })); }); // (it. 3740) son bonus permanent
     game.on("expedition", (o) => { if (o && o.find && o.pet) this.showMoment("🐾 " + tx("Trouvaille ! {0} rapporte un trésor : +{1} or", { 0: o.pet.name, 1: fmt(o.gold) })); }); // (it. 3683)
     game.on("setBonus", ({ id, n }) => { if (SETS[id]) this.showMoment("◆ " + tx("{0} : bonus {1} pièces !", { 0: SETS[id].name, 1: n })); });

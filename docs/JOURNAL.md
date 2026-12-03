@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4047) Mode mini : moment « ✨ Héraut : Pluie d'or » à l'arrivée d'un Héraut (effet de l'événement au survol) ; vérifié en jeu, fr et ru, texte
+  entier. Quête « Vivre N événements rares » (5 min, la plus rapide, it. 4043) : 1 ou 2 événements, rythme du début presque inchangé (14 → 16,5 par heure) :
+  laissée telle quelle. Autotest 353/353.
 - 2026-12-03 (it. 4046) Annonce du Héraut toujours prioritaire (say urgent) : ordinaire après le premier vaincu, elle attendait 45 s après toute réplique et se
   perdait (un Héraut sur ≈ 270 monstres : 6 % d'élites, 16 sortes). Vérifié en jeu (Héraut déjà vaincu 5 fois, file de Hérauts) : chaque annonce correspond à
   l'événement de sa mort ; la règle des 6 s entre deux répliques en bloque encore quelques-unes. Autotest 353/353.
