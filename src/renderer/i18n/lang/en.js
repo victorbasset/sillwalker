@@ -2803,5 +2803,7 @@ export default {
   3928: "Mini mode: record bonuses and streak records are celebrated there too, and the tooltip shows the next bonus and the next guaranteed golden chest.",
   3929: "Statistics: your best critical streak and the next record bonus are shown, and hovering a line shows the next achievement to earn and your progress.",
   3930: "Goals in sight: an achievement within reach (90%) is announced, and the Map marks the zone of the next record bonus with a 🎁.",
-  3931: "Compass of Wonders"
+  3931: "Compass of Wonders",
+  3932: "Double wonder: {0} events at once, each lasts {1} s longer!",
+  3933: "Double wonder!"
 };

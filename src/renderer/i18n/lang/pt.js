@@ -2803,5 +2803,7 @@ export default {
   3928: "Modo mini: os prêmios de recorde e os recordes de sequência também são comemorados ali, e a dica mostra o próximo prêmio e o próximo baú dourado garantido.",
   3929: "Estatísticas: a sua melhor sequência de críticos e o próximo prêmio de recorde aparecem, e ao passar o mouse numa linha, a próxima conquista e o seu progresso.",
   3930: "Objetivos à vista: uma conquista ao alcance (90 %) é anunciada, e o Mapa marca com um 🎁 a zona do próximo prêmio de recorde.",
-  3931: "Bússola das maravilhas"
+  3931: "Bússola das maravilhas",
+  3932: "Prodígio duplo: {0} eventos ao mesmo tempo, cada um dura {1} s a mais!",
+  3933: "Prodígio duplo!"
 };

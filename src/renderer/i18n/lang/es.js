@@ -2803,5 +2803,7 @@ export default {
   3928: "Modo mini: las primas de récord y los récords de racha también se celebran ahí, y la ayuda indica la próxima prima y el próximo cofre dorado garantizado.",
   3929: "Estadísticas: se muestran tu mejor racha de críticos y la próxima prima de récord, y al pasar el ratón por una línea, el próximo logro y tu progreso.",
   3930: "Objetivos a la vista: se anuncia un logro al alcance (90 %), y el Mapa marca con un 🎁 la zona de la próxima prima de récord.",
-  3931: "Brújula de las maravillas"
+  3931: "Brújula de las maravillas",
+  3932: "Doble prodigio: {0} eventos a la vez, ¡cada uno dura {1} s más!",
+  3933: "¡Doble prodigio!"
 };

@@ -16,7 +16,7 @@ import { RARITIES, LEGENDARY, POUPOUCE } from "../game/data.js";
 import { EVENTS } from "../game/events.js";
 import { BOSS_MECHANICS, agreeDefeated } from "../game/bosses.js";
 import { UNLOCK_INDEX } from "../game/unlocks.js";
-import { fmt, fmtFull, durText, fmtRound, unit } from "../game/format.js";
+import { fmt, fmtFull, durText, fmtRound, unit, uS } from "../game/format.js";
 import { SHIMMER_BONUS } from "../game/bestiary.js";
 import { GLOW_PER_SHARD } from "../game/prestige.js";
 import { itemIconURL, classPortraitURL, npcURL } from "./sprites.js";
@@ -281,6 +281,8 @@ export class Juice {
       }, 1100);
     });
     g.on("event", ({ id }) => { const ev = EVENTS[id]; this.banner(`${ev.name}${fsp()}! ${ev.text}`, ev.color, this.s.heroX + 60, true); this.flash(ev.color, 0.2); });
+    // (it. 4023) Double prodige : seconde bannière, dorée, sous celle de l'événement
+    g.on("eventCombo", ({ extra }) => this.banner("✦ " + tx("Double prodige !") + " +" + uS(extra), "#ffd34d", this.s.heroX + 60));
     g.on("unlock", ({ id }) => {
       const u = UNLOCK_INDEX[id];
       this.banner(`🔓 ${tx("Débloqué : {0} !", { 0: u ? u.name : id })}`, "#ffd34d", this.s.heroX + 80, true);

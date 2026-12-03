@@ -44,7 +44,7 @@ import { PET_INDEX, PET_MAX_LVL, EGG_CHANCE, DUPLICATE_XP, petXpNeed, rollPet, E
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestigeEffects } from "./prestige.js";
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
-import { EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, goldenChestIn, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
+import { EVENT_COMBO, EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, goldenChestIn, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
 import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
@@ -2826,8 +2826,17 @@ export class Game {
     this.questProgress("event", 1);
     this.log(`${ev.name}${fsp()}! ${ev.text} (${ev.duration} s)`);
     this.emit("event", { id });
+    // (it. 4023) Double prodige : d'autres événements déjà en cours ; chacun (le nouveau compris) dure EVENT_COMBO.extra s de plus
+    const others = Object.keys(this.R.events).filter((k) => k !== id && this.R.events[k] > 0);
+    if (others.length) this.eventCombo([id, ...others]);
     this.changed();
     return true;
+  }
+  eventCombo(ids) {
+    for (const k of ids) this.R.events[k] += EVENT_COMBO.extra;
+    this.S.stats.eventCombos = (+this.S.stats.eventCombos || 0) + 1;
+    this.log(tx("Double prodige : {0} événements en même temps, chacun dure {1} s de plus !", { 0: ids.length, 1: EVENT_COMBO.extra }));
+    this.emit("eventCombo", { n: ids.length, extra: EVENT_COMBO.extra });
   }
 
   gainSpeed(n, source) {

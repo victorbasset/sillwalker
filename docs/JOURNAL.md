@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4023) Double prodige : un événement rare qui commence pendant un autre prolonge chacun des événements en cours de 10 s
+  (events.js EVENT_COMBO, game.js eventCombo) ; bannière dorée sous celles des événements, moment du mode mini, carillon « evCombo » (rendu par l'autotest),
+  ligne du Journal (lg-rare), compte S.stats.eventCombos. Fréquence mesurée par le nouveau scripts/ev-overlap.mjs : 1 à 2,5 fois par heure en partie neuve
+  (12-16 événements / h), 0 à 0,5 en partie de 6 h (5,5-8,5 événements / h, les victoires y sont plus lentes). Capture : trois bannières empilées. Japonais :
+  « 件 » (le test refuse « つ » après un nombre variable). Test ; npm test 494, autotest 353/353. À annoncer avec la Boussole dans « Quoi de neuf ».
 - 2026-12-03 (it. 4022) Suite de l'it. 4021 : autres collections de max-save (monstres, élites, héros, événements) bien des objets ; aucun autre
   `Object.keys` sur un tableau de données dans scripts/ ni src/ (le dernier, l'affichage du compte, rendu explicite). Jeu inchangé.
 - 2026-12-03 (it. 4021) max-save.mjs : `Object.keys(POWERS)` sur un TABLEAU donnait « 0 », « 1 »… : aucun pouvoir n'était découvert dans l'état « tout au

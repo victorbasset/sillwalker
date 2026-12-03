@@ -2803,5 +2803,7 @@ export default {
   3928: "Mini-Modus: Rekordprämien und Serienrekorde werden auch dort gefeiert, und der Tooltip zeigt die nächste Prämie und die nächste garantierte goldene Truhe.",
   3929: "Statistiken: Deine beste Kritserie und die nächste Rekordprämie werden angezeigt; beim Überfahren einer Zeile der nächste Erfolg und dein Fortschritt.",
   3930: "Ziele in Sicht: Ein Erfolg in Reichweite (90 %) wird angekündigt, und die Karte markiert die Zone der nächsten Rekordprämie mit einem 🎁.",
-  3931: "Kompass der Wunder"
+  3931: "Kompass der Wunder",
+  3932: "Doppeltes Wunder: {0} Ereignisse gleichzeitig, jedes dauert {1} s länger!",
+  3933: "Doppeltes Wunder!"
 };

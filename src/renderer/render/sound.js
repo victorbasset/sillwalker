@@ -539,6 +539,8 @@ export class Sound {
       case "critChain": [NOTES.A5, NOTES.C6, NOTES.E6].forEach((f, i) => this.tone(f, i * 0.06, 0.05, "square", 0.08)); this.tone(NOTES.A5 * 2, 0.2, 0.22, "triangle", 0.12); break;
       // (it. 3952) succès à portée : deux notes douces qui montent, en suspens (le succès lui-même a la fanfare « level »)
       case "achNear": this.tone(NOTES.E5, 0, 0.18, "sine", 0.1); this.tone(NOTES.A5, 0.12, 0.3, "sine", 0.09); break;
+      // (it. 4023) Double prodige : carillon de trois notes, après le son de l'événement qui vient de commencer
+      case "evCombo": [NOTES.G5, NOTES.C6, NOTES.E6].forEach((f, i) => this.tone(f, 0.5 + i * 0.09, 0.2, "sine", 0.08)); break;
       case "chest": this.noise(0, 0.08, 0.2); [NOTES.C5, NOTES.G5, NOTES.C6, NOTES.E6, NOTES.G6].forEach((f, i) => this.tone(f, 0.12 + i * 0.06, 0.16, "square", 0.2)); break;
       case "codex": if (this.throttle(id, 1500)) { this.tone(NOTES.G5, 0, 0.08, "sine", 0.2); this.tone(NOTES.D6, 0.07, 0.14, "sine", 0.2); } break;
       case "ko": this.tone(330, 0, 0.5, "triangle", 0.3, 0.4); break;
@@ -609,6 +611,7 @@ export class Sound {
     game.on("bossSkill", ({ id }) => { if (id !== "smash") this.play("bossSkill", id); }); // smash a déjà son coup
     game.on("monSkill", ({ id, phase }) => { if (phase === "go") this.play("monSkill", id); }); // (it. 1853)
     game.on("event", ({ id }) => { if (this.enabled && this.ensure()) this.eventSound(id); });
+    game.on("eventCombo", () => this.play("evCombo")); // (it. 4023)
     // Étoile filante : sifflement qui descend à son passage ; petite chute de deux notes si elle s'échappe.
     game.on("star", () => { if (this.enabled && this.ensure()) { this.whoosh(0, 0.9, 5000, 1500, 0.35, 4); this.tone(NOTES.E6 * 2, 0, 0.5, "sine", 0.08, 0.5); } });
     game.on("starMissed", () => { if (this.enabled && this.ensure()) { this.tone(NOTES.E6, 0, 0.15, "sine", 0.06); this.tone(NOTES.C6, 0.12, 0.25, "sine", 0.05); } });

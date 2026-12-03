@@ -23,7 +23,7 @@ import { SPELL_INDEX as SPELL_INDEX_T, spellCd, pierceTargets } from "../src/ren
 import { hasRelic as hasRelic_T } from "../src/renderer/game/relics.js";
 import * as M_relics_js from "../src/renderer/game/relics.js";
 import { MAJOR_ART as MAJOR_ART_1847 } from "../src/renderer/render/art-monsters2.js";
-import { EVENTS as EVENTS_T } from "../src/renderer/game/events.js";
+import { EVENTS as EVENTS_T, EVENT_COMBO } from "../src/renderer/game/events.js";
 import * as M_hints_js from "../src/renderer/ui/hints.js";
 import * as M_story_js from "../src/renderer/game/story.js";
 import * as M_bosses_1849 from "../src/renderer/game/bosses.js";
@@ -1671,6 +1671,20 @@ test("Prisme chatoyant (it. 3782) : pouvoir légendaire, chatoyants deux fois pl
   const it = g.newItem(4); it.power = "p_prism"; g.S.equip[it.slot] = it; g.invalidateStats();
   assert.ok(Math.abs(g.shimmerChance() - base * 2) < 1e-12, g.shimmerChance() + " / " + base);
   assert.ok(POWER_INDEX.p_prism && POWER_INDEX.p_prism.eff.shimmer === 100);
+});
+
+test("Double prodige (it. 4023) : un événement qui commence pendant un autre les prolonge tous deux", () => {
+  const g = new Game(freshState()); g.S.quests.slots = [];
+  let combo = null; g.on("eventCombo", (e) => { combo = e; });
+  assert.ok(g.startEvent("goldrain"));
+  assert.equal(combo, null, "un seul événement : pas de Double prodige");
+  const d0 = g.R.events.goldrain;
+  assert.ok(g.startEvent("frenzy"));
+  assert.ok(combo && combo.n === 2, "deux événements : Double prodige");
+  assert.equal(g.R.events.goldrain, d0 + EVENT_COMBO.extra);
+  assert.equal(g.R.events.frenzy, EVENTS_T.frenzy.duration + EVENT_COMBO.extra);
+  assert.equal(g.S.stats.eventCombos, 1);
+  assert.ok(g.S.log.some((l) => /Double prodige|Double wonder/.test(String(l))), "ligne du Journal");
 });
 
 test("Boussole des merveilles (it. 4020) : pouvoir légendaire, événements rares +50 %", () => {

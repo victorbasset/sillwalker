@@ -2803,5 +2803,7 @@ export default {
   3928: "Tryb mini: premie za rekord i rekordy serii też są tam świętowane, a dymek podpowiedzi pokazuje następną premię i następną gwarantowaną złotą skrzynię.",
   3929: "Statystyki: widać najlepszą serię trafień krytycznych i następną premię za rekord, a po najechaniu na wiersz następne osiągnięcie i twój postęp.",
   3930: "Cele w zasięgu wzroku: osiągnięcie w zasięgu (90 %) jest ogłaszane, a Mapa oznacza 🎁 strefę następnej premii za rekord.",
-  3931: "Kompas cudów"
+  3931: "Kompas cudów",
+  3932: "Podwójny cud: {0} wydarzenia naraz, każde trwa o {1} s dłużej!",
+  3933: "Podwójny cud!"
 };

@@ -99,6 +99,9 @@ export const STREAK = { goldPer: 1, cap: 30, steps: [10, 25, 50, 100, 250, 500, 
 export const streakGold = (n) => Math.min(STREAK.cap, Math.floor((n || 0) / 10) * STREAK.goldPer);
 /** (it. 3404) Jackpot : une victoire sur `oneIn` (hors boss) rapporte `mul` fois son or (≈ +8 % d'or en moyenne). */
 export const JACKPOT = { oneIn: 250, mul: 20 };
+// (it. 4023) Double prodige : un événement rare qui commence pendant un autre prolonge chacun des événements en cours (1 à 2 fois par heure en début de
+// partie, bien plus rare ensuite : scripts/ev-overlap.mjs)
+export const EVENT_COMBO = { extra: 10 };
 /** (it. 3490) Déferlement : zones franchies d'affilée, chacune moins de `gap` s après la précédente ; paliers fêtés, avec `goldMul` fois l'or
  *  du boss par tranche de 5 zones (après une ascension, le héros traverse ses anciennes zones : la montée en puissance se voit). */
 /** (it. 3502) Délai d'un déferlement avec un bonus `surge` (%, Sablier du torrent). */

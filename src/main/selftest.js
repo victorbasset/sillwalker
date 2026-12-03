@@ -1313,6 +1313,7 @@ async function runSelfTest(strip) {
     await render("play-target", (s) => s.play("target")); // (it. 3756) cible de quête
     await render("play-critChain", (s) => s.play("critChain")); // (it. 3842) record de série de critiques
     await render("play-achNear", (s) => s.play("achNear")); // (it. 3952) succès à portée
+    await render("play-evCombo", (s) => s.play("evCombo")); // (it. 4023) Double prodige
     return out.join(" ") || "ok";
   } catch (e) { return "erreur " + e.message; } })()`);
   // (it. 1541) Musique : les 4 morceaux (assets/music/*.opus) se décodent, sans NaN ni saturation, à des volumes proches
