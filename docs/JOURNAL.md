@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4045) mem-watch 10 min (bande, son et musique) après les nouveautés des événements : réel 583 → 591 Mo de 180 à 570 s, plat (repère du
+  matin 581-592). Jeu inchangé.
 - 2026-12-03 (it. 4044) Héraut, l'anticipation : l'événement qu'il porte est tiré une fois et gardé sur sa place dans la file (game.js heraldEvent, randomEvent(any)),
   le héros le nomme à son arrivée (« Un Héraut ! Il annonce : Zèle ! »), et sa mort déclenche celui-là (un autre s'il est déjà en cours). Vérifié en jeu (partie
   d'une heure, --speed=3 : wisdom, puis nest et arcane quand la Sagesse durait encore). 10 langues ; test étendu ; npm test 498, autotest 353/353.
