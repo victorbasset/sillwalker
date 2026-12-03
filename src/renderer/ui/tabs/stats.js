@@ -86,8 +86,10 @@ export class StatsTab {
     const nextAch = (ids) => {
       for (const id of ids || []) {
         if ((earned0 ||= earnedAchievements(S)).has(id) || !ACH_PROGRESS[id]) continue;
-        const a = ACHIEVEMENTS.find((x) => x.id === id), pr = ACH_PROGRESS[id](S);
-        if (a && Array.isArray(pr)) return tx("Prochain succès : {0}", { 0: a.name }) + ` (${fmt(pr[0])} / ${fmt(pr[1])})`;
+        // (it. 3935) une progression illisible (sauvegarde abîmée) ne coûte que la bulle, jamais la vue des Chiffres
+        let pr = null; try { pr = ACH_PROGRESS[id](S); } catch { pr = null; }
+        const a = ACHIEVEMENTS.find((x) => x.id === id);
+        if (a && Array.isArray(pr) && Number.isFinite(+pr[0]) && Number.isFinite(+pr[1])) return tx("Prochain succès : {0}", { 0: a.name }) + ` (${fmt(pr[0])} / ${fmt(pr[1])})`;
       }
       return "";
     };

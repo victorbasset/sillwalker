@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3935) Statistiques, bulles du prochain succès (it. 3933) : progression calculée sous try/catch et nombres finis exigés ; une sauvegarde abîmée ne
+  coûte que la bulle. Copie abîmée (quêtes, boss, champions, ascensions illisibles) : 138 lignes, aucune bulle « NaN », aucune erreur. npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3934) « Quoi de neuf » 290 (prochain succès au survol des Statistiques) et nouveauté « Statistiques » de la liste 0.1.18 enrichie, 10 langues.
   lang-overflow all : aucun défaut ; autotest 353/353 ; répété branché en worktree (release-wire-0118.py) : npm test 492, lang-overflow all aucun défaut.
 - 2026-12-03 (it. 3933) Statistiques : 18 lignes liées à des succès chiffrés (plus gros coup, série de victoires, objets parfaits, ascensions, temps de jeu,
