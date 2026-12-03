@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3870) README : la quête « série de critiques d'affilée » ajoutée à la liste des sortes de quêtes. Jeu inchangé.
 - 2026-12-03 (it. 3869) Récompenses d'une quête, au plus : 20 000 tirages de makeQuest sur la partie d'une semaine (toutes les sortes, tous les onglets
   ouverts) : quatre au plus (or, potions, œuf, une spéciale), pour toutes les sortes ; le pire cas de max-save (it. 3868) est donc le vrai. Jeu inchangé.
 - 2026-12-03 (it. 3868) max-save : la 1re quête devient « série de critiques » au pire cas (objectif 60, 3 étoiles, quatre récompenses : or, potions, œuf,
