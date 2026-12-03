@@ -2760,5 +2760,6 @@ export default {
   3885: "Jeszcze kilka stref i czeka na mnie skrzynia…",
   3886: "Jedno trafienie krytyczne, drugie… chcę więcej!",
   3887: "Mój rekord długo nie przetrwa.",
-  3888: "⚡7 przy liczbie: twoja seria trafień krytycznych z rzędu. Każdy nowy rekord serii jest świętowany, a najlepsza seria jest w Statystykach."
+  3888: "⚡7 przy liczbie: twoja seria trafień krytycznych z rzędu. Każdy nowy rekord serii jest świętowany, a najlepsza seria jest w Statystykach.",
+  3889: "Premie za rekord"
 };

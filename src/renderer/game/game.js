@@ -1553,7 +1553,7 @@ export class Game {
         this.emit("zoneUp", { zone: S.zone, record });
         // (it. 3802) prime de record : chaque record de zone multiple de 10 offre un coffre au trésor (qui peut être doré)
         // (it. 3839) grand palier (zone 50, 100, 150…, déjà « Cap franchi ») : la prime est un coffre doré
-        if (record && S.zone % 10 === 0) { this.log(tx("Prime de record : un coffre au trésor pour la zone {0} !", { 0: S.zone })); this.openChest({ golden: S.zone % 50 === 0 }); }
+        if (record && S.zone % 10 === 0) { S.stats.recordPrizes = (+S.stats.recordPrizes || 0) + 1; this.log(tx("Prime de record : un coffre au trésor pour la zone {0} !", { 0: S.zone })); this.openChest({ golden: S.zone % 50 === 0 }); }
         this.surgeStep(gold);
         this.caughtUpCheck();
         // Carnet : record tous les 5 zones jusqu'à 50, puis tous les 10 (sinon 40 entrées d'ici la zone 200).

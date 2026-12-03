@@ -2760,5 +2760,6 @@ export default {
   3885: "Unas zonas más y me espera un cofre…",
   3886: "Un crítico, dos críticos… ¡quiero más!",
   3887: "Mi récord no durará mucho.",
-  3888: "⚡7 en un número: tu racha de golpes críticos seguidos. Cada nuevo récord de racha se celebra, y la mejor está en las Estadísticas."
+  3888: "⚡7 en un número: tu racha de golpes críticos seguidos. Cada nuevo récord de racha se celebra, y la mejor está en las Estadísticas.",
+  3889: "Primas de récord"
 };

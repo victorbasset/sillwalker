@@ -3890,5 +3890,6 @@ export const KEYS = [
   "Encore quelques zones et un coffre m’attend…",
   "Un critique, deux critiques… j’en veux d’autres !",
   "Mon record ne tiendra pas longtemps.",
-  "⚡7 sur un nombre : ta série de coups critiques d’affilée. Chaque nouveau record de série est fêté, et la meilleure est dans les Statistiques."
+  "⚡7 sur un nombre : ta série de coups critiques d’affilée. Chaque nouveau record de série est fêté, et la meilleure est dans les Statistiques.",
+  "Primes de record"
 ];

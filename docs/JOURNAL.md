@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3862) Primes de record comptées (S.stats.recordPrizes ; test) et nommées dans la bulle de la ligne « Coffres au trésor » (« Primes de record :
+  N »). Un « · 🎁 N » visible sur la ligne débordait au maximum (de, pl, ru 1280 ; es, ru 1920) : retiré. max-save 99 999 ; 10 langues.
+  lang-overflow all : aucun défaut ; npm test 490, autotest 352/352.
 - 2026-12-03 (it. 3861) REVUE GÉNÉRALE : save-fuzz sur la fin de partie (« ok balayage (1246 corruptions) ») et sur une partie 0.1.2 (« ok balayage (1190
   corruptions) ») après les ajouts de la 0.1.18 (série de critiques, quête, pouvoir). Avec dev-data et la semaine (it. 3816) : les quatre bases propres.
   Jeu inchangé.

@@ -150,9 +150,11 @@ export class StatsTab {
         ${line(tx("Étoiles filantes attrapées"), fmt(st.stars || 0))}
         <li title="${esc(Object.values(EVENTS).map((e) => e.name).join(csep()))}"><span>${esc(tx("Événements rares"))}</span><b>${fmt(st.events || 0)}</b></li>
         ${/* (it. 3664) coffres dorés ; (it. 3732) sur la ligne des coffres (« N · ✦ G », détail au survol) : le panneau débordait d'une ligne au maximum */ ""}
-        ${+st.goldenChests > 0
-          ? `<li title="${esc(tx("Coffres dorés") + colon() + fmt(+st.goldenChests))}"><span>${esc(tx("Coffres au trésor"))}</span><b>${fmt(st.chests || 0)} · <span class="tint" style="--c:#ffe27a">✦ ${fmt(+st.goldenChests)}</span></b></li>`
-          : line(tx("Coffres au trésor"), fmt(st.chests || 0))}
+        ${/* (it. 3862) et les primes de record, dans la bulle seulement (« · 🎁 P » visible débordait au maximum : de, pl, ru 1280, es, ru 1920) */ ""}
+        ${(() => { const gc = +st.goldenChests > 0 ? Math.floor(+st.goldenChests) : 0, rp = +st.recordPrizes > 0 ? Math.floor(+st.recordPrizes) : 0;
+          if (!gc && !rp) return line(tx("Coffres au trésor"), fmt(st.chests || 0));
+          const tip = [gc ? tx("Coffres dorés") + colon() + fmt(gc) : "", rp ? tx("Primes de record") + colon() + fmt(rp) : ""].filter(Boolean).join("\n");
+          return `<li title="${esc(tip)}"><span>${esc(tx("Coffres au trésor"))}</span><b>${fmt(st.chests || 0)}${gc ? ` · <span class="tint" style="--c:#ffe27a">✦ ${fmt(gc)}</span>` : ""}</b></li>`; })()}
         ${/* (it. 3732) monstres chatoyants (it. 3686) : leur compteur, visible dès le premier */ ""}
         ${+st.shimmers > 0 ? `<li><span class="tint" style="--c:#ffe27a">✦ ${esc(tx("Monstres chatoyants vaincus"))}</span><b>${fmt(+st.shimmers)}</b></li>` : ""}
         ${(() => { const n = affixWins(st.affixesSeen && st.affixesSeen.fugitive); return n > 0 ? line(tx("Fugitifs attrapés"), fmt(n)) : ""; })() /* (it. 3630) succès Rattrapeur */}

@@ -2760,5 +2760,6 @@ export default {
   3885: "A few more zones and a chest awaits…",
   3886: "One crit, two crits… I want more!",
   3887: "My record won't last long.",
-  3888: "⚡7 on a number: your streak of critical hits in a row. Every new streak record is celebrated, and your best one is in the Statistics."
+  3888: "⚡7 on a number: your streak of critical hits in a row. Every new streak record is celebrated, and your best one is in the Statistics.",
+  3889: "Record bonuses"
 };
