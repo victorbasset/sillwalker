@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3930) lang-overflow fr 1920 lancé cinq fois de suite (défaut intermittent « bestiary-sets=10 » de l'it. 3783) : aucun défilement ;
+  l'idée P2 passe en « non reproduit ». Jeu inchangé.
 - 2026-12-03 (it. 3929) Joueur totalement absent (IDLE=1, guerrier 12 h) : record 16, niveau 47, comme le repère (15-16) : le jeu avance seul. Niveaux ronds
   déjà fêtés (fanfare, moment du mode mini, réplique). Jeu inchangé.
 - 2026-12-03 (it. 3928) Pour Victor, section 0.1.18 : les ajouts de la matinée (records entre paliers, Journal, ⚡N✦, réplique, Tempête critique, répétition
@@ -11703,7 +11705,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 - CLOS (it. 3889 : 69,4 sur 7 graines, +3,6 sur la moyenne 65,8, dans l'écart) P3 (it. 3835) Gardien des étoiles remonté à 69,1 sur 7 graines (66,1 après l'it. 3795 ; moyenne 65,5) : après la sortie 0.1.18, chercher ce qui le
   relève (Lame en cascade ? prime de record ?) et régler s'il dépasse +5.
   (it. 3840) Cause : avant la Lame en cascade (71,0 juste avant) ; la prime de record le fait passer le mur de la zone 74 sur la moitié des graines.
-- P2 (it. 3783) lang-overflow intermittent : « fr 1920 : bestiary-sets=10 » une fois, puis rien au passage suivant (fr 1920 seul). Hypothèse : la partie
+- NON REPRODUIT (it. 3930 : fr 1920 cinq fois de suite, aucun ; une vingtaine de lang-overflow all propres depuis le 2/12 ; à rouvrir s'il revient) P2 (it. 3783) lang-overflow intermittent : « fr 1920 : bestiary-sets=10 » une fois, puis rien au passage suivant (fr 1920 seul). Hypothèse : la partie
   avance pendant la mesure et une panoplie devient complétable (lien « Compléter avec les pièces du sac » sur une carte). Reproduire en forçant
   setFinisher sur dev-data (fr, 1920) ; regarder aussi la Fortune du corsaire, 11e panoplie (it. 3684-3696 : grille à 196 px).
   (it. 3784) Essai : dev-data fr 1920, quatre pièces de la Fortune du corsaire dans le sac (lien « 4 dans le sac » visible) : panneau 0 px de
