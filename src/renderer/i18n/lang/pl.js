@@ -2786,5 +2786,6 @@ export default {
   3911: "Osiągnięcie w zasięgu (90 % celu) jest ogłaszane raz, na pasku i w trybie mini: „☆ Osiągnięcie w zasięgu”.",
   3912: "Na Mapie 🎁 oznacza strefę twojej następnej premii za rekord (🎁✨: złota skrzynia).",
   3913: "Osiągnięcie w zasięgu ma swój dźwięk: dwie rosnące nuty.",
-  3914: "Tryb mini: dymek podpowiedzi pokazuje też najbliższe osiągnięcie i twój postęp."
+  3914: "Tryb mini: dymek podpowiedzi pokazuje też najbliższe osiągnięcie i twój postęp.",
+  3915: "Statystyki: wartość bliska następnego osiągnięcia (90 %) wyróżnia się ☆."
 };

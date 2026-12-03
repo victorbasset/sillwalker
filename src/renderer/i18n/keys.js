@@ -3916,5 +3916,6 @@ export const KEYS = [
   "Un succès à portée (90 % de son objectif) est annoncé une fois, sur la bande comme en mode mini : « ☆ Succès à portée ».",
   "Sur la Carte, 🎁 marque la zone de ta prochaine prime de record (🎁✨ : un coffre doré).",
   "Un succès à portée a son petit son : deux notes qui montent.",
-  "Mode mini : la bulle d’aide donne aussi le succès le plus proche et où tu en es."
+  "Mode mini : la bulle d’aide donne aussi le succès le plus proche et où tu en es.",
+  "Statistiques : une valeur proche de son prochain succès (90 %) ressort d’un ☆."
 ];

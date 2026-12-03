@@ -2786,5 +2786,6 @@ export default {
   3911: "Un logro al alcance (90 % de su objetivo) se anuncia una vez, en la franja y en modo mini: «☆ Logro al alcance».",
   3912: "En el Mapa, 🎁 marca la zona de tu próxima prima de récord (🎁✨: un cofre dorado).",
   3913: "Un logro al alcance tiene su propio sonido: dos notas que suben.",
-  3914: "Modo mini: la ayuda también muestra el logro más cercano y tu progreso."
+  3914: "Modo mini: la ayuda también muestra el logro más cercano y tu progreso.",
+  3915: "Estadísticas: un valor cerca de su próximo logro (90 %) destaca con un ☆."
 };

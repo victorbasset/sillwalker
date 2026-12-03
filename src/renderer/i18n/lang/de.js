@@ -2786,5 +2786,6 @@ export default {
   3911: "Ein Erfolg in Reichweite (90 % des Ziels) wird einmal angekündigt, auf der Leiste wie im Mini-Modus: „☆ Erfolg in Reichweite“.",
   3912: "Auf der Karte markiert 🎁 die Zone deiner nächsten Rekordprämie (🎁✨: eine goldene Truhe).",
   3913: "Ein Erfolg in Reichweite hat seinen eigenen kleinen Klang: zwei aufsteigende Töne.",
-  3914: "Mini-Modus: Der Tooltip zeigt auch den nächsten Erfolg und deinen Fortschritt."
+  3914: "Mini-Modus: Der Tooltip zeigt auch den nächsten Erfolg und deinen Fortschritt.",
+  3915: "Statistiken: Ein Wert nahe an seinem nächsten Erfolg (90 %) hebt sich mit einem ☆ ab."
 };

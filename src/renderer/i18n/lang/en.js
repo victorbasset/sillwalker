@@ -2786,5 +2786,6 @@ export default {
   3911: "An achievement within reach (90% of its goal) is announced once, on the strip and in mini mode: “☆ Achievement within reach”.",
   3912: "On the Map, 🎁 marks the zone of your next record bonus (🎁✨: a golden chest).",
   3913: "An achievement within reach has its own little sound: two rising notes.",
-  3914: "Mini mode: the tooltip also shows the closest achievement and your progress."
+  3914: "Mini mode: the tooltip also shows the closest achievement and your progress.",
+  3915: "Statistics: a value close to its next achievement (90%) stands out with a ☆."
 };

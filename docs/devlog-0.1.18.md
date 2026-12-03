@@ -36,6 +36,7 @@ et relire titre et tags le jour même (it. 3649).
 - 291·0 Carte : 🎁 sur la zone de la prochaine prime de record.
 - 292·0 succès à portée (90 %) annoncé une fois, bande et mode mini.
 - 293·0 son du succès à portée ; 293·1 succès le plus proche dans la bulle du mode mini (astuce du 🎁 de la Carte, it. 3953, sans ligne).
+- 294·0 ☆ sur les valeurs des Statistiques proches de leur prochain succès.
 
 Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).
