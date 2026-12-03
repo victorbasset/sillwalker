@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3913) Robustesse avant la sortie, après it. 3912 : fuzz 1200 parties, 0 bloquées ; stall-check 120 parties, 0 figées ; save-fuzz
+  semaine « ok balayage (1295 corruptions) ». Jeu inchangé.
 - 2026-12-03 (it. 3912) Série de critiques : un record personnel battu ENTRE deux paliers (de 21 à 49, de 51 à 99…) n'était jamais fêté ; quand une telle
   série (10 au moins, hors palier déjà annoncé) se brise, son total est fêté comme record (même bannière, son, réplique, moment du mode mini ; 15 s
   d'écart gardées). Sans effet sur la puissance. Test (échoue sur l'ancien code) ; npm test 492, autotest 353/353.
