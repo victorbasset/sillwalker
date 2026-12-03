@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3951) REVUE GÉNÉRALE : 12 h gladiateur 68, chaman 62, lancier 71 ; perf bande 19,6 %, panneau 18,9 %, mini 5,4 %, icône 0,8 % ; captures
+  fr, en, ja (moment du mode mini net) ; aucune erreur d'interface ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3950) hud-probe, allemand 1280 px, bannière « ☆ Erfolg in Reichweite: Bosstöter (100) (95 / 100) » toutes les 2 s : « HPROBE 0 / 90 ». Jeu inchangé.
 - 2026-12-03 (it. 3949) Pour Victor, section 0.1.18 : ajouts de la fin de matinée (prochain succès au survol, 🎁 de la Carte, succès à portée, liste à 8). Jeu inchangé.
 - 2026-12-03 (it. 3948) Perf, partie d'une semaine, actuel contre it. 3935 (avant les succès à portée), alternés deux fois : bande 25,3 / 25,7 contre
