@@ -82,19 +82,22 @@ export class StatsTab {
     const segs = (v) => v.split(" · ").map((x) => `<span class="nw">${x}</span>`).join(" · ");
     // (it. 978) toute valeur texte à « · » passe par segs() (« Sorts lancés » avait été oublié : chevauchement en russe)
     // (it. 3933) une ligne liée à des succès chiffrés : sa bulle donne le prochain à obtenir et où l'on en est (objectif en vue)
-    let earned0 = null; // calculé une fois par rendu, au premier besoin
+    let earned0 = null, nearLine = false; // calculé une fois par rendu, au premier besoin
     const nextAch = (ids) => {
       for (const id of ids || []) {
         if ((earned0 ||= earnedAchievements(S)).has(id) || !ACH_PROGRESS[id]) continue;
         // (it. 3935) une progression illisible (sauvegarde abîmée) ne coûte que la bulle, jamais la vue des Chiffres
         let pr = null; try { pr = ACH_PROGRESS[id](S); } catch { pr = null; }
         const a = ACHIEVEMENTS.find((x) => x.id === id);
-        if (a && Array.isArray(pr) && Number.isFinite(+pr[0]) && Number.isFinite(+pr[1])) return tx("Prochain succès : {0}", { 0: a.name }) + ` (${fmt(pr[0])} / ${fmt(pr[1])})`;
+        if (a && Array.isArray(pr) && Number.isFinite(+pr[0]) && Number.isFinite(+pr[1])) {
+          nearLine = +pr[1] > 0 && +pr[0] / +pr[1] >= 0.9; // (it. 3959) succès à 90 % : la valeur de la ligne ressort
+          return tx("Prochain succès : {0}", { 0: a.name }) + ` (${fmt(pr[0])} / ${fmt(pr[1])})`;
+        }
       }
       return "";
     };
-    const line = (label, value, ach) => { const tip = nextAch(ach);
-      return `<li${tip ? ` title="${esc(tip)}"` : ""}><span>${esc(label)}</span><b>${typeof value === "string" && value.includes(" · ") && !value.includes("<") ? segs(value) : value}</b></li>`; };
+    const line = (label, value, ach) => { nearLine = false; const tip = nextAch(ach);
+      return `<li${tip ? ` title="${esc(tip)}"` : ""}${nearLine ? ` class="statnear"` : ""}><span>${esc(label)}</span><b>${typeof value === "string" && value.includes(" · ") && !value.includes("<") ? segs(value) : value}</b></li>`; };
     // (it. 893) taux du jour quand il diffère de la base (bénédiction du jour, Appât des champions) : « 6 % · aujourd'hui 18 % »
     const dm = activeDayMod(S), today = (base, mul) => (mul !== 1 ? " · " + tx("aujourd’hui {0}", { 0: pct(base * mul) }) : "");
     const eliteMul = (dm?.elite || 1) * (1 + (this.game.stats().elites || 0) / 100);

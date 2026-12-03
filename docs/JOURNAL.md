@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3959) Statistiques : une ligne dont le prochain succès est à 90 % ou plus voit sa valeur ressortir (« ☆ 48 » en --accent ; potions 48 / 50,
+  héros libérés 9 / 10 sur dev-data), thèmes sombre et clair vus. lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3958) Construction à blanc (itch-push.sh --dry-run, version du paquet encore 0.1.17) sur l'état du jour : trois versions construites (Mac
   signée), AppImage essayée 30 s (2 monstres vaincus), rien envoyé ; aucun reste dans /tmp. La chaîne de sortie de ce soir est prête. Jeu inchangé.
 - 2026-12-03 (it. 3957) --crawl après les ajouts du jour (Statistiques, Carte), dev-data en allemand : 528 clics en 18 s, aucune erreur (en mode mini, 0 clic :
