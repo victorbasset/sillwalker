@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3977) Partie neuve en russe (--lang=ru-RU), 60 s, tous les avertissements gardés : aucun ; 9 monstres vaincus, langue ru enregistrée. Jeu inchangé.
 - 2026-12-03 (it. 3976) Partie d'une semaine, 40 s en bande puis 40 s en mode mini, tous les avertissements de la page gardés : aucun. Jeu inchangé.
 - 2026-12-03 (it. 3975) --crawl dev-data (fr) en gardant tous les avertissements de la page : aucun autre que le bilan (518 clics en 18 s). Jeu inchangé.
 - 2026-12-03 (it. 3974) Son : avertissement de l'autotest « Oscillator.frequency … 23918.1 outside nominal range » : le partiel ×5,4 de la plus haute pièce
