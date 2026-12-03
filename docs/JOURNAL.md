@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3950) hud-probe, allemand 1280 px, bannière « ☆ Erfolg in Reichweite: Bosstöter (100) (95 / 100) » toutes les 2 s : « HPROBE 0 / 90 ». Jeu inchangé.
 - 2026-12-03 (it. 3949) Pour Victor, section 0.1.18 : ajouts de la fin de matinée (prochain succès au survol, 🎁 de la Carte, succès à portée, liste à 8). Jeu inchangé.
 - 2026-12-03 (it. 3948) Perf, partie d'une semaine, actuel contre it. 3935 (avant les succès à portée), alternés deux fois : bande 25,3 / 25,7 contre
   25,4 / 25,9 % ; panneau 26,9 / 28,0 contre 26,8 / 27,6 ; mini 6,5 / 6,7 contre 6,7 / 6,9 ; icône 0,87 partout : dans le bruit. Jeu inchangé.
