@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3921) REVUE GÉNÉRALE : 12 h paladin 69, nécromancien 62, moine 66 ; perf bande 19,2 %, panneau 18,4 %, mini 5,4 %, icône 0,7 % ;
+  captures fr, en, ja (bannière « Record critical streak: ×3 » et moment du mode mini en japonais : dev-data n'avait pas de record, attendu) ; aucune
+  erreur d'interface ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3920) Série de critiques : au-delà du record personnel (dès 10), le compte des nombres prend une étincelle, « ⚡38✦ 12,3 k » : le record se
   bat sous les yeux (fêté quand la série se brise, it. 3912). Vérifié dans la page (record 12 : « ⚡20✦ », « ⚡21✦ », « ⚡22✦ ») ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3919) Halo des longues séries : dégradé fixe, sans animation CSS (règle de la bande) ; README : séries à jour (record entre deux
