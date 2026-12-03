@@ -115,6 +115,16 @@ async function runSelfTest(strip) {
       return (k50.includes("🎁✨") ? "doré" : "manque:" + k50) + " " + (k5.includes("🎁") ? "en trop:" + k5 : "rien"); })()`);
     check("bande : la pastille de zone annonce la prochaine prime de record (🎁✨ aux grands paliers)", r === "doré rien" || r === "bloqué (sans objet)", r);
   }
+  // (it. 3873) halo doré pendant une série de critiques de 10 ou plus en combat (it. 3872), retiré quand la série retombe
+  {
+    const r = await js(`(async () => { const G = window.__game, R = G.R, h = document.querySelector("#strip .actor.hero"); if (!h || G.S.settings.fullEffects === false) return "sans objet";
+      const wait = (ms) => new Promise((res) => setTimeout(res, ms)); const pause0 = window.__pause; window.__pause = false;
+      for (let i = 0; i < 60 && R.mode !== "fight"; i++) await wait(100);
+      if (R.mode !== "fight") { window.__pause = pause0; return "pas de combat (sans objet)"; }
+      window.__pause = true; R.critChain = 12; await wait(250); const on = h.classList.contains("critstreak");
+      R.critChain = 0; await wait(250); const off = !h.classList.contains("critstreak"); window.__pause = pause0; return on + " " + off; })()`);
+    check("bande : halo doré pendant une longue série de critiques, retiré ensuite", r === "true true" || /sans objet/.test(r), r);
+  }
   // (it. 835) glisser le bouton ⌃ : la fenêtre suit la souris (le processus principal prend la main) et le clic qui
   // suit le relâchement n'ouvre pas le panneau
   {
