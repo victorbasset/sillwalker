@@ -148,7 +148,9 @@ export class StatsTab {
           // (it. 3932) le prochain succès de série en vue (Déluge critique 20, Tempête critique 50) : un objectif à portée
           const nx = ACHIEVEMENTS.find((a) => a.id === (cc < 20 ? "CRIT_CHAIN_20" : cc < 50 ? "CRIT_CHAIN_50" : ""));
           const ctip = tx("Meilleure série de critiques d’affilée") + colon() + fmt(cc) + (nx ? "\n" + tx("Prochain succès : {0}", { 0: nx.name }) : "");
-          return cc >= 3 ? `<li title="${esc(ctip)}"><span>${esc(tx("Coups critiques"))}</span><b>${fmt(+st.crits || 0)} · ⚡×${fmt(cc)}</b></li>` : line(tx("Coups critiques"), fmt(+st.crits || 0), ["CRITS_10000"]); })()}
+          // (it. 3960) succès de série à 90 % : la valeur ressort, comme les autres lignes (it. 3959)
+          const cnear = nx && cc >= (nx.id === "CRIT_CHAIN_20" ? 18 : 45);
+          return cc >= 3 ? `<li title="${esc(ctip)}"${cnear ? ` class="statnear"` : ""}><span>${esc(tx("Coups critiques"))}</span><b>${fmt(+st.crits || 0)} · ⚡×${fmt(cc)}</b></li>` : line(tx("Coups critiques"), fmt(+st.crits || 0), ["CRITS_10000"]); })()}
         ${line(tx("Sorts lancés"), segs(fmt(+st.spells || 0) + (+st.bestSpell > 0 ? ` · ${tx("record {0}", { 0: fmtShort(+st.bestSpell) })}` : "")), ["SPELLS_1000"])}
       </ul></article>
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("ws_gold", 3)}" alt="">${tx("Richesse et butin")}</span></h2><ul class="lines">

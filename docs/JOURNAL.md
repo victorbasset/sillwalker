@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3960) Statistiques : la ligne des coups critiques (meilleure série) ressort aussi avec ☆ quand le succès de série est à 90 % (18 sur 20, 45
+  sur 50) ; vu avec une série de 46 (classe statnear). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3959) Statistiques : une ligne dont le prochain succès est à 90 % ou plus voit sa valeur ressortir (« ☆ 48 » en --accent ; potions 48 / 50,
   héros libérés 9 / 10 sur dev-data), thèmes sombre et clair vus. lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3958) Construction à blanc (itch-push.sh --dry-run, version du paquet encore 0.1.17) sur l'état du jour : trois versions construites (Mac
