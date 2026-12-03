@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3997) Robustesse avant la sortie (game.js changé depuis l'it. 3913) : fuzz 1200 parties, 0 bloquées ; stall-check 120, 0 figées ; save-fuzz dev
+  « ok balayage (1288 corruptions) », semaine « ok balayage (1295) ». Jeu inchangé.
 - 2026-12-03 (it. 3996) « Quoi de neuf » 298 (le héros se réjouit d'un succès ; œuf en mode mini), 10 langues ; devlog. lang-overflow all : aucun défaut ;
   npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3995) Succès obtenu : le héros s'en réjouit (« Encore un trophée ! », « Celui-là, il va dans ma collection. », réplique ordinaire, 10 langues ;
