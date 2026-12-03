@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3906) Autotest : les trois attentes de la libération (≈ 4 s chacune) sondent déjà ; leur durée vient de la cinématique (1,5 s au moins) et de
+  sa fermeture : rien à gagner. Idées d'après la sortie notées (panoplie des critiques, quête ou succès de série). Jeu inchangé.
 - 2026-12-03 (it. 3905) Texte affiché en polonais dans l'état maximal (27 713 lignes, bulles comprises) : aucun mot français des nouveautés (série, critique,
   coffre, prime, record, affilée, doré, garanti, pastille, quête, succès, pouvoir, cascade…). Jeu inchangé.
 - 2026-12-03 (it. 3904) « Quoi de neuf » 287 (Cap franchi 🎁✨ ; la file sursaute ; coffre doré garanti dans la bulle du mode mini), 10 langues (libellé
@@ -11641,6 +11643,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 3906, après la sortie 0.1.18 : change la puissance, pas un jour de sortie) 12e panoplie autour des critiques (2 pièces : chances de critique ;
+  4 pièces : chainCrit, comme la Lame en cascade), à mesurer sur 7 graines (samouraï et Gardien déjà à +3,6). Variante sans puissance : une 2e quête
+  liée aux séries (« atteindre une série de N » sur la course) ou un succès Déluge critique II (50 d'affilée).
 - CLOS (it. 3889 : 69,4 sur 7 graines, +3,6 sur la moyenne 65,8, dans l'écart) P3 (it. 3835) Gardien des étoiles remonté à 69,1 sur 7 graines (66,1 après l'it. 3795 ; moyenne 65,5) : après la sortie 0.1.18, chercher ce qui le
   relève (Lame en cascade ? prime de record ?) et régler s'il dépasse +5.
   (it. 3840) Cause : avant la Lame en cascade (71,0 juste avant) ; la prime de record le fait passer le mur de la zone 74 sur la moitié des graines.
