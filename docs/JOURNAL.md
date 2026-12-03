@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4009) 4 graines de plus (21, 31, 41, 51) pour 6 héros extrêmes : sur 7 graines, samouraï +3,6, gardien des étoiles +3,4, mage −3,3 à régler après la
+  sortie ; lancier et paladin rentrent dans la moyenne. Jeu inchangé.
 - 2026-12-03 (it. 4008) Tableau des 20 héros (12 h, 3 graines) comme référence d'après la sortie : moyenne 65,7, écart 8,0 ; noté en P2 (aucun réglage un jour
   de sortie). Jeu inchangé.
 - 2026-12-03 (it. 4007) Sondes en japonais, 1280 px : clip-probe « CPROBE 0 », info-probe « IPROBE 0 ». Jeu inchangé.
@@ -11844,6 +11846,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P2 (it. 4009, après la sortie : à traiter en premier) 7 graines (7, 3, 11, 21, 31, 41, 51), 12 h : samouraï 69,3 (+3,6), gardien des étoiles 69,1 (+3,4),
+  gladiateur 68,1, lancier 67,1, paladin 66,1, druide 64,0, mage 62,4 (−3,3) ; moyenne ≈ 65,7. À régler : samouraï, gardien des étoiles (haut), mage (bas) ;
+  lancier et paladin étaient des graines chanceuses.
 - P2 (it. 4008, après la sortie) Tableau des 20 héros sur l'état de la 0.1.18 (12 h, graines 7/3/11) : moyenne 65,7, écart 8,0 (druide 62,0, mage 62,7 →
   gardien des étoiles 70,0, lancier 69,3, paladin 69,3, gladiateur 69,0, samouraï 68,7). Confirmer sur 7 graines avant tout réglage (hier : écart 6,3 sur 7).
 - P2 (it. 3971-3972, doublon de l'idée P3 des it. 3835/3840, même mesure : 69,1 sur 7 graines) Gardien des étoiles : la cause est déjà connue (it. 3840 :
