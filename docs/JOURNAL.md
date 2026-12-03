@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3988) Mode mini : quête accomplie (« 📜 Quest abgeschlossen! ») et nouveau sort appris (« ✦ Neuer Zauber: Wirbelwind! », rang 1) y ont leur moment
+  (seulement sur la bande jusqu'ici) ; vus en allemand. npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3987) Mode mini, moments forts fêtés seulement sur la bande (comparaison des événements de juice.js et mini.js) : relique obtenue (cinématique)
   et record d'anéantissement (bannière) passent aussi par un moment du mode mini ; vu en russe dans la file (« ✦ Получена реликвия: Звёздный дрон! » : premier essai
   avec le nom non traduit, corrigé par tx()). Étoiles filantes et pépites se cueillent sur la bande : rien. npm test 492, autotest 353/353.

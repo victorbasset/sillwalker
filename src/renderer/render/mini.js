@@ -3,7 +3,7 @@
 import { isQuestTarget } from "../game/quests.js";
 import { TAB_GATES, tabOpen } from "../game/tabs.js";
 import { CHRONICLES, isFinalZone } from "../game/story.js";
-import { t as tx, txn, fsp, colon, csep, wsp } from "../i18n/index.js";
+import { t as tx, txn, fsp, colon, csep, wsp, tr } from "../i18n/index.js";
 import { itemName } from "../i18n/data.js";
 import { todoLabel } from "../ui/todo.js";
 import { SETS } from "../game/sets.js";
@@ -110,6 +110,9 @@ export class MiniRenderer {
     game.on("critChain", ({ n }) => this.showMoment("⚡ " + tx("Série de critiques record : ×{0} !", { 0: n })));
     // (it. 3987) moments forts fêtés seulement sur la bande (cinématique, bannière) : le mode mini les montre aussi
     game.on("relic", ({ id }) => { if (RELICS[id]) this.showMoment("✦ " + tx("Relique obtenue : {0} !", { 0: tx(RELICS[id].name) })); });
+    // (it. 3988) quête accomplie et nouveau sort : seulement sur la bande jusqu'ici (nombre flottant, bannière)
+    game.on("questDone", () => this.showMoment("📜 " + tx("Quête accomplie !")));
+    game.on("spellLearned", ({ id, rank }) => { const sp = SPELL_INDEX[id]; if (sp && rank === 1) this.showMoment("✦ " + tx("Nouveau sort : {0} !", { 0: tr(sp.name) })); });
     game.on("overkillRecord", ({ x }) => this.showMoment("💥 " + tx("Record d’anéantissement : ×{0} !", { 0: fmt(x) }))); // (it. 3814)
     game.on("hitRecord", ({ dmg }) => this.showMoment("💥 " + tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })));
     game.on("levelUp", ({ lvl }) => { if (lvl % 50 === 0) this.showMoment("✦ " + tx("Niveau {0} !", { 0: lvl })); }); // (it. 3430) niveaux ronds
