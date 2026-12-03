@@ -32,6 +32,7 @@ et relire titre et tags le jour même (it. 3649).
 - 287·0 « Cap franchi » avec 🎁✨ ; 287·1 la file sursaute à un record de série ; 287·2 coffre doré garanti dans la bulle du mode mini.
 - 288·0 record de série battu entre deux paliers fêté à la fin ; 288·1 records de série inscrits au Journal.
 - 289·0 ⚡N✦ au-delà du record ; 289·1 le héros commente une longue série brisée.
+- 290·0 Statistiques : prochain succès et progression au survol des lignes.
 
 Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).

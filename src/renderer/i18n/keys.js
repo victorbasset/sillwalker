@@ -3909,5 +3909,6 @@ export const KEYS = [
   "La chance tourne… pour l’instant.",
   "Pendant une série de critiques, le compte prend une étincelle dès que tu dépasses ton record (⚡38✦).",
   "Le héros commente une longue série de critiques qui se brise.",
-  "Prochain succès : {0}"
+  "Prochain succès : {0}",
+  "Statistiques : au survol d’une ligne (boss, élites, coffres, quêtes…), le prochain succès à obtenir et où tu en es."
 ];

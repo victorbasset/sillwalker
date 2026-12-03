@@ -2779,5 +2779,6 @@ export default {
   3904: "Das Glück wendet sich… vorerst.",
   3905: "Während einer Kritserie bekommt der Zähler einen Funken, sobald du deinen Rekord übertriffst (⚡38✦).",
   3906: "Der Held kommentiert, wenn eine lange Kritserie reißt.",
-  3907: "Nächster Erfolg: {0}"
+  3907: "Nächster Erfolg: {0}",
+  3908: "Statistiken: Beim Überfahren einer Zeile (Bosse, Elite, Truhen, Quests…) der nächste Erfolg und dein Fortschritt."
 };
