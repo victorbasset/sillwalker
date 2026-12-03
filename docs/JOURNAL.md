@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3981) REVUE GÉNÉRALE : 12 h guerrier 62, moine 66, prêtresse 64 ; perf bande 19,5 %, panneau 19,6 %, mini 5,7 %, icône 0,5 % ; captures
+  sans erreur ni avertissement ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3980) Autotest : le contrôle des quêtes (it. 927) vérifie aussi la bordure « presque accomplie » (quête d'or portée à 94 % : « 2 0 1 », une seule
   carte almost) ; 353/353, même nombre de vérifications.
 - 2026-12-03 (it. 3979) CLAUDE.md, pièges : succès à portée (S.achNear, lancement silencieux, 3 s), sons au-delà de 18 kHz, répétition de la sortie en worktree.
