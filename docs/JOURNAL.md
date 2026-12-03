@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3883) Description du pouvoir Lame en cascade (describeEffects) : « +3 % de dégâts par critique d'affilée (10 critiques max), +5 pts chances
+  de critique » ; libellé traduit dans les 9 langues (i18n-check). Jeu inchangé.
 - 2026-12-03 (it. 3882) Astuce de la pastille : explique aussi « 🎁✨ » (coffre doré des zones 50, 100…). Nouvelle clé (3893), l'ancienne inutilisée ; 10 langues.
   lang-overflow all (astuces sur trois lignes au plus) : aucun défaut ; npm test 490, autotest 353/353.
 - 2026-12-03 (it. 3881) REVUE GÉNÉRALE, outils de la sortie du soir : devlog-html.mjs relancé sur la 0.1.17 refait steam/itch/devlog-0.1.17.html à l'identique
