@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3886) Liste de la fenêtre de version 0.1.18 : la série de critiques mentionne aussi le halo doré (au-delà de 10), 10 langues. Jeu inchangé.
 - 2026-12-03 (it. 3885) « Quoi de neuf » 286 (halo doré ; total d'une série qui se brise ; astuce du 🎁✨), 10 langues ; devlog. lang-overflow all : aucun
   défaut ; npm test 490, autotest 353/353.
 - 2026-12-03 (it. 3884) Fin d'une série de 15 critiques ou plus : son total « ⚡×23 » flotte au-dessus du héros (événement critChainEnd, or pâle ; pas avec
