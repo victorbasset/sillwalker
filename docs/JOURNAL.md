@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3875) Semaine simulée (simulate.js 168 warrior) après la 0.1.18 : dernières courses à 349-361 (repère 350, palier de l'écho de la zone 350,
+  une course à 361). Fin de partie inchangée. Mode mini : pas de halo de série (aucun halo d'état en mini, sobriété). Jeu inchangé.
 - 2026-12-03 (it. 3874) Contrôle du halo (it. 3873) validé à l'envers : halo coupé dans strip.js (temporaire, restauré), l'autotest échoue (« false true »,
   352/353). Jeu inchangé.
 - 2026-12-03 (it. 3873) Autotest : contrôle du halo doré (série de 12 en combat : halo ; série à 0 : retiré) « true true ». 353 vérifications (CLAUDE.md).
