@@ -448,6 +448,15 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   Œil du faucon) ne compte pas et ne casse pas la série ; avant l'it. 3823 il la remettait à zéro tous les quatre coups (séries plafonnées à 8-10
   pour 80 % de critiques, quête bloquée 704 min). Tout nouvel effet « critique garanti » passe par le même chemin. Mesure : scratch cc-probe (série
   record d'une partie avancée en 1 h) ou quest-pace BASE=sixh.
+- Succès à portée (it. 3942-3947, app.js checkAchievements) : un succès chiffré passé à 90 % est annoncé une fois (bannière ou moment du mode mini, son
+  « achNear », ligne du Journal) ; déjà annoncés dans S.achNear (lecture tolérante, élagué) ; au lancement (resync) ceux déjà à 90 % sont notés SANS
+  annonce (pas de rafale après une mise à jour) ; calcul limité à une fois toutes les 3 s (checkAchievements tourne à chaque image après un changement).
+  window.__checkAchievements (dev) annule ce délai pour l'autotest.
+- Sons (it. 3974) : tone() ignore toute note au-delà de 18 kHz (le partiel ×5,4 d'une pièce montée d'une octave dépassait la moitié de la fréquence
+  d'échantillonnage : avertissement « outside nominal range » à l'autotest). Un avertissement de logs/selftest-last.log se lit après chaque série.
+- Sortie, répétition (it. 3909) : brancher la version dans un git worktree (scripts/release-wire-0118.py pour la 0.1.18 : clés, traductions,
+  NEWS_RELEASES, package.json, tests de version) puis npm test et lang-overflow : la répétition du matin a trouvé une liste trop courte (5 nouveautés,
+  le test en exige 6) qui aurait bloqué la sortie du soir. Faire de même le matin de chaque sortie.
 - Quête dont le texte varie beaucoup (objectif selon un taux, it. 3823) : la mettre au pire cas dans max-save.mjs (it. 3868 : quatre récompenses au
   plus, vérifié sur 20 000 tirages, it. 3869), sinon lang-overflow ne la voit jamais (aucune sauvegarde de test ne l'a).
 - Panneau, clics (it. 1082) : `panel.onClick` traite d'abord tout élément `[data-tab]` comme un lien vers un onglet ; ne jamais mettre `data-tab` sur un bouton d'action (le PNJ ne parlait plus : `data-npc`).
