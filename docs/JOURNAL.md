@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3890) Test du correctif de l'it. 3823 (critique garanti neutre pour la série, par heroStrike : Œil du faucon → série inchangée ; puis critique
+  tiré → +1 ; coup ordinaire → 0). Validé à l'envers : avec l'ancienne ligne (temporaire, restaurée), il échoue (« série inchangée »). npm test 491.
 - 2026-12-03 (it. 3889) hero-table HEROES=all 12 h sur 7 graines (7/3/11 de l'it. 3835 + 21/31/41/51) : moyenne 65,8, écart 6,3 ; tous dans ±5 : prêtresse 63,1
   (−2,6), mage 63,3, nécromancien 63,7 … berserker 68,3, samouraï 69,4 (+3,6), Gardien des étoiles 69,4 (+3,6). Pas de réglage nécessaire après la
   sortie (idée P3 de l'it. 3835 close). Jeu inchangé.

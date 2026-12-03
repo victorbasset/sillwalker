@@ -1228,6 +1228,19 @@ test("quête série de critiques (it. 3823) : objectif selon le taux, progressio
   assert.ok(g.S.quests.slots[0].progress >= 5, "série de 5 : objectif atteint");
 });
 
+test("série de critiques (it. 3823) : un critique garanti (Œil du faucon) ne compte pas et ne casse pas la série", () => {
+  const g = new Game(freshState()); const hs = { ...g.stats(), iai: 0, combo: 0, execute: 0, firstStrike: 0, bossDmg: 0, poison: 0, burn: 0, lifesteal: 0, chainCrit: 0 };
+  const m = () => Object.assign(g.makeMonster(false), { hp: 1e15, max: 1e15, mech: null, affix: null, shell: 0, phaseT: 0, dodgeT: 0 });
+  g.R.eclipse = 0; g.R.critChain = 5; g.R.events.hawkeye = 30;
+  for (let i = 0; i < 6; i++) g.heroStrike(m(), hs, false, false);
+  assert.equal(g.R.critChain, 5, "pendant l'Œil du faucon : série inchangée");
+  g.R.events.hawkeye = 0;
+  g.heroStrike(m(), { ...hs, crit: 100 }, false, false);
+  assert.equal(g.R.critChain, 6, "critique tiré au hasard ensuite : la série reprend");
+  g.heroStrike(m(), { ...hs, crit: 0 }, false, false);
+  assert.equal(g.R.critChain, 0, "coup ordinaire : remise à zéro");
+});
+
 test("Lame en cascade (it. 3832) : un critique gagne 3 % par critique déjà enchaîné, 10 au plus", () => {
   assert.ok(POWER_INDEX.p_cascade && POWER_INDEX.p_cascade.eff.chainCrit === 3);
   const g = new Game(freshState()); const it = g.newItem(4); it.power = "p_cascade"; g.S.equip[it.slot] = it; g.invalidateStats();
