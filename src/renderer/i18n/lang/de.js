@@ -2812,5 +2812,7 @@ export default {
   3937: "Doppelte Wunder: {0}",
   3938: "Wunder über Wunder (10 doppelte Wunder)",
   3939: "Herold",
-  3940: "Keine zusätzliche Gefahr: Besiegt löst er ein seltenes Ereignis aus."
+  3940: "Keine zusätzliche Gefahr: Besiegt löst er ein seltenes Ereignis aus.",
+  3941: "Ein Herold! Was er wohl verkündet?",
+  3942: "Ein Herold … Er bringt eine Überraschung!"
 };

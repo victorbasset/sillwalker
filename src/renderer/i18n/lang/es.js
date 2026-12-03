@@ -2812,5 +2812,7 @@ export default {
   3937: "Dobles prodigios: {0}",
   3938: "Prodigio tras prodigio (10 dobles prodigios)",
   3939: "Heraldo",
-  3940: "Sin peligro extra: al ser derrotado, desencadena un evento raro."
+  3940: "Sin peligro extra: al ser derrotado, desencadena un evento raro.",
+  3941: "¡Un Heraldo! ¿Qué anunciará?",
+  3942: "Un Heraldo… ¡Trae una sorpresa!"
 };

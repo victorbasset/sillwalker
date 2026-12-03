@@ -2812,5 +2812,7 @@ export default {
   3937: "Prodígios duplos: {0}",
   3938: "Prodígio sobre prodígio (10 prodígios duplos)",
   3939: "Arauto",
-  3940: "Nenhum perigo a mais: quando derrotado, desencadeia um evento raro."
+  3940: "Nenhum perigo a mais: quando derrotado, desencadeia um evento raro.",
+  3941: "Um Arauto! O que ele anuncia?",
+  3942: "Um Arauto… Ele traz uma surpresa!"
 };

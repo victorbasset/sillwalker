@@ -183,6 +183,7 @@ export class Juice {
       // (it. 1648) Poupouce, très rare (0,1 % depuis l'it. 1730) : son nom et son or en rose, une gerbe d'étincelles (le journal seul le disait)
       if (mon.poupouce) { this.banner(tx("{0} vaincu : {1} or !", { 0: POUPOUCE.name, 1: fmt(gold || 0) }), "#ff9ad2", this.s.monX()); this.sparkles(this.s.monX() + 10, this.ground() - 30, "#ff9ad2", 12); }
       if (lavish) this.sparkles(this.s.monX() + 10, this.ground() - 30, "#ffe27a", 14);
+      if (mon.affix === "herald") this.sparkles(this.s.monX() + 10, this.ground() - 30, "#f7a8ff", 14); // (it. 4034) Héraut : étincelles roses
       this.coins(this.s.monX() + 10, this.ground() - 20, n * ((g.R.events.goldrain || 0) > 0 ? 2 : 1), mon.boss || mon.goblin || mon.poupouce || lavish);
       if (mon.boss) this.flash("#ffe9a8", 0.3);
     });

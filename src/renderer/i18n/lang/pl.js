@@ -2812,5 +2812,7 @@ export default {
   3937: "Podwójne cuda: {0}",
   3938: "Cud za cudem (10 podwójnych cudów)",
   3939: "Herold",
-  3940: "Bez dodatkowego zagrożenia: pokonany wywołuje rzadkie wydarzenie."
+  3940: "Bez dodatkowego zagrożenia: pokonany wywołuje rzadkie wydarzenie.",
+  3941: "Herold! Co zwiastuje?",
+  3942: "Herold… Niesie niespodziankę!"
 };

@@ -103,6 +103,7 @@ const SPEECH = {
   hexer: [tx("Une aura maléfique… Gare à ses malédictions !")], // (it. 3343) premier Maléfique
   firstKill: [tx("Et d’un ! L’or et le butin tombent tout seuls.")], // (it. 3548) toute première victoire
   lavish: [tx("Un Prodigue ! Celui-là va bien payer."), tx("Oh, un Prodigue… Ça sent le beau butin !")], // (it. 3524) élite généreuse
+  herald: [tx("Un Héraut ! Qu’annonce-t-il ?"), tx("Un Héraut… Il porte une surprise !")], // (it. 4034) il annonce un événement rare
   fugitiveLost: [tx("Reviens ici, lâche !"), tx("Il m’a filé entre les doigts…"), tx("La prochaine fois, je frappe plus vite.")], // (it. 3620) Fugitif échappé
   nuggetFirst: [tx("Une pépite d’or ! Clique dessus avant qu’elle s’éteigne !")],
   // (it. 3483) premier objet parfait : ce que c'est (le compteur passe à 1 juste avant l'événement)
@@ -295,6 +296,8 @@ export class StripRenderer {
       else if (m && m.affix === "hexer" && !((g.S.stats || {}).affixesSeen || {}).hexer) this.say(SPEECH.hexer, true); // (it. 3343) premier Maléfique
       // (it. 3524) Prodigue : l'anticipation du butin (le premier en grand, les suivants comme une réplique ordinaire)
       else if (m && m.affix === "lavish") this.say(SPEECH.lavish, !((g.S.stats || {}).affixesSeen || {}).lavish);
+      // (it. 4034) Héraut : même anticipation (un événement rare à sa mort)
+      else if (m && m.affix === "herald") this.say(SPEECH.herald, !((g.S.stats || {}).affixesSeen || {}).herald);
       // (it. 1894) entrée en scène d'un boss de zone : il se dresse de toute sa hauteur, la bande tremble, « !! » (les
       // lieutenants et le Briseur ont leur propre mise en scène)
       if (m && m.boss && !m.final && !m.major) {
@@ -1345,7 +1348,7 @@ export class StripRenderer {
         // (it. 947) ✦ : sorte jamais vaincue (elle compte pour la collection du Bestiaire et le succès « Tueur d'élites »)
         const fresh = af && !((this.game.S.stats && this.game.S.stats.affixesSeen) || {})[line[k].affix] ? " ✦" : "";
         if (line[k].champion) { const tag = el("div", "affix champ", a.el); tag.textContent = (af ? upFirst(tx("Champion {0}", { 0: af.name.toLowerCase() })) : tx("Champion")) + fresh + (wantChamp || preyAffixes.has(line[k].affix) || huntTypes.has(line[k].type) ? " ◆" : ""); }
-        else if (af) { const tag = el("div", "affix", a.el); tag.textContent = (line[k].affix === "lavish" ? "💰 " : "") /* (it. 3529) Prodigue : une promesse de butin */ + af.name + fresh + (preyAffixes.has(line[k].affix) || huntTypes.has(line[k].type) ? " ◆" : ""); tag.style.color = af.color; }
+        else if (af) { const tag = el("div", "affix", a.el); tag.textContent = (line[k].affix === "lavish" ? "💰 " : line[k].affix === "herald" ? "✨ " : "") /* (it. 3529) Prodigue : une promesse de butin ; (it. 4034) Héraut : une surprise */ + af.name + fresh + (preyAffixes.has(line[k].affix) || huntTypes.has(line[k].type) ? " ◆" : ""); tag.style.color = af.color; }
       }
       if (!boss && line[k].goblin) a.el.classList.add("goblin");
       // (it. 1458) monstre visé par une quête de chasse en cours : petite marque ◆ (posée avec la série, pas à chaque image)

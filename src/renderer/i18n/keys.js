@@ -3942,5 +3942,7 @@ export const KEYS = [
   "Double prodiges : {0}",
   "Prodige sur prodige (10 Double prodiges)",
   "Héraut",
-  "Aucun danger de plus : vaincu, il déclenche un événement rare."
+  "Aucun danger de plus : vaincu, il déclenche un événement rare.",
+  "Un Héraut ! Qu’annonce-t-il ?",
+  "Un Héraut… Il porte une surprise !"
 ];

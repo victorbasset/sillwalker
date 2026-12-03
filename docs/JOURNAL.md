@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4034) Héraut, finitions comme le Prodigue (it. 3524-3529) : réplique du héros à son arrivée (en grand tant qu'aucun n'est vaincu),
+  « ✨ » sur son étiquette dans la file (vérifié dans le DOM : « ✨ Héraut ✦ »), étincelles roses à sa mort ; en mode mini, l'événement qu'il déclenche a déjà
+  son moment. 10 langues ; npm test 497, autotest 353/353.
 - 2026-12-03 (it. 4033) 16e sorte d'élite, le Héraut (data.js herald) : aucun danger de plus ; vaincu, il déclenche un événement rare (game.js randomEvent,
   tirage pondéré partagé avec l'événement garanti de l'it. 4024). 10 langues ; page du magasin 15 → 16 sortes d'élites (10 langues), checklist ; test (497).
   Autotest 353/353, fuzz 0 bloquée. lang-overflow : « ru 1280 bestiary-elites=3 » (6 états) : 16 cartes à 5 colonnes = 4e rangée ; grille .elgrid à

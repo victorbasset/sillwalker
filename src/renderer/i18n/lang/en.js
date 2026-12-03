@@ -2812,5 +2812,7 @@ export default {
   3937: "Double wonders: {0}",
   3938: "Wonder upon Wonder (10 Double wonders)",
   3939: "Herald",
-  3940: "No extra danger: when defeated, it triggers a rare event."
+  3940: "No extra danger: when defeated, it triggers a rare event.",
+  3941: "A Herald! What does it announce?",
+  3942: "A Herald… It brings a surprise!"
 };
