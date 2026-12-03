@@ -31,6 +31,7 @@ et relire titre et tags le jour même (it. 3649).
 - 286·0 halo doré des longues séries ; 286·1 total d'une série qui se brise ; 286·2 astuce du 🎁✨.
 - 287·0 « Cap franchi » avec 🎁✨ ; 287·1 la file sursaute à un record de série ; 287·2 coffre doré garanti dans la bulle du mode mini.
 - 288·0 record de série battu entre deux paliers fêté à la fin ; 288·1 records de série inscrits au Journal.
+- 289·0 ⚡N✦ au-delà du record ; 289·1 le héros commente une longue série brisée.
 
 Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).
@@ -41,4 +42,4 @@ Couverture (it. 3853) : steam/itch/cover-0.1.18.png, tags « Record bonuses|Crit
 à refaire si les nouveautés du 3 décembre changent les thèmes.
 Accroches (it. 3854) : steam/itch/intros-0.1.18.json, 10 langues ; à relire si les nouveautés du 3 décembre changent le propos.
 
-Liste de la fenêtre de version (brouillon, fr seulement) : docs/release-0118.json (it. 3836), 5 nouveautés ; à compléter et traduire le 3 décembre.
+Liste de la fenêtre de version : docs/release-0118.json, 7 nouveautés traduites en 10 langues (it. 3909) ; branchement le soir de la sortie : `python3 scripts/release-wire-0118.py .` (répété en worktree, it. 3909-3910).

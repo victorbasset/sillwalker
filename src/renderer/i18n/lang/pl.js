@@ -2776,5 +2776,7 @@ export default {
   3901: "Rekord serii trafień krytycznych pobity między dwoma progami (od 21 do 49…) jest świętowany, gdy seria się urywa.",
   3902: "Każdy rekord serii trafień krytycznych trafia do „Statystyki > Dziennik”.",
   3903: "Niezła seria! Jeszcze raz.",
-  3904: "Szczęście się odwraca… na razie."
+  3904: "Szczęście się odwraca… na razie.",
+  3905: "Podczas serii trafień krytycznych licznik dostaje iskrę, gdy tylko pobijesz swój rekord (⚡38✦).",
+  3906: "Bohater komentuje, gdy długa seria trafień krytycznych się urywa."
 };

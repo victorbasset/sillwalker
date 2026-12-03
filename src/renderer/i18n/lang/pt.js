@@ -2776,5 +2776,7 @@ export default {
   3901: "Um recorde de sequência de críticos batido entre dois marcos (de 21 a 49…) é comemorado quando a sequência se quebra.",
   3902: "Cada recorde de sequência de críticos fica registrado em “Estatísticas > Diário”.",
   3903: "Bela sequência! Vamos de novo.",
-  3904: "A sorte vira… por enquanto."
+  3904: "A sorte vira… por enquanto.",
+  3905: "Durante uma sequência de críticos, a contagem ganha um brilho assim que você passa do seu recorde (⚡38✦).",
+  3906: "O herói comenta quando uma longa sequência de críticos se quebra."
 };

@@ -3906,5 +3906,7 @@ export const KEYS = [
   "Un record de série de critiques battu entre deux paliers (de 21 à 49…) est fêté quand la série se brise.",
   "Chaque record de série de critiques est inscrit dans « Statistiques > Journal ».",
   "Belle série ! On remet ça.",
-  "La chance tourne… pour l’instant."
+  "La chance tourne… pour l’instant.",
+  "Pendant une série de critiques, le compte prend une étincelle dès que tu dépasses ton record (⚡38✦).",
+  "Le héros commente une longue série de critiques qui se brise."
 ];

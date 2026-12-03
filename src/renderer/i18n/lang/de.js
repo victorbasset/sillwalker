@@ -2776,5 +2776,7 @@ export default {
   3901: "Ein Kritserien-Rekord zwischen zwei Stufen (21 bis 49…) wird gefeiert, wenn die Serie reißt.",
   3902: "Jeder Kritserien-Rekord wird in „Statistiken > Protokoll“ eingetragen.",
   3903: "Schöne Serie! Noch mal.",
-  3904: "Das Glück wendet sich… vorerst."
+  3904: "Das Glück wendet sich… vorerst.",
+  3905: "Während einer Kritserie bekommt der Zähler einen Funken, sobald du deinen Rekord übertriffst (⚡38✦).",
+  3906: "Der Held kommentiert, wenn eine lange Kritserie reißt."
 };

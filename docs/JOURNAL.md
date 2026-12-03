@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3923) « Quoi de neuf » 289 (⚡N✦ au-delà du record ; le héros commente une longue série brisée), 10 langues ; devlog (et sa note sur la
+  liste de version, périmée : 7 nouveautés traduites, script de branchement). lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3922) Une longue série de critiques brisée (20 ou plus) sans record : le héros la commente (« Belle série ! On remet ça. », « La chance
   tourne… pour l’instant. », 10 langues). Pas pour un record : annoncé juste après, sa réplique urgente serait bloquée (say : 6 s). Vu à 1920 px : réplique
   de fin, puis réplique du record ; à 1280 px dev-data, aucune place entre barres et nom du boss : la bulle se tait (voulu). npm test 492, autotest 353/353.

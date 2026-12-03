@@ -2776,5 +2776,7 @@ export default {
   3901: "Un récord de racha de críticos batido entre dos hitos (de 21 a 49…) se celebra cuando la racha se rompe.",
   3902: "Cada récord de racha de críticos queda anotado en «Estadísticas > Diario».",
   3903: "¡Buena racha! Otra vez.",
-  3904: "La suerte cambia… por ahora."
+  3904: "La suerte cambia… por ahora.",
+  3905: "Durante una racha de críticos, la cuenta lleva un destello en cuanto superas tu récord (⚡38✦).",
+  3906: "El héroe comenta cuando se rompe una racha larga de críticos."
 };

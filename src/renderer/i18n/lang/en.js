@@ -2776,5 +2776,7 @@ export default {
   3901: "A critical streak record beaten between two milestones (21 to 49…) is celebrated when the streak breaks.",
   3902: "Every critical streak record is written in “Statistics > Log”.",
   3903: "Nice streak! Let's go again.",
-  3904: "Luck's turning… for now."
+  3904: "Luck's turning… for now.",
+  3905: "During a critical streak, the count gets a sparkle once you pass your record (⚡38✦).",
+  3906: "The hero comments when a long critical streak breaks."
 };
