@@ -21,7 +21,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Sortie préparée d'avance : couverture (steam/itch/cover-0.1.18.png), accroches (intros-0.1.18.json), liste de la fenêtre de version traduite
   (docs/release-0118.json), brouillon du devlog ; construction à blanc réussie à 1 h 38 (it. 3865).
 - **À écouter** (rendu sans erreur par l'autotest) : le son du record de série de critiques, trois coups secs qui montent puis un éclat aigu (it. 3842).
-- Steam (si déjà saisi) : page du magasin à 30 sortes de quêtes (it. 3823).
+- Steam (si déjà saisi) : page du magasin à 30 sortes de quêtes (it. 3823) et un point de plus dans « Une vraie progression » (primes de record, coffres dorés,
+  séries de critiques ; 10 langues, it. 3897).
 - Équilibre : 20 héros sur 7 graines (it. 3889) tous dans ±5 zones de la moyenne (65,8) ; Gardien des étoiles et samouraï +3,6, prêtresse −2,6. Pas de réglage.
 - Reste à voir : débordement intermittent des Panoplies (fr 1920, vu une fois, non reproduit).
 

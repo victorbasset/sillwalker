@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3897) Page du magasin Steam : un point de plus dans « Une vraie progression » (« Des récompenses qui tombent souvent : primes de record,
+  coffres dorés, séries de coups critiques fêtées »), sans chiffre (steam-store-check vérifie les nombres de cette liste), 10 langues ; Pour Victor.
+  npm test 491. Jeu inchangé.
 - 2026-12-03 (it. 3896) fuzz 60 graines après les changements de la nuit (série, total, halo, réactions de la file) : « 1200 parties, 0 bloquées ». Jeu inchangé.
 - 2026-12-03 (it. 3895) Réaction de la file à un record de série (it. 3894) vérifiée en milieu de série (zone 30, 6 monstres, 2 vaincus, combat figé) : les 4
   monstres en attente sursautent (4 places sur 7). Jeu inchangé.
