@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4032) Mode mini, file des moments mesurée (mise en scène qui compte les moments jetés, --speed=10, 3 min = 30 min de jeu, dev-data) :
+  21 moments, 0 perdu. La perte de l'it. 4030 ne vient que de la rafale du lancement : idée P3 close, jeu inchangé.
 - 2026-12-03 (it. 4031) REVUE GÉNÉRALE (après les nouveautés des événements) : 12 h (graine 7) mage 62, druide 64, nécromancien 65 ; perf bande 19,5 %,
   panneau 19,1 %, mini 5,5 %, icône 0,5 % (comme avant) ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-03 (it. 4030) Mode mini, Double prodige vérifié (dev-data, file vide) : « Pluie d'or ! » puis « Frénésie ! » puis « ✦ Double prodige ! », 2 s
@@ -11891,7 +11893,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P3 (it. 4030) Mode mini : la file des moments (mini.js showMoment, 3 au plus, it. 2782) jette tout nouveau moment quand elle est pleine, même
+- CLOS (it. 4032 : 30 min de jeu en mode mini, ×10, dev-data : 21 moments, aucun perdu ; seulement la rafale du lancement) P3 (it. 4030) Mode mini : la file des moments (mini.js showMoment, 3 au plus, it. 2782) jette tout nouveau moment quand elle est pleine, même
   un moment rare (Double prodige, relique) derrière des moments courants. Piste : un moment rare remplace le plus ancien moment courant de la file. Vu
   seulement juste après le lancement (légendaire et série de critiques en file) ; à mesurer en jeu avant d'agir.
 - CLOS (it. 4021 : dans la tolérance de ±5 zones, voir it. 3889 et 4019) P2 (it. 3971-3972, doublon de l'idée P3 des it. 3835/3840, même mesure : 69,1 sur 7 graines) Gardien des étoiles : la cause est déjà connue (it. 3840 :
