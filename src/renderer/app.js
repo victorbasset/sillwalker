@@ -390,7 +390,11 @@ async function boot() {
       game.S.achievements.push(...fresh);
       const names = fresh.map((id) => ACHIEVEMENTS.find((x) => x.id === id)?.name || id);
       if (resync) setTimeout(() => showToast(`🏆 ${fresh.length > 1 ? txn(fresh.length, "{n} nouveau succès|{n} nouveaux succès") : tx("Nouveau succès")}${colon()}<b>${names.map(esc).join(`</b>${csep()}<b>`)}</b>`, () => { openPanel(); panel.setTab("stats"); }, 12000), 4000);
-      else for (const n of names) { strip.juice.banner(`${tx("🏆 Succès : {0}", { 0: n })}`, "#ffd34d", strip.heroX + 80, true); sound.play("level"); }
+      else for (const n of names) {
+        strip.juice.banner(`${tx("🏆 Succès : {0}", { 0: n })}`, "#ffd34d", strip.heroX + 80, true); sound.play("level");
+        // (it. 3985) une gerbe d'étincelles dorées autour du héros (effets complets seulement ; plafonnées par MAX_SPARKS)
+        if (strip.active && strip.juice.full) strip.juice.sparkles(strip.heroX + 14, strip.ground - 30, "#ffd34d", 16);
+      }
       // (it. 1000) une trace dans le journal : en mode mini ou en regardant ailleurs, le bandeau passait inaperçu
       if (!resync) for (const n of names) game.log(tx("🏆 Succès : {0}", { 0: n }) + cend());
     }
