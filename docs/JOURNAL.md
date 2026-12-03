@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3903) Bannière « Cap franchi … 🎁✨ » (it. 3902) vue en capture, allemand 1280 px : « ✦ Meilenstein erreicht: Zone 100! 🎁✨ » (avec la scène
+  d'arrivée du boss majeur de la zone 100) ; hud-probe « HPROBE 0 / 88 » avec la bannière toutes les 2 s. Jeu inchangé.
 - 2026-12-03 (it. 3902) « Cap franchi » (zone 50, 100…) : bannière de la bande et moment du mode mini suivis de « 🎁✨ » (coffre doré de la prime, it. 3839),
   comme la pastille et les Statistiques. Capture tombée sur une autre bannière (record de série au lancement de la copie) ; npm test 491, autotest 353/353.
 - 2026-12-03 (it. 3901) REVUE GÉNÉRALE, état de la sortie du soir : liste de version 5 nouveautés × 10 langues ; accroches 10 langues ; couverture prête ;
