@@ -4,7 +4,15 @@ Tenu à jour par les itérations automatiques (it. 1386). Les décisions et les 
 détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 
-## Prochaine version 0.1.18 (en préparation)
+## Prochaine version 0.1.19 (en préparation)
+
+- À traiter d'abord (P2 du journal, it. 4008-4009) : samouraï (+3,6 zones) et Gardien des étoiles (+3,4) un peu trop forts, mage (−3,3) un peu faible
+  (12 h, 7 graines). Aucun réglage le jour de la sortie.
+
+## Version 0.1.18 (envoyée le 03/12 vers 19 h 05, it. 4018, devlog https://victor-basset.itch.io/sillwalker/devlog/1828791)
+
+- Fichiers dans Médias/dist-itch (Sillwalker-0.1.18-win.zip, -linux.AppImage, -mac-arm64.zip, SHA256-0.1.18.txt) ; canaux windows, linux, mac.
+- Contrôles : npm test 492, autotest 353/353, lang-overflow propre (10 langues), essai de l'AppImage construite (2 monstres vaincus en 30 s).
 
 - Équilibre : Gardien des étoiles ramené dans la moyenne (attaque ×1,1 → ×1,0 : 70,4 → 66,1 zones en 12 h sur 7 graines) ; berserker
   (67,9) et chaman (63,7) vérifiés sur 7 graines, dans l'écart toléré.
