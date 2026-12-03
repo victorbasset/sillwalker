@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3919) Halo des longues séries : dégradé fixe, sans animation CSS (règle de la bande) ; README : séries à jour (record entre deux
+  paliers, Journal, halo, Tempête critique). Jeu inchangé.
 - 2026-12-03 (it. 3918) first-minutes.mjs relève aussi la prime de record et la première série fêtée : prime à 721 s et 719 s (graines 1 et 3, zone 10 ;
   la graine 2 finit en zone 9), aucune série dans les 15 premières minutes (critiques trop rares : attendu). Jeu inchangé.
 - 2026-12-03 (it. 3917) Résumé d'absence et primes de record : hors ligne, le héros reste dans sa zone (aucun record, donc aucune prime) : rien à dire.
