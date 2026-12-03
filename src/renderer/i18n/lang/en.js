@@ -2787,5 +2787,7 @@ export default {
   3912: "On the Map, 🎁 marks the zone of your next record bonus (🎁✨: a golden chest).",
   3913: "An achievement within reach has its own little sound: two rising notes.",
   3914: "Mini mode: the tooltip also shows the closest achievement and your progress.",
-  3915: "Statistics: a value close to its next achievement (90%) stands out with a ☆."
+  3915: "Statistics: a value close to its next achievement (90%) stands out with a ☆.",
+  3916: "Statistics > Achievements: the three closest achievements move to the top of the list.",
+  3917: "Quests: a nearly complete quest (90%) has a green border."
 };

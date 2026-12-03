@@ -2787,5 +2787,7 @@ export default {
   3912: "En el Mapa, 🎁 marca la zona de tu próxima prima de récord (🎁✨: un cofre dorado).",
   3913: "Un logro al alcance tiene su propio sonido: dos notas que suben.",
   3914: "Modo mini: la ayuda también muestra el logro más cercano y tu progreso.",
-  3915: "Estadísticas: un valor cerca de su próximo logro (90 %) destaca con un ☆."
+  3915: "Estadísticas: un valor cerca de su próximo logro (90 %) destaca con un ☆.",
+  3916: "Estadísticas > Logros: los tres logros más cercanos pasan al principio de la lista.",
+  3917: "Misiones: una misión casi cumplida (90 %) tiene un borde verde."
 };

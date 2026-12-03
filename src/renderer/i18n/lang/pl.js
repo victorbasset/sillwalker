@@ -2787,5 +2787,7 @@ export default {
   3912: "Na Mapie 🎁 oznacza strefę twojej następnej premii za rekord (🎁✨: złota skrzynia).",
   3913: "Osiągnięcie w zasięgu ma swój dźwięk: dwie rosnące nuty.",
   3914: "Tryb mini: dymek podpowiedzi pokazuje też najbliższe osiągnięcie i twój postęp.",
-  3915: "Statystyki: wartość bliska następnego osiągnięcia (90 %) wyróżnia się ☆."
+  3915: "Statystyki: wartość bliska następnego osiągnięcia (90 %) wyróżnia się ☆.",
+  3916: "Statystyki > Osiągnięcia: trzy najbliższe osiągnięcia trafiają na początek listy.",
+  3917: "Zadania: prawie ukończone zadanie (90 %) ma zieloną ramkę."
 };

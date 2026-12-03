@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3966) « Quoi de neuf » 295 (succès les plus proches en tête ; quêtes presque accomplies), 10 langues (chemin « Statistiques > Succès » tel que
+  traduit) ; devlog. lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3965) Quêtes : une quête à 90 % ou plus a une bordure vert sombre (questcard.almost), annonce du vert vif de la quête accomplie. Premier essai :
   barre verte, mais la quête accomplie garde une barre orange (sens inversé, vu en capture) : barre laissée telle quelle. Thèmes sombre et clair vus ;
   npm test 492, autotest 353/353.

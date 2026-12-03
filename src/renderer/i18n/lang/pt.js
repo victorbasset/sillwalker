@@ -2787,5 +2787,7 @@ export default {
   3912: "No Mapa, 🎁 marca a zona do seu próximo prêmio de recorde (🎁✨: um baú dourado).",
   3913: "Uma conquista ao alcance tem seu próprio som: duas notas que sobem.",
   3914: "Modo mini: a dica também mostra a conquista mais próxima e o seu progresso.",
-  3915: "Estatísticas: um valor perto da próxima conquista (90 %) se destaca com um ☆."
+  3915: "Estatísticas: um valor perto da próxima conquista (90 %) se destaca com um ☆.",
+  3916: "Estatísticas > Conquistas: as três conquistas mais próximas vão para o topo da lista.",
+  3917: "Missões: uma missão quase concluída (90 %) tem uma borda verde."
 };
