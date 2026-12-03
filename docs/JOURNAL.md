@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4000) Coup d'œil avant le gel : bande de la partie d'une semaine en anglais, 1280 px (zone 353, compagnon, file, boss au nom traduit, bulle placée
+  entre la pastille et le nom du boss) : aucune erreur. Jeu inchangé.
 - 2026-12-03 (it. 3999) Texte affiché en coréen, état maximal, après les ajouts de l'après-midi : seuls des mots latins attendus (HP, Lv, suffixes des grands nombres
   dont « No » = nonillion, touches, noms propres, noms des langues). Jeu inchangé.
 - 2026-12-03 (it. 3998) Pour Victor, section 0.1.18 : fin d'après-midi (œuf en mode mini, réplique des succès, robustesse) et gel des nouveautés à 16 h 30. Jeu inchangé.
