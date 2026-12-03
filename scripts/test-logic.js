@@ -23,7 +23,7 @@ import { SPELL_INDEX as SPELL_INDEX_T, spellCd, pierceTargets } from "../src/ren
 import { hasRelic as hasRelic_T } from "../src/renderer/game/relics.js";
 import * as M_relics_js from "../src/renderer/game/relics.js";
 import { MAJOR_ART as MAJOR_ART_1847 } from "../src/renderer/render/art-monsters2.js";
-import { EVENTS as EVENTS_T, EVENT_COMBO } from "../src/renderer/game/events.js";
+import { EVENTS as EVENTS_T, EVENT_COMBO, EVENT_PITY } from "../src/renderer/game/events.js";
 import * as M_hints_js from "../src/renderer/ui/hints.js";
 import * as M_story_js from "../src/renderer/game/story.js";
 import * as M_bosses_1849 from "../src/renderer/game/bosses.js";
@@ -1685,6 +1685,20 @@ test("Double prodige (it. 4023) : un événement qui commence pendant un autre l
   assert.equal(g.R.events.frenzy, EVENTS_T.frenzy.duration + EVENT_COMBO.extra);
   assert.equal(g.S.stats.eventCombos, 1);
   assert.ok(g.S.log.some((l) => /Double prodige|Double wonder/.test(String(l))), "ligne du Journal");
+});
+
+test("événement garanti (it. 4024) : sans événement depuis EVENT_PITY.gap s, la victoire suivante en lance un", () => {
+  const g = new Game(freshState()); g.S.quests.slots = []; g.openChest = () => {};
+  setRandom(() => 0.999999); // aucun tirage ordinaire ne réussit
+  try {
+    g.rollRareThings({ boss: false, elite: false });
+    assert.equal(Object.values(g.R.events).filter((v) => v > 0).length, 0, "trop tôt : rien");
+    g.R.time += EVENT_PITY.gap - 1; g.rollRareThings({ boss: false, elite: false });
+    assert.equal(Object.values(g.R.events).filter((v) => v > 0).length, 0, "juste avant le délai : rien");
+    g.R.time += 1; g.rollRareThings({ boss: false, elite: false });
+    assert.equal(Object.values(g.R.events).filter((v) => v > 0).length, 1, "délai atteint : un événement");
+    assert.equal(g.R.evLast, g.R.time, "le délai repart");
+  } finally { setRandom(seeded(4024)); }
 });
 
 test("Boussole des merveilles (it. 4020) : pouvoir légendaire, événements rares +50 %", () => {

@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4024) Événement garanti : sans événement rare depuis 8 min de jeu (events.js EVENT_PITY.gap 480 s, R.evLast), la victoire suivante en
+  lance un, tiré selon les chances de chacun. Les événements se tirent par victoire et se raréfiaient quand les combats s'allongent (ev-overlap.mjs, 2 h × 3
+  graines) : partie neuve 12-16 → 15-17,5 par heure, partie de 6 h 5,5-8,5 → 10,5-11,5. Essai à 6 min écarté (6 h : 12,5-13, presque le double).
+  balance.mjs 12 h contre le commit d'avant : 64,4 contre 65,8, −1,4 (bruit, ±1,5). Test (échoue sans la garantie) ; npm test 495, autotest 353/353.
 - 2026-12-03 (it. 4023) Double prodige : un événement rare qui commence pendant un autre prolonge chacun des événements en cours de 10 s
   (events.js EVENT_COMBO, game.js eventCombo) ; bannière dorée sous celles des événements, moment du mode mini, carillon « evCombo » (rendu par l'autotest),
   ligne du Journal (lg-rare), compte S.stats.eventCombos. Fréquence mesurée par le nouveau scripts/ev-overlap.mjs : 1 à 2,5 fois par heure en partie neuve

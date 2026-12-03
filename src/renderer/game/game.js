@@ -44,7 +44,7 @@ import { PET_INDEX, PET_MAX_LVL, EGG_CHANCE, DUPLICATE_XP, petXpNeed, rollPet, E
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestigeEffects } from "./prestige.js";
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
-import { EVENT_COMBO, EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, goldenChestIn, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
+import { EVENT_COMBO, EVENT_PITY, EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, goldenChestIn, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
 import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
@@ -2806,6 +2806,7 @@ export class Game {
     const ev = EVENTS[id];
     if (!ev || (this.R.events[id] || 0) > 0) return false;
     this.R.events[id] = ev.duration;
+    this.R.evLast = this.R.time; // (it. 4024) pour l'événement garanti
     (this.R.evSnap ||= {})[id] = this.eventSnap(); // bilan à la fin (eventReport)
     if (id === "spring") this.R.springHeal = 0; // (it. 1398) vie rendue, pour son bilan
     if ((id === "bloodmoon" || id === "goblinrush" || id === "tourney") && this.R.lineup && this.R.lineupZone === this.S.zone) {
@@ -2855,7 +2856,17 @@ export class Game {
     if (rand() < chance) { this.S.stats.feathers = (this.S.stats.feathers || 0) + 1; this.gainSpeed(FEATHER.gain, tx("Plume du vent")); }
     // Jour des prodiges (it. 938) ; (it. 1485) le Grillon
     const evMul = (activeDayMod(this.S)?.events || 1) * (1 + (this.stats().events || 0) / 100);
-    for (const id in EVENTS) if ((!EVENTS[id].req || EVENTS[id].req(this.S)) && rand() < EVENTS[id].chance * evMul) { this.startEvent(id); break; }
+    let started = false;
+    for (const id in EVENTS) if ((!EVENTS[id].req || EVENTS[id].req(this.S)) && rand() < EVENTS[id].chance * evMul) { started = this.startEvent(id); break; }
+    // (it. 4024) événement garanti après EVENT_PITY.gap s sans événement (tiré selon les chances de chacun)
+    const R = this.R;
+    if (R.evLast == null) R.evLast = R.time;
+    if (!started && R.time - R.evLast >= EVENT_PITY.gap) {
+      const ok = Object.keys(EVENTS).filter((id) => (!EVENTS[id].req || EVENTS[id].req(this.S)) && !(R.events[id] > 0));
+      let x = rand() * ok.reduce((t, id) => t + EVENTS[id].chance, 0);
+      const pick = ok.find((id) => (x -= EVENTS[id].chance) < 0) || ok[0];
+      if (pick) this.startEvent(pick);
+    }
     // Jour des trésors ; (it. 1427) la Pie
     if (rand() < (m.boss ? CHEST.boss : m.elite ? CHEST.elite : CHEST.normal) * (activeDayMod(this.S)?.chest || 1) * (1 + (this.stats().chests || 0) / 100)) this.openChest();
   }

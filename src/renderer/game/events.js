@@ -102,6 +102,9 @@ export const JACKPOT = { oneIn: 250, mul: 20 };
 // (it. 4023) Double prodige : un événement rare qui commence pendant un autre prolonge chacun des événements en cours (1 à 2 fois par heure en début de
 // partie, bien plus rare ensuite : scripts/ev-overlap.mjs)
 export const EVENT_COMBO = { extra: 10 };
+// (it. 4024) Événement garanti : les événements se tirent à chaque victoire, donc se raréfient quand les combats s'allongent (12-16 par heure en
+// partie neuve, 5,5-8,5 en partie de 6 h : scripts/ev-overlap.mjs) ; sans événement depuis `gap` s de jeu, la victoire suivante en lance un
+export const EVENT_PITY = { gap: 480 };
 /** (it. 3490) Déferlement : zones franchies d'affilée, chacune moins de `gap` s après la précédente ; paliers fêtés, avec `goldMul` fois l'or
  *  du boss par tranche de 5 zones (après une ascension, le héros traverse ses anciennes zones : la montée en puissance se voit). */
 /** (it. 3502) Délai d'un déferlement avec un bonus `surge` (%, Sablier du torrent). */
