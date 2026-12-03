@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3916) « Quoi de neuf » 288 (record de série battu entre deux paliers ; records au Journal), 10 langues (chemin « Statistiques > Journal »
+  tel que traduit) ; devlog. lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3915) Bulle de réplique et rangée d'informations : déjà évitées (pastilles, barres de vie, nom du boss ; elle se tait sans place), rien à faire.
   Record de série de critiques inscrit au Journal (« Série de critiques record : ×N ! », texte de la bannière déjà traduit ; couleur « rare » par LOG_KEYS),
   game.critChainRecord commun aux deux annonces. npm test 492 (catégorie identique dans les 10 langues), autotest 353/353.

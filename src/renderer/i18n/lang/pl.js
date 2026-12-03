@@ -2772,5 +2772,7 @@ export default {
   3897: "„Kamień milowy” (strefa 50, 100…) pokazuje teraz 🎁✨: ta premia za rekord to złota skrzynia.",
   3898: "Rekord serii trafień krytycznych płoszy potwory czekające na swoją kolej.",
   3899: "Tryb mini: dymek podpowiedzi pokazuje też, kiedy wypada gwarantowana złota skrzynia.",
-  3900: "Krytyczna burza (50 trafień krytycznych z rzędu)"
+  3900: "Krytyczna burza (50 trafień krytycznych z rzędu)",
+  3901: "Rekord serii trafień krytycznych pobity między dwoma progami (od 21 do 49…) jest świętowany, gdy seria się urywa.",
+  3902: "Każdy rekord serii trafień krytycznych trafia do „Statystyki > Dziennik”."
 };

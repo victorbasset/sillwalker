@@ -2772,5 +2772,7 @@ export default {
   3897: "„Meilenstein erreicht“ (Zone 50, 100…) zeigt jetzt ein 🎁✨: Diese Rekordprämie ist eine goldene Truhe.",
   3898: "Ein Kritserien-Rekord erschreckt die Monster, die auf ihren Kampf warten.",
   3899: "Mini-Modus: Der Tooltip zeigt auch, wann die garantierte goldene Truhe fällig ist.",
-  3900: "Kritischer Sturm (50 Krits in Folge)"
+  3900: "Kritischer Sturm (50 Krits in Folge)",
+  3901: "Ein Kritserien-Rekord zwischen zwei Stufen (21 bis 49…) wird gefeiert, wenn die Serie reißt.",
+  3902: "Jeder Kritserien-Rekord wird in „Statistiken > Protokoll“ eingetragen."
 };

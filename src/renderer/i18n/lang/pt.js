@@ -2772,5 +2772,7 @@ export default {
   3897: "“Marco alcançado” (zona 50, 100…) agora mostra um 🎁✨: esse prêmio de recorde é um baú dourado.",
   3898: "Um recorde de sequência de críticos assusta os monstros que esperam a vez.",
   3899: "Modo mini: a dica também mostra quando vem o baú dourado garantido.",
-  3900: "Tempestade crítica (50 críticos seguidos)"
+  3900: "Tempestade crítica (50 críticos seguidos)",
+  3901: "Um recorde de sequência de críticos batido entre dois marcos (de 21 a 49…) é comemorado quando a sequência se quebra.",
+  3902: "Cada recorde de sequência de críticos fica registrado em “Estatísticas > Diário”."
 };

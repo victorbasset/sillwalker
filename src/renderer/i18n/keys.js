@@ -3902,5 +3902,7 @@ export const KEYS = [
   "« Cap franchi » (zone 50, 100…) rappelle d’un 🎁✨ que la prime de record est un coffre doré.",
   "Un record de série de critiques fait sursauter les monstres qui attendent leur tour.",
   "Mode mini : la bulle d’aide donne aussi l’échéance du coffre doré garanti.",
-  "Tempête critique (50 critiques d’affilée)"
+  "Tempête critique (50 critiques d’affilée)",
+  "Un record de série de critiques battu entre deux paliers (de 21 à 49…) est fêté quand la série se brise.",
+  "Chaque record de série de critiques est inscrit dans « Statistiques > Journal »."
 ];

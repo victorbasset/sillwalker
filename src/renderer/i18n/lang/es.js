@@ -2772,5 +2772,7 @@ export default {
   3897: "«Hito alcanzado» (zona 50, 100…) muestra ahora un 🎁✨: esa prima de récord es un cofre dorado.",
   3898: "Un récord de racha de críticos sobresalta a los monstruos que esperan su turno.",
   3899: "Modo mini: la ayuda también indica cuándo llega el cofre dorado garantizado.",
-  3900: "Tormenta crítica (50 críticos seguidos)"
+  3900: "Tormenta crítica (50 críticos seguidos)",
+  3901: "Un récord de racha de críticos batido entre dos hitos (de 21 a 49…) se celebra cuando la racha se rompe.",
+  3902: "Cada récord de racha de críticos queda anotado en «Estadísticas > Diario»."
 };
