@@ -106,7 +106,8 @@ export class StatsTab {
     const reached = earnedAchievements(S); // déjà obtenus compris : un ajout de contenu ne retire pas d'étoile
     // (it. 2294) les trois succès chiffrés les plus avancés (au moins à moitié) ressortent : le prochain objectif se voit d'un coup d'œil
     const near = new Set(nearAchievements(S).slice(0, 3).map(([id]) => id));
-    const ach = ACHIEVEMENTS.map((a) => {
+    // (it. 3963) les plus proches en tête de la liste (le reste dans l'ordre habituel) : ils se voient sans chercher parmi les 92
+    const ach = [...ACHIEVEMENTS.filter((a) => near.has(a.id)), ...ACHIEVEMENTS.filter((a) => !near.has(a.id))].map((a) => {
       const on = reached.has(a.id), pr = !on && ACH_PROGRESS[a.id] ? ACH_PROGRESS[a.id](S) : null; // progression des succès chiffrés
       // (it. 3393) la progression aussi dans la bulle : sous 1334 px de panneau, elle n'est écrite en ligne que pour les « presque obtenus »
       const tip = [near.has(a.id) ? tx("Presque obtenu") : "", pr ? `${fmt(Math.min(pr[0], pr[1]))} / ${fmt(pr[1])}` : "", a.desc || ""].filter(Boolean).join(" · ");

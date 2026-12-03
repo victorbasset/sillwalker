@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3963) Statistiques > Succès : les trois succès les plus proches (déjà en couleur, it. 2294) passent en tête de la liste, le reste dans l'ordre
+  habituel ; vu à 1280 px (Dix héros libérés 9 / 10, Tueur de boss 57 / 100, Alchimiste 48 / 50). Mêmes entrées : mise en page inchangée. npm test 492,
+  autotest 353/353.
 - 2026-12-03 (it. 3962) « Quoi de neuf » 294 (☆ des Statistiques), 10 langues ; devlog. lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3961) REVUE GÉNÉRALE : 12 h berserker 65, cryomancien 67, danseur de lames 65 ; perf bande 19,5 %, panneau 19,2 %, mini 5,6 %, icône 0,5 % ;
   captures fr, en, ja sans erreur d'interface ; texte russe propre. Rien à noter.
