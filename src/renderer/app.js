@@ -380,7 +380,7 @@ async function boot() {
   }
 
   /* ---------- Succès Steam ---------- */
-  let achDirty = true;
+  let achDirty = true, nearAt = -1e9; // (it. 3947) nearAt : succès à portée calculés toutes les 3 s au plus (vérification à chaque image sinon)
   game.on("change", () => { achDirty = true; });
   function checkAchievements(resync) {
     achDirty = false;
@@ -396,7 +396,8 @@ async function boot() {
     }
     // (it. 3942) anticipation : un succès chiffré qui passe à 90 % de son objectif est annoncé une fois (petite bannière, au plus une par
     // vérification) ; au lancement, ceux déjà à 90 % sont notés sans annonce (pas de rafale à la mise à jour)
-    try {
+    if (resync || performance.now() - nearAt >= 3000) try {
+      nearAt = performance.now();
       const S = game.S; if (!Array.isArray(S.achNear)) S.achNear = [];
       const near = nearAchievements(S, 0.9).map(([id]) => id).filter((id) => !S.achNear.includes(id));
       if (resync) S.achNear.push(...near);
@@ -417,7 +418,7 @@ async function boot() {
     const send = resync ? reached : fresh;
     if (send.length) api.unlockAchievements(send);
   }
-  if (init.isDev) window.__checkAchievements = () => checkAchievements(false); // autotest (it. 1000)
+  if (init.isDev) window.__checkAchievements = () => { nearAt = -1e9; checkAchievements(false); }; // autotest (it. 1000) ; succès à portée sans délai
 
   /* ---------- État pour l'icône de notification ---------- */
   let lastStatus = null, statusT = 0;
