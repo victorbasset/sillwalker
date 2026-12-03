@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3908) Liste de la fenêtre de version 0.1.18 : la nouveauté « quête » cite les deux succès de série (Déluge critique 20, Tempête critique 50),
+  noms repris des traductions du jeu, 10 langues. Jeu inchangé.
 - 2026-12-03 (it. 3907) 92e succès, « Tempête critique (50 critiques d'affilée) » (CRIT_CHAIN_50, objectif lointain : série record 35-45 en 12 h ; sans effet
   sur la puissance), progression x / 50, test, icône (achicons s:hammer ; autres identiques), steam/achievements.md, checklist, README, Pour Victor ;
   10 langues. lang-overflow all : aucun défaut ; npm test 491, autotest 353/353.
