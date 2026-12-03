@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3987) Mode mini, moments forts fêtés seulement sur la bande (comparaison des événements de juice.js et mini.js) : relique obtenue (cinématique)
+  et record d'anéantissement (bannière) passent aussi par un moment du mode mini ; vu en russe dans la file (« ✦ Получена реликвия: Звёздный дрон! » : premier essai
+  avec le nom non traduit, corrigé par tx()). Étoiles filantes et pépites se cueillent sur la bande : rien. npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3986) Mode mini : un succès obtenu n'avait ni bannière visible (dessinée sur la bande inactive) ni moment, seulement son et Journal ; il passe
   désormais par un moment (« 🏆 Succès : Premier boss », vu en capture). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3985) Succès obtenu : une gerbe d'étincelles dorées autour du héros en plus de la bannière et de la fanfare (juice.sparkles, effets complets,
