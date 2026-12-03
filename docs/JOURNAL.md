@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3933) Statistiques : 18 lignes liées à des succès chiffrés (plus gros coup, série de victoires, objets parfaits, ascensions, temps de jeu,
+  monstres, boss, élites, champions, coups au clic, or, potions, forge +10, quêtes, pulvérisés, expéditions, héros libérés, coffres) donnent au survol le
+  prochain succès et la progression, « Nächster Erfolg: Bosstöter (100) (57 / 100) » (stats.js nextAch, clé de l'it. 3932). Vu en allemand (11 bulles
+  sur dev-data) ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3932) Statistiques : la bulle de la ligne des coups critiques (meilleure série) donne aussi le prochain succès de série, « Prochain succès :
   Tempête critique (50 critiques d’affilée) » (Déluge critique avant 20 ; rien au-delà de 50), 10 langues. Vu en russe (série 37). Raccourcis clavier
   relus : complets. npm test 492, autotest 353/353.

@@ -81,7 +81,18 @@ export class StatsTab {
     // (it. 849) Probabilités : la valeur ne se coupe qu'aux « · » (en allemand, « Boss 5 » et « % » se séparaient)
     const segs = (v) => v.split(" · ").map((x) => `<span class="nw">${x}</span>`).join(" · ");
     // (it. 978) toute valeur texte à « · » passe par segs() (« Sorts lancés » avait été oublié : chevauchement en russe)
-    const line = (label, value) => `<li><span>${esc(label)}</span><b>${typeof value === "string" && value.includes(" · ") && !value.includes("<") ? segs(value) : value}</b></li>`;
+    // (it. 3933) une ligne liée à des succès chiffrés : sa bulle donne le prochain à obtenir et où l'on en est (objectif en vue)
+    let earned0 = null; // calculé une fois par rendu, au premier besoin
+    const nextAch = (ids) => {
+      for (const id of ids || []) {
+        if ((earned0 ||= earnedAchievements(S)).has(id) || !ACH_PROGRESS[id]) continue;
+        const a = ACHIEVEMENTS.find((x) => x.id === id), pr = ACH_PROGRESS[id](S);
+        if (a && Array.isArray(pr)) return tx("Prochain succès : {0}", { 0: a.name }) + ` (${fmt(pr[0])} / ${fmt(pr[1])})`;
+      }
+      return "";
+    };
+    const line = (label, value, ach) => { const tip = nextAch(ach);
+      return `<li${tip ? ` title="${esc(tip)}"` : ""}><span>${esc(label)}</span><b>${typeof value === "string" && value.includes(" · ") && !value.includes("<") ? segs(value) : value}</b></li>`; };
     // (it. 893) taux du jour quand il diffère de la base (bénédiction du jour, Appât des champions) : « 6 % · aujourd'hui 18 % »
     const dm = activeDayMod(S), today = (base, mul) => (mul !== 1 ? " · " + tx("aujourd’hui {0}", { 0: pct(base * mul) }) : "");
     const eliteMul = (dm?.elite || 1) * (1 + (this.game.stats().elites || 0) / 100);
@@ -102,31 +113,31 @@ export class StatsTab {
     const tabs = subtabsHTML(full ? [["numbers", tx("Chiffres")], ["ach", tx("Succès"), `${reached.size} / ${ACHIEVEMENTS.length}`], ["journey", tx("Carnet de route")], ["log", tx("Journal")]] : [["log", tx("Journal")], ...[["numbers", tx("Chiffres")], ["ach", tx("Succès")], ["journey", tx("Carnet de route")]].map(([k, n]) => [k, n, null, tx("zone {0}", { 0: STATS_FULL_ZONE })])], this.sec, "st-sec");
     el.innerHTML = `<div class="subrow">${tabs}${npcHTML("stats", true, !full)}</div>` + `<div class="statgrid sec-${this.sec}">
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("trophy", 3)}" alt="">${tx("Records")}</span></h2><ul class="lines">
-        ${line(tx("Plus gros coup"), fmt(st.maxHit || 0))}
-        ${line(tx("Meilleure série de victoires"), fmt(+st.bestStreak || 0))}
+        ${line(tx("Plus gros coup"), fmt(st.maxHit || 0), ["BIG_HIT"])}
+        ${line(tx("Meilleure série de victoires"), fmt(+st.bestStreak || 0), ["STREAK_100"])}
         ${+st.bestOverkill >= 10 ? line(tx("Plus gros coup démesuré"), "×" + fmt(+st.bestOverkill)) : "" /* (it. 3657) record du dépassement des PV */}
         ${+st.bestSurge >= 2 ? line(tx("Meilleur déferlement"), txn(+st.bestSurge, "{n} zone|{n} zones", { n: fmt(+st.bestSurge) })) : "" /* (it. 3490) */}
         ${killsHTML(+st.kills || 0) ? line(tx("Prochaine victoire ronde"), killsHTML(+st.kills || 0)) : "" /* (it. 3467) colonne Records : l'Aventure, pleine, défilait en russe (max, 1920 px) */}
-        ${line(tx("Objets parfaits trouvés"), fmt(+st.perfects || 0))}
+        ${line(tx("Objets parfaits trouvés"), fmt(+st.perfects || 0), ["PERFECT_10"])}
         ${/* (it. 3804) prime de record (it. 3802) : la prochaine zone qui offre un coffre, sur la ligne du record (une ligne de plus débordait au maximum) */ ""}
         ${(() => { const rec = Math.max(S.best, P.bestRun || 0), nxt = (Math.floor(rec / 10) + 1) * 10;
           return `<li title="${esc(tx("Prochaine prime de record") + colon() + tx("zone {0}", { 0: nxt }))}"><span>${esc(tx("Meilleure zone (toutes courses)"))}</span><b>${rec} · ${nxt % 50 === 0 ? "🎁✨" /* (it. 3846) coffre doré des grands paliers */ : "🎁"} ${nxt}</b></li>`; })()}
         ${P.lastRun && +P.lastRun.best > 1 ? (+P.lastRun.time > 0 ? line(tx("Course précédente jusqu’à la zone {0}", { 0: P.lastRun.best }), durText(P.lastRun.time)) : line(tx("Course précédente"), tx("zone {0}", { 0: P.lastRun.best }))) : "" /* (it. 3499) l'objectif à rattraper (it. 3498) */}
         ${line(tx("Boss le plus lointain vaincu"), st.biggestBoss ? tx("zone {0}", { 0: st.biggestBoss }) : "—")}
         ${line(tx("Vitesse permanente"), "+" + (S.speed || 0) + unit("%"))}
-        ${line(tx("Ascensions"), P.count)}
+        ${line(tx("Ascensions"), P.count, ["ASCENSION_5"])}
       </ul></article>
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("map", 3)}" alt="">${tx("Aventure")}</span></h2><ul class="lines">
-        ${line(tx("Temps de jeu"), dur(st.playTime))}
+        ${line(tx("Temps de jeu"), dur(st.playTime), ["PLAY_10H"])}
         ${line(tx("Temps hors ligne compté"), dur(st.offlineTime))}
-        ${line(tx("Monstres vaincus"), fmt(st.kills))}
-        ${line(tx("Boss vaincus"), fmt(st.bosses))}
+        ${line(tx("Monstres vaincus"), fmt(st.kills), ["KILLS_1000"])}
+        ${line(tx("Boss vaincus"), fmt(st.bosses), ["BOSSES_100"])}
         ${st.majors ? line(tx("Boss majeurs et échos vaincus"), fmt(st.majors)) : ""}
-        ${line(tx("Élites vaincus"), fmt(st.elites || 0))}
-        ${line(tx("Champions vaincus"), fmt(st.champions || 0))}
+        ${line(tx("Élites vaincus"), fmt(st.elites || 0), ["ELITE_HUNTER"])}
+        ${line(tx("Champions vaincus"), fmt(st.champions || 0), ["CHAMPIONS_25"])}
         ${line(tx("Gobelins dorés attrapés"), fmt(st.goblins || 0))}
         ${line("K.O.", fmt(st.deaths))}
-        ${line(tx("Coups au clic"), fmt(st.taps || 0))}
+        ${line(tx("Coups au clic"), fmt(st.taps || 0), ["TAPS_1000"])}
         ${/* (it. 3814) meilleure série de critiques d'affilée (dès 3), expliquée au survol */ ""}
         ${(() => { const cc = Number.isFinite(+st.critChain) ? Math.floor(+st.critChain) : 0; // (it. 3817) jamais « ⚡×Infinity »
           // (it. 3932) le prochain succès de série en vue (Déluge critique 20, Tempête critique 50) : un objectif à portée
@@ -136,15 +147,15 @@ export class StatsTab {
         ${line(tx("Sorts lancés"), segs(fmt(+st.spells || 0) + (+st.bestSpell > 0 ? ` · ${tx("record {0}", { 0: fmtShort(+st.bestSpell) })}` : "")))}
       </ul></article>
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("ws_gold", 3)}" alt="">${tx("Richesse et butin")}</span></h2><ul class="lines">
-        ${line(tx("Or gagné au total"), fmt(st.goldTotal || 0))}
+        ${line(tx("Or gagné au total"), fmt(st.goldTotal || 0), ["GOLD_MILLION"])}
         ${goldStepHTML(+st.goldTotal || 0) ? line(tx("Prochain palier d’or"), goldStepHTML(+st.goldTotal || 0)) : "" /* (it. 3518) */}
         ${line(tx("Objets trouvés"), fmt(st.items || 0))}
         ${line(tx("Légendaires trouvés"), fmt(st.legendaries || 0))}
         ${/* (it. 2567) total des objets restés au sol faute de place (sac plein), pour qu'il pense à l'agrandir */ ""}${st.grounded > 0 ? line(tx("Laissés au sol (sac plein)"), fmt(st.grounded)) : ""}
         ${line(tx("Achats en boutique"), fmt(st.purchases || 0))}
-        ${line(tx("Potions bues"), fmt(st.potionsUsed || 0))}
-        ${+st.forgeMax > 0 ? line(tx("Objets forgés à +10"), fmt(+st.forgeMax)) : "" /* (it. 3583) compteur du succès Maître de l'enclume */}
-        ${line(tx("Quêtes accomplies"), fmt(S.quests.completed || 0))}
+        ${line(tx("Potions bues"), fmt(st.potionsUsed || 0), ["POTIONS_50"])}
+        ${+st.forgeMax > 0 ? line(tx("Objets forgés à +10"), fmt(+st.forgeMax), ["FORGE_MAX_10"]) : "" /* (it. 3583) compteur du succès Maître de l'enclume */}
+        ${line(tx("Quêtes accomplies"), fmt(S.quests.completed || 0), ["QUESTS_25"])}
         ${line(tx("Collection d’objets"), `${codexCounts(S).found} / ${codexCounts(S).total}`)}
         ${line(tx("Panoplies"), `${Object.keys(S.setsDone || {}).length} / ${SET_KEYS.length}`)}
       </ul></article>
@@ -155,13 +166,13 @@ export class StatsTab {
         ${/* (it. 3664) coffres dorés ; (it. 3732) sur la ligne des coffres (« N · ✦ G », détail au survol) : le panneau débordait d'une ligne au maximum */ ""}
         ${/* (it. 3862) et les primes de record, dans la bulle seulement (« · 🎁 P » visible débordait au maximum : de, pl, ru 1280, es, ru 1920) */ ""}
         ${(() => { const gc = +st.goldenChests > 0 ? Math.floor(+st.goldenChests) : 0, rp = +st.recordPrizes > 0 ? Math.floor(+st.recordPrizes) : 0;
-          if (!gc && !rp) return line(tx("Coffres au trésor"), fmt(st.chests || 0));
+          if (!gc && !rp) return line(tx("Coffres au trésor"), fmt(st.chests || 0), ["CHESTS_50", "GOLDEN_CHESTS_5"]);
           const tip = [gc ? tx("Coffres dorés") + colon() + fmt(gc) : "", rp ? tx("Primes de record") + colon() + fmt(rp) : ""].filter(Boolean).join("\n");
           return `<li title="${esc(tip)}"><span>${esc(tx("Coffres au trésor"))}</span><b>${fmt(st.chests || 0)}${gc ? ` · <span class="tint" style="--c:#ffe27a">✦ ${fmt(gc)}</span>` : ""}</b></li>`; })()}
         ${/* (it. 3732) monstres chatoyants (it. 3686) : leur compteur, visible dès le premier */ ""}
         ${+st.shimmers > 0 ? `<li><span class="tint" style="--c:#ffe27a">✦ ${esc(tx("Monstres chatoyants vaincus"))}</span><b>${fmt(+st.shimmers)}</b></li>` : ""}
         ${(() => { const n = affixWins(st.affixesSeen && st.affixesSeen.fugitive); return n > 0 ? line(tx("Fugitifs attrapés"), fmt(n)) : ""; })() /* (it. 3630) succès Rattrapeur */}
-        ${+st.smashes > 0 ? line(tx("Monstres pulvérisés"), fmt(+st.smashes)) : "" /* (it. 3650) coups démesurés */}
+        ${+st.smashes > 0 ? line(tx("Monstres pulvérisés"), fmt(+st.smashes), ["SMASH_1000"]) : "" /* (it. 3650) coups démesurés */}
         ${+st.annihilations > 0 ? line(tx("Monstres anéantis"), fmt(+st.annihilations)) : "" /* (it. 3650) ≥ 100 fois leurs PV, sur sa ligne (polonais trop large à 1280 px avec un suffixe) */}
         ${/* (it. 1670) Poupouce : sa ligne (avant : un ✦ au survol, à côté des gobelins) */ ""}
         ${+st.poupouce > 0 ? `<li><span class="tint" style="--c:#ff9ad2">✦ ${esc(tx("{0} vaincus", { 0: POUPOUCE.name }))}</span><b>${fmt(+st.poupouce)}</b></li>` : ""}
@@ -175,8 +186,8 @@ export class StatsTab {
         ${/* (it. 3732) trouvailles d'expédition (it. 3683) sur la même ligne (« N · ✦ T », détail au survol) */ ""}
         ${+st.petFinds > 0
           ? `<li title="${esc(tx("Trouvailles d’expédition") + colon() + fmt(+st.petFinds))}"><span>${esc(tx("Expéditions de familiers"))}</span><b>${fmt(st.expeditions || 0)} · <span class="tint" style="--c:#ffe27a">✦ ${fmt(+st.petFinds)}</span></b></li>`
-          : line(tx("Expéditions de familiers"), fmt(st.expeditions || 0))}
-        ${line(tx("Héros libérés"), (S.classesUnlocked || ["warrior"]).length + " / " + Object.keys(CLASSES).length)}
+          : line(tx("Expéditions de familiers"), fmt(st.expeditions || 0), ["EXPEDITIONS_10"])}
+        ${line(tx("Héros libérés"), (S.classesUnlocked || ["warrior"]).length + " / " + Object.keys(CLASSES).length, ["HEROES_10", "HEROES_ALL"])}
       </ul></article>
       ${journeyHTML(S)}
       ${this.sec === "log" ? `<article class="panel logpanel"><h2><span class="hicon"><img src="${shopIconURL("contract", 3)}" alt="">${tx("Journal")}</span><label class="toggle logimp" title="${esc(tx("★ légendaire · ◆ épique · ✦ butin rare et événements · ✓ quêtes, œufs, expéditions · ⚑ grandes étapes · ⚠ chutes du héros"))}"><input type="checkbox" data-action="st-logimp"${S.settings.logImportant ? " checked" : ""}> ${tx("Lignes importantes seulement")}</label></h2><ul class="log" id="log">${logHTML(S.log, 60, !!S.settings.logImportant, S.logT)}</ul></article>` : "" /* (it. 1677) le Journal quitte l'Aventure (demande de Victor) */}
