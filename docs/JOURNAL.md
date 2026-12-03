@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4026) Brouillon du devlog 0.1.19 (docs/devlog-0.1.19.md, « BROUILLON ») : édition 299 notée ; à compléter demain, avec la répétition du matin.
 - 2026-12-03 (it. 4025) « Quoi de neuf » édition 299 (événements rares) : Boussole des merveilles, Double prodige, événement garanti après 8 min ;
   traduite en 10 langues ; npm test 495, i18n-quotes 0, lang-overflow all « aucun défilement ni mot coupé ».
 - 2026-12-03 (it. 4024) Événement garanti : sans événement rare depuis 8 min de jeu (events.js EVENT_PITY.gap 480 s, R.evLast), la victoire suivante en
