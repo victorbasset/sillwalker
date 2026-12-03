@@ -114,7 +114,8 @@ export class QuestsTab {
         : !done && q.kind === "tap" ? ` title="${esc(tx("Astuce : clique sur le monstre que ton héros combat pour lui porter des coups bonus !"))}"`
         // (it. 3830) série de critiques (it. 3823) : la progression est une plus longue série, pas un total
         : !done && q.kind === "critchain" ? ` title="${esc(tx("La progression est ta plus longue série depuis l’arrivée de la quête ; un coup non critique la remet à zéro, les critiques garantis ne la cassent pas."))}"` : "";
-      return `<article class="panel questcard s${stars}${done ? " done" : ""}"${lureTip}>
+      // (it. 3965) presque accomplie (90 % ou plus) : la barre passe à l'or, la fin se voit venir
+      return `<article class="panel questcard s${stars}${done ? " done" : pct >= 90 ? " almost" : ""}"${lureTip}>
         <div class="qhead"><img src="${(KIND_ICON[q.kind] || KIND_ICON.kill)(S)}" alt=""><div>
           <div class="stars">${"★".repeat(stars)}<span>${"★".repeat(3 - stars)}</span></div>
           <h2>${esc(questText(q, fmt))}</h2></div>${done ? "" : goLink(q.kind, S)}</div>

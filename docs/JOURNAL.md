@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3965) Quêtes : une quête à 90 % ou plus a une bordure vert sombre (questcard.almost), annonce du vert vif de la quête accomplie. Premier essai :
+  barre verte, mais la quête accomplie garde une barre orange (sens inversé, vu en capture) : barre laissée telle quelle. Thèmes sombre et clair vus ;
+  npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3964) lang-overflow all après la réorganisation de la liste des succès (it. 3963) : aucun défaut. Jeu inchangé.
 - 2026-12-03 (it. 3963) Statistiques > Succès : les trois succès les plus proches (déjà en couleur, it. 2294) passent en tête de la liste, le reste dans l'ordre
   habituel ; vu à 1280 px (Dix héros libérés 9 / 10, Tueur de boss 57 / 100, Alchimiste 48 / 50). Mêmes entrées : mise en page inchangée. npm test 492,

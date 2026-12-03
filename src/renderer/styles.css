@@ -374,6 +374,7 @@ p.note:not(.warnline), p.tabintro { border-left: 2px solid color-mix(in srgb, va
 button.primary { background: var(--accent); color: var(--panel); border-color: var(--accent); }
 .questgrid, .petgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; align-items: stretch; }
 .questcard.done { border-color: var(--good); box-shadow: 0 4px 0 var(--good); }
+.questcard.almost { border-color: color-mix(in oklab, var(--good) 45%, var(--edge)); } /* (it. 3965) quête presque accomplie : la couleur de « accomplie » s’annonce */
 .questcard h2 { font-size: 17px; }
 .reward { font-size: 14px; margin: 4px 0 0; }
 .petbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 12px; }
