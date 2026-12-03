@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4067) Astuce « eventPity » proposée sur dev-data (13 événements vécus), en file après achnear, skillpath, recordPrize, critChain et mapPrize
+  (une astuce à la fois). Jeu inchangé.
 - 2026-12-04 (it. 4066) Astuce « eventPity » (hints.js) : « Jamais plus de 8 min sans événement rare : l'échéance s'affiche au survol de « Événements rares »
   dans les Statistiques », une fois, Statistiques ouvertes et 3 événements vécus ; durée tirée d'EVENT_PITY ; libellé cité repris tel que traduit (10 langues).
   npm test 499, lang-overflow all (astuces comprises) « aucun défilement ni mot coupé ».
