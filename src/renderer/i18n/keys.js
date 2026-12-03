@@ -3955,5 +3955,8 @@ export const KEYS = [
   "Les bulles du mode mini et des Statistiques disent dans combien de minutes, au plus, viendra l’événement rare garanti.",
   "Bestiaire : au survol du titre des événements rares, l’événement garanti et le Double prodige sont expliqués.",
   "Fanfare des merveilles",
-  "de la Fanfare des merveilles"
+  "de la Fanfare des merveilles",
+  "Nouvelle panoplie, la « Fanfare des merveilles » : des événements rares bien plus fréquents, de l’or puis de l’expérience.",
+  "Le Héraut est annoncé par une bannière, visible même sur les petits écrans.",
+  "Deux événements en même temps : la pastille de la zone le montre (« Pluie d’or 38 s +1 »)."
 ];

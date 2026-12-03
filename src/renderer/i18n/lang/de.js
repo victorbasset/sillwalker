@@ -2825,5 +2825,8 @@ export default {
   3950: "Die Tooltips im Mini-Modus und in den Statistiken zeigen, in wie vielen Minuten höchstens das garantierte seltene Ereignis kommt.",
   3951: "Bestiarium: Beim Überfahren des Titels der seltenen Ereignisse werden das garantierte Ereignis und das doppelte Wunder erklärt.",
   3952: "Fanfare der Wunder",
-  3953: "der Fanfare der Wunder"
+  3953: "der Fanfare der Wunder",
+  3954: "Neues Set, die „Fanfare der Wunder“: viel häufigere seltene Ereignisse, Gold und dann Erfahrung.",
+  3955: "Der Herold wird mit einem Banner angekündigt, auch auf kleinen Bildschirmen sichtbar.",
+  3956: "Zwei Ereignisse gleichzeitig: Die Zonenplakette zeigt es an („Goldregen 38 s +1“)."
 };

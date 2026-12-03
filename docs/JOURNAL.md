@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4064) « Quoi de neuf » édition 302 : panoplie Fanfare des merveilles, bannière du Héraut, « +1 » des événements simultanés ; 10 langues
+  (nom de la Pluie d'or cité vérifié : en « Rain of Gold », pl « Deszcz złota » corrigés) ; devlog 0.1.19 à jour. npm test 499, lang-overflow all propre.
 - 2026-12-04 (it. 4063) 12e panoplie, la « Fanfare des merveilles » (sets.js fanfare) : 2 pièces événements +30 % et or +15 % ; 4 pièces événements +60 % (+90 % au
   total) et expérience +15 %. Nom et suffixe en 10 langues (zh « …的 », ja « …の », ko « …의 » comme les autres suffixes) ; README (« 10 ensembles », périmé
   depuis la 11e → 12) ; test. npm test 499, autotest 353/353, lang-overflow all propre ; balance.mjs 12 h contre le commit d'avant : −0,8 (bruit).

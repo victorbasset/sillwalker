@@ -2825,5 +2825,8 @@ export default {
   3950: "Los globos del modo mini y de Estadísticas dicen en cuántos minutos, como máximo, llegará el evento raro garantizado.",
   3951: "Bestiario: al pasar el ratón por el título de los eventos raros se explican el evento garantizado y el Doble prodigio.",
   3952: "Fanfarria de las maravillas",
-  3953: "de la Fanfarria de las maravillas"
+  3953: "de la Fanfarria de las maravillas",
+  3954: "Nuevo conjunto, la «Fanfarria de las maravillas»: eventos raros mucho más frecuentes, oro y luego experiencia.",
+  3955: "El Heraldo se anuncia con un cartel, visible incluso en pantallas pequeñas.",
+  3956: "Dos eventos a la vez: la insignia de la zona lo muestra («Lluvia de oro 38 s +1»)."
 };

@@ -2825,5 +2825,8 @@ export default {
   3950: "Os balões do modo mini e das Estatísticas dizem em quantos minutos, no máximo, virá o evento raro garantido.",
   3951: "Bestiário: ao passar o mouse sobre o título dos eventos raros, o evento garantido e o Prodígio duplo são explicados.",
   3952: "Fanfarra das maravilhas",
-  3953: "da Fanfarra das maravilhas"
+  3953: "da Fanfarra das maravilhas",
+  3954: "Novo conjunto, a “Fanfarra das maravilhas”: eventos raros bem mais frequentes, ouro e depois experiência.",
+  3955: "O Arauto é anunciado por um banner, visível até em telas pequenas.",
+  3956: "Dois eventos ao mesmo tempo: o selo da zona mostra isso (“Chuva de ouro 38 s +1”)."
 };

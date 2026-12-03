@@ -24,3 +24,5 @@ et relire titre et tags le jour même (it. 3649). Répétition le matin dans un 
 - 300·0 élite Héraut (16e sorte, déclenche un événement rare) ; 300·1 succès Prodige sur prodige (93e) et nombre de Double prodiges dans les Statistiques.
 - 301·0 le Héraut annonce son événement ; 301·1 échéance de l'événement garanti dans les bulles ; 301·2 Bestiaire : règles au survol. Hors édition : nom du boss
   qui ne touche plus la pastille pendant une Frénésie (it. 4038).
+- 302·0 panoplie Fanfare des merveilles (12e) ; 302·1 bannière du Héraut ; 302·2 « +1 » quand deux événements tournent. Hors édition : nombres en vol qui
+  redescendent quand la pastille s'élargit (it. 4060).

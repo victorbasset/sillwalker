@@ -2825,5 +2825,8 @@ export default {
   3950: "Dymki trybu mini i Statystyk mówią, za ile minut najpóźniej nadejdzie gwarantowane rzadkie wydarzenie.",
   3951: "Bestiariusz: po najechaniu na tytuł rzadkich wydarzeń wyjaśnione są gwarantowane wydarzenie i podwójny cud.",
   3952: "Fanfara cudów",
-  3953: "Fanfary cudów"
+  3953: "Fanfary cudów",
+  3954: "Nowy komplet, „Fanfara cudów”: znacznie częstsze rzadkie wydarzenia, złoto, a potem doświadczenie.",
+  3955: "Herold jest zapowiadany banerem, widocznym nawet na małych ekranach.",
+  3956: "Dwa wydarzenia naraz: plakietka strefy to pokazuje („Deszcz złota 38 s +1”)."
 };

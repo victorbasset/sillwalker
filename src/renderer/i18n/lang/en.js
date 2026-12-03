@@ -2825,5 +2825,8 @@ export default {
   3950: "The mini mode and Statistics tooltips tell you how many minutes at most until the guaranteed rare event.",
   3951: "Bestiary: hovering the rare events title explains the guaranteed event and the Double wonder.",
   3952: "Fanfare of Wonders",
-  3953: "of the Fanfare of Wonders"
+  3953: "of the Fanfare of Wonders",
+  3954: "New set, the “Fanfare of Wonders”: much more frequent rare events, gold, then experience.",
+  3955: "The Herald is announced by a banner, visible even on small screens.",
+  3956: "Two events at once: the zone badge shows it (“Rain of Gold 38 s +1”)."
 };
