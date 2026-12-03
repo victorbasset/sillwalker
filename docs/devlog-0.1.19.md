@@ -22,5 +22,5 @@ et relire titre et tags le jour même (it. 3649). Répétition le matin dans un 
 Éditions parues depuis la 0.1.18 (soir du 3 décembre, it. 4020-4025) :
 - 299·0 pouvoir légendaire Boussole des merveilles (36e) ; 299·1 Double prodige ; 299·2 événement rare garanti après 8 min sans événement.
 - 300·0 élite Héraut (16e sorte, déclenche un événement rare) ; 300·1 succès Prodige sur prodige (93e) et nombre de Double prodiges dans les Statistiques.
-- Hors édition (à regrouper dans la prochaine) : échéance de l'événement garanti dans les bulles (it. 4037) ; le Héraut annonce son événement (réplique du héros,
-  moment du mode mini, it. 4044-4047) ; nom du boss qui ne touche plus la pastille pendant une Frénésie (it. 4038).
+- 301·0 le Héraut annonce son événement ; 301·1 échéance de l'événement garanti dans les bulles ; 301·2 Bestiaire : règles au survol. Hors édition : nom du boss
+  qui ne touche plus la pastille pendant une Frénésie (it. 4038).

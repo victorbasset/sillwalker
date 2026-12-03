@@ -2820,5 +2820,8 @@ export default {
   3945: "Evento raro garantido",
   3946: "Um Arauto! Ele anuncia: {0}!",
   3947: "Sem evento raro há {0} min, a próxima vitória desencadeia um.",
-  3948: "Prodígio duplo: um evento que começa durante outro prolonga os dois em {0} s."
+  3948: "Prodígio duplo: um evento que começa durante outro prolonga os dois em {0} s.",
+  3949: "O Arauto anuncia o evento que carrega assim que chega (fala do herói, momento do modo mini).",
+  3950: "Os balões do modo mini e das Estatísticas dizem em quantos minutos, no máximo, virá o evento raro garantido.",
+  3951: "Bestiário: ao passar o mouse sobre o título dos eventos raros, o evento garantido e o Prodígio duplo são explicados."
 };

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4050) « Quoi de neuf » édition 301 : annonce du Héraut, échéance de l'événement garanti, règles au survol du Bestiaire ; 10 langues ; devlog
+  0.1.19 à jour. npm test 498, lang-overflow all « aucun défilement ni mot coupé ».
 - 2026-12-03 (it. 4049) Bestiaire > Événements rares : l'événement garanti et le Double prodige expliqués au survol du titre (durées tirées de EVENT_PITY et
   EVENT_COMBO ; rien de plus à l'écran) ; vérifié en jeu. 10 langues ; npm test 498, autotest 353/353.
 - 2026-12-03 (it. 4048) Devlog 0.1.19 (brouillon) et Pour Victor à jour des it. 4037-4047 (annonce du Héraut, échéance de l'événement garanti). Jeu inchangé.

@@ -3950,5 +3950,8 @@ export const KEYS = [
   "Événement rare garanti",
   "Un Héraut ! Il annonce : {0} !",
   "Sans événement rare depuis {0} min, la victoire suivante en déclenche un.",
-  "Double prodige : un événement qui commence pendant un autre les prolonge tous les deux de {0} s."
+  "Double prodige : un événement qui commence pendant un autre les prolonge tous les deux de {0} s.",
+  "Le Héraut annonce l’événement qu’il porte dès son arrivée (réplique du héros, moment du mode mini).",
+  "Les bulles du mode mini et des Statistiques disent dans combien de minutes, au plus, viendra l’événement rare garanti.",
+  "Bestiaire : au survol du titre des événements rares, l’événement garanti et le Double prodige sont expliqués."
 ];

@@ -2820,5 +2820,8 @@ export default {
   3945: "Guaranteed rare event",
   3946: "A Herald! It announces: {0}!",
   3947: "With no rare event for {0} min, the next victory triggers one.",
-  3948: "Double wonder: an event that starts during another extends both by {0} s."
+  3948: "Double wonder: an event that starts during another extends both by {0} s.",
+  3949: "The Herald announces the event it carries as soon as it arrives (hero's line, mini mode moment).",
+  3950: "The mini mode and Statistics tooltips tell you how many minutes at most until the guaranteed rare event.",
+  3951: "Bestiary: hovering the rare events title explains the guaranteed event and the Double wonder."
 };
