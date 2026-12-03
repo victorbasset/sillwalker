@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3943) Succès à portée (it. 3942) en mode mini : moment au lieu de la bannière ; vu en allemand, sur deux lignes, lisible (« ☆ Erfolg in
+  Reichweite: Bosstöter (100) (95 / 100) »). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3942) Succès à portée : un succès chiffré qui passe à 90 % est annoncé une fois (petite bannière « ☆ Succès à portée : Tueur de boss (100)
   (95 / 100) » et ligne du Journal, catégorie des succès), au plus un par vérification ; au lancement, ceux déjà à 90 % sont notés sans annonce
   (S.achNear, lecture tolérante, élagué). Vu à 1280 px (dev-data, boss 95 / 100 : une annonce, pas deux) ; npm test 492, autotest 353/353.
