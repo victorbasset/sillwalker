@@ -122,8 +122,14 @@ async function runSelfTest(strip) {
       for (let i = 0; i < 60 && R.mode !== "fight"; i++) await wait(100);
       if (R.mode !== "fight") { window.__pause = pause0; return "pas de combat (sans objet)"; }
       window.__pause = true; R.critChain = 12; await wait(250); const on = h.classList.contains("critstreak");
-      R.critChain = 0; await wait(250); const off = !h.classList.contains("critstreak"); window.__pause = pause0; return on + " " + off; })()`);
-    check("bande : halo doré pendant une longue série de critiques, retiré ensuite", r === "true true" || /sans objet/.test(r), r);
+      // (it. 3927) compte des nombres : « ⚡12✦ » au-delà du record personnel (it. 3920), « ⚡12 » sinon
+      const nums = () => [...document.querySelectorAll("#strip *")].filter((e) => !e.children.length && /⚡12/.test(e.textContent)).map((e) => e.textContent);
+      const dn0 = G.S.settings.damageNumbers; G.S.settings.damageNumbers = true; const new0 = R.critChainNew;
+      R.critChainNew = true; G.emit("heroAttack", { dmg: 1234, crit: true, mon: R.mon }); await wait(60); const spark = nums().some((t) => t.includes("⚡12✦"));
+      R.critChainNew = false; G.emit("heroAttack", { dmg: 1234, crit: true, mon: R.mon }); await wait(60); const plain = nums().some((t) => /⚡12 /.test(t));
+      R.critChainNew = new0; G.S.settings.damageNumbers = dn0;
+      R.critChain = 0; await wait(250); const off = !h.classList.contains("critstreak"); window.__pause = pause0; return on + " " + off + " " + spark + " " + plain; })()`);
+    check("bande : halo doré pendant une longue série de critiques, retiré ensuite ; ⚡N✦ au-delà du record", r === "true true true true" || /sans objet/.test(r), r);
   }
   // (it. 835) glisser le bouton ⌃ : la fenêtre suit la souris (le processus principal prend la main) et le clic qui
   // suit le relâchement n'ouvre pas le panneau
