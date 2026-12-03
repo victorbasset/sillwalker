@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3869) Récompenses d'une quête, au plus : 20 000 tirages de makeQuest sur la partie d'une semaine (toutes les sortes, tous les onglets
+  ouverts) : quatre au plus (or, potions, œuf, une spéciale), pour toutes les sortes ; le pire cas de max-save (it. 3868) est donc le vrai. Jeu inchangé.
 - 2026-12-03 (it. 3868) max-save : la 1re quête devient « série de critiques » au pire cas (objectif 60, 3 étoiles, quatre récompenses : or, potions, œuf,
   éclats), mesurée désormais par lang-overflow (« xx max ») dans toutes les langues et largeurs. Un premier essai à six récompenses (jamais donné par
   le jeu) faisait défiler les Quêtes à 1280 px (es, pt : 26 px ; ru : 18) ; à quatre : aucun défaut. Jeu inchangé.
