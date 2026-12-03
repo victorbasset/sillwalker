@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3941) REVUE GÉNÉRALE : 12 h assassin 65, prêtresse 64, artificier 65 ; perf bande 19,3 %, panneau 18,9 %, mini 5,7 %, icône 0,5 % ; captures
+  fr, en, ja (Statistiques en japonais nettes) ; aucune erreur d'interface ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3940) Statistiques, prochain succès au survol (suite de l'it. 3933) : sorts lancés (Mage de bataille, 0 / 1 000), événements rares (Témoin des
   prodiges, 13 / 100, en tête de la liste des événements), coups critiques sans série (10 000 critiques). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3939) Devlog 0.1.18 relu (titre, tags, langues : à jour). Bannières « Cap franchi » et coffre doré simultanées aux zones 50, 100… : déjà rangées
