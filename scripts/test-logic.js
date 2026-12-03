@@ -1254,6 +1254,11 @@ test("série de critiques (it. 3814) : record retenu, fêté aux paliers seuleme
   for (let i = 0; i < 8; i++) g.critChainStep(true);
   assert.deepEqual(seen, [3, 10], "palier 10 annoncé 20 s plus tard");
   assert.equal(g.S.stats.critChain, 13);
+  // (it. 3884) fin d'une série de 15 ou plus : annoncée avec son total ; une série plus courte, non
+  { const h = new Game(freshState()); const ends = []; h.on("critChainEnd", ({ n }) => ends.push(n));
+    for (let i = 0; i < 14; i++) h.critChainStep(true); h.critChainStep(false);
+    for (let i = 0; i < 16; i++) h.critChainStep(true); h.critChainStep(false);
+    assert.deepEqual(ends, [16], "seule la série de 16 est annoncée"); }
   // (it. 3817) sauvegarde abîmée : une valeur infinie ou illisible ne bloque pas le record
   for (const bad of [Infinity, "abc", -4]) { const h = new Game(freshState()); h.S.stats.critChain = bad; h.critChainStep(true); assert.equal(h.S.stats.critChain, 1, String(bad)); }
 });

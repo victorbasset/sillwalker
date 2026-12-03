@@ -1151,7 +1151,8 @@ export class Game {
    *  critique et la série monte à ×40-50 en 12 h (simulate.js) : une annonce par record en aurait fait cinquante. */
   critChainStep(natural) {
     const R = this.R, st = this.S.stats;
-    if (!natural) { R.critChain = 0; return; }
+    // (it. 3884) une série d'au moins 15 qui se brise : son total est montré (conclusion de la série)
+    if (!natural) { if ((R.critChain || 0) >= 15) this.emit("critChainEnd", { n: R.critChain }); R.critChain = 0; return; }
     R.critChain = (R.critChain || 0) + 1;
     if (R.critChain >= 3) this.questProgress("critchain", R.critChain); // (it. 3823) quête : plus longue série depuis le tirage
     // (it. 3815) annonces espacées d'au moins 15 s : une sauvegarde d'avant la série (aucun record) avec 90 % de critiques franchissait

@@ -272,6 +272,8 @@ export class StripRenderer {
     // Boss : la bannière « … approche ! » l'annonce déjà, et une bulle cacherait son nom (voir say()).
     g.on("heroDown", () => this.say(SPEECH.ko, true));
     g.on("critChain", () => this.say(SPEECH.critChain, true));
+    // (it. 3884) fin d'une série de 15 critiques ou plus : son total, au-dessus du héros
+    g.on("critChainEnd", ({ n }) => { if (this.active && this.juice.full) this.float(this.heroX + 6, 26, "⚡×" + n, "#d9c27a", false); });
     g.on("zoneUp", ({ zone, record }) => { if (record) this.say(zone % 10 === 0 ? SPEECH.recordPrize : SPEECH.record); });
     g.on("levelUp", () => { this.say(SPEECH.level); this.lvlFlash = g.R.time + 1.2; }); // (it. 1570) la jauge d'XP brille
     g.on("event", ({ id } = {}) => this.say(SPEECH["ev_" + id] || SPEECH.event));

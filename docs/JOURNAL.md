@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3884) Fin d'une série de 15 critiques ou plus : son total « ⚡×23 » flotte au-dessus du héros (événement critChainEnd, or pâle ; pas avec
+  « Effets complets » coupés). Test (14 : rien ; 16 : annoncée). hud-probe sur la semaine à 1280 px avec 10 fins de série forcées : « HPROBE 0 / 246 ».
+  npm test 490, autotest 353/353.
 - 2026-12-03 (it. 3883) Description du pouvoir Lame en cascade (describeEffects) : « +3 % de dégâts par critique d'affilée (10 critiques max), +5 pts chances
   de critique » ; libellé traduit dans les 9 langues (i18n-check). Jeu inchangé.
 - 2026-12-03 (it. 3882) Astuce de la pastille : explique aussi « 🎁✨ » (coffre doré des zones 50, 100…). Nouvelle clé (3893), l'ancienne inutilisée ; 10 langues.
