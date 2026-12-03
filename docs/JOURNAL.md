@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4010) balance.mjs 12 h, 0.1.18 contre v0.1.17 (10 héros) : 64,4 contre 63,9, écart +0,5 zone (bruit : ±1,5) : primes de record, séries et Lame en
+  cascade ne changent pas la progression d'ensemble. Jeu inchangé.
 - 2026-12-03 (it. 4009) 4 graines de plus (21, 31, 41, 51) pour 6 héros extrêmes : sur 7 graines, samouraï +3,6, gardien des étoiles +3,4, mage −3,3 à régler après la
   sortie ; lancier et paladin rentrent dans la moyenne. Jeu inchangé.
 - 2026-12-03 (it. 4008) Tableau des 20 héros (12 h, 3 graines) comme référence d'après la sortie : moyenne 65,7, écart 8,0 ; noté en P2 (aucun réglage un jour
