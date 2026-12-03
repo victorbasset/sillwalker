@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3986) Mode mini : un succès obtenu n'avait ni bannière visible (dessinée sur la bande inactive) ni moment, seulement son et Journal ; il passe
+  désormais par un moment (« 🏆 Succès : Premier boss », vu en capture). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3985) Succès obtenu : une gerbe d'étincelles dorées autour du héros en plus de la bannière et de la fanfare (juice.sparkles, effets complets,
   plafonnées par MAX_SPARKS) ; vu en capture (discret au milieu d'un combat). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3984) « Quoi de neuf » 296 (clic sur une valeur ☆), 10 langues ; devlog. lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
