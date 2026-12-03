@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4046) Annonce du Héraut toujours prioritaire (say urgent) : ordinaire après le premier vaincu, elle attendait 45 s après toute réplique et se
+  perdait (un Héraut sur ≈ 270 monstres : 6 % d'élites, 16 sortes). Vérifié en jeu (Héraut déjà vaincu 5 fois, file de Hérauts) : chaque annonce correspond à
+  l'événement de sa mort ; la règle des 6 s entre deux répliques en bloque encore quelques-unes. Autotest 353/353.
 - 2026-12-03 (it. 4045) mem-watch 10 min (bande, son et musique) après les nouveautés des événements : réel 583 → 591 Mo de 180 à 570 s, plat (repère du
   matin 581-592). Jeu inchangé.
 - 2026-12-03 (it. 4044) Héraut, l'anticipation : l'événement qu'il porte est tiré une fois et gardé sur sa place dans la file (game.js heraldEvent, randomEvent(any)),
