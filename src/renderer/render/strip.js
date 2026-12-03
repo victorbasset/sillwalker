@@ -1895,6 +1895,8 @@ export class StripRenderer {
     // Record à battre (toutes courses confondues), tant que la course actuelle est en dessous.
     // Événement en cours (nom et secondes restantes, dans sa couleur), sinon le record à battre.
     const ev = Object.entries(this.game.R.events || {}).find(([id, t]) => t > 0 && EVENTS[id]);
+    // (it. 4059) autres événements en cours (Double prodige) : « +1 » après les secondes (on n'en montre qu'un)
+    const evMore = ev ? Object.entries(this.game.R.events || {}).filter(([id, t]) => t > 0 && EVENTS[id]).length - 1 : 0, evT = ev ? uS(Math.ceil(ev[1])) + (evMore > 0 ? " +" + evMore : "") : "";
     // Héros bloqué (demande 22) : « ⚠ bloqué » en rouge, visible d'un coup d'œil sans ouvrir le panneau.
     const stuck = this.game.stuckInfo();
     const rec = recordZone(S);
@@ -1902,7 +1904,7 @@ export class StripRenderer {
     const surge = surgeHud(this.game.R, surgeGap(this.game.stats().surge), activeDayMod(this.game.S)?.surgeGold ? "🌊" : "⚡"); // (it. 3639)
     // (it. 3812) sur le front du record, à 3 zones ou moins de la prochaine prime de record (un coffre, it. 3802) : « 🎁 zone 60 » (anticipation)
     const prize = (Math.floor(S.zone / 10) + 1) * 10, prizeNear = S.zone >= rec && prize - S.zone <= 3;
-    let recTxt = ev ? `${EVENTS[ev[0]].name} ${uS(Math.ceil(ev[1]))}` : stuck ? "⚠ " + tx("bloqué") : surge ? surge : S.zone < rec ? tx("record {0}", { 0: rec }) : prizeNear ? (prize % 50 === 0 ? "🎁✨ " : "🎁 ") + tx("zone {0}", { 0: prize }) : ""; // (it. 3845) ✨ : coffre doré des grands paliers (it. 3839)
+    let recTxt = ev ? `${EVENTS[ev[0]].name} ${evT}` : stuck ? "⚠ " + tx("bloqué") : surge ? surge : S.zone < rec ? tx("record {0}", { 0: rec }) : prizeNear ? (prize % 50 === 0 ? "🎁✨ " : "🎁 ") + tx("zone {0}", { 0: prize }) : ""; // (it. 3845) ✨ : coffre doré des grands paliers (it. 3839)
     const recCol = ev ? EVENTS[ev[0]].color : stuck ? "#ff6b5a" : surge ? "#7fd8ff" : S.zone < rec ? "#a29ec2" : prizeNear ? "#ffd34d" : "#a29ec2";
     const key = label + "|" + S.kills + "/" + this.game.lineup().length + "|" + recTxt; // (it. 1852) longueur de la série
     if (key === this.hudLKey) return;
@@ -1913,7 +1915,7 @@ export class StripRenderer {
     const lw0 = ctx.measureText(label).width;
     // (it. 2788) nom de zone long + événement : « Ruée des gobelins 30 s » dépassait la pastille (520 px) et le « s » était rogné ;
     // trop long, l'événement s'abrège en « ⏳ 30 s » à sa couleur (son nom reste dans l'annonce et dans le panneau)
-    if (ev) recTxt = eventHudText(EVENTS[ev[0]].name, uS(Math.ceil(ev[1])), (t) => ctx.measureText(t).width, Math.min(HUD_L_W, this.W) - 8 - (40 + lw0 + this.game.lineup().length * 9));
+    if (ev) recTxt = eventHudText(EVENTS[ev[0]].name, evT, (t) => ctx.measureText(t).width, Math.min(HUD_L_W, this.W) - 8 - (40 + lw0 + this.game.lineup().length * 9));
     const rw = recTxt ? ctx.measureText(recTxt).width + 10 : 0;
     this.hudLRight = Math.min(HUD_L_W - 2, 14 + lw0 + 6 + this.game.lineup().length * 9 + 18 + rw); // bord droit de la pastille (bulle du héros)
     drawPill(ctx, 3, this.hudLRight, HUD_H);

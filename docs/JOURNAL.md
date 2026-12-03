@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4059) Plusieurs événements en cours (Double prodige) : la pastille de la bande et le mode mini n'en montraient qu'un ; « +1 » après les secondes
+  (« Pluie d'or 38 s +1 », passe par l'abréviation eventHudText) ; captures 1920 et 1280 px. npm test 498, autotest 353/353.
 - 2026-12-03 (it. 4058) Héraut à 1280 px : la réplique d'annonce était bien demandée (urgente) mais jamais affichée (la bulle se tait faute de place quand le héros
   combat sous la pastille de gauche ; fr et ru, 3 Hérauts chacun) ; à 1920 px elle s'affiche. Ajout d'une bannière « ✨ Héraut : Faveur royale » (couleur de
   l'événement, juice.js) : vue à 1280 px en ru (461-701 / 1280) et en fr. Clés existantes. npm test 498, autotest 353/353.

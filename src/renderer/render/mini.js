@@ -452,6 +452,7 @@ export class MiniRenderer {
     // (it. 895) événement rare en cours : son nom et ses secondes à la place de la zone, comme sur la bande (avant, le
     // mode mini ne l'annonçait qu'à son début)
     const ev = Object.entries(R.events || {}).find(([id, t]) => t > 0 && EVENTS[id]);
+    const evMore = ev ? Object.entries(R.events || {}).filter(([id, t]) => t > 0 && EVENTS[id]).length - 1 : 0; // (it. 4059)
     // (it. 3504) déferlement en cours : « ⚡ 7/10 » à la place de la progression dans la zone (comme la pastille de la bande)
     const sg = ev ? "" : surgeHud(R, surgeGap(this.game.stats().surge), activeDayMod(this.game.S)?.surgeGold ? "🌊" : "⚡"); // (it. 3639)
     const info = S.lvl + "|" + fmt(S.gold) + "|" + S.zone + "|" + S.kills + "/" + this.game.lineup().length + "|" + (ev ? ev[0] + Math.ceil(ev[1]) : "") + "|" + !!this.game.stuckInfo() + "|" + sg; // (it. 1465) bloqué : bulle à jour
@@ -460,7 +461,7 @@ export class MiniRenderer {
       this.lvl.textContent = tx("Niv. ") + S.lvl;
       this.gold.textContent = fmtShort(S.gold);
       // (it. 3190) événement : le nom seul se coupe (« … ») et les secondes restent visibles (« Королевская милость… » les cachait)
-      if (ev) { this.zone.textContent = ""; el("span", "mz-n", this.zone).textContent = EVENTS[ev[0]].name; el("span", "mz-t", this.zone).textContent = uS(Math.ceil(ev[1])); }
+      if (ev) { this.zone.textContent = ""; el("span", "mz-n", this.zone).textContent = EVENTS[ev[0]].name; el("span", "mz-t", this.zone).textContent = uS(Math.ceil(ev[1])) + (evMore > 0 ? " +" + evMore : ""); } // (it. 4059) Double prodige
       else if (sg) { this.zone.textContent = tx("Zone ") + S.zone + " · "; el("span", "mz-sg", this.zone).textContent = sg; }
       else this.zone.textContent = tx("Zone ") + S.zone + " · " + Math.min(S.kills, this.game.lineup().length) + "/" + this.game.lineup().length;
       this.zone.classList.toggle("ev", !!ev);
