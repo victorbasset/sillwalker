@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3894) Bande : un record de série de critiques annoncé fait sursauter toute la file d'attente, de proche en proche (réaction « startle »
+  existante, comme pour un sort ou un niveau ; pas avec « Effets complets » coupés). Vérifié par mise en scène (dev-data au boss : le seul monstre en
+  attente sursaute). npm test 491, autotest 353/353.
 - 2026-12-03 (it. 3893) Autres restes dans /tmp après le ménage de l'it. 3892 : seulement de petits dossiers (xvfb-run, electron-download, pulse : quelques Ko ;
   un sw-ovf de lang-overflow, 7 Mo). Rien d'autre à corriger. Jeu inchangé.
 - 2026-12-03 (it. 3892) itch-push.sh : l'essai de l'AppImage s'extrait dans son dossier temporaire (TMPDIR="$TRY"), effacé ensuite ; avant, chaque essai laissait

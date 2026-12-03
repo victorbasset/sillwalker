@@ -551,6 +551,12 @@ export class StripRenderer {
       const k0 = Math.min(this.game.S.kills + 1, this.slots.length - 1);
       for (let k = k0; k < Math.min(k0 + 2, this.slots.length - 1); k++) { const a = this.slots[k]; if (a && !a.react && !a.brave) a.react = { kind: "startle", t: 0, d: 0.7, far: TIMID.has(a.art) ? 2 : 1, delay: (k - k0) * 0.1 }; }
     });
+    // (it. 3894) record de série de critiques annoncé : toute la file sursaute, de la plus proche à la plus lointaine (le héros impressionne)
+    g.on("critChain", () => {
+      if (!this.active || this.game.S.settings.fullEffects === false) return;
+      const k0 = Math.min(this.game.S.kills + 1, this.slots.length - 1);
+      for (let k = k0; k < this.slots.length; k++) { const a = this.slots[k]; if (a && !a.react && !a.brave) a.react = { kind: "startle", t: 0, d: 0.8, far: TIMID.has(a.art) ? 3 : 2, delay: (k - k0) * 0.06 }; }
+    });
   }
 
   /* ---------- Répliques du héros ---------- */
