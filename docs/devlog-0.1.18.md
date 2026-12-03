@@ -1,9 +1,8 @@
-# Devlog itch.io : version 0.1.18 (BROUILLON)
+# Devlog itch.io : version 0.1.18
 
 Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Reprend les éditions « Quoi de neuf » parues depuis la
 0.1.17 (280 et suivantes), réduites aux nouveautés majeures (NEWS_RELEASES, news.js : RELEASE_0118, after: 279).
-Brouillon commencé le 2 décembre au soir (it. 3818) ; à compléter avec les éditions du 3 décembre, puis retirer « BROUILLON »
-et relire titre et tags le jour même (it. 3649).
+Commencé le 2 décembre au soir (it. 3818), complété avec les éditions du 3 décembre (jusqu'à 298) ; titre et tags relus le 3 décembre (it. 4016).
 
 ## Publication sur itch.io
 
