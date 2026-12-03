@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3896) fuzz 60 graines après les changements de la nuit (série, total, halo, réactions de la file) : « 1200 parties, 0 bloquées ». Jeu inchangé.
 - 2026-12-03 (it. 3895) Réaction de la file à un record de série (it. 3894) vérifiée en milieu de série (zone 30, 6 monstres, 2 vaincus, combat figé) : les 4
   monstres en attente sursautent (4 places sur 7). Jeu inchangé.
 - 2026-12-03 (it. 3894) Bande : un record de série de critiques annoncé fait sursauter toute la file d'attente, de proche en proche (réaction « startle »
