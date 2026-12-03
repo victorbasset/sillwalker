@@ -1078,6 +1078,7 @@ svg.rebord { width: 100%; height: calc(var(--panel-h) / var(--ui-zoom, 1) - 160p
 .rebord .mz:hover rect { stroke: #ffe27a; }
 .rebord .mz.here rect { stroke: #ffe27a; stroke-width: 2; }
 .rebord .mnum { fill: #8a86a8; font-size: 8px; text-anchor: middle; }
+.rebord .mnum.mprize { fill: #ffd34d; } /* (it. 3936) prochaine prime de record */
 .rebord .mcage { fill: #1d1838; stroke: #5c5680; stroke-width: 1; }
 .rebord .mmark.on .mcage { fill: #2c2410; stroke: #ffd34d; }
 .rebord .caged { opacity: 0.45; filter: grayscale(1); }

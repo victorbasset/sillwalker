@@ -59,6 +59,8 @@ export class MapTab {
       const a = mapPos((r + 1) * L), lit = (r + 1) * L < rec;
       parts.push(`<rect class="mlink${lit ? " lit" : ""}" x="${a.x - 2}" y="${a.y + BAND_H / 2}" width="4" height="${ROW_H - BAND_H / 2}"/>`);
     }
+    // (it. 3936) zone de la prochaine prime de record (it. 3802) : son numéro devient « 🎁 60 » (🎁✨ aux grands paliers, coffre doré)
+    const prizeZ = (Math.floor(recordZone(S) / 10) + 1) * 10;
     // Tronçons de zone : ciel en haut, sol en bas ; brouillard au-delà du record (les 3 suivantes se devinent).
     for (let z = 1; z <= FINAL_ZONE; z++) {
       const { x, y } = mapPos(z), d = zoneDef(z), seen = z <= rec, near = !seen && z <= rec + 3;
@@ -70,8 +72,10 @@ export class MapTab {
       parts.push(`<g class="mz${seen ? "" : near ? " near" : " fog"}${z === S.zone ? " here" : ""}${go ? " go" : ""}" title="${esc(tip)}"${go ? ` data-action="m-go" data-z="${z}"` : ""}${kb}>`
         + `<rect x="${x - BAND_W / 2}" y="${y}" width="${BAND_W}" height="${BAND_H / 2}" fill="${d.sky[0]}"/>`
         + `<rect x="${x - BAND_W / 2}" y="${y + BAND_H / 2}" width="${BAND_W}" height="${BAND_H / 2}" fill="${d.g1}"/>`
-        + (z % 10 === 0 && !CHRON_ZONES.has(z) ? `<text class="mnum" x="${x}" y="${y + BAND_H + 9}">${z}</text>` : "") + `</g>`);
+        + (z !== prizeZ && z % 10 === 0 && !CHRON_ZONES.has(z) ? `<text class="mnum" x="${x}" y="${y + BAND_H + 9}">${z}</text>` : "") + `</g>`);
     }
+    // hors du groupe de la zone : le brouillard (opacité, gris) de la zone voisine du record l'éteignait
+    if (prizeZ <= FINAL_ZONE) { const { x, y } = mapPos(prizeZ); parts.push(`<text class="mnum mprize" x="${x}" y="${y + BAND_H + 9}">${prizeZ % 50 === 0 ? "🎁✨" : "🎁"} ${prizeZ}</text>`); }
     // Héros prisonniers : portrait au-dessus de la zone de leur boss (grisé tant qu'ils ne sont pas libérés).
     for (const [cls, z] of Object.entries(CLASS_UNLOCK_ZONE)) {
       const { x, y } = mapPos(z), free = isClassUnlocked(S, cls), name = (CLASSES[cls] || {}).name || cls;

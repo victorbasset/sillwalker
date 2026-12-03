@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3936) Carte : la zone de la prochaine prime de record porte « 🎁 60 » en or (🎁✨ aux zones 50, 100…) à la place de son numéro ; dessiné hors
+  du groupe de la zone (le brouillard de la zone voisine du record l'éteignait : vu en capture, corrigé). Thèmes sombre et clair vus ; npm test 492,
+  lang-overflow all aucun défaut, autotest 353/353.
 - 2026-12-03 (it. 3935) Statistiques, bulles du prochain succès (it. 3933) : progression calculée sous try/catch et nombres finis exigés ; une sauvegarde abîmée ne
   coûte que la bulle. Copie abîmée (quêtes, boss, champions, ascensions illisibles) : 138 lignes, aucune bulle « NaN », aucune erreur. npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3934) « Quoi de neuf » 290 (prochain succès au survol des Statistiques) et nouveauté « Statistiques » de la liste 0.1.18 enrichie, 10 langues.
