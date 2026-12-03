@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3910) Répétition, suite : devlog-html.mjs dans un worktree branché (release-wire-0118.py) écrit 7 nouveautés × 10 langues, sans
+  « undefined ». Accroches corrigées : « un nouveau succès » → deux (Tempête critique, it. 3907), 10 langues ; notes du devlog à jour. Jeu inchangé.
 - 2026-12-03 (it. 3909) Répétition de la sortie 0.1.18 dans un git worktree : branchement complet par scripts/release-wire-0118.py (clés, 9 langues,
   RELEASE_0118 after: 279, package.json 0.1.18, tests de version). A trouvé un obstacle de ce soir : 5 nouveautés seulement, le test « une liste courte et
   choisie » en demande 6 ; ajout de deux (mode mini ; Statistiques), 7 au total, 10 langues ; deux textes repris d'éditions gardent leur clé. Branché :

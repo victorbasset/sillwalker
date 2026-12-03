@@ -24,6 +24,7 @@ et relire titre et tags le jour même (it. 3649).
 - 281·0 série de critiques (records fêtés aux paliers 3, 5, 10, 20, 50…, meilleure série dans les Statistiques) ; 281·1 🎁 de la pastille de zone
   et répliques du héros.
 - 282·0 quête « enchaîner des coups critiques d'affilée » (30e sorte) ; 282·1 succès Déluge critique (91e).
+- Hors édition : succès Tempête critique (92e, 50 d'affilée, it. 3907).
 - 283·0 pouvoir légendaire Lame en cascade (35e) ; 283·1 compte de la série sur les nombres des coups (⚡7, ⚡8…).
 - 284·0 prime de record dorée aux grands paliers (zone 50, 100…), annoncée par « 🎁✨ ».
 - 285·0 son du record de série ; 285·1 prochaine prime dans la bulle du mode mini ; 285·2 primes de record comptées (bulle des coffres).
