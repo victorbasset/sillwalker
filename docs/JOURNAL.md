@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4021) max-save.mjs : `Object.keys(POWERS)` sur un TABLEAU donnait « 0 », « 1 »… : aucun pouvoir n'était découvert dans l'état « tout au
+  maximum » (grille des pouvoirs du Bestiaire jamais mesurée pleine). Corrigé (identifiants, 36 / 36) ; lang-overflow all : aucun défilement ni mot coupé.
+  Dernière note P2 du Gardien des étoiles close (tolérance ±5).
 - 2026-12-03 (it. 4020) 36e pouvoir légendaire, la « Boussole des merveilles » (powers.js p_compass) : événements rares +50 % (statistique `events` du Grillon,
   déjà cumulée et décrite) et or +10 %. Thème sans pouvoir jusque-là (les surprises) ; nom traduit (10 langues), README 36 pouvoirs, test. À annoncer dans
   « Quoi de neuf » avec la prochaine série. npm test 493, autotest 353/353.
@@ -11864,7 +11867,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P2 (it. 3971-3972, doublon de l'idée P3 des it. 3835/3840, même mesure : 69,1 sur 7 graines) Gardien des étoiles : la cause est déjà connue (it. 3840 :
+- CLOS (it. 4021 : dans la tolérance de ±5 zones, voir it. 3889 et 4019) P2 (it. 3971-3972, doublon de l'idée P3 des it. 3835/3840, même mesure : 69,1 sur 7 graines) Gardien des étoiles : la cause est déjà connue (it. 3840 :
   la prime de record lui fait passer le mur de la zone 74 sur la moitié des graines) ; seule reste la décision, après la sortie.
 - P3 (it. 3906, après la sortie 0.1.18 : change la puissance, pas un jour de sortie) 12e panoplie autour des critiques (2 pièces : chances de critique ;
   4 pièces : chainCrit, comme la Lame en cascade), à mesurer sur 7 graines (samouraï et Gardien déjà à +3,6). Variante sans puissance : une 2e quête

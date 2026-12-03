@@ -15,7 +15,8 @@ const s = JSON.parse(fs.readFileSync(new URL("./fixtures/endgame-save.json", imp
 s.bestiary = Object.fromEntries(Object.keys(MONSTERS).map((k) => [k, 12345]));
 s.codex = Object.fromEntries(CODEX_ENTRIES.map((e) => [e.key, 4]));
 s.codexPerfect = Object.fromEntries(CODEX_ENTRIES.map((e) => [e.key, 1])); // (it. 3472) collection parfaite complète
-s.powersSeen = Object.fromEntries(Object.keys(POWERS).map((k) => [k, 1]));
+// (it. 4021) POWERS est un tableau : Object.keys donnait « 0 », « 1 »… et aucun pouvoir n'était découvert (grille du Bestiaire jamais mesurée)
+s.powersSeen = Object.fromEntries(POWERS.map((p) => [p.id, true]));
 s.setsDone = Object.fromEntries(SET_KEYS.map((k) => [k, true]));
 s.achievements = ACHIEVEMENTS.map((a) => a.id);
 s.classesUnlocked = Object.keys(CLASSES);
