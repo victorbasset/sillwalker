@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3900) itch-push.sh refuse un titre de devlog de plus de 100 caractères (lu comme itch-devlog.cjs : une remarque collée sous le titre partirait
+  avec lui, it. 3898-3899). Testé : titre 0.1.18 (74) passe, copie avec remarque collée (151) arrêtée. bash -n ok. Jeu inchangé.
 - 2026-12-03 (it. 3899) Devlog 0.1.18 : itch-devlog.cjs lit le champ « Titre » jusqu'à la puce suivante ; la remarque mise sous le titre (it. 3898) aurait
   été publiée avec lui. Déplacée dans les notes ; vérifié avec le vrai lecteur : titre seul. Jeu inchangé.
 - 2026-12-03 (it. 3898) Devlog 0.1.18 : titre proposé « Sillwalker 0.1.18 – record bonuses, critical streaks and a cascading blade » (BROUILLON gardé, à

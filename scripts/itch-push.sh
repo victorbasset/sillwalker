@@ -28,6 +28,8 @@ echo "Sillwalker $VER → $TARGET"
 # (it. 3649) la 0.1.16 est partie avec le titre du brouillon de la veille : un devlog encore marqué « BROUILLON » arrête tout
 DL="${ROOT:-$PWD}/docs/devlog-$VER.md"
 if [ -s "$DL" ] && grep -q "BROUILLON" "$DL"; then echo "docs/devlog-$VER.md porte encore « BROUILLON » : relire titre et tags, retirer la mention ; rien n'est construit ni envoyé"; exit 1; fi
+# (it. 3900) le champ « Titre » est lu jusqu'à la puce suivante (itch-devlog.cjs) : une remarque mise sous le titre partirait avec lui (it. 3898-3899)
+if [ -s "$DL" ]; then TL=$(node -e 'const p=require("fs").readFileSync(process.argv[1],"utf8");const m=p.match(/\*\*Titre :\*\*\s*([\s\S]*?)(?=\n- \*\*|\n\n|$)/);console.log(m?m[1].replace(/\s+/g," ").trim().length:0)' "$DL"); if [ "${TL:-0}" -gt 100 ]; then echo "docs/devlog-$VER.md : titre de $TL caractères (une remarque s'y est collée ?) ; rien n'est construit ni envoyé"; exit 1; fi; fi
 rm -rf dist-itch
 npm run -s dist:itch >/dev/null                      # Windows : win-unpacked + zip
 npm run -s dist:itch:appimage >/dev/null             # Linux : AppImage
