@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4028) Robustesse après les it. 4020-4027 : save-fuzz « ok balayage (1288 corruptions) », fuzz « 1200 parties, 0 bloquées ». Jeu inchangé.
 - 2026-12-03 (it. 4027) Statistiques : le nombre de Double prodiges (S.stats.eventCombos, it. 4023) dans la bulle de la ligne « Événements rares »
   (pas de nouvelle ligne : l'onglet ne défile pas) ; vérifié en jeu (« Double prodiges : 3 ») ; max-save le met au pire cas. 10 langues, npm test 495.
 - 2026-12-03 (it. 4026) Brouillon du devlog 0.1.19 (docs/devlog-0.1.19.md, « BROUILLON ») : édition 299 notée ; à compléter demain, avec la répétition du matin.
