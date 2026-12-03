@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4030) Mode mini, Double prodige vérifié (dev-data, file vide) : « Pluie d'or ! » puis « Frénésie ! » puis « ✦ Double prodige ! », 2 s
+  chacun. Au lancement (légendaire et série en file), la file de 3 était pleine et les deux derniers moments perdus : noté en P3. Jeu inchangé.
 - 2026-12-03 (it. 4029) 93e succès « Prodige sur prodige » (10 Double prodiges, EVENT_COMBOS_10 ; progression x / 10, valeur abîmée comptée 0) : test, icône
   (achicons s:c_bolt ; les autres régénérées identiques), steam/achievements.md, checklist, README, Pour Victor ; 10 langues. npm test 496, autotest 353/353,
   lang-overflow all « aucun défilement ni mot coupé ».
@@ -11887,6 +11889,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 4030) Mode mini : la file des moments (mini.js showMoment, 3 au plus, it. 2782) jette tout nouveau moment quand elle est pleine, même
+  un moment rare (Double prodige, relique) derrière des moments courants. Piste : un moment rare remplace le plus ancien moment courant de la file. Vu
+  seulement juste après le lancement (légendaire et série de critiques en file) ; à mesurer en jeu avant d'agir.
 - CLOS (it. 4021 : dans la tolérance de ±5 zones, voir it. 3889 et 4019) P2 (it. 3971-3972, doublon de l'idée P3 des it. 3835/3840, même mesure : 69,1 sur 7 graines) Gardien des étoiles : la cause est déjà connue (it. 3840 :
   la prime de record lui fait passer le mur de la zone 74 sur la moitié des graines) ; seule reste la décision, après la sortie.
 - P3 (it. 3906, après la sortie 0.1.18 : change la puissance, pas un jour de sortie) 12e panoplie autour des critiques (2 pièces : chances de critique ;
