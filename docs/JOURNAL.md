@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4039) Nombres à 1280 px pendant une Frénésie (P2 de l'it. 4038) : hud-probe-events, 5 mesures sur la semaine, 4 à 0 et 1 petit nombre à 3-4 px
+  de la rangée (contre 5 éléments jusqu'à y 0 avant la marge du nom du boss) ; sonde instrumentée (chaque nombre sous une pastille au-dessus de la rangée) :
+  0 en 3 essais. Rétrogradé en P3. Jeu inchangé.
 - 2026-12-03 (it. 4038) hud-probe avec événements forcés (nouveau scripts/stage/hud-probe-events.js : Pluie d'or puis Frénésie, Double prodige, puis Sagesse) :
   les bannières des événements ne touchent jamais la rangée. Sans événement, semaine 1280 / 1920 : 0 (4 mesures). Avec : à 1920 px, le nom du boss
   (« Ignivore, mère des wyver… ») touchait la pastille de droite 2 fois sur 3 (Frénésie : le boss recule plus souvent, le nom glisse de 9 px) ; marge 14 → 22 px
@@ -11910,7 +11913,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P2 (it. 4038) Bande à 1280 px, partie d'une semaine, pendant une Frénésie (attaques ×2) face au boss : 1 mesure sur 3 de scripts/stage/hud-probe-events.js
+- P3 (it. 4039 : remesuré après la marge du nom du boss, 5 mesures : 4 à 0, 1 avec un petit nombre « 4,22 Md » à y 22, soit 3-4 px sur la rangée ; une sonde
+  qui attrape chaque nombre sous une pastille n'en voit aucun en 3 essais ; rétrogradé) P2 (it. 4038) Bande à 1280 px, partie d'une semaine, pendant une Frénésie (attaques ×2) face au boss : 1 mesure sur 3 de scripts/stage/hud-probe-events.js
   montre des nombres grands (« ⚡10 20,49 Md », « ⚡15✦ … ») et des icônes de sorts à y 0-23 vers x 430 (sous la pastille de gauche, hudLRight ≈ 480 pendant un
   événement : la pastille s'élargit avec le nom de l'événement). Piste : nearBoss impose y ≥ 46 avant underHud ; vérifier freeSpot (seconde recherche sous la
   rangée) et iconTop quand la pastille grandit pendant la vie du nombre. Sans événement : 0 sur 4.
