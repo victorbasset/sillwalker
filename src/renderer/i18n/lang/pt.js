@@ -2823,5 +2823,7 @@ export default {
   3948: "Prodígio duplo: um evento que começa durante outro prolonga os dois em {0} s.",
   3949: "O Arauto anuncia o evento que carrega assim que chega (fala do herói, momento do modo mini).",
   3950: "Os balões do modo mini e das Estatísticas dizem em quantos minutos, no máximo, virá o evento raro garantido.",
-  3951: "Bestiário: ao passar o mouse sobre o título dos eventos raros, o evento garantido e o Prodígio duplo são explicados."
+  3951: "Bestiário: ao passar o mouse sobre o título dos eventos raros, o evento garantido e o Prodígio duplo são explicados.",
+  3952: "Fanfarra das maravilhas",
+  3953: "da Fanfarra das maravilhas"
 };

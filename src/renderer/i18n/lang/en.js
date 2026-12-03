@@ -2823,5 +2823,7 @@ export default {
   3948: "Double wonder: an event that starts during another extends both by {0} s.",
   3949: "The Herald announces the event it carries as soon as it arrives (hero's line, mini mode moment).",
   3950: "The mini mode and Statistics tooltips tell you how many minutes at most until the guaranteed rare event.",
-  3951: "Bestiary: hovering the rare events title explains the guaranteed event and the Double wonder."
+  3951: "Bestiary: hovering the rare events title explains the guaranteed event and the Double wonder.",
+  3952: "Fanfare of Wonders",
+  3953: "of the Fanfare of Wonders"
 };

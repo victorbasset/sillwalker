@@ -2823,5 +2823,7 @@ export default {
   3948: "Podwójny cud: wydarzenie, które zaczyna się w trakcie innego, przedłuża oba o {0} s.",
   3949: "Herold zapowiada niesione wydarzenie zaraz po przybyciu (kwestia bohatera, moment w trybie mini).",
   3950: "Dymki trybu mini i Statystyk mówią, za ile minut najpóźniej nadejdzie gwarantowane rzadkie wydarzenie.",
-  3951: "Bestiariusz: po najechaniu na tytuł rzadkich wydarzeń wyjaśnione są gwarantowane wydarzenie i podwójny cud."
+  3951: "Bestiariusz: po najechaniu na tytuł rzadkich wydarzeń wyjaśnione są gwarantowane wydarzenie i podwójny cud.",
+  3952: "Fanfara cudów",
+  3953: "Fanfary cudów"
 };

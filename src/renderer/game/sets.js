@@ -25,6 +25,9 @@ export const SETS = {
   // (it. 3670) trésors : des coffres plus souvent (le coffre doré, it. 3664, en est un sur 15), et de l'or
   corsair:  { name: "Fortune du corsaire", suffix: "de la Fortune du corsaire", color: "#e0b070",
               two: { chests: 30, gold: 15 }, four: { chests: 60, drop: 15 } },
+  // (it. 4063) surprises : des événements rares plus souvent (même statistique que le Grillon et la Boussole des merveilles), de l'or puis de l'expérience
+  fanfare:  { name: "Fanfare des merveilles", suffix: "de la Fanfare des merveilles", color: "#f7a8ff",
+              two: { events: 30, gold: 15 }, four: { events: 60, xp: 15 } },
 };
 export const SET_KEYS = Object.keys(SETS);
 export const SET_CHANCE = { 3: 0.3, 4: 0.2 }; // par rareté (épique, légendaire)

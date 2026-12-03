@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4063) 12e panoplie, la « Fanfare des merveilles » (sets.js fanfare) : 2 pièces événements +30 % et or +15 % ; 4 pièces événements +60 % (+90 % au
+  total) et expérience +15 %. Nom et suffixe en 10 langues (zh « …的 », ja « …の », ko « …의 » comme les autres suffixes) ; README (« 10 ensembles », périmé
+  depuis la 11e → 12) ; test. npm test 499, autotest 353/353, lang-overflow all propre ; balance.mjs 12 h contre le commit d'avant : −0,8 (bruit).
 - 2026-12-03 (it. 4062) save-fuzz FUZZ_BASE=semaine après les ajouts de la soirée (stats.eventCombos, Héraut et son événement, échéance de l'événement garanti) :
   « ok balayage (1295 corruptions) ». Jeu inchangé.
 - 2026-12-03 (it. 4061) REVUE GÉNÉRALE : 12 h (graine 7) paladin 62, moine 65, gladiateur 74 (une graine : paliers 62 / 74 connus) ; perf bande 19,6 %, panneau 19,0 %,

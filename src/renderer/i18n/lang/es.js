@@ -2823,5 +2823,7 @@ export default {
   3948: "Doble prodigio: un evento que empieza durante otro alarga ambos {0} s.",
   3949: "El Heraldo anuncia el evento que lleva en cuanto llega (frase del héroe, momento del modo mini).",
   3950: "Los globos del modo mini y de Estadísticas dicen en cuántos minutos, como máximo, llegará el evento raro garantizado.",
-  3951: "Bestiario: al pasar el ratón por el título de los eventos raros se explican el evento garantizado y el Doble prodigio."
+  3951: "Bestiario: al pasar el ratón por el título de los eventos raros se explican el evento garantizado y el Doble prodigio.",
+  3952: "Fanfarria de las maravillas",
+  3953: "de la Fanfarria de las maravillas"
 };

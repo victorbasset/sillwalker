@@ -2823,5 +2823,7 @@ export default {
   3948: "Doppeltes Wunder: Ein Ereignis, das während eines anderen beginnt, verlängert beide um {0} s.",
   3949: "Der Herold verkündet bei seiner Ankunft das Ereignis, das er bringt (Satz des Helden, Moment im Mini-Modus).",
   3950: "Die Tooltips im Mini-Modus und in den Statistiken zeigen, in wie vielen Minuten höchstens das garantierte seltene Ereignis kommt.",
-  3951: "Bestiarium: Beim Überfahren des Titels der seltenen Ereignisse werden das garantierte Ereignis und das doppelte Wunder erklärt."
+  3951: "Bestiarium: Beim Überfahren des Titels der seltenen Ereignisse werden das garantierte Ereignis und das doppelte Wunder erklärt.",
+  3952: "Fanfare der Wunder",
+  3953: "der Fanfare der Wunder"
 };

@@ -11,6 +11,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   et téléverser son icône).
 - 16e sorte d’élite, le Héraut (it. 4033) : aucun danger de plus ; vaincu, il déclenche un événement rare, annoncé à son arrivée (it. 4044-4047). Page du magasin : 16 sortes d’élites.
 - Échéance de l’événement garanti (« 🌠 ≤ N min ») dans les bulles du mode mini et des Statistiques (it. 4037).
+- 12e panoplie, la Fanfare des merveilles (it. 4063) : événements rares +30 % / +90 %, or puis expérience.
 
 - Équilibre vérifié (it. 4009, 12 h, 7 graines) : les 20 héros dans ±5 zones de la moyenne (samouraï +3,6, Gardien des étoiles +3,4, mage −3,3) ; pas de réglage.
 

@@ -1730,6 +1730,14 @@ test("élite Héraut (it. 4033) : vaincu, il déclenche un événement rare", ()
   assert.ok(ELITE_AFFIXES.herald && !ELITE_AFFIXES.herald.hp && !ELITE_AFFIXES.herald.atk, "aucun danger de plus");
 });
 
+test("panoplie Fanfare des merveilles (it. 4063) : événements rares +30 % à 2 pièces, +90 % à 4", () => {
+  assert.ok(SETS_T.fanfare && SETS_T.fanfare.color);
+  const two = setEffects({ a: { set: "fanfare" }, b: { set: "fanfare" } });
+  assert.equal(two.events, 30); assert.equal(two.gold, 15);
+  const four = setEffects({ a: { set: "fanfare" }, b: { set: "fanfare" }, c: { set: "fanfare" }, d: { set: "fanfare" } });
+  assert.equal(four.events, 90); assert.equal(four.xp, 15);
+});
+
 test("Boussole des merveilles (it. 4020) : pouvoir légendaire, événements rares +50 %", () => {
   const g = new Game(freshState()); g.S.quests.slots = [];
   const base = g.stats().events || 0;

@@ -156,7 +156,7 @@ Trois affichages (bouton sur la bande / l'encart, panneau, ou menu de l'icône d
   part (Bestiaire), extrêmement rare (un monstre sur 1 000, dès la zone 2) : 100 fois l'or d'un monstre et un objet légendaire
   garanti, aussi pendant l'absence ; il miaule en arrivant, le héros s'en étonne, un succès et une bénédiction du jour (×10)
   lui sont dédiés.
-- **Panoplies** : 10 ensembles (dont le Voyageur du vent, axé vitesse, le Traqueur de champions, qui attire les élites, et le Plumage du phénix, qui relève le héros une fois par combat), bonus à 2 et 4 pièces
+- **Panoplies** : 12 ensembles (dont la Fanfare des merveilles, qui attire les événements rares, le Voyageur du vent, axé vitesse, le Traqueur de champions, qui attire les élites, et le Plumage du phénix, qui relève le héros une fois par combat), bonus à 2 et 4 pièces
   (bannière au palier atteint, détail au survol de l'étiquette de la fiche du héros) ; chaque panoplie
   complétée une première fois donne +1 % attaque et +1 % PV pour toujours (Bestiaire : « N / 10 complétées »).
   L'infobulle d'une pièce montre sa progression (« 2 → 3 / 4 ») ; les pièces des panoplies jamais complétées sont
