@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3990) Liste de version 0.1.18 : 9e nouveauté, le mode mini qui fête succès, reliques, anéantissement, quêtes et sorts (texte de l'édition 297,
+  clé reprise). Répétée branchée : npm test 492, lang-overflow all aucun défaut (fenêtre à 9 nouveautés).
 - 2026-12-03 (it. 3989) « Quoi de neuf » 297 (étincelles d'un succès ; mode mini : succès, reliques, anéantissement, quêtes, sorts), 10 langues ; devlog.
   lang-overflow all : aucun défaut ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3988) Mode mini : quête accomplie (« 📜 Quest abgeschlossen! ») et nouveau sort appris (« ✦ Neuer Zauber: Wirbelwind! », rang 1) y ont leur moment

@@ -50,4 +50,4 @@ Couverture (it. 3853) : steam/itch/cover-0.1.18.png, tags « Record bonuses|Crit
 à refaire si les nouveautés du 3 décembre changent les thèmes.
 Accroches (it. 3854) : steam/itch/intros-0.1.18.json, 10 langues ; à relire si les nouveautés du 3 décembre changent le propos.
 
-Liste de la fenêtre de version : docs/release-0118.json, 8 nouveautés traduites en 10 langues (it. 3909, 3946) ; branchement le soir de la sortie : `python3 scripts/release-wire-0118.py .` (répété en worktree, it. 3909-3910).
+Liste de la fenêtre de version : docs/release-0118.json, 9 nouveautés traduites en 10 langues (it. 3909, 3946, 3990) ; branchement le soir de la sortie : `python3 scripts/release-wire-0118.py .` (répété en worktree, it. 3909-3910).

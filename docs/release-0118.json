@@ -8,6 +8,7 @@
     "Mode mini : les primes de record et les records de série s’y fêtent aussi, et la bulle d’aide annonce la prochaine prime et le prochain coffre doré garanti.",
     "Statistiques : la meilleure série de critiques et la prochaine prime de record s’affichent, et au survol d’une ligne, le prochain succès à obtenir et où tu en es.",
     "Objectifs en vue : un succès à portée (90 %) est annoncé, et la Carte marque d’un 🎁 la zone de la prochaine prime de record.",
+    "Mode mini : les succès obtenus, les reliques, les records d’anéantissement, les quêtes accomplies et les nouveaux sorts y sont enfin fêtés.",
     "Équilibre : le Gardien des étoiles, nettement au-dessus des autres héros, frappe un peu moins fort."
   ],
   "en": [
@@ -18,6 +19,7 @@
     "Mini mode: record bonuses and streak records are celebrated there too, and the tooltip shows the next bonus and the next guaranteed golden chest.",
     "Statistics: your best critical streak and the next record bonus are shown, and hovering a line shows the next achievement to earn and your progress.",
     "Goals in sight: an achievement within reach (90%) is announced, and the Map marks the zone of the next record bonus with a 🎁.",
+    "Mini mode: earned achievements, relics, annihilation records, completed quests and new spells are finally celebrated there.",
     "Balance: the Star Warden, well above the other heroes, hits a little less hard."
   ],
   "es": [
@@ -28,6 +30,7 @@
     "Modo mini: las primas de récord y los récords de racha también se celebran ahí, y la ayuda indica la próxima prima y el próximo cofre dorado garantizado.",
     "Estadísticas: se muestran tu mejor racha de críticos y la próxima prima de récord, y al pasar el ratón por una línea, el próximo logro y tu progreso.",
     "Objetivos a la vista: se anuncia un logro al alcance (90 %), y el Mapa marca con un 🎁 la zona de la próxima prima de récord.",
+    "Modo mini: los logros obtenidos, las reliquias, los récords de aniquilación, las misiones cumplidas y los hechizos nuevos por fin se celebran ahí.",
     "Equilibrio: el Guardián de las estrellas, muy por encima de los demás héroes, golpea un poco menos fuerte."
   ],
   "pt": [
@@ -38,6 +41,7 @@
     "Modo mini: os prêmios de recorde e os recordes de sequência também são comemorados ali, e a dica mostra o próximo prêmio e o próximo baú dourado garantido.",
     "Estatísticas: a sua melhor sequência de críticos e o próximo prêmio de recorde aparecem, e ao passar o mouse numa linha, a próxima conquista e o seu progresso.",
     "Objetivos à vista: uma conquista ao alcance (90 %) é anunciada, e o Mapa marca com um 🎁 a zona do próximo prêmio de recorde.",
+    "Modo mini: conquistas obtidas, relíquias, recordes de aniquilação, missões concluídas e novos feitiços finalmente são comemorados ali.",
     "Equilíbrio: o Guardião das estrelas, bem acima dos outros heróis, bate um pouco mais fraco."
   ],
   "de": [
@@ -48,6 +52,7 @@
     "Mini-Modus: Rekordprämien und Serienrekorde werden auch dort gefeiert, und der Tooltip zeigt die nächste Prämie und die nächste garantierte goldene Truhe.",
     "Statistiken: Deine beste Kritserie und die nächste Rekordprämie werden angezeigt; beim Überfahren einer Zeile der nächste Erfolg und dein Fortschritt.",
     "Ziele in Sicht: Ein Erfolg in Reichweite (90 %) wird angekündigt, und die Karte markiert die Zone der nächsten Rekordprämie mit einem 🎁.",
+    "Mini-Modus: Errungene Erfolge, Relikte, Vernichtungsrekorde, erledigte Quests und neue Zauber werden dort endlich gefeiert.",
     "Balance: Der Sternenwächter, deutlich stärker als die anderen Helden, schlägt etwas weniger hart zu."
   ],
   "pl": [
@@ -58,6 +63,7 @@
     "Tryb mini: premie za rekord i rekordy serii też są tam świętowane, a dymek podpowiedzi pokazuje następną premię i następną gwarantowaną złotą skrzynię.",
     "Statystyki: widać najlepszą serię trafień krytycznych i następną premię za rekord, a po najechaniu na wiersz następne osiągnięcie i twój postęp.",
     "Cele w zasięgu wzroku: osiągnięcie w zasięgu (90 %) jest ogłaszane, a Mapa oznacza 🎁 strefę następnej premii za rekord.",
+    "Tryb mini: zdobyte osiągnięcia, relikwie, rekordy unicestwienia, ukończone zadania i nowe czary są tam wreszcie świętowane.",
     "Balans: Strażnik gwiazd, wyraźnie silniejszy od innych bohaterów, uderza nieco słabiej."
   ],
   "ru": [
@@ -68,6 +74,7 @@
     "Мини-режим: премии за рекорд и рекорды серий тоже отмечаются, а подсказка показывает следующую премию и следующий гарантированный золотой сундук.",
     "Статистика: видны лучшая серия критов и следующая премия за рекорд, а при наведении на строку — следующее достижение и твой прогресс.",
     "Цели на виду: о близком достижении (90 %) сообщается, а Карта отмечает 🎁 зону следующей премии за рекорд.",
+    "Мини-режим: полученные достижения, реликвии, рекорды уничтожения, выполненные задания и новые заклинания теперь отмечаются и там.",
     "Баланс: Страж звёзд, заметно сильнее других героев, теперь бьёт чуть слабее."
   ],
   "zh": [
@@ -78,6 +85,7 @@
     "迷你模式：纪录奖励和连击纪录在这里也会庆祝，提示中会显示下一个纪录奖励和下一个必得金色宝箱。",
     "统计：会显示最佳暴击连击和下一个纪录奖励，悬停在某一行上可查看下一个成就和当前进度。",
     "目标在望：快要达成的成就（90%）会提示，地图会用 🎁 标出下一个纪录奖励所在的区域。",
+    "迷你模式：获得的成就、圣物、歼灭纪录、完成的任务和新法术，终于也会在这里庆祝。",
     "平衡：明显强于其他英雄的星辰守卫，攻击力略微降低。"
   ],
   "ja": [
@@ -88,6 +96,7 @@
     "ミニモード：記録ボーナスと連続記録がここでも祝われ、ツールチップに次の記録ボーナスと次の確定の黄金の宝箱が表示される。",
     "統計：最高のクリティカル連続と次の記録ボーナスが表示され、行にマウスを乗せると次の実績と進み具合がわかる。",
     "目標が見える：あと少しの実績（90%）を知らせ、マップは次の記録ボーナスのエリアに 🎁 を付ける。",
+    "ミニモード：獲得した実績、聖遺物、殲滅記録、達成したクエスト、新しい呪文もついに祝われるようになった。",
     "バランス：他のヒーローより明らかに強かった星の守護者の攻撃力を少し下げた。"
   ],
   "ko": [
@@ -98,6 +107,7 @@
     "미니 모드: 기록 보상과 연속 기록을 여기서도 축하하고, 도움말에 다음 기록 보상과 다음 확정 황금 상자가 표시된다.",
     "통계: 최고 치명타 연속과 다음 기록 보상이 표시되고, 줄에 마우스를 올리면 다음 업적과 진행도를 볼 수 있다.",
     "목표가 보인다: 거의 다 온 업적(90%)을 알려 주고, 지도는 다음 기록 보상 지역에 🎁를 표시한다.",
+    "미니 모드: 얻은 업적, 유물, 섬멸 기록, 완료한 퀘스트와 새 주문도 이제 축하한다.",
     "밸런스: 다른 영웅보다 확연히 강했던 별의 수호자의 공격력이 조금 낮아졌다."
   ]
 }
