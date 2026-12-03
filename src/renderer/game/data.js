@@ -245,6 +245,8 @@ export const ELITE_AFFIXES = {
   lavish: { name: "Prodigue", color: "#ffe27a", minRarity: 3, goldMul: 2, desc: "Aucun danger de plus : laisse toujours un objet épique ou mieux, et deux fois plus d’or." },
   // (it. 3604) 15e sorte : une course contre la montre ; il s'enfuit sans rien laisser au bout de `flee` s de combat, mais vaincu à temps il paie bien
   fugitive: { name: "Fugitif", color: "#7fe0ff", flee: 15, minRarity: 2, goldMul: 3, desc: "S’enfuit au bout de 15 s de combat ; vaincu à temps, il laisse un objet rare ou mieux et trois fois plus d’or." },
+  // (it. 4033) 16e sorte, une surprise de plus : aucun danger de plus ; vaincu, il annonce un événement rare (tiré selon les chances de chacun)
+  herald: { name: "Héraut", color: "#f7a8ff", herald: true, desc: "Aucun danger de plus : vaincu, il déclenche un événement rare." },
 };
 
 /** (it. 3199) Élite acharnée : multiplicateur de ses coups selon la vie perdue (1 à pleine vie, 1 + rage à vie nulle). */

@@ -2810,5 +2810,7 @@ export default {
   3935: "“Double wonder!”: a rare event that starts during another makes both last 10 s longer.",
   3936: "No more long waits: with no rare event for 8 minutes, the next victory triggers one.",
   3937: "Double wonders: {0}",
-  3938: "Wonder upon Wonder (10 Double wonders)"
+  3938: "Wonder upon Wonder (10 Double wonders)",
+  3939: "Herald",
+  3940: "No extra danger: when defeated, it triggers a rare event."
 };

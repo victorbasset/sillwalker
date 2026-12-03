@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4033) 16e sorte d'élite, le Héraut (data.js herald) : aucun danger de plus ; vaincu, il déclenche un événement rare (game.js randomEvent,
+  tirage pondéré partagé avec l'événement garanti de l'it. 4024). 10 langues ; page du magasin 15 → 16 sortes d'élites (10 langues), checklist ; test (497).
+  Autotest 353/353, fuzz 0 bloquée. lang-overflow : « ru 1280 bestiary-elites=3 » (6 états) : 16 cartes à 5 colonnes = 4e rangée ; grille .elgrid à
+  6 colonnes sous 1467 px (comme les panoplies) : 3 rangées, capture russe vérifiée ; lang-overflow all ensuite « aucun défilement ni mot coupé ».
 - 2026-12-03 (it. 4032) Mode mini, file des moments mesurée (mise en scène qui compte les moments jetés, --speed=10, 3 min = 30 min de jeu, dev-data) :
   21 moments, 0 perdu. La perte de l'it. 4030 ne vient que de la rafale du lancement : idée P3 close, jeu inchangé.
 - 2026-12-03 (it. 4031) REVUE GÉNÉRALE (après les nouveautés des événements) : 12 h (graine 7) mage 62, druide 64, nécromancien 65 ; perf bande 19,5 %,

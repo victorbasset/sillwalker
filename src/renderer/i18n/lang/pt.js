@@ -2810,5 +2810,7 @@ export default {
   3935: "“Prodígio duplo!”: um evento raro que começa durante outro faz os dois durarem 10 s a mais.",
   3936: "Chega de longas esperas: sem evento raro há 8 minutos, a próxima vitória desencadeia um.",
   3937: "Prodígios duplos: {0}",
-  3938: "Prodígio sobre prodígio (10 prodígios duplos)"
+  3938: "Prodígio sobre prodígio (10 prodígios duplos)",
+  3939: "Arauto",
+  3940: "Nenhum perigo a mais: quando derrotado, desencadeia um evento raro."
 };

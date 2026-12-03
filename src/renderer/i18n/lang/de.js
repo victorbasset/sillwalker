@@ -2810,5 +2810,7 @@ export default {
   3935: "„Doppeltes Wunder!“: Ein seltenes Ereignis, das während eines anderen beginnt, verlängert beide um 10 s.",
   3936: "Kein langes Warten mehr: Gab es 8 Minuten lang kein seltenes Ereignis, löst der nächste Sieg eines aus.",
   3937: "Doppelte Wunder: {0}",
-  3938: "Wunder über Wunder (10 doppelte Wunder)"
+  3938: "Wunder über Wunder (10 doppelte Wunder)",
+  3939: "Herold",
+  3940: "Keine zusätzliche Gefahr: Besiegt löst er ein seltenes Ereignis aus."
 };

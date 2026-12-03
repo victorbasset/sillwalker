@@ -1708,6 +1708,16 @@ test("succès Prodige sur prodige (it. 4029) : 10 Double prodiges", () => {
   S.stats.eventCombos = "abîmé"; assert.deepEqual(ACH_PROGRESS.EVENT_COMBOS_10(S), [0, 10]);
 });
 
+test("élite Héraut (it. 4033) : vaincu, il déclenche un événement rare", () => {
+  const g = new Game(freshState()); g.S.quests.slots = []; g.openChest = () => {};
+  const active = () => Object.keys(g.R.events).filter((k) => g.R.events[k] > 0);
+  assert.equal(active().length, 0);
+  g.R.mon = g.makeMonster(false); Object.assign(g.R.mon, { elite: true, affix: "herald" }); g.killMonster();
+  assert.ok(active().length >= 1, "un événement après le Héraut");
+  assert.equal(+g.S.stats.affixesSeen.herald, 1, "compté dans la collection des élites");
+  assert.ok(ELITE_AFFIXES.herald && !ELITE_AFFIXES.herald.hp && !ELITE_AFFIXES.herald.atk, "aucun danger de plus");
+});
+
 test("Boussole des merveilles (it. 4020) : pouvoir légendaire, événements rares +50 %", () => {
   const g = new Game(freshState()); g.S.quests.slots = [];
   const base = g.stats().events || 0;

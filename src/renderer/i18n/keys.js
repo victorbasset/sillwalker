@@ -3940,5 +3940,7 @@ export const KEYS = [
   "« Double prodige » : un événement rare qui commence pendant un autre les fait durer tous les deux 10 s de plus.",
   "Plus de longues attentes : sans événement rare depuis 8 minutes, la victoire suivante en déclenche un.",
   "Double prodiges : {0}",
-  "Prodige sur prodige (10 Double prodiges)"
+  "Prodige sur prodige (10 Double prodiges)",
+  "Héraut",
+  "Aucun danger de plus : vaincu, il déclenche un événement rare."
 ];

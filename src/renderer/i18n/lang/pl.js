@@ -2810,5 +2810,7 @@ export default {
   3935: "„Podwójny cud!”: rzadkie wydarzenie, które zaczyna się w trakcie innego, przedłuża oba o 10 s.",
   3936: "Koniec z długim czekaniem: bez rzadkiego wydarzenia przez 8 minut następne zwycięstwo je wywołuje.",
   3937: "Podwójne cuda: {0}",
-  3938: "Cud za cudem (10 podwójnych cudów)"
+  3938: "Cud za cudem (10 podwójnych cudów)",
+  3939: "Herold",
+  3940: "Bez dodatkowego zagrożenia: pokonany wywołuje rzadkie wydarzenie."
 };

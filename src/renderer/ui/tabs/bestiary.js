@@ -160,7 +160,7 @@ ${names}">◆ ${tx("{n} dans le sac", { n: bagN })}</button>`
         const lureTip = ae.some(([id]) => !won[id]) && tabOpen(S, "shop") ? ` title="${esc(tx("Astuce : l’Encens de chasse de la Boutique attire deux fois plus d’élites."))}"` : "";
         return `<h2 class="codexh" id="bj-elites"${lureTip}>${tx("Élites")} (${ae.filter(([id]) => won[id]).length} / ${ae.length}) <small>${tx("monstres dorés : butin garanti, or ×4 ; chacun a un affixe")}</small></h2>
       <p class="note tabintro">${tx("Chaque sorte d’élite vaincue donne {0} pour toujours. Bonus actuel : {1}.", { 0: esc(describeEffects(AFFIX_SEEN_BONUS)), 1: esc(describeEffects(affixesSeenEffects(S)) || "—") })}</p>
-      <div class="setgrid">${ae.map(([id, a]) => `<div class="setcard${won[id] ? "" : " unknown"}" style="--c:${a.color}"><b class="tint">${esc(a.name)}</b>${won[id] ? ` <small>✓ ×${fmt(affixWins(won[id]))}</small>` : ""}<div>${esc(a.desc || "")}</div></div>`).join("")}</div>`; })() : ""}
+      <div class="setgrid elgrid">${ae.map(([id, a]) => `<div class="setcard${won[id] ? "" : " unknown"}" style="--c:${a.color}"><b class="tint">${esc(a.name)}</b>${won[id] ? ` <small>✓ ×${fmt(affixWins(won[id]))}</small>` : ""}<div>${esc(a.desc || "")}</div></div>`).join("")}</div>`; })() : ""}
       ${show.events ? this.eventsHTML(S) : ""}
       ${show.blessings ? this.blessingsHTML(S) : ""}`;
   }

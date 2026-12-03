@@ -1446,6 +1446,8 @@ export class Game {
     }
     if (m.elite) S.stats.elites++;
     // (it. 1382) élite explosive : une part des PV max du héros, sans jamais l'achever
+    // (it. 4033) Héraut : vaincu, il déclenche un événement rare
+    if (m.affix === "herald") { const id = this.randomEvent(); if (id) this.startEvent(id); }
     if (m.affix === "explosive" && R.hp > 1) { const d = Math.min(R.hp - 1, hs.hp * ELITE_AFFIXES.explosive.explode); R.hp -= d; this.emit("bossSkill", { id: "explode", dmg: d }); }
     // (it. 943) sortes d'élites vaincues (Bestiaire > Élites, succès « Tueur d'élites »)
     // (it. 956) un compteur par sorte (true des versions précédentes = 1)
@@ -2833,6 +2835,12 @@ export class Game {
     this.changed();
     return true;
   }
+  /** (it. 4024, 4033) Un événement permis et pas déjà en cours, tiré selon les chances de chacun (événement garanti, Héraut). */
+  randomEvent() {
+    const ok = Object.keys(EVENTS).filter((id) => (!EVENTS[id].req || EVENTS[id].req(this.S)) && !(this.R.events[id] > 0));
+    let x = rand() * ok.reduce((t, id) => t + EVENTS[id].chance, 0);
+    return ok.find((id) => (x -= EVENTS[id].chance) < 0) || ok[0] || null;
+  }
   eventCombo(ids) {
     for (const k of ids) this.R.events[k] += EVENT_COMBO.extra;
     this.S.stats.eventCombos = (+this.S.stats.eventCombos || 0) + 1;
@@ -2861,12 +2869,7 @@ export class Game {
     // (it. 4024) événement garanti après EVENT_PITY.gap s sans événement (tiré selon les chances de chacun)
     const R = this.R;
     if (R.evLast == null) R.evLast = R.time;
-    if (!started && R.time - R.evLast >= EVENT_PITY.gap) {
-      const ok = Object.keys(EVENTS).filter((id) => (!EVENTS[id].req || EVENTS[id].req(this.S)) && !(R.events[id] > 0));
-      let x = rand() * ok.reduce((t, id) => t + EVENTS[id].chance, 0);
-      const pick = ok.find((id) => (x -= EVENTS[id].chance) < 0) || ok[0];
-      if (pick) this.startEvent(pick);
-    }
+    if (!started && R.time - R.evLast >= EVENT_PITY.gap) { const id = this.randomEvent(); if (id) this.startEvent(id); }
     // Jour des trésors ; (it. 1427) la Pie
     if (rand() < (m.boss ? CHEST.boss : m.elite ? CHEST.elite : CHEST.normal) * (activeDayMod(this.S)?.chest || 1) * (1 + (this.stats().chests || 0) / 100)) this.openChest();
   }

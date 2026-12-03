@@ -2810,5 +2810,7 @@ export default {
   3935: "«¡Doble prodigio!»: un evento raro que empieza durante otro hace que ambos duren 10 s más.",
   3936: "Se acabaron las esperas largas: sin evento raro durante 8 minutos, la siguiente victoria desencadena uno.",
   3937: "Dobles prodigios: {0}",
-  3938: "Prodigio tras prodigio (10 dobles prodigios)"
+  3938: "Prodigio tras prodigio (10 dobles prodigios)",
+  3939: "Heraldo",
+  3940: "Sin peligro extra: al ser derrotado, desencadena un evento raro."
 };

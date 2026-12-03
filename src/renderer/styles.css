@@ -1521,6 +1521,8 @@ input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 12p
 @container panel (max-width: 1467px) { [data-pane="bestiary"] .setgrid.evgrid { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 4px; } }
 /* (it. 3670) 11 panoplies, et ici aussi (la règle des 230 px ci-dessus l'emportait sur celle du haut de fichier) */
 @container panel (max-width: 1467px) { [data-pane="bestiary"] .setgrid.setsgrid { grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); } }
+/* (it. 4033) 16 sortes d'élites : 6 colonnes à 1280 px (5 avant : une 4e rangée, 3 px de défilement en russe) */
+@container panel (max-width: 1467px) { [data-pane="bestiary"] .setgrid.elgrid { grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); } }
 /* Duo idéal : étincelle dorée qui file entre les deux héros. */
 .spark.duolink { width: 3px; height: 3px; background: #ffd34d; box-shadow: 0 0 3px #ffd34d; }
 /* Statistiques > Chiffres sur écran de portable : lignes un peu plus petites (langues aux mots longs : russe, allemand). */
