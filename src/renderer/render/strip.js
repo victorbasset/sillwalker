@@ -297,7 +297,8 @@ export class StripRenderer {
       // (it. 3524) Prodigue : l'anticipation du butin (le premier en grand, les suivants comme une réplique ordinaire)
       else if (m && m.affix === "lavish") this.say(SPEECH.lavish, !((g.S.stats || {}).affixesSeen || {}).lavish);
       // (it. 4034) Héraut : même anticipation (un événement rare à sa mort)
-      else if (m && m.affix === "herald") this.say(SPEECH.herald, !((g.S.stats || {}).affixesSeen || {}).herald);
+      // (it. 4044) il nomme l'événement que le Héraut annonce
+      else if (m && m.affix === "herald") this.say(m.heraldEv && EVENTS[m.heraldEv] ? [tx("Un Héraut ! Il annonce : {0} !", { 0: EVENTS[m.heraldEv].name })] : SPEECH.herald, !((g.S.stats || {}).affixesSeen || {}).herald);
       // (it. 1894) entrée en scène d'un boss de zone : il se dresse de toute sa hauteur, la bande tremble, « !! » (les
       // lieutenants et le Briseur ont leur propre mise en scène)
       if (m && m.boss && !m.final && !m.major) {

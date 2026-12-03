@@ -1198,7 +1198,7 @@ export class Game {
     const b = monsterBase(this.S.zone, boss, slot.type, slot.elite, !boss && slot.champion);
     const mon = Object.assign(b, { type: slot.type, boss, elite: slot.elite, champion: !boss && !!slot.champion, goblin: !!slot.goblin, fleeT: slot.goblin ? GOBLIN.flee : slot.elite && !slot.champion && slot.affix === "fugitive" ? ELITE_AFFIXES.fugitive.flee : 0,
       max: b.hp, t: 0.7, dist: SPAWN_DIST, age: 0, burnT: 0, burnDps: 0, poisonT: 0, poisonStacks: 0,
-      mech: boss ? bossMechanics(this.S.zone) : null, smashT: 6, shell: 0, affix: slot.affix || null,
+      mech: boss ? bossMechanics(this.S.zone) : null, smashT: 6, shell: 0, affix: slot.affix || null, heraldEv: this.heraldEvent(slot), // (it. 4044)
       name: boss ? bossName(this.S.zone) : null, fem: boss && bossGender(this.S.zone) === "f", gender: boss ? bossGender(this.S.zone) : null });
     if (!boss && slot.poupouce) { mon.poupouce = true; mon.gold *= POUPOUCE.gold; }
     // (it. 3734) Aurore chatoyante : un monstre ordinaire sur dix devient chatoyant (la file le montre aussi : slot marqué)
@@ -1447,7 +1447,8 @@ export class Game {
     if (m.elite) S.stats.elites++;
     // (it. 1382) élite explosive : une part des PV max du héros, sans jamais l'achever
     // (it. 4033) Héraut : vaincu, il déclenche un événement rare
-    if (m.affix === "herald") { const id = this.randomEvent(); if (id) this.startEvent(id); }
+    // (it. 4044) l'événement qu'il annonçait ; déjà en cours : un autre
+    if (m.affix === "herald") { const id = m.heraldEv && EVENTS[m.heraldEv] && !(R.events[m.heraldEv] > 0) ? m.heraldEv : this.randomEvent(); if (id) this.startEvent(id); }
     if (m.affix === "explosive" && R.hp > 1) { const d = Math.min(R.hp - 1, hs.hp * ELITE_AFFIXES.explosive.explode); R.hp -= d; this.emit("bossSkill", { id: "explode", dmg: d }); }
     // (it. 943) sortes d'élites vaincues (Bestiaire > Élites, succès « Tueur d'élites »)
     // (it. 956) un compteur par sorte (true des versions précédentes = 1)
@@ -2842,10 +2843,16 @@ export class Game {
     return Math.max(1, Math.ceil((EVENT_PITY.gap - (R.time - R.evLast)) / 60));
   }
   /** (it. 4024, 4033) Un événement permis et pas déjà en cours, tiré selon les chances de chacun (événement garanti, Héraut). */
-  randomEvent() {
-    const ok = Object.keys(EVENTS).filter((id) => (!EVENTS[id].req || EVENTS[id].req(this.S)) && !(this.R.events[id] > 0));
+  randomEvent(any = false) {
+    const ok = Object.keys(EVENTS).filter((id) => (!EVENTS[id].req || EVENTS[id].req(this.S)) && (any || !(this.R.events[id] > 0)));
     let x = rand() * ok.reduce((t, id) => t + EVENTS[id].chance, 0);
     return ok.find((id) => (x -= EVENTS[id].chance) < 0) || ok[0] || null;
+  }
+  /** (it. 4044) Événement annoncé par un Héraut (tiré une fois, gardé sur sa place dans la file : le héros le nomme à son arrivée). */
+  heraldEvent(sl) {
+    if (!sl || sl.affix !== "herald") return null;
+    if (!sl.heraldEv || !EVENTS[sl.heraldEv]) sl.heraldEv = this.randomEvent(true);
+    return sl.heraldEv;
   }
   eventCombo(ids) {
     for (const k of ids) this.R.events[k] += EVENT_COMBO.extra;

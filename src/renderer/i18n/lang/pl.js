@@ -2817,5 +2817,6 @@ export default {
   3942: "Herold… Niesie niespodziankę!",
   3943: "Nowa elita, „Herold”: bez dodatkowego zagrożenia, a pokonany wywołuje rzadkie wydarzenie.",
   3944: "Nowe osiągnięcie, „Cud za cudem”: przeżyj 10 podwójnych cudów; ich liczba pojawia się po najechaniu na rzadkie wydarzenia w Statystykach.",
-  3945: "Gwarantowane rzadkie wydarzenie"
+  3945: "Gwarantowane rzadkie wydarzenie",
+  3946: "Herold! Zwiastuje: {0}!"
 };

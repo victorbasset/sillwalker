@@ -2817,5 +2817,6 @@ export default {
   3942: "A Herald… It brings a surprise!",
   3943: "New elite, the “Herald”: no extra danger, and when defeated it triggers a rare event.",
   3944: "New achievement, “Wonder upon Wonder”: live through 10 Double wonders; their count shows when hovering rare events in Statistics.",
-  3945: "Guaranteed rare event"
+  3945: "Guaranteed rare event",
+  3946: "A Herald! It announces: {0}!"
 };

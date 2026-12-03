@@ -1721,8 +1721,11 @@ test("élite Héraut (it. 4033) : vaincu, il déclenche un événement rare", ()
   const g = new Game(freshState()); g.S.quests.slots = []; g.openChest = () => {};
   const active = () => Object.keys(g.R.events).filter((k) => g.R.events[k] > 0);
   assert.equal(active().length, 0);
-  g.R.mon = g.makeMonster(false); Object.assign(g.R.mon, { elite: true, affix: "herald" }); g.killMonster();
-  assert.ok(active().length >= 1, "un événement après le Héraut");
+  g.R.mon = g.makeMonster(false); Object.assign(g.R.mon, { elite: true, affix: "herald", heraldEv: "wisdom" }); g.killMonster();
+  assert.ok(g.R.events.wisdom > 0, "(it. 4044) l'événement annoncé : " + active().join(","));
+  // tiré une fois et gardé sur la place de la file
+  const sl = { type: "x", elite: true, affix: "herald" }, ev = g.heraldEvent(sl);
+  assert.ok(EVENTS_T[ev], ev); assert.equal(g.heraldEvent(sl), ev); assert.equal(g.heraldEvent({ affix: "furious" }), null);
   assert.equal(+g.S.stats.affixesSeen.herald, 1, "compté dans la collection des élites");
   assert.ok(ELITE_AFFIXES.herald && !ELITE_AFFIXES.herald.hp && !ELITE_AFFIXES.herald.atk, "aucun danger de plus");
 });

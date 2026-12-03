@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4044) Héraut, l'anticipation : l'événement qu'il porte est tiré une fois et gardé sur sa place dans la file (game.js heraldEvent, randomEvent(any)),
+  le héros le nomme à son arrivée (« Un Héraut ! Il annonce : Zèle ! »), et sa mort déclenche celui-là (un autre s'il est déjà en cours). Vérifié en jeu (partie
+  d'une heure, --speed=3 : wisdom, puis nest et arcane quand la Sagesse durait encore). 10 langues ; test étendu ; npm test 498, autotest 353/353.
 - 2026-12-03 (it. 4043) quest-pace 12 h × 3 graines après les nouveautés des événements : « event » 8 tirées, 8 accomplies, 5 min en moyenne (la plus rapide) ;
   kill 11, loot 7, boss 8 min… ; « spend » 0 / 3 (682 min) : le joueur simulé n'achète rien (même angle mort que forge et expedition, noté dans CLAUDE.md) ;
   « zone » 281 min (pas d'ascension dans quest-pace). Jeu inchangé.
