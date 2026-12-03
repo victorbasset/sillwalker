@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3889) hero-table HEROES=all 12 h sur 7 graines (7/3/11 de l'it. 3835 + 21/31/41/51) : moyenne 65,8, écart 6,3 ; tous dans ±5 : prêtresse 63,1
+  (−2,6), mage 63,3, nécromancien 63,7 … berserker 68,3, samouraï 69,4 (+3,6), Gardien des étoiles 69,4 (+3,6). Pas de réglage nécessaire après la
+  sortie (idée P3 de l'it. 3835 close). Jeu inchangé.
 - 2026-12-03 (it. 3888) Série de critiques en début de partie (guerrier neuf, joueur qui n'achète rien, graine 7) : 5 % de critiques ; premier record ×3 à 59 min,
   meilleure série 3 en 1 h. Mécanique de milieu et de fin de partie, comme voulu (les dix premières minutes ont leurs propres récompenses). Jeu inchangé.
 - 2026-12-03 (it. 3887) Mode mini : la bulle d'aide donne aussi l'échéance du coffre doré garanti (« ✦ Coffre doré garanti : ≤ 22 coffres », clés existantes,
@@ -11601,7 +11604,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P3 (it. 3835) Gardien des étoiles remonté à 69,1 sur 7 graines (66,1 après l'it. 3795 ; moyenne 65,5) : après la sortie 0.1.18, chercher ce qui le
+- CLOS (it. 3889 : 69,4 sur 7 graines, +3,6 sur la moyenne 65,8, dans l'écart) P3 (it. 3835) Gardien des étoiles remonté à 69,1 sur 7 graines (66,1 après l'it. 3795 ; moyenne 65,5) : après la sortie 0.1.18, chercher ce qui le
   relève (Lame en cascade ? prime de record ?) et régler s'il dépasse +5.
   (it. 3840) Cause : avant la Lame en cascade (71,0 juste avant) ; la prime de record le fait passer le mur de la zone 74 sur la moitié des graines.
 - P2 (it. 3783) lang-overflow intermittent : « fr 1920 : bestiary-sets=10 » une fois, puis rien au passage suivant (fr 1920 seul). Hypothèse : la partie
