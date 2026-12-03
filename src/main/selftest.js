@@ -1106,7 +1106,13 @@ async function runSelfTest(strip) {
   check("panoplies : « Compléter avec les pièces du sac » sur la carte", setFin === "ok", setFin);
   // (it. 1000) un succès obtenu en jeu laisse une ligne dans le journal
   const achLog = await js("(() => { const G = window.__game, S = G.S, keep = S.achievements.slice(); S.achievements = S.achievements.filter((x) => x !== 'FIRST_BOSS'); window.__checkAchievements ? window.__checkAchievements() : null; const t = S.log.slice(0, 3).join(' | '); S.achievements = keep; return t; })()");
-  check("succès obtenu : une ligne dans le journal", /🏆/.test(achLog), achLog.slice(0, 200));
+  // (it. 3944) succès à portée (it. 3942) : boss à 95 / 100, deux vérifications, une seule annonce « ☆ » au journal
+  const nearLog = await js(`(() => { const G = window.__game, S = G.S; if (!window.__checkAchievements || S.achievements.includes("BOSSES_100")) return "sans objet";
+    const b0 = S.stats.bosses, n0 = Array.isArray(S.achNear) ? S.achNear.slice() : [], len0 = S.log.length;
+    S.achNear = n0.filter((x) => x !== "BOSSES_100"); S.stats.bosses = 95; window.__checkAchievements(); window.__checkAchievements();
+    const fresh = S.log.slice(0, S.log.length - len0 + 2).filter((l) => /☆/.test(String(l.t ?? l.text ?? l))).length, on = S.achNear.includes("BOSSES_100");
+    S.stats.bosses = b0; S.achNear = n0; return fresh + " " + on; })()`);
+  check("succès obtenu : une ligne dans le journal ; succès à portée annoncé une fois", /🏆/.test(achLog) && (nearLog === "1 true" || nearLog === "sans objet"), achLog.slice(0, 120) + " / " + nearLog);
   // (it. 947) étiquette d'une élite jamais vaincue : « ✦ » ; plus d'étoile une fois la sorte vaincue
   {
     const r = await js(`(() => { const st = window.__strip, G = window.__game, S = G.S; if (!st.active) return 'bande inactive';

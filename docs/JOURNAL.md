@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3944) Autotest : le contrôle « succès obtenu : une ligne dans le journal » vérifie aussi le succès à portée (it. 3942 ; boss 95 / 100, deux
+  vérifications, une seule ligne « ☆ », succès noté : « 1 true »), état remis ensuite ; 353/353, même nombre de vérifications.
 - 2026-12-03 (it. 3943) Succès à portée (it. 3942) en mode mini : moment au lieu de la bannière ; vu en allemand, sur deux lignes, lisible (« ☆ Erfolg in
   Reichweite: Bosstöter (100) (95 / 100) »). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3942) Succès à portée : un succès chiffré qui passe à 90 % est annoncé une fois (petite bannière « ☆ Succès à portée : Tueur de boss (100)
