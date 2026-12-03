@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3929) Joueur totalement absent (IDLE=1, guerrier 12 h) : record 16, niveau 47, comme le repère (15-16) : le jeu avance seul. Niveaux ronds
+  déjà fêtés (fanfare, moment du mode mini, réplique). Jeu inchangé.
 - 2026-12-03 (it. 3928) Pour Victor, section 0.1.18 : les ajouts de la matinée (records entre paliers, Journal, ⚡N✦, réplique, Tempête critique, répétition
   de la sortie). Jeu inchangé.
 - 2026-12-03 (it. 3927) Autotest : le contrôle du halo des longues séries vérifie aussi le compte des nombres, « ⚡12✦ » au-delà du record (it. 3920)
