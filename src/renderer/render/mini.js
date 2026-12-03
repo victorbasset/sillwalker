@@ -117,7 +117,7 @@ export class MiniRenderer {
     game.on("statsFull", () => this.showMoment("✦ " + tx("Statistiques complètes : records, succès et carnet de route sont là !")));
     game.on("tabOpen", ({ ids }) => this.showMoment("✦ " + tx("Nouvel onglet : {0} !", { 0: ids.map((id) => tx(TAB_GATES[id]?.label || id)).join(csep()) })));
     // (it. 3805) record multiple de 10 : la prime de record (un coffre, it. 3802) annoncée aussi en mode mini
-    game.on("zoneUp", ({ zone, record }) => { if (record) this.showMoment(zone % 50 === 0 ? "✦ " + tx("Cap franchi : zone {0} !", { 0: zone }) : zone % 10 === 0 ? "🎁 " + tx("Prime de record : un coffre au trésor pour la zone {0} !", { 0: zone }) : tx("Nouveau record : zone {0} !", { 0: zone })); });
+    game.on("zoneUp", ({ zone, record }) => { if (record) this.showMoment(zone % 50 === 0 ? "✦ " + tx("Cap franchi : zone {0} !", { 0: zone }) + " 🎁✨" : zone % 10 === 0 ? "🎁 " + tx("Prime de record : un coffre au trésor pour la zone {0} !", { 0: zone }) : tx("Nouveau record : zone {0} !", { 0: zone })); });
     game.on("ascend", ({ count, gain } = {}) => this.showMoment("✦ " + txn(gain || 0, "Ascension n° {0} ! +{n} éclat d’étoile|Ascension n° {0} ! +{n} éclats d’étoile", { 0: count })));
     // Clic sur le monstre combattu : coup bonus (sans agrandir l'encart).
     this.tap = el("button", "minitap", this.root);

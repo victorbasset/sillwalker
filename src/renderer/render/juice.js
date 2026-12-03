@@ -231,7 +231,8 @@ export class Juice {
       if (!record) return;
       // Grand palier (zone 50, 100, 150, 200…) : bannière dorée, plus marquante qu'un record ordinaire.
       if (isFinalZone(zone)) this.cinematic("arrive");
-      else if (zone % 50 === 0) this.banner(`✦ ${tx("Cap franchi : zone {0} !", { 0: zone })}`, "#ffd34d", this.s.heroX + 120, true);
+      // (it. 3902) « 🎁✨ » : la prime de ce grand palier est un coffre doré (it. 3839)
+      else if (zone % 50 === 0) this.banner(`✦ ${tx("Cap franchi : zone {0} !", { 0: zone })} 🎁✨`, "#ffd34d", this.s.heroX + 120, true);
       else this.banner(`${tx("Nouveau record : zone {0} !", { 0: zone })}`, "#9fe0a8", this.s.heroX + 120);
       // Boss majeur (demande S) : scène d'arrivée, avec la relique qu'il garde (tant qu'elle n'est pas gagnée).
       const mb = majorBoss(zone);
