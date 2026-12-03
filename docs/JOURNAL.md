@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3969) Sondes après les ajouts du jour, dev-data en allemand, 1280 px : clip-probe « CPROBE 0 » (aucun texte rogné), info-probe « IPROBE 0 » (aucun ⓘ caché). Jeu inchangé.
 - 2026-12-03 (it. 3968) Accroches du devlog 0.1.18 (10 langues) : une phrase sur les objectifs en vue (« tout ce que tu es sur le point d’atteindre se voit
   désormais d’un coup d’œil »). Constellations abordables : déjà visibles (bouton actif). Jeu inchangé.
 - 2026-12-03 (it. 3967) Pour Victor, section 0.1.18 : ajouts de midi (son, astuce, mode mini, ☆, succès en tête, quêtes presque accomplies, construction à blanc). Jeu inchangé.
