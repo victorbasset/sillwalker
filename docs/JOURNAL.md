@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4042) Sondes après les textes de la soirée, 1280 px : clip-probe russe sur la partie d'une semaine « CPROBE 0 », info-probe polonais sur dev-data
+  « IPROBE 0 ». Jeu inchangé.
 - 2026-12-03 (it. 4041) REVUE GÉNÉRALE (après le Héraut et l'événement garanti) : 12 h (graine 7) samouraï 71, barde 65, chaman 65 ; perf bande 19,2 %,
   panneau 18,9 %, mini 5,9 %, icône 0,4 % ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-03 (it. 4040) CLAUDE.md : hud-probe-events.js (sonde de la rangée avec événements forcés, it. 4038) et le piège `Object.keys` sur les tableaux de
