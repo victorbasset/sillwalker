@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3920) Série de critiques : au-delà du record personnel (dès 10), le compte des nombres prend une étincelle, « ⚡38✦ 12,3 k » : le record se
+  bat sous les yeux (fêté quand la série se brise, it. 3912). Vérifié dans la page (record 12 : « ⚡20✦ », « ⚡21✦ », « ⚡22✦ ») ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3919) Halo des longues séries : dégradé fixe, sans animation CSS (règle de la bande) ; README : séries à jour (record entre deux
   paliers, Journal, halo, Tempête critique). Jeu inchangé.
 - 2026-12-03 (it. 3918) first-minutes.mjs relève aussi la prime de record et la première série fêtée : prime à 721 s et 719 s (graines 1 et 3, zone 10 ;

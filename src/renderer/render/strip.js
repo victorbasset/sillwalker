@@ -260,7 +260,9 @@ export class StripRenderer {
       }
       // (it. 3828) série de critiques en cours (it. 3814) dès 5 : « ⚡7 12,3 k » au lieu de « Crit 12,3 k », le compte monte sous les yeux
       const chain = crit && !iai ? this.game.R.critChain || 0 : 0;
-      const label = (iai ? tx("Iai ! ") : first ? tx("Ouverture ") : chain >= 5 ? "⚡" + chain + " " : crit ? tx("Crit ") : "") + fmt(dmg);
+      // (it. 3920) au-delà du record personnel (dès 10) : « ⚡38✦ », le record se bat sous les yeux (fêté quand la série se brise, it. 3912)
+      const beyond = chain >= 10 && this.game.R.critChainNew ? "✦" : "";
+      const label = (iai ? tx("Iai ! ") : first ? tx("Ouverture ") : chain >= 5 ? "⚡" + chain + beyond + " " : crit ? tx("Crit ") : "") + fmt(dmg);
       this.float(this.monX() + 14 + (extra ? 12 : 0), (mon.boss ? 20 : 46) - (extra ? 10 : 0), label, crit || first ? "#ffe27a" : "#ffffff", crit || first, true);
     });
     g.on("tap", ({ dmg }) => {
