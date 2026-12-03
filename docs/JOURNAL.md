@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4022) Suite de l'it. 4021 : autres collections de max-save (monstres, élites, héros, événements) bien des objets ; aucun autre
+  `Object.keys` sur un tableau de données dans scripts/ ni src/ (le dernier, l'affichage du compte, rendu explicite). Jeu inchangé.
 - 2026-12-03 (it. 4021) max-save.mjs : `Object.keys(POWERS)` sur un TABLEAU donnait « 0 », « 1 »… : aucun pouvoir n'était découvert dans l'état « tout au
   maximum » (grille des pouvoirs du Bestiaire jamais mesurée pleine). Corrigé (identifiants, 36 / 36) ; lang-overflow all : aucun défilement ni mot coupé.
   Dernière note P2 du Gardien des étoiles close (tolérance ±5).

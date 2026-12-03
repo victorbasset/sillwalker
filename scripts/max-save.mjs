@@ -59,4 +59,4 @@ s.stats.grounded = 987654; // (it. 2567) ligne « Laissés au sol (sac plein) »
 // « 888.00Qad » (or, or gagné au total, plus gros coup ; une semaine de jeu en est à ≈ 2e39 d'or)
 s.gold = 8.88e50; s.stats.goldTotal = 8.88e53; s.stats.maxHit = 8.88e47;
 fs.writeFileSync(process.argv[2], JSON.stringify(s));
-console.log("ok", s.skills.outer.length + " nœuds", Object.keys(s.bestiary).length, CODEX_ENTRIES.length, Object.keys(POWERS).length, ACHIEVEMENTS.length);
+console.log("ok", s.skills.outer.length + " nœuds", Object.keys(s.bestiary).length, CODEX_ENTRIES.length, POWERS.length, ACHIEVEMENTS.length);
