@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4031) REVUE GÉNÉRALE (après les nouveautés des événements) : 12 h (graine 7) mage 62, druide 64, nécromancien 65 ; perf bande 19,5 %,
+  panneau 19,1 %, mini 5,5 %, icône 0,5 % (comme avant) ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-03 (it. 4030) Mode mini, Double prodige vérifié (dev-data, file vide) : « Pluie d'or ! » puis « Frénésie ! » puis « ✦ Double prodige ! », 2 s
   chacun. Au lancement (légendaire et série en file), la file de 3 était pleine et les deux derniers moments perdus : noté en P3. Jeu inchangé.
 - 2026-12-03 (it. 4029) 93e succès « Prodige sur prodige » (10 Double prodiges, EVENT_COMBOS_10 ; progression x / 10, valeur abîmée comptée 0) : test, icône
