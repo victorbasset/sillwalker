@@ -3938,5 +3938,6 @@ export const KEYS = [
   "Double prodige !",
   "Nouveau pouvoir légendaire, la « Boussole des merveilles » : les événements rares viennent une fois et demie plus souvent.",
   "« Double prodige » : un événement rare qui commence pendant un autre les fait durer tous les deux 10 s de plus.",
-  "Plus de longues attentes : sans événement rare depuis 8 minutes, la victoire suivante en déclenche un."
+  "Plus de longues attentes : sans événement rare depuis 8 minutes, la victoire suivante en déclenche un.",
+  "Double prodiges : {0}"
 ];

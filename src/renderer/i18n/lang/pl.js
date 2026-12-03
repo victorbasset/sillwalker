@@ -2808,5 +2808,6 @@ export default {
   3933: "Podwójny cud!",
   3934: "Nowa legendarna moc, „Kompas cudów”: rzadkie wydarzenia przychodzą półtora raza częściej.",
   3935: "„Podwójny cud!”: rzadkie wydarzenie, które zaczyna się w trakcie innego, przedłuża oba o 10 s.",
-  3936: "Koniec z długim czekaniem: bez rzadkiego wydarzenia przez 8 minut następne zwycięstwo je wywołuje."
+  3936: "Koniec z długim czekaniem: bez rzadkiego wydarzenia przez 8 minut następne zwycięstwo je wywołuje.",
+  3937: "Podwójne cuda: {0}"
 };
