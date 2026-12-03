@@ -2789,5 +2789,6 @@ export default {
   3914: "Mini mode: the tooltip also shows the closest achievement and your progress.",
   3915: "Statistics: a value close to its next achievement (90%) stands out with a ☆.",
   3916: "Statistics > Achievements: the three closest achievements move to the top of the list.",
-  3917: "Quests: a nearly complete quest (90%) has a green border."
+  3917: "Quests: a nearly complete quest (90%) has a green border.",
+  3918: "Statistics: clicking a value marked ☆ opens the achievement list."
 };

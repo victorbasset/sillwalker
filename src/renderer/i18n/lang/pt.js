@@ -2789,5 +2789,6 @@ export default {
   3914: "Modo mini: a dica também mostra a conquista mais próxima e o seu progresso.",
   3915: "Estatísticas: um valor perto da próxima conquista (90 %) se destaca com um ☆.",
   3916: "Estatísticas > Conquistas: as três conquistas mais próximas vão para o topo da lista.",
-  3917: "Missões: uma missão quase concluída (90 %) tem uma borda verde."
+  3917: "Missões: uma missão quase concluída (90 %) tem uma borda verde.",
+  3918: "Estatísticas: clicar num valor marcado com ☆ abre a lista de conquistas."
 };

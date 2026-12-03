@@ -2789,5 +2789,6 @@ export default {
   3914: "Tryb mini: dymek podpowiedzi pokazuje też najbliższe osiągnięcie i twój postęp.",
   3915: "Statystyki: wartość bliska następnego osiągnięcia (90 %) wyróżnia się ☆.",
   3916: "Statystyki > Osiągnięcia: trzy najbliższe osiągnięcia trafiają na początek listy.",
-  3917: "Zadania: prawie ukończone zadanie (90 %) ma zieloną ramkę."
+  3917: "Zadania: prawie ukończone zadanie (90 %) ma zieloną ramkę.",
+  3918: "Statystyki: kliknięcie wartości oznaczonej ☆ otwiera listę osiągnięć."
 };

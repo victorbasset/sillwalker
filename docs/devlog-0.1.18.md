@@ -38,6 +38,7 @@ et relire titre et tags le jour même (it. 3649).
 - 293·0 son du succès à portée ; 293·1 succès le plus proche dans la bulle du mode mini (astuce du 🎁 de la Carte, it. 3953, sans ligne).
 - 294·0 ☆ sur les valeurs des Statistiques proches de leur prochain succès.
 - 295·0 succès les plus proches en tête de la liste ; 295·1 bordure verte des quêtes presque accomplies.
+- 296·0 clic sur une valeur ☆ des Statistiques : la liste des succès.
 
 Autres changements de la soirée, non annoncés à part : prime de record en mode mini, ligne « Meilleure zone » des Statistiques (« 57 · 🎁 60 »),
 astuce du 🎁, autotest stabilisé (bulle de musique, passage du mode mini, moments du mode mini).

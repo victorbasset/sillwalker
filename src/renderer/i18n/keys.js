@@ -3919,5 +3919,6 @@ export const KEYS = [
   "Mode mini : la bulle d’aide donne aussi le succès le plus proche et où tu en es.",
   "Statistiques : une valeur proche de son prochain succès (90 %) ressort d’un ☆.",
   "Statistiques > Succès : les trois succès les plus proches passent en tête de la liste.",
-  "Quêtes : une quête presque accomplie (90 %) a une bordure verte."
+  "Quêtes : une quête presque accomplie (90 %) a une bordure verte.",
+  "Statistiques : un clic sur une valeur marquée ☆ ouvre la liste des succès."
 ];
