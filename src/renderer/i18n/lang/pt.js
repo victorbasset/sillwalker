@@ -2796,5 +2796,11 @@ export default {
   3921: "Mais um troféu!",
   3922: "Esse vai para a minha coleção.",
   3923: "O herói comemora cada conquista obtida.",
-  3924: "Modo mini: um ovo encontrado é anunciado ali."
+  3924: "Modo mini: um ovo encontrado é anunciado ali.",
+  3925: "Prêmio de recorde: cada novo recorde de zona múltiplo de 10 dá um baú do tesouro (que pode ser dourado); o selo da zona o anuncia quando ele se aproxima (🎁). Nas zonas 50, 100, 150…, é sempre um baú dourado.",
+  3926: "Sequências de críticos: os golpes críticos seguidos são contados, a contagem aparece nos números (⚡7, ⚡8…) e cada novo recorde (3, 5, 10, 20…) é comemorado. A partir de 10, um halo dourado envolve o herói.",
+  3927: "Nova missão: encadear golpes críticos seguidos (objetivo conforme a sua taxa de críticos), e duas novas conquistas, Dilúvio crítico (20 seguidos) e Tempestade crítica (50).",
+  3928: "Modo mini: os prêmios de recorde e os recordes de sequência também são comemorados ali, e a dica mostra o próximo prêmio e o próximo baú dourado garantido.",
+  3929: "Estatísticas: a sua melhor sequência de críticos e o próximo prêmio de recorde aparecem, e ao passar o mouse numa linha, a próxima conquista e o seu progresso.",
+  3930: "Objetivos à vista: uma conquista ao alcance (90 %) é anunciada, e o Mapa marca com um 🎁 a zona do próximo prêmio de recorde."
 };

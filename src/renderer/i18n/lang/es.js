@@ -2796,5 +2796,11 @@ export default {
   3921: "¡Otro trofeo!",
   3922: "Ese va a mi colección.",
   3923: "El héroe celebra cada logro obtenido.",
-  3924: "Modo mini: allí se anuncia un huevo encontrado."
+  3924: "Modo mini: allí se anuncia un huevo encontrado.",
+  3925: "Prima de récord: cada nuevo récord de zona múltiplo de 10 da un cofre del tesoro (que puede ser dorado); la insignia de zona lo anuncia cuando se acerca (🎁). En las zonas 50, 100, 150…, siempre es un cofre dorado.",
+  3926: "Rachas de críticos: se cuentan los golpes críticos seguidos, la cuenta aparece en los números (⚡7, ⚡8…) y cada nuevo récord (3, 5, 10, 20…) se celebra. A partir de 10, un halo dorado rodea al héroe.",
+  3927: "Nueva misión: encadenar golpes críticos seguidos (objetivo según tu tasa de críticos), y dos nuevos logros, Diluvio crítico (20 seguidos) y Tormenta crítica (50).",
+  3928: "Modo mini: las primas de récord y los récords de racha también se celebran ahí, y la ayuda indica la próxima prima y el próximo cofre dorado garantizado.",
+  3929: "Estadísticas: se muestran tu mejor racha de críticos y la próxima prima de récord, y al pasar el ratón por una línea, el próximo logro y tu progreso.",
+  3930: "Objetivos a la vista: se anuncia un logro al alcance (90 %), y el Mapa marca con un 🎁 la zona de la próxima prima de récord."
 };

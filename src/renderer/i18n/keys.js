@@ -3926,5 +3926,11 @@ export const KEYS = [
   "Encore un trophée !",
   "Celui-là, il va dans ma collection.",
   "Le héros se réjouit de chaque succès obtenu.",
-  "Mode mini : un œuf trouvé y est annoncé."
+  "Mode mini : un œuf trouvé y est annoncé.",
+  "Prime de record : chaque nouveau record de zone multiple de 10 offre un coffre au trésor (qui peut être doré) ; la pastille de zone l’annonce quand elle approche (🎁). Aux zones 50, 100, 150…, c’est toujours un coffre doré.",
+  "Série de critiques : les coups critiques d’affilée sont comptés, le compte s’affiche sur les nombres (⚡7, ⚡8…) et chaque nouveau record (3, 5, 10, 20…) est fêté. Au-delà de 10, un halo doré entoure le héros.",
+  "Nouvelle quête : enchaîner des coups critiques d’affilée (objectif selon ton taux de critiques), et deux nouveaux succès, Déluge critique (20 d’affilée) et Tempête critique (50).",
+  "Mode mini : les primes de record et les records de série s’y fêtent aussi, et la bulle d’aide annonce la prochaine prime et le prochain coffre doré garanti.",
+  "Statistiques : la meilleure série de critiques et la prochaine prime de record s’affichent, et au survol d’une ligne, le prochain succès à obtenir et où tu en es.",
+  "Objectifs en vue : un succès à portée (90 %) est annoncé, et la Carte marque d’un 🎁 la zone de la prochaine prime de record."
 ];

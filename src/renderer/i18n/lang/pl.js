@@ -2796,5 +2796,11 @@ export default {
   3921: "Kolejne trofeum!",
   3922: "To trafia do mojej kolekcji.",
   3923: "Bohater cieszy się z każdego zdobytego osiągnięcia.",
-  3924: "Tryb mini: znalezione jajo jest tam ogłaszane."
+  3924: "Tryb mini: znalezione jajo jest tam ogłaszane.",
+  3925: "Premia za rekord: każdy nowy rekord strefy będący wielokrotnością 10 daje skrzynię ze skarbem (może być złota); numer strefy zapowiada ją, gdy jest blisko (🎁). W strefach 50, 100, 150… to zawsze złota skrzynia.",
+  3926: "Serie trafień krytycznych: liczone są trafienia krytyczne z rzędu, licznik widać na liczbach ciosów (⚡7, ⚡8…), a każdy nowy rekord (3, 5, 10, 20…) jest świętowany. Od 10 bohatera otacza złota poświata.",
+  3927: "Nowe zadanie: zadawaj trafienia krytyczne z rzędu (cel zależny od twojej szansy na trafienie krytyczne) i dwa nowe osiągnięcia, Krytyczna lawina (20 z rzędu) i Krytyczna burza (50).",
+  3928: "Tryb mini: premie za rekord i rekordy serii też są tam świętowane, a dymek podpowiedzi pokazuje następną premię i następną gwarantowaną złotą skrzynię.",
+  3929: "Statystyki: widać najlepszą serię trafień krytycznych i następną premię za rekord, a po najechaniu na wiersz następne osiągnięcie i twój postęp.",
+  3930: "Cele w zasięgu wzroku: osiągnięcie w zasięgu (90 %) jest ogłaszane, a Mapa oznacza 🎁 strefę następnej premii za rekord."
 };

@@ -2796,5 +2796,11 @@ export default {
   3921: "Noch eine Trophäe!",
   3922: "Die kommt in meine Sammlung.",
   3923: "Der Held freut sich über jeden errungenen Erfolg.",
-  3924: "Mini-Modus: Ein gefundenes Ei wird dort angekündigt."
+  3924: "Mini-Modus: Ein gefundenes Ei wird dort angekündigt.",
+  3925: "Rekordprämie: Jeder neue Zonenrekord, der ein Vielfaches von 10 ist, bringt eine Schatztruhe (die golden sein kann); das Zonenschild kündigt sie an, wenn sie näher rückt (🎁). In den Zonen 50, 100, 150… ist es immer eine goldene Truhe.",
+  3926: "Kritserien: Kritische Treffer in Folge werden gezählt, der Zähler steht auf den Trefferzahlen (⚡7, ⚡8…) und jeder neue Rekord (3, 5, 10, 20…) wird gefeiert. Ab 10 umgibt den Helden ein goldener Schein.",
+  3927: "Neue Quest: kritische Treffer in Folge landen (Ziel nach deiner Kritrate), und zwei neue Erfolge, Kritische Flut (20 in Folge) und Kritischer Sturm (50).",
+  3928: "Mini-Modus: Rekordprämien und Serienrekorde werden auch dort gefeiert, und der Tooltip zeigt die nächste Prämie und die nächste garantierte goldene Truhe.",
+  3929: "Statistiken: Deine beste Kritserie und die nächste Rekordprämie werden angezeigt; beim Überfahren einer Zeile der nächste Erfolg und dein Fortschritt.",
+  3930: "Ziele in Sicht: Ein Erfolg in Reichweite (90 %) wird angekündigt, und die Karte markiert die Zone der nächsten Rekordprämie mit einem 🎁."
 };

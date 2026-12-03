@@ -1508,7 +1508,18 @@ const RELEASE_0117 = [
   "Trouvaille : une expédition de familier sur douze revient avec quatre fois l’or et un coffre au trésor (qui peut être doré).",
   "Quêtes plus rapides : tant qu’une quête de monstre chatoyant ou d’élites d’une sorte attend, ils viennent trois fois plus souvent (repère « ×3 » sur la carte).",
 ];
-export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }, { version: "0.1.14", after: 212, items: RELEASE_0114 }, { version: "0.1.15", after: 220, items: RELEASE_0115 }, { version: "0.1.16", after: 227, items: RELEASE_0116 }, { version: "0.1.17", after: 258, items: RELEASE_0117 }];
+const RELEASE_0118 = [
+  "Prime de record : chaque nouveau record de zone multiple de 10 offre un coffre au trésor (qui peut être doré) ; la pastille de zone l’annonce quand elle approche (🎁). Aux zones 50, 100, 150…, c’est toujours un coffre doré.",
+  "Série de critiques : les coups critiques d’affilée sont comptés, le compte s’affiche sur les nombres (⚡7, ⚡8…) et chaque nouveau record (3, 5, 10, 20…) est fêté. Au-delà de 10, un halo doré entoure le héros.",
+  "Nouveau pouvoir légendaire, la Lame en cascade : chaque critique d’affilée renforce le suivant (+3 % chacun, jusqu’à +30 %).",
+  "Nouvelle quête : enchaîner des coups critiques d’affilée (objectif selon ton taux de critiques), et deux nouveaux succès, Déluge critique (20 d’affilée) et Tempête critique (50).",
+  "Mode mini : les primes de record et les records de série s’y fêtent aussi, et la bulle d’aide annonce la prochaine prime et le prochain coffre doré garanti.",
+  "Statistiques : la meilleure série de critiques et la prochaine prime de record s’affichent, et au survol d’une ligne, le prochain succès à obtenir et où tu en es.",
+  "Objectifs en vue : un succès à portée (90 %) est annoncé, et la Carte marque d’un 🎁 la zone de la prochaine prime de record.",
+  "Mode mini : les succès obtenus, les reliques, les records d’anéantissement, les quêtes accomplies et les nouveaux sorts y sont enfin fêtés.",
+  "Équilibre : le Gardien des étoiles, nettement au-dessus des autres héros, frappe un peu moins fort.",
+];
+export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }, { version: "0.1.14", after: 212, items: RELEASE_0114 }, { version: "0.1.15", after: 220, items: RELEASE_0115 }, { version: "0.1.16", after: 227, items: RELEASE_0116 }, { version: "0.1.17", after: 258, items: RELEASE_0117 }, { version: "0.1.18", after: 279, items: RELEASE_0118 }];
 /** Notes de version à montrer à un joueur qui a lu jusqu'à l'édition `seen` (la plus récente qu'il n'a pas vue), ou null. */
 export function releaseFor(seen = 0) {
   const r = NEWS_RELEASES.filter((x) => seen <= x.after && NEWS_ID > x.after);
