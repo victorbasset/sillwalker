@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3863) save-fuzz après la nouvelle donnée stats.recordPrizes (it. 3862) : « ok balayage (1288 corruptions) ». Jeu inchangé.
 - 2026-12-03 (it. 3862) Primes de record comptées (S.stats.recordPrizes ; test) et nommées dans la bulle de la ligne « Coffres au trésor » (« Primes de record :
   N »). Un « · 🎁 N » visible sur la ligne débordait au maximum (de, pl, ru 1280 ; es, ru 1920) : retiré. max-save 99 999 ; 10 langues.
   lang-overflow all : aucun défaut ; npm test 490, autotest 352/352.
