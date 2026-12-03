@@ -49,7 +49,9 @@ s.stats.bestStreak = 99999; s.stats.bestSurge = 9999;
 // (it. 3583) Or et butin : objets forgés à +10 ; (it. 3630) Fugitifs attrapés (avant l'it. 3650, cette ligne était avalée par le commentaire ci-dessus)
 s.stats.forgeMax = 99999; (s.stats.affixesSeen ||= {}).fugitive = 99999;
 // (it. 3650) coups démesurés
-s.stats.smashes = 9999999; s.stats.annihilations = 99999; s.stats.bestOverkill = 9.99e15; s.stats.critChain = 999; s.stats.recordPrizes = 99999; s.stats.goldenChests = 99999; s.stats.chestsSinceGolden = 3; s.stats.shimmers = 99999; s.stats.petFinds = 99999; s.stats.shimmerSeen = Object.fromEntries(Object.keys(JSON.parse(JSON.stringify(s.bestiary || {}))).map((k) => [k, 9]));
+s.stats.smashes = 9999999; s.stats.annihilations = 99999; s.stats.bestOverkill = 9.99e15; s.stats.critChain = 999; s.stats.recordPrizes = 99999;
+// (it. 3868) quête « série de critiques » au pire cas (objectif plafonné à 60, 3 étoiles ; or, potions, œuf et une récompense spéciale : quatre au plus, comme le jeu) : absente des sauvegardes de test
+if (s.quests && Array.isArray(s.quests.slots) && s.quests.slots.length) { const q0 = s.quests.slots[0]; s.quests.slots[0] = { ...q0, kind: "critchain", goal: 60, progress: 59, stars: 3, reward: { gold: 9.99e15, potions: 20, egg: true, shards: 3 } }; delete s.quests.slots[0].type; } s.stats.goldenChests = 99999; s.stats.chestsSinceGolden = 3; s.stats.shimmers = 99999; s.stats.petFinds = 99999; s.stats.shimmerSeen = Object.fromEntries(Object.keys(JSON.parse(JSON.stringify(s.bestiary || {}))).map((k) => [k, 9]));
 s.prestige.lastRun = { best: 9999, time: 3600 * 99 + 59 * 60 }; // (it. 3499) Records : course précédente au pire cas
 s.stats.grounded = 987654; // (it. 2567) ligne « Laissés au sol (sac plein) » des Statistiques
 // (it. 2973) montants des suffixes prolongés (it. 2972 : Ud à Vg), parmi les plus larges : « 888.00Qid », « 888.00Sxd »,
