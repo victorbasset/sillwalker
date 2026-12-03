@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4013) Gel : npm test sur master (492 tests, i18n 9 langues propres). Jeu inchangé.
 - 2026-12-03 (it. 4012) Gel des nouveautés (16 h 30) ; état de départ de la sortie vérifié : dépôt propre, pas encore de v0.1.18, paquet 0.1.17, dernière édition 298,
   devlog encore « BROUILLON » (à retirer ce soir), liste de version, script de branchement, accroches et couverture présents. Boucle ralentie (25 min) jusqu'à 18 h 30.
 - 2026-12-03 (it. 4011) REVUE GÉNÉRALE : 12 h (graine 7) gardien des étoiles 74, lancier 71, artificier 65 (déjà notés : réglage après la sortie) ; perf bande 19,4 %,
