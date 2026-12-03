@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3871) REVUE GÉNÉRALE : texte affiché en japonais dans l'état maximal (max-save, avec la quête de série ; 27 733 lignes, bulles comprises) :
+  mots latins = abréviations d'usage (HP, Lv, pt), suffixes des grands nombres (Qa, Qi, Sxd, Dd), noms propres et touches ; la quête s'affiche
+  « クリティカルを60回連続で出す ». Jeu inchangé.
 - 2026-12-03 (it. 3870) README : la quête « série de critiques d'affilée » ajoutée à la liste des sortes de quêtes. Jeu inchangé.
 - 2026-12-03 (it. 3869) Récompenses d'une quête, au plus : 20 000 tirages de makeQuest sur la partie d'une semaine (toutes les sortes, tous les onglets
   ouverts) : quatre au plus (or, potions, œuf, une spéciale), pour toutes les sortes ; le pire cas de max-save (it. 3868) est donc le vrai. Jeu inchangé.
