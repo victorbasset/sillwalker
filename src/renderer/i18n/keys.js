@@ -3924,5 +3924,7 @@ export const KEYS = [
   "Un succès obtenu fait jaillir des étincelles dorées autour du héros.",
   "Mode mini : les succès obtenus, les reliques, les records d’anéantissement, les quêtes accomplies et les nouveaux sorts y sont enfin fêtés.",
   "Encore un trophée !",
-  "Celui-là, il va dans ma collection."
+  "Celui-là, il va dans ma collection.",
+  "Le héros se réjouit de chaque succès obtenu.",
+  "Mode mini : un œuf trouvé y est annoncé."
 ];

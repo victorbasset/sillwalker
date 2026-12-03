@@ -2794,5 +2794,7 @@ export default {
   3919: "Zdobyte osiągnięcie sypie złotymi iskrami wokół bohatera.",
   3920: "Tryb mini: zdobyte osiągnięcia, relikwie, rekordy unicestwienia, ukończone zadania i nowe czary są tam wreszcie świętowane.",
   3921: "Kolejne trofeum!",
-  3922: "To trafia do mojej kolekcji."
+  3922: "To trafia do mojej kolekcji.",
+  3923: "Bohater cieszy się z każdego zdobytego osiągnięcia.",
+  3924: "Tryb mini: znalezione jajo jest tam ogłaszane."
 };

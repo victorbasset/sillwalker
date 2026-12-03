@@ -2794,5 +2794,7 @@ export default {
   3919: "An earned achievement sends golden sparks around the hero.",
   3920: "Mini mode: earned achievements, relics, annihilation records, completed quests and new spells are finally celebrated there.",
   3921: "Another trophy!",
-  3922: "That one goes in my collection."
+  3922: "That one goes in my collection.",
+  3923: "The hero cheers every achievement earned.",
+  3924: "Mini mode: a found egg is announced there."
 };

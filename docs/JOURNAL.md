@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3996) « Quoi de neuf » 298 (le héros se réjouit d'un succès ; œuf en mode mini), 10 langues ; devlog. lang-overflow all : aucun défaut ;
+  npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3995) Succès obtenu : le héros s'en réjouit (« Encore un trophée ! », « Celui-là, il va dans ma collection. », réplique ordinaire, 10 langues ;
   strip.sayAchievement). Vu à 1920 px. npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3994) Autotest : le contrôle du moment marquant du mode mini vérifie aussi que quête accomplie, œuf et record d'anéantissement (it. 3987-3993) se

@@ -2794,5 +2794,7 @@ export default {
   3919: "Un logro obtenido hace saltar chispas doradas alrededor del héroe.",
   3920: "Modo mini: los logros obtenidos, las reliquias, los récords de aniquilación, las misiones cumplidas y los hechizos nuevos por fin se celebran ahí.",
   3921: "¡Otro trofeo!",
-  3922: "Ese va a mi colección."
+  3922: "Ese va a mi colección.",
+  3923: "El héroe celebra cada logro obtenido.",
+  3924: "Modo mini: allí se anuncia un huevo encontrado."
 };

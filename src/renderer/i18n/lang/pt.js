@@ -2794,5 +2794,7 @@ export default {
   3919: "Uma conquista obtida faz saltar faíscas douradas ao redor do herói.",
   3920: "Modo mini: conquistas obtidas, relíquias, recordes de aniquilação, missões concluídas e novos feitiços finalmente são comemorados ali.",
   3921: "Mais um troféu!",
-  3922: "Esse vai para a minha coleção."
+  3922: "Esse vai para a minha coleção.",
+  3923: "O herói comemora cada conquista obtida.",
+  3924: "Modo mini: um ovo encontrado é anunciado ali."
 };

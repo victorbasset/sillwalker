@@ -2794,5 +2794,7 @@ export default {
   3919: "Ein errungener Erfolg lässt goldene Funken um den Helden sprühen.",
   3920: "Mini-Modus: Errungene Erfolge, Relikte, Vernichtungsrekorde, erledigte Quests und neue Zauber werden dort endlich gefeiert.",
   3921: "Noch eine Trophäe!",
-  3922: "Die kommt in meine Sammlung."
+  3922: "Die kommt in meine Sammlung.",
+  3923: "Der Held freut sich über jeden errungenen Erfolg.",
+  3924: "Mini-Modus: Ein gefundenes Ei wird dort angekündigt."
 };
