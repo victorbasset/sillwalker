@@ -16,6 +16,10 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Brouillon du devlog : docs/devlog-0.1.18.md (it. 3818).
 - Prime de record des grands paliers (zone 50, 100, 150…) : toujours un coffre doré (it. 3839).
 - Quête « enchaîner des coups critiques d'affilée » (30e sorte, it. 3823) et succès Déluge critique (CRIT_CHAIN_20, it. 3819).
+- Nuit du 2 au 3 décembre : halo doré derrière le héros pendant une série de 10 critiques ou plus (it. 3872), astuce du « ⚡7 » (it. 3858), prochaine
+  prime de record dans la bulle du mode mini (it. 3859), primes comptées (bulle de la ligne des coffres, it. 3862), trois répliques au repos (it. 3857).
+- Sortie préparée d'avance : couverture (steam/itch/cover-0.1.18.png), accroches (intros-0.1.18.json), liste de la fenêtre de version traduite
+  (docs/release-0118.json), brouillon du devlog ; construction à blanc réussie à 1 h 38 (it. 3865).
 - **À écouter** (rendu sans erreur par l'autotest) : le son du record de série de critiques, trois coups secs qui montent puis un éclat aigu (it. 3842).
 - Steam (si déjà saisi) : page du magasin à 30 sortes de quêtes (it. 3823).
 - Équilibre, à décider après la sortie : Gardien des étoiles à 69,1 sur 7 graines (moyenne 65,5), juste sous le mur de la zone 74 que la prime de record
