@@ -65,7 +65,7 @@ export class MapTab {
     for (let z = 1; z <= FINAL_ZONE; z++) {
       const { x, y } = mapPos(z), d = zoneDef(z), seen = z <= rec, near = !seen && z <= rec + 3;
       const go = travel && z <= S.best && z !== S.zone;
-      const tip = (seen || near ? `${tx("Zone {0}", { 0: z })}${colon()}${zoneName(z)}\n${tx("Boss :")}${wsp()}${bossName(z)}` : `${tx("Zone {0}", { 0: z })}${colon()}???`) + (go ? `\n${tx("Clic : y aller")}` : "");
+      const tip = (seen || near ? `${tx("Zone {0}", { 0: z })}${colon()}${zoneName(z)}\n${tx("Boss :")}${wsp()}${bossName(z)}` : `${tx("Zone {0}", { 0: z })}${colon()}???`) + (z === prizeZ ? `\n${z % 50 === 0 ? "🎁✨" : "🎁"} ${tx("Prochaine prime de record")}` : "") + (go ? `\n${tx("Clic : y aller")}` : "");
       // (it. 853) zones atteintes jouables au clavier : un seul arrêt de tabulation (la zone choisie), flèches pour
       // passer aux voisines, Entrée pour y aller (avec la Carte du voyageur).
       const kb = z <= navMax ? ` data-mz="${z}" tabindex="${z === cursor ? 0 : -1}" role="${go ? "button" : "img"}" aria-label="${esc(tip.replace(/\n/g, " · "))}"` : "";

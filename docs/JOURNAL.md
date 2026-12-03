@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3937) Carte : la bulle de la zone de la prochaine prime ajoute « 🎁 Prochaine prime de record » (clé existante) ; vu en japonais
+  (« エリア 60：サンゴの潟 + / ボス：… / 🎁 次の記録ボーナス »). npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3936) Carte : la zone de la prochaine prime de record porte « 🎁 60 » en or (🎁✨ aux zones 50, 100…) à la place de son numéro ; dessiné hors
   du groupe de la zone (le brouillard de la zone voisine du record l'éteignait : vu en capture, corrigé). Thèmes sombre et clair vus ; npm test 492,
   lang-overflow all aucun défaut, autotest 353/353.
