@@ -2802,5 +2802,6 @@ export default {
   3927: "Nueva misión: encadenar golpes críticos seguidos (objetivo según tu tasa de críticos), y dos nuevos logros, Diluvio crítico (20 seguidos) y Tormenta crítica (50).",
   3928: "Modo mini: las primas de récord y los récords de racha también se celebran ahí, y la ayuda indica la próxima prima y el próximo cofre dorado garantizado.",
   3929: "Estadísticas: se muestran tu mejor racha de críticos y la próxima prima de récord, y al pasar el ratón por una línea, el próximo logro y tu progreso.",
-  3930: "Objetivos a la vista: se anuncia un logro al alcance (90 %), y el Mapa marca con un 🎁 la zona de la próxima prima de récord."
+  3930: "Objetivos a la vista: se anuncia un logro al alcance (90 %), y el Mapa marca con un 🎁 la zona de la próxima prima de récord.",
+  3931: "Brújula de las maravillas"
 };

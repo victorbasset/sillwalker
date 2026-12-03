@@ -2802,5 +2802,6 @@ export default {
   3927: "Neue Quest: kritische Treffer in Folge landen (Ziel nach deiner Kritrate), und zwei neue Erfolge, Kritische Flut (20 in Folge) und Kritischer Sturm (50).",
   3928: "Mini-Modus: Rekordprämien und Serienrekorde werden auch dort gefeiert, und der Tooltip zeigt die nächste Prämie und die nächste garantierte goldene Truhe.",
   3929: "Statistiken: Deine beste Kritserie und die nächste Rekordprämie werden angezeigt; beim Überfahren einer Zeile der nächste Erfolg und dein Fortschritt.",
-  3930: "Ziele in Sicht: Ein Erfolg in Reichweite (90 %) wird angekündigt, und die Karte markiert die Zone der nächsten Rekordprämie mit einem 🎁."
+  3930: "Ziele in Sicht: Ein Erfolg in Reichweite (90 %) wird angekündigt, und die Karte markiert die Zone der nächsten Rekordprämie mit einem 🎁.",
+  3931: "Kompass der Wunder"
 };

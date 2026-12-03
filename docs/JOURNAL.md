@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 4020) 36e pouvoir légendaire, la « Boussole des merveilles » (powers.js p_compass) : événements rares +50 % (statistique `events` du Grillon,
+  déjà cumulée et décrite) et or +10 %. Thème sans pouvoir jusque-là (les surprises) ; nom traduit (10 langues), README 36 pouvoirs, test. À annoncer dans
+  « Quoi de neuf » avec la prochaine série. npm test 493, autotest 353/353.
 - 2026-12-03 (it. 4019) Idées P2 des it. 4008-4009 (samouraï +3,6, Gardien des étoiles +3,4, mage −3,3 sur 7 graines) CLOSES sans réglage : la tolérance
   décidée à l'it. 3889 est ±5 zones sur 7 graines (même mesure alors : samouraï et Gardien +3,6). Leçon (encore) : chercher le journal avant de noter une idée.
 - 2026-12-03 (it. 4018) SORTIE 0.1.18 envoyée sur itch.io (19 h 05) : canaux windows, linux, mac (butler), fichiers et sha256 dans Médias, devlog publié

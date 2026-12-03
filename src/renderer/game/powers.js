@@ -42,6 +42,8 @@ export const POWERS = [
   { id: "p_prism",   name: "Prisme chatoyant",   eff: { shimmer: 100, gold: 10 } },
   // (it. 3832) série de critiques (it. 3814) : chaque critique d'affilée renforce les critiques suivants (+3 %, 10 au plus : +30 %)
   { id: "p_cascade", name: "Lame en cascade",    eff: { chainCrit: 3, crit: 5 } },
+  // (it. 4020) événements rares (Pluie d'or, Frénésie…) une fois et demie plus fréquents : plus de surprises ; même statistique que le Grillon
+  { id: "p_compass", name: "Boussole des merveilles", eff: { events: 50, gold: 10 } },
 ];
 export const POWER_INDEX = Object.fromEntries(POWERS.map((p) => [p.id, p]));
 

@@ -2802,5 +2802,6 @@ export default {
   3927: "New quest: land critical hits in a row (goal based on your crit rate), and two new achievements, Critical Deluge (20 in a row) and Critical Storm (50).",
   3928: "Mini mode: record bonuses and streak records are celebrated there too, and the tooltip shows the next bonus and the next guaranteed golden chest.",
   3929: "Statistics: your best critical streak and the next record bonus are shown, and hovering a line shows the next achievement to earn and your progress.",
-  3930: "Goals in sight: an achievement within reach (90%) is announced, and the Map marks the zone of the next record bonus with a 🎁."
+  3930: "Goals in sight: an achievement within reach (90%) is announced, and the Map marks the zone of the next record bonus with a 🎁.",
+  3931: "Compass of Wonders"
 };

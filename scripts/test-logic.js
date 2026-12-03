@@ -1673,6 +1673,14 @@ test("Prisme chatoyant (it. 3782) : pouvoir légendaire, chatoyants deux fois pl
   assert.ok(POWER_INDEX.p_prism && POWER_INDEX.p_prism.eff.shimmer === 100);
 });
 
+test("Boussole des merveilles (it. 4020) : pouvoir légendaire, événements rares +50 %", () => {
+  const g = new Game(freshState()); g.S.quests.slots = [];
+  const base = g.stats().events || 0;
+  const it = g.newItem(4); it.power = "p_compass"; g.S.equip[it.slot] = it; g.invalidateStats();
+  assert.equal((g.stats().events || 0) - base, 50);
+  assert.ok(POWER_INDEX.p_compass && POWER_INDEX.p_compass.eff.gold === 10);
+});
+
 test("chatoyants plus fréquents pendant leur quête (it. 3718)", () => {
   const g = new Game(freshState()); g.S.quests.slots = [];
   assert.equal(g.shimmerChance(), SHIMMER.chance);

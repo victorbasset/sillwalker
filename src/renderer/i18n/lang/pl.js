@@ -2802,5 +2802,6 @@ export default {
   3927: "Nowe zadanie: zadawaj trafienia krytyczne z rzędu (cel zależny od twojej szansy na trafienie krytyczne) i dwa nowe osiągnięcia, Krytyczna lawina (20 z rzędu) i Krytyczna burza (50).",
   3928: "Tryb mini: premie za rekord i rekordy serii też są tam świętowane, a dymek podpowiedzi pokazuje następną premię i następną gwarantowaną złotą skrzynię.",
   3929: "Statystyki: widać najlepszą serię trafień krytycznych i następną premię za rekord, a po najechaniu na wiersz następne osiągnięcie i twój postęp.",
-  3930: "Cele w zasięgu wzroku: osiągnięcie w zasięgu (90 %) jest ogłaszane, a Mapa oznacza 🎁 strefę następnej premii za rekord."
+  3930: "Cele w zasięgu wzroku: osiągnięcie w zasięgu (90 %) jest ogłaszane, a Mapa oznacza 🎁 strefę następnej premii za rekord.",
+  3931: "Kompas cudów"
 };
