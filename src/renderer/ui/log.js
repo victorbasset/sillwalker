@@ -26,7 +26,9 @@ const LOG_KEYS = [
     "Nouvelle bénédiction vécue : {0} pour toujours ({1} / {2}).", "Panoplie complétée pour la première fois : {0} pour toujours.",
     "Débloqué : {0} !", "Guilde : tu deviens {0} ! Bonus permanent augmenté{1}.", "Talent ultime débloqué : ", "Nouveau sort appris : {0} !",
     // (it. 1844) succès (écrit par app.js)
-    "🏆 Succès : {0}"], []],
+    "🏆 Succès : {0}",
+    // (it. 3942) succès à portée (90 %)
+    "Succès à portée : {0} ({1} / {2})"], []],
   ["lg-epic", [], [3]],
   ["lg-good", ["Quête accomplie ! Récompense à réclamer.", "revient de {0} : +{1} or{2}{3} !", "L’œuf éclot : {0} !", "L’œuf éclot : encore un {0} ! Ton {1} gagne de l’expérience.", "Un œuf !",
     // (it. 1845) récompense de connexion du jour (une fois par jour)

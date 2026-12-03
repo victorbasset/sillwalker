@@ -2781,5 +2781,6 @@ export default {
   3906: "O herói comenta quando uma longa sequência de críticos se quebra.",
   3907: "Próxima conquista: {0}",
   3908: "Estatísticas: ao passar o mouse numa linha (chefes, elites, baús, missões…), a próxima conquista e o seu progresso.",
-  3909: "Mapa: a zona do próximo prêmio de recorde mostra um 🎁 (🎁✨ para um baú dourado)."
+  3909: "Mapa: a zona do próximo prêmio de recorde mostra um 🎁 (🎁✨ para um baú dourado).",
+  3910: "Conquista ao alcance: {0} ({1} / {2})"
 };

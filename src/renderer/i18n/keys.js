@@ -3911,5 +3911,6 @@ export const KEYS = [
   "Le héros commente une longue série de critiques qui se brise.",
   "Prochain succès : {0}",
   "Statistiques : au survol d’une ligne (boss, élites, coffres, quêtes…), le prochain succès à obtenir et où tu en es.",
-  "Carte : la zone de la prochaine prime de record porte un 🎁 (🎁✨ pour un coffre doré)."
+  "Carte : la zone de la prochaine prime de record porte un 🎁 (🎁✨ pour un coffre doré).",
+  "Succès à portée : {0} ({1} / {2})"
 ];

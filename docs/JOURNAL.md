@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3942) Succès à portée : un succès chiffré qui passe à 90 % est annoncé une fois (petite bannière « ☆ Succès à portée : Tueur de boss (100)
+  (95 / 100) » et ligne du Journal, catégorie des succès), au plus un par vérification ; au lancement, ceux déjà à 90 % sont notés sans annonce
+  (S.achNear, lecture tolérante, élagué). Vu à 1280 px (dev-data, boss 95 / 100 : une annonce, pas deux) ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3941) REVUE GÉNÉRALE : 12 h assassin 65, prêtresse 64, artificier 65 ; perf bande 19,3 %, panneau 18,9 %, mini 5,7 %, icône 0,5 % ; captures
   fr, en, ja (Statistiques en japonais nettes) ; aucune erreur d'interface ; texte russe propre. Rien à noter.
 - 2026-12-03 (it. 3940) Statistiques, prochain succès au survol (suite de l'it. 3933) : sorts lancés (Mage de bataille, 0 / 1 000), événements rares (Témoin des

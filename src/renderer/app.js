@@ -25,7 +25,7 @@ import { PET_INDEX } from "./game/pets.js";
 import { activeDayMod, DAY_MODS } from "./game/daymods.js";
 import { Game } from "./game/game.js";
 import { freshState, migrate, SAVE_VERSION } from "./game/state.js";
-import { reachedAchievements, ACHIEVEMENTS } from "./game/achievements.js";
+import { reachedAchievements, ACHIEVEMENTS, ACH_PROGRESS, nearAchievements } from "./game/achievements.js";
 import { fmt, esc } from "./game/format.js";
 import { TALENT_INDEX, describeEffects } from "./game/talents.js"; // (it. 1122) annonce des paliers de maîtrise
 import { StripRenderer } from "./render/strip.js";
@@ -394,6 +394,24 @@ async function boot() {
       // (it. 1000) une trace dans le journal : en mode mini ou en regardant ailleurs, le bandeau passait inaperçu
       if (!resync) for (const n of names) game.log(tx("🏆 Succès : {0}", { 0: n }) + cend());
     }
+    // (it. 3942) anticipation : un succès chiffré qui passe à 90 % de son objectif est annoncé une fois (petite bannière, au plus une par
+    // vérification) ; au lancement, ceux déjà à 90 % sont notés sans annonce (pas de rafale à la mise à jour)
+    try {
+      const S = game.S; if (!Array.isArray(S.achNear)) S.achNear = [];
+      const near = nearAchievements(S, 0.9).map(([id]) => id).filter((id) => !S.achNear.includes(id));
+      if (resync) S.achNear.push(...near);
+      else if (near.length) {
+        const id = near[0], a = ACHIEVEMENTS.find((x) => x.id === id), p = ACH_PROGRESS[id](S);
+        S.achNear.push(id);
+        if (a && Array.isArray(p)) {
+          const msg = tx("Succès à portée : {0} ({1} / {2})", { 0: a.name, 1: fmt(p[0]), 2: fmt(p[1]) });
+          strip.juice.banner("☆ " + msg, "#d9c27a", strip.heroX + 80, false);
+          game.log("☆ " + msg + cend());
+        }
+      }
+      // gardée petite : les succès obtenus en sortent
+      if (S.achNear.length > 40) S.achNear = S.achNear.filter((id) => !S.achievements.includes(id));
+    } catch (e) { console.warn("succès à portée :", e); }
     // Au démarrage on renvoie tout : rattrape les succès débloqués sans Steam.
     const send = resync ? reached : fresh;
     if (send.length) api.unlockAchievements(send);

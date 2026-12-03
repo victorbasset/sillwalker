@@ -2781,5 +2781,6 @@ export default {
   3906: "Bohater komentuje, gdy długa seria trafień krytycznych się urywa.",
   3907: "Następne osiągnięcie: {0}",
   3908: "Statystyki: po najechaniu na wiersz (bossowie, elity, skrzynie, zadania…) następne osiągnięcie i twój postęp.",
-  3909: "Mapa: strefa następnej premii za rekord ma 🎁 (🎁✨ dla złotej skrzyni)."
+  3909: "Mapa: strefa następnej premii za rekord ma 🎁 (🎁✨ dla złotej skrzyni).",
+  3910: "Osiągnięcie w zasięgu: {0} ({1} / {2})"
 };
