@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3926) Mémoire avant la sortie, mem-watch 10 min (bande, son et musique) : réel 581-592 Mo, redescendu à 581 en fin (ramasse-miettes),
+  comme la mesure de la veille (583-592) : plat. Idées d'ergonomie à 1280 px (it. 2213, 3087) relues : à juger avec Victor. Jeu inchangé.
 - 2026-12-03 (it. 3925) Statistiques en thème clair, 1280 px : « 57 · 🎁 60 » (Meilleure zone) et « ⚡×37 » (coups critiques) lisibles, aucune erreur. Jeu inchangé.
 - 2026-12-03 (it. 3924) --crawl avant la sortie : partie d'une semaine en polonais, 929 clics en 32 s ; fin de partie en japonais, 702 clics en 25 s ;
   aucune CRAWL-ERREUR ni erreur d'interface. Jeu inchangé.
