@@ -1241,6 +1241,23 @@ test("série de critiques (it. 3823) : un critique garanti (Œil du faucon) ne c
   assert.equal(g.R.critChain, 0, "coup ordinaire : remise à zéro");
 });
 
+test("série de critiques (it. 3912) : un record battu entre deux paliers est fêté quand la série se brise", () => {
+  const g = new Game(freshState()); const seen = []; g.on("critChain", (e) => seen.push(e.n));
+  g.S.stats.critChain = 30; g.R.time = 1000;
+  for (let i = 0; i < 37; i++) g.critChainStep(true);
+  assert.deepEqual(seen, [], "31 à 37 : aucun palier, rien pendant la série");
+  g.critChainStep(false);
+  assert.deepEqual(seen, [37], "la série se brise : son total est fêté comme record");
+  g.R.time += 100;
+  for (let i = 0; i < 12; i++) g.critChainStep(true);
+  g.critChainStep(false);
+  assert.deepEqual(seen, [37], "série qui ne bat pas le record : rien");
+  g.R.time += 100; g.S.stats.critChain = 15;
+  for (let i = 0; i < 20; i++) g.critChainStep(true);
+  g.critChainStep(false);
+  assert.deepEqual(seen, [37, 20], "fin sur un palier (20) : déjà fêté en route, pas deux fois");
+});
+
 test("Lame en cascade (it. 3832) : un critique gagne 3 % par critique déjà enchaîné, 10 au plus", () => {
   assert.ok(POWER_INDEX.p_cascade && POWER_INDEX.p_cascade.eff.chainCrit === 3);
   const g = new Game(freshState()); const it = g.newItem(4); it.power = "p_cascade"; g.S.equip[it.slot] = it; g.invalidateStats();

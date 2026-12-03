@@ -1152,7 +1152,14 @@ export class Game {
   critChainStep(natural) {
     const R = this.R, st = this.S.stats;
     // (it. 3884) une série d'au moins 15 qui se brise : son total est montré (conclusion de la série)
-    if (!natural) { if ((R.critChain || 0) >= 15) this.emit("critChainEnd", { n: R.critChain }); R.critChain = 0; return; }
+    if (!natural) {
+      if ((R.critChain || 0) >= 15) this.emit("critChainEnd", { n: R.critChain });
+      // (it. 3912) une série qui a battu le record entre deux paliers (21 à 49…) n'était jamais fêtée : son total l'est quand elle se brise
+      if (R.critChainNew && R.critChain >= 10 && !CRIT_CHAIN_STEPS.includes(R.critChain) && R.time - (R.critChainT ?? -1e9) >= 15) {
+        R.critChainT = R.time; this.emit("critChain", { n: R.critChain });
+      }
+      R.critChain = 0; R.critChainNew = false; return;
+    }
     R.critChain = (R.critChain || 0) + 1;
     if (R.critChain >= 3) this.questProgress("critchain", R.critChain); // (it. 3823) quête : plus longue série depuis le tirage
     // (it. 3815) annonces espacées d'au moins 15 s : une sauvegarde d'avant la série (aucun record) avec 90 % de critiques franchissait
@@ -1160,7 +1167,7 @@ export class Game {
     // (it. 3817) valeur sauvegardée illisible ou infinie (sauvegarde abîmée) : comptée 0, sinon le record restait bloqué à jamais
     if (!(Number.isFinite(+st.critChain) && +st.critChain >= 0)) st.critChain = 0;
     if (R.critChain > +st.critChain) {
-      st.critChain = R.critChain;
+      st.critChain = R.critChain; R.critChainNew = true;
       if (CRIT_CHAIN_STEPS.includes(R.critChain) && R.time - (R.critChainT ?? -1e9) >= 15) { R.critChainT = R.time; this.emit("critChain", { n: R.critChain }); }
     }
   }

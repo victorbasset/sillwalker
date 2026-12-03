@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-03 (it. 3912) Série de critiques : un record personnel battu ENTRE deux paliers (de 21 à 49, de 51 à 99…) n'était jamais fêté ; quand une telle
+  série (10 au moins, hors palier déjà annoncé) se brise, son total est fêté comme record (même bannière, son, réplique, moment du mode mini ; 15 s
+  d'écart gardées). Sans effet sur la puissance. Test (échoue sur l'ancien code) ; npm test 492, autotest 353/353.
 - 2026-12-03 (it. 3911) REVUE GÉNÉRALE : 12 h guerrier 62, mage 62, rôdeur 65 (habituel) ; perf bande 19,2 %, panneau 18,9 %, mini 5,6 %, icône 0,4 % ;
   captures Aventure, Héros, Statistiques et mode mini en fr, en, ja (prime 🎁 et ⚡×N des Statistiques en place, aucune erreur d'interface) ; texte
   russe : seuls des noms propres et touches (Sillwalker, Poupouce, Esc, Shift). Rien à noter.
