@@ -1316,6 +1316,8 @@ async function runSelfTest(strip) {
     await render("play-achNear", (s) => s.play("achNear")); // (it. 3952) succès à portée
     await render("play-evCombo", (s) => s.play("evCombo")); // (it. 4023) Double prodige
     await render("play-herald", (s) => s.play("herald")); // (it. 4054) arrivée d'un Héraut
+    // (it. 4094) cascade du Cortège : sonnerie du Héraut, son de l'événement qu'il déclenche et carillon du Double prodige, ensemble (pas de limiteur)
+    await render("cascade-héraut", (s) => { s.play("herald"); s.eventSound("heralds"); s.eventSound("goldrain"); s.play("evCombo"); });
     return out.join(" ") || "ok";
   } catch (e) { return "erreur " + e.message; } })()`);
   // (it. 1541) Musique : les 4 morceaux (assets/music/*.opus) se décodent, sans NaN ni saturation, à des volumes proches

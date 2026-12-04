@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4094) Son : aucun limiteur dans sound.js ; rendu combiné ajouté à l'autotest (« cascade-héraut » : sonnerie du Héraut, sons du Cortège et de la Pluie d'or,
+  carillon du Double prodige ensemble) : sans saturation (pic < 0,2). Autotest 353/353. Jeu inchangé.
 - 2026-12-04 (it. 4093) --crawl en russe sur la partie d'une semaine : « CRAWL-FINI 947 clics en 34 s », aucune erreur ni avertissement. Jeu inchangé.
 - 2026-12-04 (it. 4092) Cortège des hérauts : guirlande de fanions rose et or dans le ciel, cuite dans le décor (strip.js paradeSky ; mode mini : 5e drapeau de sceneKey) ;
   capture ; contrôle de l'autotest « ciel des événements en mode mini » étendu au Cortège (slice(-5)). npm test 501, autotest 353/353.
