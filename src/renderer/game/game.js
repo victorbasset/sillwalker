@@ -2917,6 +2917,8 @@ export class Game {
     S.gold += gold;
     S.stats.goldTotal = (S.stats.goldTotal || 0) + gold;
     S.stats.chests = (S.stats.chests || 0) + 1;
+    // (it. 4178) le premier coffre doré : une étape du Carnet de route (aussi pendant l'absence : openChest y passe aussi)
+    if (golden && !(+S.stats.goldenChests > 0) && !(S.journey || []).some((e) => e && e.k === "golden")) this.milestone("golden");
     if (golden) S.stats.goldenChests = (+S.stats.goldenChests || 0) + 1;
     this.questProgress("chest", 1); // quête « Trouver N coffres au trésor » (aussi pendant l'absence)
     const x = rand(), item = this.newItem(golden ? (x < CHEST.legendary * GOLDEN_CHEST.legendary ? 4 : 3) : x < CHEST.legendary ? 4 : x < CHEST.epic ? 3 : 2);

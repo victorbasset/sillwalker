@@ -2876,5 +2876,6 @@ export default {
   4001: "Nic więcej do nauki: czas na pokaz!",
   4002: "Bohater ma coś do powiedzenia, gdy pupil, relikwia lub zaklęcie osiągnie maksimum.",
   4003: "Pierwszy czempion pokonany",
-  4004: "Dziennik podróży: trafia do niego też pierwszy pokonany czempion, nawet podczas twojej nieobecności."
+  4004: "Dziennik podróży: trafia do niego też pierwszy pokonany czempion, nawet podczas twojej nieobecności.",
+  4005: "Pierwsza złota skrzynia"
 };

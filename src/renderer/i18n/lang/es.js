@@ -2876,5 +2876,6 @@ export default {
   4001: "Nada más que aprender: ¡que empiece el espectáculo!",
   4002: "El héroe dice algo cuando una mascota, una reliquia o un hechizo llega a su máximo.",
   4003: "Primer campeón derrotado",
-  4004: "Cuaderno de ruta: también se anota el primer campeón derrotado, aunque caiga durante tu ausencia."
+  4004: "Cuaderno de ruta: también se anota el primer campeón derrotado, aunque caiga durante tu ausencia.",
+  4005: "Primer cofre dorado"
 };

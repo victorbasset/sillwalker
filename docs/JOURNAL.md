@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4178) Carnet de route : « Premier coffre doré » (une fois ; le tout premier coffre est toujours doré, it. 3674 : une première ligne dès le début
+  de partie), 10 langues (noms repris de « Coffre doré ! ») ; test. npm test 508, autotest 353/353.
 - 2026-12-04 (it. 4177) early-pace après les ajouts du jour : à 60 min niveau 41-43, zone 25, 7 déblocages, 135 objets (avant : 40 / 24 / 6,3 / 120 ; bruit ±3). Jeu inchangé.
 - 2026-12-04 (it. 4176) save-fuzz dev après l'étape « premier champion » (it. 4174) : « ok balayage (1288 corruptions) ». Jeu inchangé.
 - 2026-12-04 (it. 4175) « Quoi de neuf », édition 312 : premier champion au Carnet de route (10 langues, noms du Carnet repris). La 0.1.19 partira avec l'édition 312

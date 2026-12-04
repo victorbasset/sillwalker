@@ -2876,5 +2876,6 @@ export default {
   4001: "Nichts mehr zu lernen: Vorhang auf!",
   4002: "Der Held meldet sich zu Wort, wenn ein Begleiter, ein Relikt oder ein Zauber sein Maximum erreicht.",
   4003: "Erster Champion besiegt",
-  4004: "Logbuch: Auch der erste besiegte Champion wird eingetragen, selbst wenn er während deiner Abwesenheit fällt."
+  4004: "Logbuch: Auch der erste besiegte Champion wird eingetragen, selbst wenn er während deiner Abwesenheit fällt.",
+  4005: "Erste goldene Truhe"
 };

@@ -6513,6 +6513,12 @@ test("Carnet de route (it. 4174) : le premier champion vaincu est noté, une seu
   assert.equal(g.S.journey.filter((e) => e.k === "champ").length, 1);
   assert.ok(journeyText({ k: "champ" }).length > 0);
 });
+test("Carnet de route (it. 4178) : le premier coffre doré est noté, une seule fois", () => {
+  const g = new Game(freshState()); g.S.journey = []; g.S.stats.goldenChests = 0;
+  g.openChest({ golden: true }); g.openChest({ golden: true });
+  assert.equal(g.S.journey.filter((e) => e.k === "golden").length, 1);
+  assert.ok(journeyText({ k: "golden" }).length > 0);
+});
 test("grand graphe allégé (it. 2332) : une ancienne sauvegarde garde ses nœuds encore reliés, les autres repartent", () => {
   const old = ["force-gate", "force-v2-0", "force-v2-1", "force-v2-17", "force-v2-29", "force-r0", "force-r1", "vitality-v0-3", "inconnu"];
   const kept = sanitizeOuter(old);
