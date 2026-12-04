@@ -6473,6 +6473,14 @@ test("Carnet de route (it. 4097) : les grands paliers de victoires y sont notés
   assert.equal(journeyText({ k: "kills", v: 10000 }), "10,000 victories in total", "texte (langue des tests : anglais)");
   assert.equal(journeyText({ k: "kills", v: "abc" }), "", "valeur abîmée : ligne ignorée");
 });
+test("Carnet de route (it. 4117) : un palier de victoires franchi pendant l'absence est noté (et figure dans les étapes du résumé)", () => {
+  const g = new Game(freshState()); g.S.zone = g.S.best = 20; g.S.lvl = 60; g.invalidateStats(); g.S.journey = [];
+  g.S.stats.kills = 9999;
+  const sum = g.applyOffline(3600);
+  assert.ok(g.S.stats.kills > 10000, "des victoires pendant l'absence");
+  assert.deepEqual(g.S.journey.filter((e) => e.k === "kills").map((e) => e.v), [10000]);
+  assert.ok(sum.steps.some((e) => e.k === "kills" && e.v === 10000), "dans les étapes du résumé");
+});
 test("grand graphe allégé (it. 2332) : une ancienne sauvegarde garde ses nœuds encore reliés, les autres repartent", () => {
   const old = ["force-gate", "force-v2-0", "force-v2-1", "force-v2-17", "force-v2-29", "force-r0", "force-r1", "vitality-v0-3", "inconnu"];
   const kept = sanitizeOuter(old);

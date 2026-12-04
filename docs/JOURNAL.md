@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4117) Carnet de route : un palier de victoires franchi pendant l'absence est noté (en jeu, il l'est à la victoire exacte, que l'ajout en bloc
+  hors ligne sautait) et figure dans les étapes du résumé d'absence ; coffre des victoires rondes hors ligne inchangé (équilibre). Test. npm test 505, autotest 353/353.
 - 2026-12-04 (it. 4116) Familier au maximum pendant l'absence : plus de bannière au retour (rafale si plusieurs), le résumé suffit, comme les objets parfaits ;
   _offline posé avant l'expérience hors ligne des familiers (game.js applyOffline). Test étendu. npm test 504, autotest 353/353.
 - 2026-12-04 (it. 4115) save-fuzz après les ajouts du jour (familiers au maximum dans le résumé d'absence, paliers du Carnet) : dev-data « ok balayage (1288 corruptions) »,

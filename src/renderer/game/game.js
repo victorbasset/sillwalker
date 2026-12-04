@@ -1778,6 +1778,8 @@ export class Game {
     const xp = Math.round((kills + eliteXp) * b.xp * earlyPace(S) * (1 + hs.xp / 100 + BUFF_EFFECTS.wisdom.xp / 100 * share("wisdom")));
     S.gold += gold;
     S.stats.kills += kills;
+    // (it. 4117) paliers de victoires du Carnet de route franchis pendant l'absence (en jeu : à la victoire exacte, que l'ajout en bloc saute)
+    for (const n of JOURNEY_KILLS) if (n > S.stats.kills - kills && n <= S.stats.kills) this.milestone("kills", n);
     const types = zoneDef(S.zone).monsters, tiers0 = bestiaryTiersTotal(S); // (it. 3509) paliers du Bestiaire franchis pendant l'absence
     // (it. 883) la quête « Chasser N … » avance avec les victoires du bon type (avant : figée pendant l'absence)
     types.forEach((t, i) => { const n = Math.floor(kills / types.length) + (i < kills % types.length ? 1 : 0); S.bestiary[t] = (S.bestiary[t] || 0) + n; if (n) this.questProgress("hunt", n, t); });
