@@ -588,6 +588,8 @@ export class Sound {
     on("shardDrop", 300, () => { this.tone(N.E6 * 1.5, 0, 0.35, "sine", 0.07); this.tone(N.E6 * 2.25, 0.05, 0.3, "sine", 0.03); }); // éclat d'étoile
     on("petLevel", 1000, () => [N.G5, N.C6, N.E6].forEach((f, i) => this.tone(f, i * 0.06, 0.12, "triangle", 0.12))); // le familier grandit
     on("petMax", 1000, () => [N.G5, N.C6, N.E6, N.G6, N.C6 * 2].forEach((f, i) => this.tone(f, 0.25 + i * 0.07, i === 4 ? 0.4 : 0.14, "triangle", 0.1))); // (it. 4105) niveau maximum : l'arpège continue, après celui du niveau
+    on("weeklyHalf", 1000, () => [N.E5, N.A5].forEach((f, i) => this.tone(f, 0.12 + i * 0.09, 0.16, "triangle", 0.07))); // (it. 4266) mi-chemin : deux notes
+    on("weeklyNew", 1000, () => [N.C5, N.G5, N.C6].forEach((f, i) => this.tone(f, 0.12 + i * 0.08, i === 2 ? 0.3 : 0.14, "triangle", 0.07))); // (it. 4266) nouveau défi : trois notes
     on("weeklyDone", 1000, () => [N.C5, N.E5, N.G5, N.C6, N.E6, N.G6].forEach((f, i) => this.tone(f, 0.22 + i * 0.08, i === 5 ? 0.5 : 0.14, "triangle", 0.1))); // (it. 4220) défi de la semaine : montée de six notes
     on("transmute", 600, () => { this.whoosh(0, 0.5, 600, 3000, 0.15, 3); [N.C6, N.E6, N.G6].forEach((f, i) => this.tone(f, 0.35 + i * 0.05, 0.2, "sine", 0.07)); }); // tourbillon magique
     on("daily", 3000, () => [N.C5, N.E5, N.G5, N.C6, N.G5, N.C6].forEach((f, i) => this.tone(f, i * 0.08, 0.16, "triangle", 0.12))); // récompense du jour
