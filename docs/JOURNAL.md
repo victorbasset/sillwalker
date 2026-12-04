@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4211) REVUE GÉNÉRALE : 12 h (graine 7) samouraï 66, prêtresse 62 (le mur de la zone 62, connu : it. 3646/3744), cryomancien 66 ; perf bande 20,1 %,
+  panneau 19,5 %, mini 5,5 %, icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4210) Idée 3 de la 0.1.20 (record personnel en direct) écartée : déjà faite (hitRecord, it. 3409 ; overkillRecord, it. 3657). Les records
   gardés (maxHit, bestOverkill, bestSurge, biggestBoss, bestStreak, bestSpell) nourriront la vitrine des trophées. Jeu inchangé.
 - 2026-12-04 (it. 4209) Idées pour la 0.1.20 notées (défi de la semaine, vitrine des trophées, record personnel en direct), pour varier après une 0.1.19
