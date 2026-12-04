@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4217) Branche defi-semaine : sept clés traduites (9 langues, termes déjà en jeu), ligne de Journal classée lg-good ; npm test réussi sur
+  la branche (511). Reste l'interface (Quêtes : barre du défi). master inchangé.
 - 2026-12-04 (it. 4216) Branche defi-semaine : deux tests (semaine du lundi, tirages figés, état tolérant, plafond ; questProgress, coffre doré une fois,
   gardé à l'ascension) ; 511 tests réussis sur la branche. Restent la traduction de la ligne de Journal (et LOG_KEYS), l'interface. master inchangé.
 - 2026-12-04 (it. 4215) Branche defi-semaine : défi branché sur questProgress, coffre doré à la fin (weeklyDone), S.weekly GARDÉ À L'ASCENSION
