@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4142) 95e succès, « Reliques parfaites » : les quatre reliques au niveau 5 (progression [n, 4]), 10 langues, icône (couronne), steam/achievements.md,
+  checklist, README, Pour Victor ; test. npm test 506, autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4141) REVUE GÉNÉRALE : 12 h (graine 7) arbalétrier 65, guerrier 65, cryomancien 66 ; perf bande 19,5 %, panneau 19,7 %, mini 5,2 %, icône 0,87 %
   (remesurée deux fois : 0,50 / 0,53, bruit ; pas d'effet du bonus des familiers) ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4140) Carnet de route : « Premier familier au niveau maximum : X » (une fois, game.js milestone("petmax")), 10 langues ; test. npm test 506, autotest 353/353.

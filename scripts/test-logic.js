@@ -1724,6 +1724,10 @@ test("événement garanti (it. 4024) : sans événement depuis EVENT_PITY.gap s,
 
 test("succès Prodige sur prodige (it. 4029) : 10 Double prodiges", () => {
   const S = freshState();
+  // (it. 4142) Reliques parfaites : les quatre au niveau 5
+  S.relics = { drone: 1, heart: 1, blade: 1, crown: 1 }; S.relicLv = { drone: 5, heart: 5, blade: 5, crown: 4 };
+  assert.ok(!reachedAchievements(S).includes("RELICS_MAX_ALL")); assert.deepEqual(ACH_PROGRESS.RELICS_MAX_ALL(S), [3, 4]);
+  S.relicLv.crown = 5; assert.ok(reachedAchievements(S).includes("RELICS_MAX_ALL"));
   // (it. 4118) Dresseur accompli : 10 familiers au niveau maximum
   S.pets.owned = Object.fromEntries(["cat", "fox", "owl", "turtle", "rabbit", "raven", "dragon", "fairy", "moth"].map((id) => [id, { lvl: 10, xp: 0 }]));
   S.pets.owned.slimepet = { lvl: 9, xp: 0 };

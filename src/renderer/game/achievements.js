@@ -148,6 +148,7 @@ export const ACHIEVEMENTS = [
   { id: "RELIC_FIRST",     name: "Première relique",   test: (S) => RELIC_IDS.some((id) => hasRelic(S, id)) },
   { id: "RELICS_ALL",      name: "Les quatre reliques", test: (S) => RELIC_IDS.every((id) => hasRelic(S, id)) },
   { id: "RELIC_MAX",       name: "Relique parfaite (niveau 5)", test: (S) => RELIC_IDS.some((id) => relicLevel(S, id) >= RELIC_MAX_LV) },
+  { id: "RELICS_MAX_ALL",  name: "Reliques parfaites (les quatre au niveau 5)", test: (S) => RELIC_IDS.every((id) => relicLevel(S, id) >= RELIC_MAX_LV) }, // (it. 4142)
   // (it. 803) échos des lieutenants au-delà du Rebord (zones 250, 300, 350) : battu = record au-delà de sa zone
   { id: "ECHO_FIRST",      name: "Écho dissipé",       desc: "Vaincre le premier écho d’un boss majeur (zone 250).", test: (S) => rec(S) > ECHO_BOSSES[0].zone },
   { id: "ECHOES_ALL",      name: "Les trois échos",    desc: "Vaincre les trois échos des boss majeurs (zones 250, 300 et 350).", test: (S) => rec(S) > ECHO_BOSSES[ECHO_BOSSES.length - 1].zone },
@@ -194,6 +195,7 @@ export const ACH_PROGRESS = {
   ELITE_HUNTER: (S) => [S.stats.elites || 0, 10],
   ASCENSION_5: (S) => [(S.prestige && S.prestige.count) || 0, 5],
   PETS_ALL: (S) => [Object.keys((S.pets && S.pets.owned) || {}).length, PETS.length],
+  RELICS_MAX_ALL: (S) => [RELIC_IDS.filter((id) => relicLevel(S, id) >= RELIC_MAX_LV).length, RELIC_IDS.length], // (it. 4142)
   PETS_MAX_10: (S) => [Math.min(10, petsMaxed(S)), 10], // (it. 4118)
   QUESTS_25: (S) => [(S.quests && S.quests.completed) || 0, 25],
   BESTIARY_ALL: (S) => [Object.keys(MONSTERS).filter((k) => (S.bestiary && S.bestiary[k]) > 0).length, Object.keys(MONSTERS).length],

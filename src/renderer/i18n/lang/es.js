@@ -2862,5 +2862,6 @@ export default {
   3987: "Mascota al nivel máximo: {0}, {1} para siempre ({2} / {3}).",
   3988: "Mascotas al nivel máximo: cada una da ahora +1 % de experiencia para siempre; el contador «★ N / 30» de la pestaña indica la más cercana y el Diario anuncia cada nueva bonificación.",
   3989: "Nivel máximo en ≈ {n} victoria|Nivel máximo en ≈ {n} victorias",
-  3990: "Primera mascota al nivel máximo: {0}"
+  3990: "Primera mascota al nivel máximo: {0}",
+  3991: "Reliquias perfectas (las cuatro al nivel 5)"
 };

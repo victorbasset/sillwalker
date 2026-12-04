@@ -2862,5 +2862,6 @@ export default {
   3987: "Pet at max level: {0}, {1} forever ({2} / {3}).",
   3988: "Pets at max level: each one now gives +1% experience forever; the “★ N / 30” counter in the tab shows the closest one, and the Log announces each new bonus.",
   3989: "Max level in ≈ {n} victory|Max level in ≈ {n} victories",
-  3990: "First pet at max level: {0}"
+  3990: "First pet at max level: {0}",
+  3991: "Perfect Relics (all four at level 5)"
 };
