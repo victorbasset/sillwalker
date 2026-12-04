@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4151) REVUE GÉNÉRALE : 12 h (graine 7) chaman 74, gardien des étoiles 67, berserker 74 (une graine ; le mur 74 passé, comme au tableau de l'it. 4127) ;
+  perf bande 19,3 %, panneau 18,7 %, mini 5,3 %, icône 0,7 % ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4150) CLAUDE.md : repère mem-watch de l'onglet Familiers (660-690 Mo, plat). Jeu inchangé.
 - 2026-12-04 (it. 4149) mem-watch Familiers ouvert, commit d'avant la journée (it. 4091, worktree) : 680-689 Mo, contre 659-667 Mo aujourd'hui (it. 4148) : le niveau
   vient de l'onglet (30 cartes illustrées), pas des ajouts du jour. Repère pour cet onglet : ≈ 660-690 Mo. Jeu inchangé.
