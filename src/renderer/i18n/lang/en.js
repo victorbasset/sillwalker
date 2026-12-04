@@ -2894,5 +2894,7 @@ export default {
   4019: "Two achievements for the weekly challenge: “Challenge Accepted” (one challenge) and “A Month of Challenges” (four).",
   4020: "The weekly challenge tells you when you're halfway there.",
   4021: "First weekly challenge completed",
-  4022: "A new challenge every Monday; complete it for a golden chest."
+  4022: "A new challenge every Monday; complete it for a golden chest.",
+  4023: "Smash {0} monsters",
+  4024: "Pick up {0} gold nuggets"
 };

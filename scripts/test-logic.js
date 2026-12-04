@@ -6533,6 +6533,10 @@ test("défi de la semaine (it. 4214-4216) : semaine du lundi, même défi toute 
   assert.equal(weeklyFor("2026-12-01").id, weeklyFor("2026-12-06").id);
   // tirages déjà vécus : jamais changés par un ajout (toujours AJOUTER à la fin de WEEKLY)
   assert.equal(weeklyFor("2026-01-05").id, "goblins"); assert.equal(weeklyFor("2026-11-30").id, "shimmers");
+  // (it. 4246) tirage par réservoir : les ajouts apparaissent, la semaine du 7/12 est la première des pulvérisations
+  assert.equal(weeklyFor("2026-12-07").id, "smashes");
+  const seen = new Set(); for (let i = 0; i < 104; i++) seen.add(weeklyFor(new Date(Date.UTC(2026, 0, 5) + i * 7 * 864e5).toISOString().slice(0, 10)).id);
+  assert.equal(seen.size, WEEKLY.length, "chaque défi tombe au moins une fois en deux ans");
   for (const bad of [null, 3, "x", { key: "2026-12-07", n: "abc" }, { key: "2026-12-07", n: -4, done: "oui" }, { key: "2026-12-07", n: Infinity }]) {
     const S = { weekly: bad }; const w = weeklyState(S, "2026-12-08");
     assert.ok(w && Number.isInteger(w.n) && w.n >= 0 && typeof w.done === "boolean", JSON.stringify(bad));

@@ -2894,5 +2894,7 @@ export default {
   4019: "Dwa osiągnięcia za wyzwanie tygodnia: „Wyzwanie podjęte” (jedno wyzwanie) i „Miesiąc wyzwań” (cztery).",
   4020: "Wyzwanie tygodnia daje znać, gdy jesteś w połowie drogi.",
   4021: "Pierwsze wyzwanie tygodnia ukończone",
-  4022: "Nowe wyzwanie w każdy poniedziałek; ukończone daje złotą skrzynię."
+  4022: "Nowe wyzwanie w każdy poniedziałek; ukończone daje złotą skrzynię.",
+  4023: "Zmiażdż potwory: {0}",
+  4024: "Zbierz samorodki złota: {0}"
 };

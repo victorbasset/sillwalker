@@ -15,7 +15,13 @@ export const WEEKLY = [
   { id: "goblins", kind: "goblin", goal: 500, name: "Rattraper {0} gobelins" },
   { id: "shimmers", kind: "shimmer", goal: 130, name: "Vaincre {0} monstres chatoyants" },
   { id: "chests", kind: "chest", goal: 500, name: "Ouvrir {0} coffres" },
+  // (it. 4246) ajouts : chacun ne prend qu'une semaine sur n (réservoir, comme daymods.js) ; ≈ 2,5 jours (simulate 24 h : 820-920 pulvérisés, 50-100 pépites)
+  { id: "smashes", kind: "smash", goal: 2200, name: "Pulvériser {0} monstres" },
+  { id: "nuggets", kind: "nugget", goal: 180, name: "Ramasser {0} pépites d’or" },
 ];
+/** (it. 4246) Les 6 premiers défis forment la base du tirage ; un ajout ne prend qu'une semaine sur (rang + 1) : le défi d'une
+ *  semaine déjà tirée ne change que si un ajout la prend (à vérifier pour la semaine en cours et la suivante, comme DAY_MOD_SALT). */
+export const WEEKLY_BASE = 6;
 export const WEEKLY_IDS = WEEKLY.map((w) => w.id);
 
 function fnv(str) {
@@ -38,7 +44,12 @@ let forDay = null, forDef = null;
 export function weeklyFor(day) {
   if (day === forDay) return forDef;
   const key = weekKey(day);
-  forDay = day; forDef = key ? WEEKLY[fnv(key + "#w") % WEEKLY.length] : null;
+  let def = null;
+  if (key) {
+    def = WEEKLY[fnv(key + "#w") % WEEKLY_BASE];
+    for (let i = WEEKLY_BASE; i < WEEKLY.length; i++) if (fnv(key + "#w" + i) % (i + 1) === 0) def = WEEKLY[i];
+  }
+  forDay = day; forDef = def;
   return forDef;
 }
 

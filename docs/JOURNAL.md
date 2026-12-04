@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4246) Défi de la semaine : tirage par RÉSERVOIR (WEEKLY_BASE 6 ; avant, fnv % longueur : tout ajout aurait rebattu toutes les semaines,
+  la règle « ajouter à la fin » ne suffisait pas) ; deux défis ajoutés : pulvériser 2 200 monstres, ramasser 180 pépites (simulate 24 h ; étoiles écartées : il
+  faut cliquer). Semaines figées inchangées (5/1 gobelins, 30/11 chatoyants), 7/12 = pulvériser ; les 8 tombent en deux ans ; 10 langues ; npm test 511.
 - 2026-12-04 (it. 4245) perf après le défi dans la bulle du mode mini : bande 19,7 %, panneau 19,1 %, mini 5,2 % (5,3 avant), icône 0,8 % : inchangé. Jeu inchangé.
 - 2026-12-04 (it. 4244) CLAUDE.md, pièges : défi de la semaine (ajout à la fin, gardé à l'ascension, cache, absence, résumé russe). Jeu inchangé.
 - 2026-12-04 (it. 4243) Résumé d'absence : progression du défi de la semaine pendant l'absence (summary.weeklyGain, même semaine), « · 📅 +N » sur la ligne

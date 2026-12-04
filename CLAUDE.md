@@ -456,8 +456,8 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   window.__checkAchievements (dev) annule ce délai pour l'autotest.
 - Sons (it. 3974) : tone() ignore toute note au-delà de 18 kHz (le partiel ×5,4 d'une pièce montée d'une octave dépassait la moitié de la fréquence
   d'échantillonnage : avertissement « outside nominal range » à l'autotest). Un avertissement de logs/selftest-last.log se lit après chaque série.
-- Défi de la semaine (it. 4214-4243, game/weekly.js) : AJOUTER un défi à la FIN de WEEKLY (le tirage des semaines passées ne change pas ; un test fige
-  deux semaines) ; S.weekly est recopié à l'ascension (game.js, liste des champs gardés : sans cela, remis à zéro) ; avancé par questProgress, donc
+- Défi de la semaine (it. 4214-4243, game/weekly.js) : AJOUTER un défi à la FIN de WEEKLY : tirage par réservoir (WEEKLY_BASE = 6, chaque
+  ajout prend une semaine sur rang + 1, comme daymods.js ; un test fige trois semaines ; vérifier la semaine en cours et la suivante) ; S.weekly est recopié à l'ascension (game.js, liste des champs gardés : sans cela, remis à zéro) ; avancé par questProgress, donc
   date et tirage en cache (sans cache, simulate 12 h +17 %) ; accompli ou à mi-chemin pendant l'absence : coffre et Journal sans fête (this._offline) ;
   progression de l'absence sur la ligne « Quêtes accomplies » du résumé (une ligne de plus déborde en russe). Objectifs ≈ 2,5 jours sur 4 héros.
 - Branche dans un git worktree (it. 4214-4225) : le lien `node_modules` qu'on y crée n'est PAS couvert par `node_modules/` du .gitignore (un lien
