@@ -2877,5 +2877,7 @@ export default {
   4002: "El héroe dice algo cuando una mascota, una reliquia o un hechizo llega a su máximo.",
   4003: "Primer campeón derrotado",
   4004: "Cuaderno de ruta: también se anota el primer campeón derrotado, aunque caiga durante tu ausencia.",
-  4005: "Primer cofre dorado"
+  4005: "Primer cofre dorado",
+  4006: "Primer Doble prodigio",
+  4007: "Cuaderno de ruta: también se anotan el primer cofre dorado y el primer Doble prodigio."
 };

@@ -2877,5 +2877,7 @@ export default {
   4002: "Bohater ma coś do powiedzenia, gdy pupil, relikwia lub zaklęcie osiągnie maksimum.",
   4003: "Pierwszy czempion pokonany",
   4004: "Dziennik podróży: trafia do niego też pierwszy pokonany czempion, nawet podczas twojej nieobecności.",
-  4005: "Pierwsza złota skrzynia"
+  4005: "Pierwsza złota skrzynia",
+  4006: "Pierwszy podwójny cud",
+  4007: "Dziennik podróży: trafiają do niego też pierwsza złota skrzynia i pierwszy podwójny cud."
 };

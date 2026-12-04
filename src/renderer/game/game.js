@@ -2872,6 +2872,8 @@ export class Game {
   }
   eventCombo(ids) {
     for (const k of ids) this.R.events[k] += EVENT_COMBO.extra;
+    // (it. 4179) le premier Double prodige : une étape du Carnet de route
+    if (!(+this.S.stats.eventCombos > 0) && !(this.S.journey || []).some((e) => e && e.k === "combo")) this.milestone("combo");
     this.S.stats.eventCombos = (+this.S.stats.eventCombos || 0) + 1;
     this.questProgress("combo", 1); // (it. 4072)
     this.log(tx("Double prodige : {0} événements en même temps, chacun dure {1} s de plus !", { 0: ids.length, 1: EVENT_COMBO.extra }));

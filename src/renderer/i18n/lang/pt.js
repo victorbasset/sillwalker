@@ -2877,5 +2877,7 @@ export default {
   4002: "O herói tem algo a dizer quando um mascote, uma relíquia ou um feitiço chega ao máximo.",
   4003: "Primeiro campeão derrotado",
   4004: "Diário de bordo: o primeiro campeão derrotado também é anotado, mesmo que caia enquanto você está fora.",
-  4005: "Primeiro baú dourado"
+  4005: "Primeiro baú dourado",
+  4006: "Primeiro Prodígio duplo",
+  4007: "Diário de bordo: o primeiro baú dourado e o primeiro Prodígio duplo também são anotados."
 };

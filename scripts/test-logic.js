@@ -6519,6 +6519,12 @@ test("Carnet de route (it. 4178) : le premier coffre doré est noté, une seule 
   assert.equal(g.S.journey.filter((e) => e.k === "golden").length, 1);
   assert.ok(journeyText({ k: "golden" }).length > 0);
 });
+test("Carnet de route (it. 4179) : le premier Double prodige est noté, une seule fois", () => {
+  const g = new Game(freshState()); g.S.journey = []; g.S.stats.eventCombos = 0;
+  g.eventCombo(["goldrain", "frenzy"]); g.eventCombo(["goldrain", "frenzy"]);
+  assert.equal(g.S.journey.filter((e) => e.k === "combo").length, 1);
+  assert.ok(journeyText({ k: "combo" }).length > 0);
+});
 test("grand graphe allégé (it. 2332) : une ancienne sauvegarde garde ses nœuds encore reliés, les autres repartent", () => {
   const old = ["force-gate", "force-v2-0", "force-v2-1", "force-v2-17", "force-v2-29", "force-r0", "force-r1", "vitality-v0-3", "inconnu"];
   const kept = sanitizeOuter(old);

@@ -2877,5 +2877,7 @@ export default {
   4002: "The hero has something to say when a pet, a relic or a spell reaches its maximum.",
   4003: "First champion defeated",
   4004: "Logbook: your first champion defeated is recorded too, even if it falls while you're away.",
-  4005: "First golden chest"
+  4005: "First golden chest",
+  4006: "First Double wonder",
+  4007: "Logbook: your first golden chest and first Double wonder are recorded too."
 };
