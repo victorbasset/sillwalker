@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4130) « Quoi de neuf », édition 308 : familiers au niveau maximum (+1 % d'expérience chacun, le plus proche dans la bulle, annonce au Journal),
+  10 langues (noms du Journal repris : Log, Diario, Diário, Protokoll, Dziennik, Журнал…). Liste de version 0.1.19 : cette phrase remplace celle du familier fêté (10 nouveautés).
+  La 0.1.19 partira avec l'édition 308 (0.1.20 : after: 308). Dépôt et répétition (worktree) : npm test 506, autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4129) Journal : « Familier au niveau maximum : X, +1 % d'expérience pour toujours (N / 30). » au moment où le bonus de collection est gagné
   (aussi hors ligne), classé avec les étapes (log.js lg-mile), 10 langues ; test. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4128) Familiers : chaque familier au niveau maximum donne +1 % d'expérience pour toujours (pets.js PET_MAX_BONUS, petsMaxedEffects, compté dans

@@ -2859,5 +2859,6 @@ export default {
   3984: "Nach einer Abwesenheit zählt die Zusammenfassung die Begleiter, die die Höchststufe erreicht haben, und eine währenddessen erreichte Siegesmarke wird im Logbuch eingetragen.",
   3985: "Am nächsten: {0} (Stufe {1})",
   3986: "Jeder Begleiter auf Höchststufe gibt dauerhaft {0}. Aktueller Bonus: {1}.",
-  3987: "Begleiter auf Höchststufe: {0}, dauerhaft {1} ({2} / {3})."
+  3987: "Begleiter auf Höchststufe: {0}, dauerhaft {1} ({2} / {3}).",
+  3988: "Begleiter auf Höchststufe: Jeder gibt jetzt dauerhaft +1 % Erfahrung; der Zähler „★ N / 30“ im Reiter zeigt den nächsten, und das Protokoll meldet jeden neuen Bonus."
 };

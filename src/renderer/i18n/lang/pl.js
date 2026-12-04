@@ -2859,5 +2859,6 @@ export default {
   3984: "Po powrocie podsumowanie liczy pupile, które osiągnęły maksymalny poziom, a próg zwycięstw przekroczony podczas nieobecności trafia do Dziennika podróży.",
   3985: "Najbliżej: {0} (poz. {1})",
   3986: "Każdy pupil na maksymalnym poziomie daje na zawsze {0}. Obecna premia: {1}.",
-  3987: "Pupil na maksymalnym poziomie: {0}, na zawsze {1} ({2} / {3})."
+  3987: "Pupil na maksymalnym poziomie: {0}, na zawsze {1} ({2} / {3}).",
+  3988: "Pupile na maksymalnym poziomie: każdy daje teraz na zawsze +1 % doświadczenia; licznik „★ N / 30” w zakładce wskazuje najbliższego, a Dziennik ogłasza każdą nową premię."
 };

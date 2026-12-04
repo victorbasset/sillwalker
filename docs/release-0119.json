@@ -9,7 +9,7 @@
   "Nouveau succès, « Prodige sur prodige » : vivre 10 Double prodiges ; leur nombre s’affiche au survol des événements rares dans les Statistiques.",
   "Nouvelle quête : vivre un Double prodige (proposée dès que tu en as vécu un), deux coffres à la clé.",
   "Une relique qui atteint son dernier niveau et un sort qui atteint le rang 50 sont fêtés en grand sur la bande ; chaque renforcement de relique apparaît aussi en mode mini.",
-  "Un familier qui atteint le niveau maximum est fêté : bannière sur la bande, moment du mode mini et petite fanfare."
+  "Familiers au niveau maximum : chacun donne désormais +1 % d’expérience pour toujours ; le compteur « ★ N / 30 » de l’onglet indique le plus proche, et le Journal annonce chaque nouveau bonus."
  ],
  "en": [
   "New legendary power, the “Compass of Wonders”: rare events come one and a half times as often.",
@@ -21,7 +21,7 @@
   "New achievement, “Wonder upon Wonder”: live through 10 Double wonders; their count shows when hovering rare events in Statistics.",
   "New quest: live through a Double wonder (offered once you've had one), with two chests as the reward.",
   "A relic reaching its last level and a spell reaching rank 50 get a big celebration on the strip; every relic upgrade also shows in mini mode.",
-  "A pet reaching max level is celebrated: a banner on the strip, a mini-mode moment and a little fanfare."
+  "Pets at max level: each one now gives +1% experience forever; the “★ N / 30” counter in the tab shows the closest one, and the Log announces each new bonus."
  ],
  "es": [
   "Nuevo poder legendario, la «Brújula de las maravillas»: los eventos raros llegan una vez y media más a menudo.",
@@ -33,7 +33,7 @@
   "Nuevo logro, «Prodigio tras prodigio»: vive 10 dobles prodigios; su número aparece al pasar el ratón por los eventos raros en Estadísticas.",
   "Nueva misión: vivir un Doble prodigio (aparece en cuanto hayas vivido uno), con dos cofres de recompensa.",
   "Una reliquia que llega a su último nivel y un hechizo que llega al rango 50 se celebran a lo grande en la franja; cada mejora de reliquia también aparece en el modo mini.",
-  "Una mascota que alcanza el nivel máximo se celebra: estandarte en la franja, momento del modo mini y una pequeña fanfarria."
+  "Mascotas al nivel máximo: cada una da ahora +1 % de experiencia para siempre; el contador «★ N / 30» de la pestaña indica la más cercana y el Diario anuncia cada nueva bonificación."
  ],
  "pt": [
   "Novo poder lendário, a “Bússola das maravilhas”: os eventos raros vêm uma vez e meia mais vezes.",
@@ -45,7 +45,7 @@
   "Nova conquista, “Prodígio sobre prodígio”: viva 10 prodígios duplos; o número deles aparece ao passar o mouse sobre os eventos raros nas Estatísticas.",
   "Nova missão: viver um Prodígio duplo (aparece assim que você tiver vivido um), com dois baús de recompensa.",
   "Uma relíquia que chega ao último nível e um feitiço que chega ao nível 50 são celebrados em grande estilo na barra; cada melhoria de relíquia também aparece no modo mini.",
-  "Um mascote que chega ao nível máximo é celebrado: faixa na barra, momento do modo mini e uma pequena fanfarra."
+  "Mascotes no nível máximo: cada um agora dá +1 % de experiência para sempre; o contador “★ N / 30” da aba indica o mais próximo, e o Diário anuncia cada novo bônus."
  ],
  "de": [
   "Neue legendäre Kraft, der „Kompass der Wunder“: Seltene Ereignisse kommen anderthalbmal so oft.",
@@ -57,7 +57,7 @@
   "Neuer Erfolg, „Wunder über Wunder“: Erlebe 10 doppelte Wunder; ihre Zahl erscheint beim Überfahren der seltenen Ereignisse in den Statistiken.",
   "Neue Quest: ein doppeltes Wunder erleben (sobald du eines erlebt hast), mit zwei Truhen als Belohnung.",
   "Ein Relikt auf seiner letzten Stufe und ein Zauber auf Rang 50 werden auf der Leiste groß gefeiert; jede Relikt-Verstärkung erscheint auch im Mini-Modus.",
-  "Ein Begleiter auf Höchststufe wird gefeiert: Banner auf der Leiste, Moment im Mini-Modus und eine kleine Fanfare."
+  "Begleiter auf Höchststufe: Jeder gibt jetzt dauerhaft +1 % Erfahrung; der Zähler „★ N / 30“ im Reiter zeigt den nächsten, und das Protokoll meldet jeden neuen Bonus."
  ],
  "pl": [
   "Nowa legendarna moc, „Kompas cudów”: rzadkie wydarzenia przychodzą półtora raza częściej.",
@@ -69,7 +69,7 @@
   "Nowe osiągnięcie, „Cud za cudem”: przeżyj 10 podwójnych cudów; ich liczba pojawia się po najechaniu na rzadkie wydarzenia w Statystykach.",
   "Nowe zadanie: przeżyj podwójny cud (pojawia się, gdy przeżyjesz pierwszy), w nagrodę dwie skrzynie.",
   "Relikwia na ostatnim poziomie i zaklęcie na poziomie 50 są hucznie świętowane na pasku; każde wzmocnienie relikwii widać też w trybie mini.",
-  "Pupil, który osiąga maksymalny poziom, jest świętowany: baner na pasku, chwila w trybie mini i mała fanfara."
+  "Pupile na maksymalnym poziomie: każdy daje teraz na zawsze +1 % doświadczenia; licznik „★ N / 30” w zakładce wskazuje najbliższego, a Dziennik ogłasza każdą nową premię."
  ],
  "ru": [
   "Новая легендарная сила, «Компас чудес»: редкие события случаются в полтора раза чаще.",
@@ -81,7 +81,7 @@
   "Новое достижение, «Чудо за чудом»: переживите 10 двойных чудес; их число видно при наведении на редкие события в Статистике.",
   "Новое задание: пережить двойное чудо (появляется после первого), в награду два сундука.",
   "Реликвия на последнем уровне и заклинание на ранге 50 торжественно отмечаются на полосе; каждое усиление реликвии видно и в мини-режиме.",
-  "Питомец, достигший максимального уровня, отмечается: баннер на полосе, момент в мини-режиме и маленькие фанфары."
+  "Питомцы на максимальном уровне: каждый теперь навсегда даёт +1 % опыта; счётчик «★ N / 30» во вкладке показывает ближайшего, а Журнал сообщает о каждом новом бонусе."
  ],
  "zh": [
   "新的传奇能力“奇观罗盘”：稀有事件出现的频率提高到 1.5 倍。",
@@ -93,7 +93,7 @@
   "新成就“奇观连奇观”：经历 10 次双重奇观；在统计中悬停稀有事件即可看到次数。",
   "新任务：经历一次双重奇观（经历过一次后出现），奖励两个宝箱。",
   "遗物达到最后一级、法术达到 50 级时，长条上会隆重庆祝；每次遗物强化也会在迷你模式中显示。",
-  "宠物达到最高等级时会被庆祝：长条上的横幅、迷你模式的提示和一小段号角声。"
+  "达到最高等级的宠物：每只现在永久提供 +1% 经验；标签页中的“★ N / 30”计数会显示最接近的一只，日志也会公布每个新加成。"
  ],
  "ja": [
   "新しい伝説の力「驚異の羅針盤」：レアイベントの発生頻度が1.5倍に。",
@@ -105,7 +105,7 @@
   "新実績「奇跡に次ぐ奇跡」：ダブルの奇跡を10回体験しよう。回数は統計のレアイベントにカーソルを合わせると表示される。",
   "新クエスト：ダブルの奇跡を体験する（一度体験すると出現）、報酬は宝箱2つ。",
   "遺物が最後のレベルに、呪文がランク50に達すると、バーで盛大に祝われる。遺物の強化はミニモードにも表示される。",
-  "ペットが最大レベルに達すると祝福される：バーのバナー、ミニモードの演出、小さなファンファーレ。"
+  "最大レベルのペット：1匹ごとに永久に経験値+1%。タブの「★ N / 30」カウンターが最も近いペットを示し、ログが新しいボーナスを知らせる。"
  ],
  "ko": [
   "새로운 전설 능력 '경이의 나침반': 희귀 이벤트가 1.5배 더 자주 찾아온다.",
@@ -117,6 +117,6 @@
   "새 업적 '기적 위의 기적': 이중 기적을 10번 경험하자. 횟수는 통계에서 희귀 이벤트에 마우스를 올리면 보인다.",
   "새 퀘스트: 이중 기적 경험하기 (한 번 경험하면 등장), 보상은 상자 두 개.",
   "유물이 마지막 레벨에, 주문이 50등급에 도달하면 띠에서 성대하게 축하합니다. 유물 강화는 미니 모드에도 표시됩니다.",
-  "펫이 최대 레벨에 도달하면 축하합니다: 띠의 배너, 미니 모드 연출, 작은 팡파르."
+  "최대 레벨 펫: 이제 펫마다 영구히 경험치 +1%; 탭의 '★ N / 30' 카운터가 가장 가까운 펫을 알려 주고, 기록이 새 보너스를 알립니다."
  ]
 }
