@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4277) Sortie 0.1.20 préparée : scripts/release-wire-0120.py (RELEASE_0120 after 313, package.json 0.1.20, tests de version) et docs/release-0120.json
+  (6 nouveautés reprises des éditions 314-317 : le défi de la semaine et sa suite, déjà traduites). Répétition dans un worktree : branché, npm test 511. À compléter
+  avec les nouveautés du 5 décembre (12 au plus), puis devlog, couverture, accroches.
 - 2026-12-04 (it. 4276) hero-table 20 héros, 12 h, graines 7/3/11, après la sortie et le défi de la semaine : moyenne 66,9 (66,3 le matin), écart 7,0 ;
   gladiateur 71,0 (+4,1), berserker 70,3, chaman 70,0 ; mage, druide, artificier 64,0 (−2,9) : tous dans ±5. Jeu inchangé.
 - 2026-12-04 (it. 4275) CLAUDE.md, pièges : les Statistiques sont pleines au pire cas (it. 4274). Jeu inchangé.
