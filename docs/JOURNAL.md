@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4170) Répétition complète de la sortie 0.1.19 sur l'état de 14 h (worktree, 10 nouveautés reprises) : npm test 506, autotest 353/353, lang-overflow all
+  propre. Prête pour ce soir. Jeu inchangé.
 - 2026-12-04 (it. 4169) Familiers au maximum dans les Statistiques : écarté (panneau au plus juste à l'état maximal ; la bulle de la ligne des expéditions porte déjà le
   prochain succès par line()) ; le compteur « ★ N / 30 » de l'onglet suffit. Jeu inchangé.
 - 2026-12-04 (it. 4168) Avertissements de l'autotest relus : dbus (environnement sans écran), Steam absent (steamclient.so), erreurs SIMULÉES voulues ; le conseil
