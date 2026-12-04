@@ -2852,5 +2852,6 @@ export default {
   3977: "{0}: max rank!",
   3978: "Pets at max level: {0} / {1}",
   3979: "A relic reaching its last level and a spell reaching rank 50 get a big celebration on the strip; every relic upgrade also shows in mini mode.",
-  3980: "Pets: the number of pets at max level is shown at the top of the tab (“★ 17 / 30”)."
+  3980: "Pets: the number of pets at max level is shown at the top of the tab (“★ 17 / 30”).",
+  3981: "Pets at max level"
 };

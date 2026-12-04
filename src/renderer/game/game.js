@@ -1799,6 +1799,8 @@ export class Game {
     // (it. 883) coups critiques : au moins un coup par victoire, aux chances de critique du héros (estimation basse)
     const crits = Math.floor(kills * Math.min(1, Math.max(0, hs.crit) / 100));
     if (crits) { S.stats.crits = (+S.stats.crits || 0) + crits; this.questProgress("crit", crits); }
+    // (it. 4114) familiers arrivés au niveau maximum pendant l'absence (combats et expéditions récupérées) : dans le résumé
+    const petMax0 = new Set(Object.keys(S.pets.owned).filter((id) => S.pets.owned[id] && S.pets.owned[id].lvl >= PET_MAX_LVL));
     this.petGainXp(Math.floor(kills / 2));
     S.xp += xp;
     while (S.xp >= xpNeed(S.lvl)) { S.xp -= xpNeed(S.lvl); S.lvl++; }
@@ -1890,6 +1892,7 @@ export class Game {
     this._offline = false;
     const summary = {
       perfects: Math.max(0, (+S.stats.perfects || 0) - perfects0),
+      petMaxed: Object.keys(S.pets.owned).filter((id) => S.pets.owned[id] && S.pets.owned[id].lvl >= PET_MAX_LVL && !petMax0.has(id)).map((id) => PET_INDEX[id] && PET_INDEX[id].name).filter(Boolean), // (it. 4114)
       beastTiers, // (it. 3509)
       powers: Math.max(0, powersFound(S) - powers0), // (it. 3545)
       seconds: sec, duration: durText(sec), zone: zoneName(S.zone),

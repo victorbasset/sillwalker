@@ -324,6 +324,17 @@ test("champions (it. 2874) : plus coriaces qu'une élite, moins qu'un boss de le
   assert.ok(ch.hp < boss.hp && ch.atk <= boss.atk * 1.01, "pas plus fort que le boss de la zone");
 });
 
+test("absence (it. 4114) : un familier arrivé au niveau maximum pendant l'absence est cité dans le résumé, pas ceux qui l'étaient déjà", () => {
+  const g = new Game(freshState()); g.S.zone = g.S.best = 20; g.S.lvl = 60; g.invalidateStats();
+  g.S.pets.owned = { cat: { lvl: PET_MAX_LVL - 1, xp: 0 }, fox: { lvl: PET_MAX_LVL, xp: 0 } }; g.S.pets.active = "cat";
+  g.petGainXp = function (n) { this.petAddXp(this.S.pets.active, 1e12); };
+  const sum = g.applyOffline(3600);
+  assert.equal(g.S.pets.owned.cat.lvl, PET_MAX_LVL);
+  assert.equal(sum.petMaxed.length, 1, "le chaton seul (le renardeau l'était déjà)");
+  const g2 = new Game(freshState()); g2.S.zone = g2.S.best = 20; g2.S.lvl = 60; g2.invalidateStats();
+  g2.S.pets.owned = { cat: { lvl: 1, xp: 0 } }; g2.S.pets.active = "cat";
+  assert.deepEqual(g2.applyOffline(600).petMaxed, [], "aucun : liste vide");
+});
 test("absence (it. 2886) : les élites vaincues hors ligne rapportent leur or et leur expérience d'élite", () => {
   const run = (n) => {
     const g = new Game(freshState());

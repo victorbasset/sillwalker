@@ -563,6 +563,7 @@ export class Panel {
   showOfflineSummary(sum) {
     $(this.root, "#mt").textContent = tx("Pendant ton absence");
     // Meilleur objet gardé : son nom (couleur de rareté) et, si c'est une amélioration, « Équiper maintenant ».
+    const petMaxN = Array.isArray(sum.petMaxed) ? sum.petMaxed.length : 0; // (it. 4114)
     const bi = sum.bestItemId != null ? this.game.findBagItem(sum.bestItemId) : null;
     const worn = !bi && sum.bestItemId != null ? Object.values(this.game.S.equip).find((e) => e && e.id === sum.bestItemId) : null;
     const best = bi ? `<li><span>${tx("Meilleur butin")}</span><b class="rc${bi.r} wrap">${esc(itemName(bi))}</b></li>${this.game.isUpgrade(bi) ? `<li class="row"><button class="primary" data-action="reveal-equip" data-id="${bi.id}">${tx("Équiper maintenant")}</button></li>` : ""}`
@@ -603,7 +604,10 @@ export class Panel {
         ${sum.herbs ? `<li><span>${tx("Herboriste perpétuel")}</span><b>${txn(sum.herbs, "{n} élixir racheté|{n} élixirs rachetés")}</b></li>` : ""}
         ${sum.traded ? `<li><span>${tx("Marchand attitré")}</span><b>${txn(sum.traded, "{n} objet acheté|{n} objets achetés")}</b></li>` : ""}
         ${sum.transmuted ? `<li><span>${tx("Creuset perpétuel")}</span><b>${txn(sum.transmuted, "{n} objet transmuté|{n} objets transmutés")}</b></li>` : ""}
-        ${sum.petWork ? `<li><span>${tx("Grand intendant")}</span><b>${txn(sum.petWork, "{n} tâche de familier|{n} tâches de familiers")}${sum.petGold ? " · +" + tx("{0} or", { 0: fmt(sum.petGold) }) : ""}</b></li>` : ""}
+        ${/* (it. 4114) familiers au niveau maximum pendant l'absence : « 🐾 N » (noms en bulle), sur la ligne du Grand intendant quand elle existe
+             (une ligne de plus débordait au pire cas en russe : absence-pire=7-9), sinon sur leur propre ligne */ ""}
+        ${sum.petWork ? `<li><span>${tx("Grand intendant")}</span><b>${txn(sum.petWork, "{n} tâche de familier|{n} tâches de familiers")}${sum.petGold ? " · +" + tx("{0} or", { 0: fmt(sum.petGold) }) : ""}${petMaxN ? ` · <span title="${esc(tx("Familiers au niveau maximum") + colon() + sum.petMaxed.join(csep()))}">🐾 ${fmt(petMaxN)}</span>` : ""}</b></li>` : ""}
+        ${!sum.petWork && petMaxN ? `<li><span>${tx("Familiers au niveau maximum")}</span><b title="${esc(sum.petMaxed.join(csep()))}">🐾 ${fmt(petMaxN)}</b></li>` : ""}
       </ul></div><div>
       ${this.todoHtml(8)}
       <p class="note">${sum.capped
