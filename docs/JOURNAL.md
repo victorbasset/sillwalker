@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4177) early-pace après les ajouts du jour : à 60 min niveau 41-43, zone 25, 7 déblocages, 135 objets (avant : 40 / 24 / 6,3 / 120 ; bruit ±3). Jeu inchangé.
 - 2026-12-04 (it. 4176) save-fuzz dev après l'étape « premier champion » (it. 4174) : « ok balayage (1288 corruptions) ». Jeu inchangé.
 - 2026-12-04 (it. 4175) « Quoi de neuf », édition 312 : premier champion au Carnet de route (10 langues, noms du Carnet repris). La 0.1.19 partira avec l'édition 312
   (0.1.20 : after: 312). npm test 507, autotest 353/353.
