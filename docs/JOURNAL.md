@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4144) Pour Victor : fin de matinée (it. 4133-4143) ajoutée à la section 0.1.19. Jeu inchangé.
 - 2026-12-04 (it. 4143) « Quoi de neuf », édition 309 : succès Reliques parfaites ; familiers (victoires restantes, « ★ max », premier au Carnet), 10 langues.
   Accroches du devlog : trois nouveaux succès. La 0.1.19 partira avec l'édition 309 (0.1.20 : after: 309). Autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4142) 95e succès, « Reliques parfaites » : les quatre reliques au niveau 5 (progression [n, 4]), 10 langues, icône (couronne), steam/achievements.md,

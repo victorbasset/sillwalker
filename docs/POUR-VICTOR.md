@@ -23,6 +23,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   familiers au maximum comptés (« ★ N / 30 », le plus proche en bulle) et dans le résumé d'absence ; CHACUN DONNE +1 % D'EXPÉRIENCE POUR TOUJOURS (it. 4128,
   seul changement d'équilibre du jour : +0,8 zone en 12 h, bruit) ; fanions dans le ciel pendant le Cortège. Éditions « Quoi de neuf » 305 à 308.
   Équilibre avant la sortie (it. 4127) : 20 héros, moyenne 66,3 ; samouraï 70,6 sur 7 graines (+4,3, dans la tolérance).
+  Fin de matinée (it. 4133-4143) : « ★ max » doré sur les cartes de familiers, victoires restantes jusqu'au maximum (bulle de la barre d'expérience),
+  premier familier au maximum au Carnet de route, annonce du bonus au Journal ; succès Reliques parfaites ; éditions 309 ; devlog : couverture
+  (« Maxed-out pets »), titre proposé « … a compass of wonders, the Herald and maxed-out pets », accroches à jour (trois nouveaux succès).
 - Sortie préparée : liste de version (10 nouveautés, dont les maximums fêtés : familier, relique, sort ; it. 4112), script de branchement, couverture, titre et accroches ; répétée dans un worktree sur l'état actuel
   (npm test 501, autotest 353/353, lang-overflow propre). Équilibre vérifié (20 héros ; Gardien et berserker ≈ 69 sur 7 graines).
 
