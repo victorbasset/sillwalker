@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4082) Après le Cortège adouci : berserker sur 7 graines 69,7 (Gardien 69,4 à l'it. 4081), dans la tolérance. Répétition complète de la 0.1.19 sur
+  l'état actuel (worktree branché, 9 nouveautés) : npm test 501, autotest 353/353, lang-overflow all « aucun défilement ni mot coupé ». Jeu inchangé.
 - 2026-12-04 (it. 4081) REVUE GÉNÉRALE : 12 h (graine 7) cryomancien 74, berserker 76, Gardien des étoiles 77 (bien au-dessus d'avant le Cortège) ; perf bande 19,6 %, panneau
   18,5 %, mini 5,3 % ; captures sans erreur ; texte russe propre. balance.mjs contre 729382c0 incohérent (69,6 → 65,3, une graine : la quête « combo » et le Cortège
   changent le tirage) ; tableau des 20 héros (7/3/11) : moyenne 67,2 (65,8 à l'it. 4068), Gardien des étoiles +6,1, berserker +5,1. Sur 7 graines, avec / sans
