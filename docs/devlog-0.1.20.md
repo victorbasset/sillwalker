@@ -1,0 +1,27 @@
+# Devlog itch.io : version 0.1.20 (BROUILLON)
+
+Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Reprend les éditions « Quoi de neuf » parues depuis la
+0.1.19 (314 et suivantes), réduites aux nouveautés majeures (NEWS_RELEASES, news.js : RELEASE_0120, after: 313).
+Brouillon commencé dans la nuit du 4 au 5 décembre (it. 4278) ; à compléter avec les éditions du 5 décembre, puis retirer la mention de brouillon du titre
+et relire titre et tags le jour même. Répétition le matin dans un git worktree : liste d'au moins 6 nouveautés.
+
+## Publication sur itch.io
+
+- **Titre :** Sillwalker 0.1.20 – the weekly challenge
+- **Image de couverture :** steam/itch/cover-0.1.20.png (1920 × 1080 ; `ONLY=update-0.1.20 electron scripts/steam-capsules/make.js <dossier>`)
+- **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
+  cozy game, gamedev
+- **Langues du jeu :** English, French, Spanish, Portuguese (Brazil), German, Polish, Russian, Chinese (Simplified),
+  Japanese, Korean
+- **Texte :** steam/itch/devlog-0.1.20.html (`scripts/devlog-html.mjs 0.1.20 steam/itch/intros-0.1.20.json`)
+
+---
+
+## Français
+
+Éditions parues depuis la 0.1.19 (soir du 4 décembre, it. 4226-4267) :
+- 314·0 défi de la semaine (un objectif chaque lundi, suivi dans les Quêtes, coffre doré).
+- 315·0 succès Défi relevé et Un mois de défis (98 succès) ; 315·1 annonce de la mi-chemin.
+- 316·0 deux sortes de plus (pulvériser, pépites) et annonce du lundi ; 316·1 compte à rebours, mode mini, résumé d'absence.
+- 317·0 série de semaines d'affilée (un coffre doré de plus par semaine, trois au plus).
+Hors édition : premier défi au Carnet de route, sons de la mi-chemin et du nouveau défi, objectifs plus bas pour ce qui n'avance qu'en jeu.

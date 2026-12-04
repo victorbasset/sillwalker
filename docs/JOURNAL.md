@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4278) Devlog 0.1.20 en brouillon (docs/devlog-0.1.20.md, BROUILLON seulement dans le titre ; titre « Sillwalker 0.1.20 – the weekly challenge ») et
+  accroches 10 langues (steam/itch/intros-0.1.20.json). Restent couverture, nouveautés du jour. Jeu inchangé.
 - 2026-12-05 (it. 4277) Sortie 0.1.20 préparée : scripts/release-wire-0120.py (RELEASE_0120 after 313, package.json 0.1.20, tests de version) et docs/release-0120.json
   (6 nouveautés reprises des éditions 314-317 : le défi de la semaine et sa suite, déjà traduites). Répétition dans un worktree : branché, npm test 511. À compléter
   avec les nouveautés du 5 décembre (12 au plus), puis devlog, couverture, accroches.
