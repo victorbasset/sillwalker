@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4223) Branche defi-semaine : lang-overflow complet (10 langues, tous les états, défi dans max-save) : aucun défilement ni mot coupé.
+  La branche est prête à fusionner après v0.1.19 (reste une édition « Quoi de neuf » et la capture du panneau). master inchangé.
 - 2026-12-04 (it. 4222) Branche defi-semaine : objectifs recalés sur quatre héros (simulate 24 h : mage, ranger, berserker en plus du guerrier ; champions
   106 à 329 selon le héros) : élites 3000, champions 500, événements 1750, gobelins 500, chatoyants 130, coffres 500 ; compteur du défi = statistiques. master inchangé.
 - 2026-12-04 (it. 4221) REVUE GÉNÉRALE : 12 h (graine 7) moine 66, berserker 74 (une graine, palier de la zone 74 ; ≈ 69 sur 7 graines à l'it. 4127, dans la
