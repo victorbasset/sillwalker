@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4127) Tableau des 20 héros avant la sortie (12 h, graines 7/3/11) : moyenne 66,3, de mage 63,3 à samouraï 73,0 (+6,7). Samouraï sur 7 graines
+  (71/74/74/65/71/71/68) : 70,6, +4,3, dans la tolérance de ±5 (it. 3889) ; l'écart venait des paliers (mur 74). Aucun réglage. Jeu inchangé.
 - 2026-12-04 (it. 4126) lang-overflow all après le compteur des familiers affiché dès le premier familier (it. 4124) : aucun défilement ni mot coupé. Jeu inchangé.
 - 2026-12-04 (it. 4125) CLAUDE.md, pièges connus : résumé d'absence au plus juste en russe, célébrations hors ligne par _offline, compteurs ajoutés en bloc,
   .petbar .note. Reliques : prochain renforcement déjà visible (Carte « ★ n/5 », panneau). Jeu inchangé.
