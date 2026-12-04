@@ -2869,5 +2869,7 @@ export default {
   3994: "Perfect Menagerie (every pet at max level)",
   3995: "New achievement, “Perfect Menagerie”: every pet at max level, the longest road of the collection.",
   3996: "At the top of your game, my friend!",
-  3997: "Nobody has a companion like you."
+  3997: "Nobody has a companion like you.",
+  3998: "It couldn't shine any brighter!",
+  3999: "Now that's a relic at its peak."
 };

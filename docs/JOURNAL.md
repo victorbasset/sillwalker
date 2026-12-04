@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4159) Relique au niveau maximum : le héros la salue après la bannière (« Elle ne pourrait pas briller davantage ! » / « Voilà une relique à son
+  apogée. »), 10 langues. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4158) Familier au niveau maximum : le héros le salue 1,2 s après la bannière (« Au sommet de ton art, mon ami ! » / « Personne n’a un compagnon
   pareil. », réplique ordinaire), 10 langues. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4157) Rythme de rendu des Familiers : comptes à rebours sans reconstruction (tick), reconstruction seulement quand l'état change (dirty, ≈ à chaque

@@ -2869,5 +2869,7 @@ export default {
   3994: "Coleção perfeita (todos os mascotes no nível máximo)",
   3995: "Nova conquista, “Coleção perfeita”: todos os mascotes no nível máximo, o caminho mais longo da coleção.",
   3996: "No auge da sua arte, meu amigo!",
-  3997: "Ninguém tem um companheiro assim."
+  3997: "Ninguém tem um companheiro assim.",
+  3998: "Ela não poderia brilhar mais!",
+  3999: "Eis uma relíquia no seu auge."
 };

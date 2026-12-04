@@ -2869,5 +2869,7 @@ export default {
   3994: "Perfekte Menagerie (alle Begleiter auf Höchststufe)",
   3995: "Neuer Erfolg, „Perfekte Menagerie“: alle Begleiter auf Höchststufe, der längste Weg der Sammlung.",
   3996: "Auf dem Gipfel deines Könnens, mein Freund!",
-  3997: "So einen Gefährten hat sonst niemand."
+  3997: "So einen Gefährten hat sonst niemand.",
+  3998: "Heller kann es nicht mehr strahlen!",
+  3999: "Ein Relikt auf seinem Höhepunkt."
 };

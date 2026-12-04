@@ -2869,5 +2869,7 @@ export default {
   3994: "Doskonała menażeria (wszystkie pupile na maksymalnym poziomie)",
   3995: "Nowe osiągnięcie, „Doskonała menażeria”: wszystkie pupile na maksymalnym poziomie, najdłuższa droga kolekcji.",
   3996: "Na szczycie formy, przyjacielu!",
-  3997: "Nikt nie ma takiego towarzysza."
+  3997: "Nikt nie ma takiego towarzysza.",
+  3998: "Jaśniej już nie zabłyśnie!",
+  3999: "Oto relikwia u szczytu mocy."
 };

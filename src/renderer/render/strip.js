@@ -65,6 +65,7 @@ const SPEECH = {
   critChainEnd: [tx("Belle série ! On remet ça."), tx("La chance tourne… pour l’instant.")], // (it. 3922) longue série brisée (20 ou plus)
   achievement: [tx("Encore un trophée !"), tx("Celui-là, il va dans ma collection.")], // (it. 3995) succès obtenu
   petMax: [tx("Au sommet de ton art, mon ami !"), tx("Personne n’a un compagnon pareil.")], // (it. 4158) familier au niveau maximum
+  relicMax: [tx("Elle ne pourrait pas briller davantage !"), tx("Voilà une relique à son apogée.")], // (it. 4159) relique au niveau maximum
   recordPrize: [tx("Un coffre pour la peine ? Je prends !"), tx("Dix zones de plus, un coffre de plus !")],
   // (it. 1277) un champion vaincu (environ un monstre sur 200) : un moment rare, il le dit
   champion: [tx("Un champion de moins !"), tx("À genoux, champion !")],
@@ -480,6 +481,7 @@ export class StripRenderer {
       const max = lv >= RELIC_MAX_LV;
       this.juice.banner(`✦ ${max ? tx("{0} : niveau maximum !", { 0: tx(RELICS[id].name) }) : tx("{0} : niveau {1} !", { 0: tx(RELICS[id].name), 1: lv })}`, "#ffd34d", this.heroX + 80, true);
       if (max && this.juice.full) this.juice.sparkles(this.heroX + 14, this.ground - 34, "#ffd34d", 18);
+      if (max) setTimeout(() => this.say(SPEECH.relicMax), 1200); // (it. 4159) réplique ordinaire, après la bannière
     });
     g.on("telegraph", () => this.float(this.monX() + 20, 6, "!", "#ffe27a", true));
     g.on("smash", ({ dmg }) => { this.shake(0.3); this.flash = 0.25; this.float(this.heroX + 16, 36, "-" + fmt(Math.round(dmg)) + fsp() + "!", "#ff4a4a", true); });

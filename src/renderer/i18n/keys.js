@@ -3999,5 +3999,7 @@ export const KEYS = [
   "Ménagerie parfaite (tous les familiers au niveau maximum)",
   "Nouveau succès, « Ménagerie parfaite » : tous les familiers au niveau maximum, le plus long chemin de la collection.",
   "Au sommet de ton art, mon ami !",
-  "Personne n’a un compagnon pareil."
+  "Personne n’a un compagnon pareil.",
+  "Elle ne pourrait pas briller davantage !",
+  "Voilà une relique à son apogée."
 ];

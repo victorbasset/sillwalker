@@ -2869,5 +2869,7 @@ export default {
   3994: "Colección perfecta (todas las mascotas al nivel máximo)",
   3995: "Nuevo logro, «Colección perfecta»: todas las mascotas al nivel máximo, el camino más largo de la colección.",
   3996: "¡En la cima de tu arte, amigo!",
-  3997: "Nadie tiene un compañero como tú."
+  3997: "Nadie tiene un compañero como tú.",
+  3998: "¡No podría brillar más!",
+  3999: "Esto sí es una reliquia en su apogeo."
 };
