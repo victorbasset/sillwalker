@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4213) Vitrine des trophées (idée 0.1.20) : records déjà affichés en lignes dans Statistiques ; la vitrine n'apporterait que la forme et la date.
+  Priorité notée au défi de la semaine. Jeu inchangé.
 - 2026-12-04 (it. 4212) Défi de la semaine (idée pour la 0.1.20) : plan noté (clé de semaine, tirage façon dayModFor, S.weekly tolérant, compteurs
   questProgress, contrôles à faire). Jeu inchangé.
 - 2026-12-04 (it. 4211) REVUE GÉNÉRALE : 12 h (graine 7) samouraï 66, prêtresse 62 (le mur de la zone 62, connu : it. 3646/3744), cryomancien 66 ; perf bande 20,1 %,
@@ -12256,7 +12258,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
   remise à zéro) ; compteurs via questProgress déjà appelé partout (élites, Double prodiges, champions, coffres) ; objectif ≈ 2-3 jours de jeu
   (quest-pace pour chiffrer) ; coffre doré à la fin ; max-save au pire cas, lang-overflow, save-fuzz (nouvelle donnée). 2) VITRINE DES TROPHÉES (collection qui se remplit) : dans Statistiques, une étagère des
   plus beaux exploits datés (premier légendaire, plus grosse série de critiques, plus long combat de boss, plus gros coup) ; une case vide grisée dit
-  ce qui manque. Données déjà là en partie (S.journey, S.stats). 3) ÉCARTÉ (it. 4210 : existe déjà, game.js noteHit « hitRecord » it. 3409 et « overkillRecord » it. 3657 ; records gardés aussi : bestSurge,
+  ce qui manque. Données déjà là en partie (S.journey, S.stats).
+  (it. 4213) Relevé : les records sont DÉJÀ affichés, en lignes de texte dans Statistiques (stats.js 134-167 : maxHit, bestStreak, bestOverkill, bestSurge,
+  biggestBoss, critChain, bestSpell). La vitrine n'apporterait donc pas de donnée nouvelle : sa valeur serait la FORME (cases illustrées, date de l'exploit,
+  case grisée « à battre ») et la date, qui n'est pas gardée (ajouter S.trophyAt = { clé: horodatage } au moment du record). À peser contre le défi
+  de la semaine (1), qui apporte un vrai objectif nouveau : commencer par le 1. 3) ÉCARTÉ (it. 4210 : existe déjà, game.js noteHit « hitRecord » it. 3409 et « overkillRecord » it. 3657 ; records gardés aussi : bestSurge,
   biggestBoss, bestStreak, bestSpell, utiles pour la vitrine du 2)) RECORD PERSONNEL BATTU EN DIRECT (chiffre qui grimpe) : « Nouveau record : plus gros
   coup ! » quand un coup dépasse le précédent (bannière discrète, une fois par minute au plus). Ne pas en faire un 2e succès « à portée ».
 - FAIT (it. 4060 : reclampFloats aussi quand la pastille de gauche s'élargit ; 6 mesures sur 6 à 0) P3 (it. 4039 : remesuré après la marge du nom du boss, 5 mesures : 4 à 0, 1 avec un petit nombre « 4,22 Md » à y 22, soit 3-4 px sur la rangée ; une sonde
