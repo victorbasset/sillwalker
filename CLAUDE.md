@@ -462,6 +462,11 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
 - Collections dans les scripts de test (it. 4021) : POWERS, PETS, ACHIEVEMENTS, CODEX_ENTRIES… sont des TABLEAUX, `Object.keys` y donne des indices
   (« 0 », « 1 »…) : max-save ne marquait aucun pouvoir découvert, la grille des pouvoirs du Bestiaire n'a jamais été mesurée pleine. MONSTERS, ELITE_AFFIXES,
   CLASSES, EVENTS sont des objets. Toujours `.map((p) => p.id)` pour un tableau.
+- Nom d'élite (it. 4069) : le gabarit « Champion {0} » (strip.js, nom mis en minuscules) attend un ADJECTIF (de « {0}er Champion » → « Schneller Champion ») ;
+  une élite au nom de NOM (Héraut) a sa propre clé (« Champion héraut » → « Herold-Champion »), sinon « Herolder Champion ».
+- Événements rares (it. 4020-4073) : statistique `events` (Grillon, Boussole des merveilles, Fanfare des merveilles), événement garanti après EVENT_PITY.gap s
+  sans événement (R.evLast, game.eventPityIn pour l'échéance), Double / Triple prodige quand ils se chevauchent (EVENT_COMBO, S.stats.eventCombos, quête « combo »),
+  Héraut (élite) qui porte un événement tiré à sa place dans la file (heraldEvent). Fréquence mesurée par scripts/ev-overlap.mjs.
 - Quête dont le texte varie beaucoup (objectif selon un taux, it. 3823) : la mettre au pire cas dans max-save.mjs (it. 3868 : quatre récompenses au
   plus, vérifié sur 20 000 tirages, it. 3869), sinon lang-overflow ne la voit jamais (aucune sauvegarde de test ne l'a).
 - Panneau, clics (it. 1082) : `panel.onClick` traite d'abord tout élément `[data-tab]` comme un lien vers un onglet ; ne jamais mettre `data-tab` sur un bouton d'action (le PNJ ne parlait plus : `data-npc`).

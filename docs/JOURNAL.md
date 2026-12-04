@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4077) CLAUDE.md : piège du gabarit « Champion {0} » (adjectif attendu, it. 4069) et repères des mécanismes d'événements rares (it. 4020-4073). Jeu inchangé.
 - 2026-12-04 (it. 4076) Répétition de la sortie 0.1.19 : autotest complet sur le worktree branché, 353/353. Avec l'it. 4075 (lang-overflow), la répétition est faite ;
   à refaire seulement si la liste de version change encore. Jeu inchangé.
 - 2026-12-04 (it. 4075) Répétition de la sortie 0.1.19 avancée : worktree branché (8 reprises, tests de version 0.1.19), lang-overflow all (fenêtre de version à 8 lignes
