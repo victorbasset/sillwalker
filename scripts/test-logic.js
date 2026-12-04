@@ -6556,6 +6556,8 @@ test("défi de la semaine (it. 4215) : questProgress le fait avancer, coffre dor
   g.questProgress(def.kind, 3); g.questProgress(def.kind, 3);
   assert.equal(done.length, 1); assert.equal(g.S.weekly.done, true);
   assert.ok((+g.S.stats.chests || 0) > chests0, "coffre ouvert");
+  // (it. 4234) à mi-chemin : une fois, avant la fin (le premier appel a franchi la moitié)
+  assert.equal(g.S.log.filter((l) => String(l.t ?? l.text ?? l) === tT("Défi de la semaine : à mi-chemin !")).length, 1, "mi-chemin noté une fois");
   // (it. 4232) succès Défi relevé et Un mois de défis
   assert.equal(+g.S.stats.weeklies, 1); assert.ok(reachedAchievements(g.S).includes("WEEKLY_1")); assert.ok(!reachedAchievements(g.S).includes("WEEKLY_4"));
   assert.deepEqual(ACH_PROGRESS.WEEKLY_4(g.S), [1, 4]); g.S.stats.weeklies = 4; assert.ok(reachedAchievements(g.S).includes("WEEKLY_4"));

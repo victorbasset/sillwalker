@@ -2889,5 +2889,6 @@ export default {
   4014: "Open {0} chests",
   4015: "Weekly challenge: every Monday, one goal for the whole week (elites, champions, goblins, chests…), tracked in Quests; complete it for a golden chest.",
   4016: "Challenge Accepted (one weekly challenge completed)",
-  4017: "A Month of Challenges (4 weekly challenges completed)"
+  4017: "A Month of Challenges (4 weekly challenges completed)",
+  4018: "Weekly challenge: halfway there!"
 };

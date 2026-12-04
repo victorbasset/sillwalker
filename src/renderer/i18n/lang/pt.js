@@ -2889,5 +2889,6 @@ export default {
   4014: "Abrir {0} baús",
   4015: "Desafio semanal: toda segunda-feira, um objetivo para a semana inteira (elites, campeões, goblins, baús…), acompanhado em Missões; concluído, dá um baú dourado.",
   4016: "Desafio vencido (um desafio semanal concluído)",
-  4017: "Um mês de desafios (4 desafios semanais concluídos)"
+  4017: "Um mês de desafios (4 desafios semanais concluídos)",
+  4018: "Desafio semanal: na metade do caminho!"
 };

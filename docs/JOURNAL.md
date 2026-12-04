@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4234) Défi de la semaine à mi-chemin : bannière dorée (bande), moment (mode mini) et ligne de Journal, une fois par semaine, sans fête pendant
+  l'absence ; 10 langues, LOG_KEYS ; test (une seule ligne). npm test 511, autotest 353/353.
 - 2026-12-04 (it. 4233) save-fuzz après weekly et stats.weeklies : dev ok (1 288 corruptions), semaine ok (1 295). Jeu inchangé.
 - 2026-12-04 (it. 4232) 97e et 98e succès : « Défi relevé » (un défi de la semaine) et « Un mois de défis » (4, progression [n, 4]) ; S.stats.weeklies, 10 langues,
   icônes (contrat), Steam, checklist (deux nombres à 98 : le test les relit), README, Pour Victor ; test. npm test 511, lang-overflow all propre, autotest 353/353.

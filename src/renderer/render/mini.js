@@ -100,6 +100,7 @@ export class MiniRenderer {
     game.on("kill", ({ mon, smash, over }) => { if (mon && mon.affix === "fugitive") this.showMoment("🎯 " + tx("Attrapé !")); else if (smash === 2) this.showMoment("💥 " + tx("Anéanti !") + " ×" + fmt(Math.round(over || 0))); });
     game.on("fleeSoon", () => this.showMoment("💨 " + tx("Il va filer !"))); // (it. 3607) Fugitif : 5 s avant sa fuite
     game.on("petMax", ({ pet }) => this.showMoment("🐾 " + tx("{0} atteint le niveau maximum !", { 0: pet.name }))); // (it. 4105)
+    game.on("weeklyHalf", () => this.showMoment(tx("Défi de la semaine : à mi-chemin !"))); // (it. 4234)
     game.on("weeklyDone", () => this.showMoment("🗓 " + tx("Défi de la semaine accompli ! Coffre doré."))); // (it. 4220)
     game.on("forgeMax", ({ name }) => this.showMoment("🔨 " + tx("Forge au maximum : {0} +10 !", { 0: name }))); // (it. 3580)
     // (it. 3568) record de déferlement battu : aussi en mode mini

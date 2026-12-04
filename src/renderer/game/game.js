@@ -3136,7 +3136,13 @@ export class Game {
 
   questProgress(kind, n, type) {
     // (it. 4215) défi de la semaine : mêmes sortes de progression que les quêtes
-    if (weeklyProgress(this.S, localDayOf(Date.now()), kind, n)) this.weeklyDone();
+    const wd = localDayOf(Date.now()), wDef = weeklyFor(wd), w0 = wDef && wDef.kind === kind ? +(this.S.weekly?.n) || 0 : -1;
+    if (weeklyProgress(this.S, wd, kind, n)) this.weeklyDone();
+    // (it. 4234) à mi-chemin : un petit signe d'anticipation (une fois par semaine ; pas pendant l'absence)
+    else if (w0 >= 0 && w0 < wDef.goal / 2 && (+this.S.weekly?.n || 0) >= wDef.goal / 2) {
+      this.log(tx("Défi de la semaine : à mi-chemin !"));
+      if (!this._offline) this.emit("weeklyHalf", { id: wDef.id });
+    }
     for (const q of this.S.quests.slots) {
       if (q.kind !== kind || questDone(q)) continue;
       if ((kind === "hunt" || kind === "prey") && q.type !== type) continue;
