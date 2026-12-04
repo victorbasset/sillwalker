@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4252) --crawl après le défi de la semaine (partie d'une semaine) : fr 930 clics, de 933 clics, aucune erreur. Jeu inchangé.
 - 2026-12-04 (it. 4251) REVUE GÉNÉRALE : 12 h (graine 7) guerrier 65, mage 65, lame dansante 66 ; perf bande 19,6 %, panneau 19,1 %, mini 5,3 %, icône 0,7 % ;
   captures sans erreur ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4250) Défi de la semaine accompli : « Nouveau défi dans 50 h 35 min » à la place du nom (weeklyNextIn, prochain lundi minuit local ; testé
