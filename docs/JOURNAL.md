@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4284) balance.mjs 12 h, Clé du trésorier contre 93e3bc71 (juste avant) : 65,9 contre 66,2 (−0,3 : bruit, ±1,5). Jeu inchangé.
 - 2026-12-05 (it. 4283) Autotest après la Clé du trésorier : 353/353. Édition « Quoi de neuf » gardée pour une série (3-5 nouveautés). Jeu inchangé.
 - 2026-12-05 (it. 4282) 37e pouvoir légendaire, « Clé du trésorier » (p_keys) : coffres au trésor +30 % (statistique chests, celle de la Pie) et or +10 % ; 10 langues
   (aucune collision), test, README. npm test 512, lang-overflow toutes langues propre (grille des pouvoirs du Bestiaire au maximum). Une autre sorte de nouveauté
