@@ -2856,5 +2856,6 @@ export default {
   3981: "Mascotas al nivel máximo",
   3982: "Domador consumado (10 mascotas al nivel máximo)",
   3983: "Nuevo logro, «Domador consumado»: 10 mascotas al nivel máximo.",
-  3984: "Al volver de una ausencia, el resumen cuenta las mascotas que llegaron al nivel máximo, y un hito de victorias superado durante la ausencia se anota en el Cuaderno de ruta."
+  3984: "Al volver de una ausencia, el resumen cuenta las mascotas que llegaron al nivel máximo, y un hito de victorias superado durante la ausencia se anota en el Cuaderno de ruta.",
+  3985: "El más cercano: {0} (nv. {1})"
 };

@@ -45,6 +45,10 @@ export class PetsTab {
     this.readyN = this.game.expeditionsReady().length; this.eggsN = this.game.S.pets.eggs;
     const S = this.game.S, P = S.pets, owned = Object.keys(P.owned).length, idle = this.game.idlePets().length;
     const maxN = Object.values(P.owned).filter((o) => o && o.lvl >= PET_MAX_LVL).length;
+    // (it. 4124) le plus proche du maximum (niveau, puis expérience) : un but en vue dans la bulle du compteur
+    let near = null;
+    for (const p of PETS) { const o = P.owned[p.id]; if (!o || !(o.lvl < PET_MAX_LVL)) continue; const k = o.lvl + Math.min(0.99, (+o.xp || 0) / Math.max(1, petXpNeed(o.lvl))); if (!near || k > near.k) near = { p, o, k }; }
+    const maxTip = tx("Familiers au niveau maximum : {0} / {1}", { 0: maxN, 1: PETS.length }) + (near ? " · " + tx("Le plus proche : {0} (niv. {1})", { 0: near.p.name, 1: near.o.lvl }) : "");
     const cards = [...PETS].sort((a, b) => (P.owned[b.id] ? 1 : 0) - (P.owned[a.id] ? 1 : 0)).map((p) => { // trouvés d’abord
       const own = P.owned[p.id], active = P.active === p.id;
       if (!own) {
@@ -82,7 +86,7 @@ export class PetsTab {
         ${owned < PETS.length ? subtabsHTML([["found", tx("Trouvés"), owned], ["unknown", tx("À découvrir"), PETS.length - owned]], this.sec, "p-sec") : ""}
         <div>${owned < PETS.length ? "" : `<b>${owned} / ${PETS.length}</b> ${tx("familiers trouvés ·")} `}${txn(P.eggs, "{n} œuf en attente|{n} œufs en attente", { n: `<b>${P.eggs}</b>` })}</div>
         <span class="note help" title="${esc(tx("Le familier actif suit ton héros et gagne de l’expérience à chaque victoire. Les autres peuvent partir en expédition (même jeu fermé) et rapporter or, expérience, œufs et objets."))}">ⓘ</span>
-        ${/* (it. 4109) collection : familiers au niveau maximum (fêtés depuis l'it. 4105) */ ""}${maxN ? `<span class="petmax" title="${esc(tx("Familiers au niveau maximum : {0} / {1}", { 0: maxN, 1: PETS.length }))}">★ ${maxN} / ${PETS.length}</span>` : ""}
+        ${/* (it. 4109) collection : familiers au niveau maximum (fêtés depuis l'it. 4105) */ ""}${owned ? `<span class="petmax" title="${esc(maxTip)}">★ ${maxN} / ${PETS.length}</span>` : ""}
         ${P.eggs > 0 && (hasUnlock(S, "petBulk") || P.eggs <= 1) ? `<button data-action="${hasUnlock(S, "petBulk") ? "p-hatchall" : "p-hatch"}" class="primary"${P.eggs ? "" : " disabled"}>${P.eggs > 1 ? `${tx("Faire éclore les {0} œufs", { 0: P.eggs })}` : tx("Faire éclore l’œuf")}</button>` : P.eggs > 1 ? `<button data-action="p-hatch" class="primary">${tx("Faire éclore l’œuf")}</button>` : ""}
         ${lockLink(S, "expeditions") || lockLink(S, "petBulk")}
         ${idle && hasUnlock(S, "petBulk") ? `<span class="sendall">${txn(idle, "Envoyer le familier libre : {1}|Envoyer les {n} familiers libres : {1}", { 1: Object.entries(EXPEDITIONS).map(([k, ex]) => `<button data-action="p-expall" data-kind="${k}" class="quiet">${esc(ex.name)} · ${dur(expeditionMin(this.game.S, ex))}</button>`).join("") })}</span>` : ""}

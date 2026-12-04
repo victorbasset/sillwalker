@@ -2856,5 +2856,6 @@ export default {
   3981: "Pupile na maks. poziomie",
   3982: "Mistrz tresury (10 pupili na maksymalnym poziomie)",
   3983: "Nowe osiągnięcie, „Mistrz tresury”: 10 pupili na maksymalnym poziomie.",
-  3984: "Po powrocie podsumowanie liczy pupile, które osiągnęły maksymalny poziom, a próg zwycięstw przekroczony podczas nieobecności trafia do Dziennika podróży."
+  3984: "Po powrocie podsumowanie liczy pupile, które osiągnęły maksymalny poziom, a próg zwycięstw przekroczony podczas nieobecności trafia do Dziennika podróży.",
+  3985: "Najbliżej: {0} (poz. {1})"
 };

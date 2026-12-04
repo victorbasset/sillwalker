@@ -3986,5 +3986,6 @@ export const KEYS = [
   "Familiers au niveau maximum",
   "Dresseur accompli (10 familiers au niveau maximum)",
   "Nouveau succès, « Dresseur accompli » : 10 familiers au niveau maximum.",
-  "Au retour d’une absence, le résumé compte les familiers arrivés au niveau maximum, et un palier de victoires franchi pendant l’absence est noté au Carnet de route."
+  "Au retour d’une absence, le résumé compte les familiers arrivés au niveau maximum, et un palier de victoires franchi pendant l’absence est noté au Carnet de route.",
+  "Le plus proche : {0} (niv. {1})"
 ];
