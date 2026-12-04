@@ -26,7 +26,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   Équilibre avant la sortie (it. 4127) : 20 héros, moyenne 66,3 ; samouraï 70,6 sur 7 graines (+4,3, dans la tolérance).
   Fin de matinée (it. 4133-4143) : « ★ max » doré sur les cartes de familiers, victoires restantes jusqu'au maximum (bulle de la barre d'expérience),
   premier familier au maximum au Carnet de route, annonce du bonus au Journal ; succès Reliques parfaites ; éditions 309 ; devlog : couverture
-  (« Maxed-out pets »), titre proposé « … a compass of wonders, the Herald and maxed-out pets », accroches à jour (trois nouveaux succès).
+  (« Maxed-out pets »), titre proposé « … a compass of wonders, the Herald and maxed-out pets », accroches à jour (quatre nouveaux succès).
+  Début d'après-midi (it. 4145-4162) : succès Ménagerie parfaite (96 succès) ; le héros salue familier, relique et sort au maximum ; éditions 310-311 ;
+  contrôles avant la sortie (fuzz 1200 parties, stall-check 120, save-fuzz, quest-pace, first-minutes, mémoire et CPU de l'onglet Familiers : ≈ +0,3 point panneau ouvert).
 - Sortie préparée : liste de version (10 nouveautés, dont les maximums fêtés : familier, relique, sort ; it. 4112), script de branchement, couverture, titre et accroches ; répétée dans un worktree sur l'état actuel
   (npm test 501, autotest 353/353, lang-overflow propre). Équilibre vérifié (20 héros ; Gardien et berserker ≈ 69 sur 7 graines).
 

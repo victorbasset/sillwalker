@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4164) Pour Victor : début d'après-midi (it. 4145-4162) ajouté à la section 0.1.19. Jeu inchangé.
 - 2026-12-04 (it. 4163) Répliques du jour (it. 4158-4160) : bulle sur une ligne (.speech nowrap, 12 px), la plus longue (allemand, ≈ 44 caractères, ≈ 270 px) dans la
   longueur des répliques existantes ; capture forcée sans effet (délai de 45 s entre répliques ordinaires). Rien à corriger. Jeu inchangé.
 - 2026-12-04 (it. 4162) « Quoi de neuf », édition 311 : le héros salue familier, relique et sort au maximum (10 langues). La 0.1.19 partira avec l'édition 311
