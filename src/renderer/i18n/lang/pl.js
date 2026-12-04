@@ -2854,5 +2854,7 @@ export default {
   3979: "Relikwia na ostatnim poziomie i zaklęcie na poziomie 50 są hucznie świętowane na pasku; każde wzmocnienie relikwii widać też w trybie mini.",
   3980: "Pupile: liczba pupili na maksymalnym poziomie jest widoczna na górze zakładki („★ 17 / 30”).",
   3981: "Pupile na maks. poziomie",
-  3982: "Mistrz tresury (10 pupili na maksymalnym poziomie)"
+  3982: "Mistrz tresury (10 pupili na maksymalnym poziomie)",
+  3983: "Nowe osiągnięcie, „Mistrz tresury”: 10 pupili na maksymalnym poziomie.",
+  3984: "Po powrocie podsumowanie liczy pupile, które osiągnęły maksymalny poziom, a próg zwycięstw przekroczony podczas nieobecności trafia do Dziennika podróży."
 };

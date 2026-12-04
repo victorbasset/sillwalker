@@ -2854,5 +2854,7 @@ export default {
   3979: "Uma relíquia que chega ao último nível e um feitiço que chega ao nível 50 são celebrados em grande estilo na barra; cada melhoria de relíquia também aparece no modo mini.",
   3980: "Mascotes: o número de mascotes no nível máximo aparece no topo da aba (“★ 17 / 30”).",
   3981: "Mascotes no nível máximo",
-  3982: "Domador experiente (10 mascotes no nível máximo)"
+  3982: "Domador experiente (10 mascotes no nível máximo)",
+  3983: "Nova conquista, “Domador experiente”: 10 mascotes no nível máximo.",
+  3984: "Ao voltar de uma ausência, o resumo conta os mascotes que chegaram ao nível máximo, e um marco de vitórias alcançado durante a ausência é anotado no Diário de bordo."
 };

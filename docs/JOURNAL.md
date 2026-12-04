@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4119) « Quoi de neuf », édition 307 : succès Dresseur accompli, familiers au maximum dans le résumé d'absence et paliers de victoires notés hors ligne
+  (10 langues, noms cités tels que traduits). La 0.1.19 partira avec l'édition 307 (la 0.1.20 prendra after: 307). Autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4118) 94e succès, « Dresseur accompli » : 10 familiers au niveau maximum (progression [n, 10] : annoncé à portée), 10 langues, icône (chenil),
   steam/achievements.md, checklist, README, Pour Victor (à créer dans Steamworks). Test (valeurs abîmées). npm test 505, autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4117) Carnet de route : un palier de victoires franchi pendant l'absence est noté (en jeu, il l'est à la victoire exacte, que l'ajout en bloc
