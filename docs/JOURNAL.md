@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4203) Répétition du texte du devlog dans un git worktree : devlog-html.mjs écrit 10 nouveautés × 10 langues (100 lignes, 24,6 ko), sans
+  « undefined » ni gabarit {0} restant. Jeu inchangé.
 - 2026-12-04 (it. 4202) Devlog 0.1.19 relu avant la sortie : la ligne « Titre » portait encore « (proposition revue…, à relire le soir) », qui serait partie avec
   le titre (le garde-fou de 100 caractères aurait arrêté itch-push.sh ce soir). Remarque déplacée dans l'introduction ; titre lu par le script : 71 caractères.
   Accroches : « quatre nouveaux succès » juste (92 → 96). Jeu inchangé.
