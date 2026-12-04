@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4154) Brouillon du devlog 0.1.19 : éditions 305-310 de la journée recensées. Jeu inchangé.
 - 2026-12-04 (it. 4153) Quête de zone (record + 2 ou 3) restée 154 min dans quest-pace : plateau après ascension, pas impossible (changeable d'un clic) ; rien à corriger.
   first-minutes : premières récompenses 53-79 s, zone 10-11 et niveau 17-18 à 15 min, comme avant. Jeu inchangé.
 - 2026-12-04 (it. 4152) quest-pace avant la sortie (6 h, départ 6 h + ascension, graines 1-3) : 17 sortes tirées ; non finies seulement expédition et forge (le joueur

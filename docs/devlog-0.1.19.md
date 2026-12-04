@@ -28,3 +28,7 @@ et relire titre et tags le jour même (it. 3649). Répétition le matin dans un 
   redescendent quand la pastille s'élargit (it. 4060).
 - 303·0 quête « Vivre N Double prodiges » (31e sorte) ; 303·1 Triple prodige. Hors édition : astuce de l'événement garanti, étiquette du champion Héraut.
 - 304·0 événement rare Cortège des hérauts (25e) ; hors édition : Bestiaire > Événements rares en rangée latérale sur écran de portable.
+- Journée du 4 décembre (it. 4092-4147) : 305·0 paliers de victoires du Carnet de route ; 305·1 familier au maximum fêté ; 306·0 relique et sort au maximum fêtés ;
+  306·1 compteur « ★ N / 30 » ; 307·0 succès Dresseur accompli ; 307·1 familiers au maximum dans le résumé d'absence, paliers notés hors ligne ; 308·0 +1 % d'expérience
+  par familier au maximum (dans la liste de version) ; 309·0 succès Reliques parfaites ; 309·1 victoires restantes, « ★ max », premier familier au Carnet ;
+  310·0 succès Ménagerie parfaite. Hors édition : fanions du Cortège (it. 4092).
