@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4149) mem-watch Familiers ouvert, commit d'avant la journée (it. 4091, worktree) : 680-689 Mo, contre 659-667 Mo aujourd'hui (it. 4148) : le niveau
+  vient de l'onglet (30 cartes illustrées), pas des ajouts du jour. Repère pour cet onglet : ≈ 660-690 Mo. Jeu inchangé.
 - 2026-12-04 (it. 4148) mem-watch 10 min panneau ouvert sur les Familiers (compteur, le plus proche, victoires restantes recalculés à chaque rendu) : réel 659-667 Mo de 360
   à 570 s, PLAT (pas de fuite) ; niveau au-dessus du repère 580-610 de l'onglet par défaut (30 cartes illustrées ; mesure connue bimodale). Jeu inchangé.
 - 2026-12-04 (it. 4147) « Quoi de neuf », édition 310 : succès Ménagerie parfaite (10 langues). La 0.1.19 partira avec l'édition 310 (0.1.20 : after: 310).
