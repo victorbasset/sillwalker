@@ -1,6 +1,6 @@
 # Succès Steam : noms dans les 10 langues
 
-Généré par `scripts/steam-achievements.mjs` (95 succès). À recopier dans Steamworks → Stats & Achievements.
+Généré par `scripts/steam-achievements.mjs` (96 succès). À recopier dans Steamworks → Stats & Achievements.
 
 | Identifiant | fr | en | es | pt | de | pl | ru | zh | ja | ko |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Généré par `scripts/steam-achievements.mjs` (95 succès). À recopier dans St
 | `PET_FIRST` | Premier familier | First pet | Primera mascota | Primeiro mascote | Erster Begleiter | Pierwszy pupil | Первый питомец | 第一只宠物 | 初めてのペット | 첫 펫 |
 | `PETS_ALL` | Ménagerie complète | Complete Menagerie | Colección de mascotas completa | Coleção de mascotes completa | Vollständige Menagerie | Pełna menażeria | Полный зверинец | 完整动物园 | 動物園コンプリート | 동물원 완성 |
 | `PETS_MAX_10` | Dresseur accompli (10 familiers au niveau maximum) | Master Tamer (10 pets at max level) | Domador consumado (10 mascotas al nivel máximo) | Domador experiente (10 mascotes no nível máximo) | Meisterzähmer (10 Begleiter auf Höchststufe) | Mistrz tresury (10 pupili na maksymalnym poziomie) | Опытный дрессировщик (10 питомцев на макс. уровне) | 驯兽大师（10 只宠物达到最高等级） | 熟練の調教師（最大レベルのペット10匹） | 숙련된 조련사 (최대 레벨 펫 10마리) |
+| `PETS_MAX_ALL` | Ménagerie parfaite (tous les familiers au niveau maximum) | Perfect Menagerie (every pet at max level) | Colección perfecta (todas las mascotas al nivel máximo) | Coleção perfeita (todos os mascotes no nível máximo) | Perfekte Menagerie (alle Begleiter auf Höchststufe) | Doskonała menażeria (wszystkie pupile na maksymalnym poziomie) | Идеальный зверинец (все питомцы на макс. уровне) | 完美动物园（所有宠物达到最高等级） | 完璧な動物園（すべてのペットが最大レベル） | 완벽한 동물원 (모든 펫 최대 레벨) |
 | `QUESTS_25` | 25 quêtes accomplies | 25 quests completed | 25 misiones completadas | 25 missões concluídas | 25 Quests abgeschlossen | 25 ukończonych zadań | 25 выполненных заданий | 完成 25 个任务 | クエスト 25 個達成 | 퀘스트 25개 완료 |
 | `GOBLIN` | Attrape-gobelin | Goblin Catcher | Cazagoblins | Caçador de goblins | Koboldfänger | Łowca goblinów | Охотник на гоблинов | 哥布林猎人 | ゴブリンハンター | 고블린 사냥꾼 |
 | `POUPOUCE` | Poupouce ?! | Poupouce?! | ¿¡Poupouce!? | Poupouce?! | Poupouce?! | Poupouce?! | Poupouce?! | Poupouce？！ | Poupouce？！ | Poupouce?! |

@@ -3995,5 +3995,6 @@ export const KEYS = [
   "Premier familier au niveau maximum : {0}",
   "Reliques parfaites (les quatre au niveau 5)",
   "Nouveau succès, « Reliques parfaites » : les quatre reliques au niveau 5.",
-  "Familiers : au survol de la barre d’expérience du familier actif, les victoires qui restent jusqu’au niveau maximum ; « ★ max » doré sur les cartes ; le premier familier au maximum entre au Carnet de route."
+  "Familiers : au survol de la barre d’expérience du familier actif, les victoires qui restent jusqu’au niveau maximum ; « ★ max » doré sur les cartes ; le premier familier au maximum entre au Carnet de route.",
+  "Ménagerie parfaite (tous les familiers au niveau maximum)"
 ];

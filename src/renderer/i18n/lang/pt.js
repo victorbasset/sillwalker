@@ -2865,5 +2865,6 @@ export default {
   3990: "Primeiro mascote no nível máximo: {0}",
   3991: "Relíquias perfeitas (as quatro no nível 5)",
   3992: "Nova conquista, “Relíquias perfeitas”: as quatro relíquias no nível 5.",
-  3993: "Mascotes: ao passar sobre a barra de experiência do mascote ativo, as vitórias que faltam até o nível máximo; “★ max” dourado nos cartões; o primeiro mascote no máximo entra no Diário de bordo."
+  3993: "Mascotes: ao passar sobre a barra de experiência do mascote ativo, as vitórias que faltam até o nível máximo; “★ max” dourado nos cartões; o primeiro mascote no máximo entra no Diário de bordo.",
+  3994: "Coleção perfeita (todos os mascotes no nível máximo)"
 };

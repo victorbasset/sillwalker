@@ -54,6 +54,7 @@ export const ACHIEVEMENTS = [
   { id: "PET_FIRST",       name: "Premier familier",   test: (S) => Object.keys(S.pets?.owned || {}).length >= 1 },
   { id: "PETS_ALL",        name: "Ménagerie complète", test: (S) => PETS.every((p) => S.pets?.owned?.[p.id]) },
   { id: "PETS_MAX_10",     name: "Dresseur accompli (10 familiers au niveau maximum)", test: (S) => petsMaxed(S) >= 10 }, // (it. 4118)
+  { id: "PETS_MAX_ALL",    name: "Ménagerie parfaite (tous les familiers au niveau maximum)", test: (S) => PETS.every((p) => +(S.pets?.owned?.[p.id]?.lvl) >= PET_MAX_LVL) }, // (it. 4145)
   { id: "QUESTS_25",       name: "25 quêtes accomplies", test: (S) => (S.quests?.completed || 0) >= 25 },
   { id: "GOBLIN",          name: "Attrape-gobelin",    test: (S) => (S.stats.goblins || 0) >= 1 },
   { id: "POUPOUCE",        name: "Poupouce ?!",        desc: "Vaincre Poupouce, un monstre très rare qui laisse un objet légendaire.", test: (S) => (+S.stats.poupouce || 0) >= 1 }, // (it. 1576) monstre rare (data.js)
@@ -197,6 +198,7 @@ export const ACH_PROGRESS = {
   PETS_ALL: (S) => [Object.keys((S.pets && S.pets.owned) || {}).length, PETS.length],
   RELICS_MAX_ALL: (S) => [RELIC_IDS.filter((id) => relicLevel(S, id) >= RELIC_MAX_LV).length, RELIC_IDS.length], // (it. 4142)
   PETS_MAX_10: (S) => [Math.min(10, petsMaxed(S)), 10], // (it. 4118)
+  PETS_MAX_ALL: (S) => [PETS.filter((p) => +(S.pets?.owned?.[p.id]?.lvl) >= PET_MAX_LVL).length, PETS.length], // (it. 4145)
   QUESTS_25: (S) => [(S.quests && S.quests.completed) || 0, 25],
   BESTIARY_ALL: (S) => [Object.keys(MONSTERS).filter((k) => (S.bestiary && S.bestiary[k]) > 0).length, Object.keys(MONSTERS).length],
   SKILL_100: (S) => [Math.max(0, activeSkillSet(S).size - 1), 100],

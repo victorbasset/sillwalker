@@ -2865,5 +2865,6 @@ export default {
   3990: "Primera mascota al nivel máximo: {0}",
   3991: "Reliquias perfectas (las cuatro al nivel 5)",
   3992: "Nuevo logro, «Reliquias perfectas»: las cuatro reliquias al nivel 5.",
-  3993: "Mascotas: al pasar sobre la barra de experiencia de la mascota activa, las victorias que faltan hasta el nivel máximo; «★ max» dorado en las tarjetas; la primera mascota al máximo entra en el Cuaderno de ruta."
+  3993: "Mascotas: al pasar sobre la barra de experiencia de la mascota activa, las victorias que faltan hasta el nivel máximo; «★ max» dorado en las tarjetas; la primera mascota al máximo entra en el Cuaderno de ruta.",
+  3994: "Colección perfecta (todas las mascotas al nivel máximo)"
 };

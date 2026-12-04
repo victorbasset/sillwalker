@@ -12,6 +12,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Succès Dresseur accompli (10 familiers au niveau maximum, PETS_MAX_10 : 94 succès, it. 4118) ; Steam, si déjà saisi : le créer et téléverser son icône
   (steam/achievement-icons/PETS_MAX_10.png et _gray).
 - Succès Reliques parfaites (les quatre reliques au niveau 5, RELICS_MAX_ALL : 95 succès, it. 4142) ; Steam, si déjà saisi : le créer et téléverser son icône.
+- Succès Ménagerie parfaite (tous les familiers au niveau maximum, PETS_MAX_ALL : 96 succès, it. 4145) ; Steam, si déjà saisi : le créer et téléverser son icône.
 - 16e sorte d’élite, le Héraut (it. 4033) : aucun danger de plus ; vaincu, il déclenche un événement rare, annoncé à son arrivée (it. 4044-4047). Page du magasin : 16 sortes d’élites.
 - Échéance de l’événement garanti (« 🌠 ≤ N min ») dans les bulles du mode mini et des Statistiques (it. 4037).
 - 12e panoplie, la Fanfare des merveilles (it. 4063) : événements rares +30 % / +90 %, or puis expérience.

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4145) 96e succès, « Ménagerie parfaite » : tous les familiers au niveau maximum (progression [n, PETS.length]), 10 langues, icône (chenil), Steam,
+  checklist, README, Pour Victor ; test. npm test 506, autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4144) Pour Victor : fin de matinée (it. 4133-4143) ajoutée à la section 0.1.19. Jeu inchangé.
 - 2026-12-04 (it. 4143) « Quoi de neuf », édition 309 : succès Reliques parfaites ; familiers (victoires restantes, « ★ max », premier au Carnet), 10 langues.
   Accroches du devlog : trois nouveaux succès. La 0.1.19 partira avec l'édition 309 (0.1.20 : after: 309). Autotest 353/353, lang-overflow all propre.

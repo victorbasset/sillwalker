@@ -2865,5 +2865,6 @@ export default {
   3990: "First pet at max level: {0}",
   3991: "Perfect Relics (all four at level 5)",
   3992: "New achievement, “Perfect Relics”: all four relics at level 5.",
-  3993: "Pets: hover the active pet’s experience bar to see the victories left until max level; a golden “★ max” on the cards; the first pet at max level goes into the Logbook."
+  3993: "Pets: hover the active pet’s experience bar to see the victories left until max level; a golden “★ max” on the cards; the first pet at max level goes into the Logbook.",
+  3994: "Perfect Menagerie (every pet at max level)"
 };

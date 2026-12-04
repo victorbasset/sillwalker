@@ -1734,6 +1734,9 @@ test("succès Prodige sur prodige (it. 4029) : 10 Double prodiges", () => {
   assert.ok(!reachedAchievements(S).includes("PETS_MAX_10")); assert.deepEqual(ACH_PROGRESS.PETS_MAX_10(S), [9, 10]);
   S.pets.owned.slimepet.lvl = 10; assert.ok(reachedAchievements(S).includes("PETS_MAX_10"));
   S.pets.owned.slimepet = null; S.pets.owned.hedgehog = { lvl: "abîmé" }; assert.deepEqual(ACH_PROGRESS.PETS_MAX_10(S), [9, 10], "valeurs abîmées ignorées");
+  // (it. 4145) Ménagerie parfaite : tous les familiers au niveau maximum
+  assert.ok(!reachedAchievements(S).includes("PETS_MAX_ALL")); assert.deepEqual(ACH_PROGRESS.PETS_MAX_ALL(S), [9, PETS.length]);
+  S.pets.owned = Object.fromEntries(PETS.map((p) => [p.id, { lvl: 10, xp: 0 }])); assert.ok(reachedAchievements(S).includes("PETS_MAX_ALL"));
   S.stats.eventCombos = 9; assert.ok(!reachedAchievements(S).includes("EVENT_COMBOS_10")); assert.deepEqual(ACH_PROGRESS.EVENT_COMBOS_10(S), [9, 10]);
   S.stats.eventCombos = 10; assert.ok(reachedAchievements(S).includes("EVENT_COMBOS_10"));
   S.stats.eventCombos = "abîmé"; assert.deepEqual(ACH_PROGRESS.EVENT_COMBOS_10(S), [0, 10]);
