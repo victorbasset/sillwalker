@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4196) Sonde de la rangée d'informations avec événements forcés (hud-probe-events, 1280 px) : HPROBE 0 / 312 (semaine), 0 / 112 (dev-data). Jeu inchangé.
 - 2026-12-04 (it. 4195) --crawl sur la partie d'une semaine en allemand et en japonais : 932 et 954 clics, aucune erreur. Jeu inchangé.
 - 2026-12-04 (it. 4194) save-fuzz sur les parties d'une heure et de 6 h (les deux bases pas encore passées aujourd'hui) : ok balayage (1 162 et 1 232 corruptions). Jeu inchangé.
 - 2026-12-04 (it. 4193) Répétition de la sortie dans un git worktree (après les ajouts depuis l'it. 4170) : release-wire-0119.py branche la 0.1.19
