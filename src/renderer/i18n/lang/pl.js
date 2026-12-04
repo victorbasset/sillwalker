@@ -2848,5 +2848,6 @@ export default {
   3973: "{0} osiąga maksymalny poziom!",
   3974: "Dziennik podróży: zapisuje wielkie progi zwycięstw (1000, 10 000, 100 000…), a następny widać na dole wraz z twoim postępem.",
   3975: "Pupil, który osiąga maksymalny poziom, jest świętowany: baner na pasku, chwila w trybie mini i mała fanfara.",
-  3976: "{0}: maksymalny poziom!"
+  3976: "{0}: maksymalny poziom!",
+  3977: "{0}: maksymalny poziom!"
 };

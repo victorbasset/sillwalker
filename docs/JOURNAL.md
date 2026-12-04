@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4108) Sorts : le rang 50 (maximum) fêté par une grande bannière « {sort} : rang maximum ! » et des étincelles (avant : le bandeau « recharge −10 % »
+  des paliers) ; moment du mode mini. 10 langues (mot du rang repris de « Sort {0} : rang {1}. ») ; capture allemande à 1280 px. npm test 503, autotest 353/353.
 - 2026-12-04 (it. 4107) Reliques : le niveau 5 (maximum) annoncé comme tel sur la bande (« ✦ Drone stellaire : niveau maximum ! », étincelles dorées) ; chaque
   renforcement a aussi son moment en mode mini (rien avant). 10 langues ; capture russe à 1280 px. npm test 503, autotest 353/353.
 - 2026-12-04 (it. 4106) « Quoi de neuf », édition 305 : paliers de victoires du Carnet de route, familier au niveau maximum fêté (10 langues, noms repris des libellés :

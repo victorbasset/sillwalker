@@ -2848,5 +2848,6 @@ export default {
   3973: "{0} chegou ao nível máximo!",
   3974: "Diário de bordo: os grandes marcos de vitórias são anotados (1.000, 10.000, 100.000…), e o próximo aparece embaixo com o seu progresso.",
   3975: "Um mascote que chega ao nível máximo é celebrado: faixa na barra, momento do modo mini e uma pequena fanfarra.",
-  3976: "{0}: nível máximo!"
+  3976: "{0}: nível máximo!",
+  3977: "{0}: nível máximo!"
 };

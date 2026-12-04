@@ -2848,5 +2848,6 @@ export default {
   3973: "{0} erreicht die Höchststufe!",
   3974: "Logbuch: große Siegesmarken werden eingetragen (1.000, 10.000, 100.000 …), und die nächste steht unten mit deinem Fortschritt.",
   3975: "Ein Begleiter auf Höchststufe wird gefeiert: Banner auf der Leiste, Moment im Mini-Modus und eine kleine Fanfare.",
-  3976: "{0}: Höchststufe!"
+  3976: "{0}: Höchststufe!",
+  3977: "{0}: Höchstrang!"
 };

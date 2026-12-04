@@ -423,6 +423,8 @@ export class StripRenderer {
     // Nouveau sort appris (rang 1) : un bandeau de fête dans la bande, avec l'icône du sort.
     g.on("spellLearned", ({ id, rank }) => {
       const sp = SPELL_INDEX[id]; if (!sp || !this.active) return;
+      // (it. 4108) dernier rang : annoncé comme tel, en grand, avec des étincelles (la recharge raccourcit aussi, comme à chaque palier de 10)
+      if (rank >= SPELL_MAX) { this.juice.banner(tx("{0} : rang maximum !", { 0: tr(sp.name) }), sp.color, this.heroX + 80, true); if (this.juice.full) this.juice.sparkles(this.heroX + 16, this.ground - 30, sp.color, 16); return; }
       // Palier (tous les 10 rangs, it. 507) : la recharge raccourcit, un bandeau le dit.
       if (rank > 1 && rank % 10 === 0) { this.juice.banner(tx("{0} : recharge −10 % !", { 0: tr(sp.name) }), sp.color, this.heroX + 80, false); return; }
       if (rank !== 1) return;

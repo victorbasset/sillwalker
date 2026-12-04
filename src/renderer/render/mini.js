@@ -18,7 +18,7 @@ import { CONSUMABLES } from "../game/shop.js";
 import { xpNeed } from "../game/rules.js";
 import { nearAchievements, ACHIEVEMENTS, ACH_PROGRESS } from "../game/achievements.js";
 import { nextUnlock, unlockAvailable, recordZone } from "../game/unlocks.js";
-import { SPELL_INDEX } from "../game/spells.js";
+import { SPELL_INDEX, SPELL_MAX } from "../game/spells.js";
 import { spellIconURL, relicIconURL } from "./shopart.js";
 import { mark, el, makeCanvas, sizeCanvas, drawBackdrop, Actor, Bar } from "./dom.js";
 import { SPAWN_DIST, ELITE_AFFIXES } from "../game/data.js"; // (it. 2071) combattant venu de la place d'attente
@@ -121,6 +121,7 @@ export class MiniRenderer {
     game.on("questDone", () => this.showMoment("📜 " + tx("Quête accomplie !")));
     game.on("egg", () => this.showMoment("🥚 " + tx("Un œuf !"))); // (it. 3993) un œuf trouvé : la collection des familiers avance
     game.on("spellLearned", ({ id, rank }) => { const sp = SPELL_INDEX[id]; if (sp && rank === 1) this.showMoment("✦ " + tx("Nouveau sort : {0} !", { 0: tr(sp.name) })); });
+    game.on("spellLearned", ({ id, rank }) => { const sp = SPELL_INDEX[id]; if (sp && rank >= SPELL_MAX) this.showMoment("✦ " + tx("{0} : rang maximum !", { 0: tr(sp.name) })); }); // (it. 4108)
     game.on("overkillRecord", ({ x }) => this.showMoment("💥 " + tx("Record d’anéantissement : ×{0} !", { 0: fmt(x) }))); // (it. 3814)
     game.on("hitRecord", ({ dmg }) => this.showMoment("💥 " + tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })));
     game.on("levelUp", ({ lvl }) => { if (lvl % 50 === 0) this.showMoment("✦ " + tx("Niveau {0} !", { 0: lvl })); }); // (it. 3430) niveaux ronds
