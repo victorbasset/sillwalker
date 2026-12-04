@@ -2902,5 +2902,6 @@ export default {
   4027: "Desafío semanal: dos tipos más (pulverizar monstruos, recoger pepitas de oro), y cada nuevo desafío se anuncia el lunes.",
   4028: "Desafío completado: cuenta atrás hasta el siguiente; su progreso también aparece en la burbuja del modo mini y en el resumen de ausencia.",
   4029: "Racha de desafíos: ¡{0} semanas! Un cofre dorado extra.",
-  4030: "Racha: {n} semana seguida|Racha: {n} semanas seguidas"
+  4030: "Racha: {n} semana seguida|Racha: {n} semanas seguidas",
+  4031: "Racha de desafíos: completar el desafío semanal varias semanas seguidas da un cofre dorado extra por semana de racha (hasta tres)."
 };

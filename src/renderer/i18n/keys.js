@@ -4032,5 +4032,6 @@ export const KEYS = [
   "Défi de la semaine : deux sortes de plus (pulvériser des monstres, ramasser des pépites d’or), et chaque nouveau défi est annoncé le lundi.",
   "Défi accompli : le compte à rebours jusqu’au suivant ; sa progression aussi dans la bulle du mode mini et le résumé d’absence.",
   "Série de défis : {0} semaines ! Coffre doré en plus.",
-  "Série : {n} semaine d’affilée|Série : {n} semaines d’affilée"
+  "Série : {n} semaine d’affilée|Série : {n} semaines d’affilée",
+  "Série de défis : un défi de la semaine accompli plusieurs semaines d’affilée donne un coffre doré de plus par semaine de série (trois au plus)."
 ];
