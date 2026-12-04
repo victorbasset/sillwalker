@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4233) save-fuzz après weekly et stats.weeklies : dev ok (1 288 corruptions), semaine ok (1 295). Jeu inchangé.
 - 2026-12-04 (it. 4232) 97e et 98e succès : « Défi relevé » (un défi de la semaine) et « Un mois de défis » (4, progression [n, 4]) ; S.stats.weeklies, 10 langues,
   icônes (contrat), Steam, checklist (deux nombres à 98 : le test les relit), README, Pour Victor ; test. npm test 511, lang-overflow all propre, autotest 353/353.
 - 2026-12-04 (it. 4231) REVUE GÉNÉRALE (1re avec le défi de la semaine) : 12 h (graine 7) assassin 66, gladiateur 74, chaman 74 ; les deux 74 IDENTIQUES sur
