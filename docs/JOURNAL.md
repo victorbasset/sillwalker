@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4126) lang-overflow all après le compteur des familiers affiché dès le premier familier (it. 4124) : aucun défilement ni mot coupé. Jeu inchangé.
 - 2026-12-04 (it. 4125) CLAUDE.md, pièges connus : résumé d'absence au plus juste en russe, célébrations hors ligne par _offline, compteurs ajoutés en bloc,
   .petbar .note. Reliques : prochain renforcement déjà visible (Carte « ★ n/5 », panneau). Jeu inchangé.
 - 2026-12-04 (it. 4124) Familiers : le compteur « ★ N / 30 » s'affiche dès le premier familier (« ★ 0 / 30 » : un but visible) et sa bulle donne le plus proche du maximum
