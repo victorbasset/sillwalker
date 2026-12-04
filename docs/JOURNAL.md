@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4180) lang-overflow all après les étapes du Carnet (champion, coffre doré, Double prodige) et les éditions 312-313 : aucun défilement ni mot coupé.
+  Jeu inchangé.
 - 2026-12-04 (it. 4179) Carnet de route : « Premier Double prodige » (une fois, game.js eventCombo) ; « Quoi de neuf », édition 313 : premier coffre doré et premier Double
   prodige au Carnet (10 langues). La 0.1.19 partira avec l'édition 313 (0.1.20 : after: 313). Test. npm test 509.
 - 2026-12-04 (it. 4178) Carnet de route : « Premier coffre doré » (une fois ; le tout premier coffre est toujours doré, it. 3674 : une première ligne dès le début
