@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4075) Répétition de la sortie 0.1.19 avancée : worktree branché (8 reprises, tests de version 0.1.19), lang-overflow all (fenêtre de version à 8 lignes
+  comprise) « aucun défilement ni mot coupé ». Jeu inchangé.
 - 2026-12-04 (it. 4074) « Quoi de neuf » édition 303 : quête « Vivre un Double prodige », Triple prodige ; 10 langues. Liste de version 0.1.19 : 8 nouveautés (la quête
   ajoutée). npm test 500, lang-overflow all propre. À faire à la répétition du matin : lang-overflow sur le worktree branché (fenêtre de version à 8 lignes).
 - 2026-12-04 (it. 4073) « Triple prodige ! » : trois événements ou plus en même temps (0 à 2 fois par heure en début de partie, it. 4023) ; bannière en grand et moment du
