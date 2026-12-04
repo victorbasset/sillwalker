@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4115) save-fuzz après les ajouts du jour (familiers au maximum dans le résumé d'absence, paliers du Carnet) : dev-data « ok balayage (1288 corruptions) »,
+  fin de partie « ok balayage (1246 corruptions) ». Jeu inchangé.
 - 2026-12-04 (it. 4114) Résumé d'absence : les familiers arrivés au niveau maximum pendant l'absence (combats et expéditions) sont comptés, « 🐾 N », noms en bulle,
   sur la ligne du Grand intendant quand elle existe (une ligne de plus débordait au pire cas en russe : absence-pire=7-9) ; pire cas des contrôles complété (main.js,
   selftest.js) ; test. npm test 504, autotest 353/353, lang-overflow all propre.
