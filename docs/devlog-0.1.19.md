@@ -2,7 +2,7 @@
 
 Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Reprend les éditions « Quoi de neuf » parues depuis la
 0.1.18 (299 et suivantes), réduites aux nouveautés majeures (NEWS_RELEASES, news.js : RELEASE_0119, after: 298).
-Brouillon commencé le 3 décembre au soir (it. 4026) ; à compléter avec les éditions du 4 décembre, puis retirer « BROUILLON »
+Brouillon commencé le 3 décembre au soir (it. 4026) ; à compléter avec les éditions du 4 décembre, puis retirer la mention de brouillon du titre
 et relire titre et tags le jour même (it. 3649). Répétition le matin dans un git worktree (it. 3909) : liste d'au moins 6 nouveautés.
 Titre proposé le 4 décembre au matin (it. 4133), remarque sortie de sa ligne à l'it. 4202 (elle serait partie avec le titre).
 
