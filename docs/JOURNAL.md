@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4258) Bannières du défi (nouveau, mi-chemin) sur la bande à 1280 px : hud-probe + émission des deux événements, ru HPROBE 0 / 83, de 0 / 86.
+  Jeu inchangé.
 - 2026-12-04 (it. 4257) Défi de la semaine annoncé : « Nouveau défi de la semaine : … » (Journal, bannière, moment du mode mini) à la première progression de la
   semaine ; sans fête pendant l'absence ; 10 langues, LOG_KEYS ; test (une fois). npm test 511, autotest 353/353 sans erreur.
 - 2026-12-04 (it. 4256) first-minutes après la soirée (défi de la semaine dans questProgress) : 1er objet 53-79 s, 1er boss 68-86 s, coffre doré 304-344 s,
