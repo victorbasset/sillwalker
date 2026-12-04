@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4224, suite) 0.1.19 ENVOYÉE (étiquette v0.1.19, e3623dcc) : itch-push.sh --dry-run puis envoi ; Windows et Linux 0.1.19 à 18 h 51 (Mac en
+  traitement) ; Médias/dist-itch avec SHA256-0.1.19.txt ; devlog publié https://victor-basset.itch.io/sillwalker/devlog/1831706 (couverture envoyée).
 - 2026-12-04 (it. 4224) SORTIE 0.1.19 : release-wire-0119.py (package.json 0.1.19, RELEASE_0119 after 298, 10 nouveautés), CLAUDE.md « 0.1.20 prendra
   after: 313 », devlog sans mention de brouillon, texte 10 langues (devlog-html.mjs) ; npm test 509, autotest 353/353 (165 s), lang-overflow toutes langues propre.
 - 2026-12-04 (it. 4223) Branche defi-semaine : lang-overflow complet (10 langues, tous les états, défi dans max-save) : aucun défilement ni mot coupé.

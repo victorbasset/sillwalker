@@ -4,7 +4,14 @@ Tenu à jour par les itérations automatiques (it. 1386). Les décisions et les 
 détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 
-## Prochaine version 0.1.19 (en préparation)
+## Prochaine version 0.1.20 (en préparation)
+
+- Défi de la semaine (it. 4214-4223, branche defi-semaine, à fusionner) : un objectif tiré chaque lundi, le même pour tous (élites, champions,
+  événements rares, gobelins, monstres chatoyants ou coffres ; ≈ 2,5 jours de jeu), barre dans les Quêtes (panneau de la Guilde), coffre doré, bannière et son.
+
+## Version 0.1.19 (envoyée le 04/12 vers 18 h 50, it. 4224, devlog https://victor-basset.itch.io/sillwalker/devlog/1831706)
+
+- Fichiers et empreintes dans Médias/dist-itch (SHA256-0.1.19.txt) ; Windows et Linux en ligne à 18 h 51, Mac encore en traitement chez itch.io.
 
 - Événements rares (it. 4020-4029) : pouvoir légendaire Boussole des merveilles (36e), Double prodige (deux événements en même temps durent 10 s de plus),
   événement garanti après 8 min sans événement, succès Prodige sur prodige (10 Double prodiges, EVENT_COMBOS_10 : 93 succès ; Steam, si déjà saisi : le créer
