@@ -483,6 +483,8 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   (bannière, son) déclenchée par la progression hors ligne passe par `this._offline` (posé dans applyOffline AVANT l'expérience des familiers depuis l'it. 4116) :
   comptée dans le résumé, sans rafale de bannières au retour. Les compteurs franchis par ajout en bloc (`S.stats.kills += kills`) sautent les tests d'égalité
   (KILL_STEPS === n) : tester l'intervalle (it. 4117, paliers du Carnet).
+- Statistiques PLEINES au pire cas (it. 4274) : une ligne de plus fait défiler l'onglet de 28 px en pl et ru à 1920 px (max-save) et déborde en largeur à
+  1280 px (de, pl, ru) ; une nouvelle information va sur une ligne existante, en bulle, ou ailleurs (succès, Carnet de route). Mesurer avec lang-overflow (max).
 - Barre des Familiers (it. 4109) : `.petbar .note` prend toute la largeur (flex-basis 100 %) ; un nouvel élément de la rangée prend sa propre classe.
 - Panneau, clics (it. 1082) : `panel.onClick` traite d'abord tout élément `[data-tab]` comme un lien vers un onglet ; ne jamais mettre `data-tab` sur un bouton d'action (le PNJ ne parlait plus : `data-npc`).
 - Accessibilité (it. 2422-2499) : l'autotest vérifie dans tous les onglets que chaque bouton grisé a une bulle (« Maximum » excepté),

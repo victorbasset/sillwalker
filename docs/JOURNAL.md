@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4275) CLAUDE.md, pièges : les Statistiques sont pleines au pire cas (it. 4274). Jeu inchangé.
 - 2026-12-04 (it. 4274) ESSAYÉ puis RETIRÉ : ligne « Défis de la semaine accomplis » dans les Statistiques. lang-overflow au pire cas (max) : l'onglet défilait de 28 px
   en pl et ru à 1920 px, ligne trop large à 1280 px en de, pl, ru : les Statistiques n'ont plus de place pour une ligne. Le nombre se voit par les succès WEEKLY_1/4, la
   série dans la bulle du défi. Jeu inchangé.
