@@ -17,7 +17,8 @@ import { weeklyFor, weeklyState, localDayOf } from "../../game/weekly.js";
 function weeklyHTML(S) {
   const day = localDayOf(Date.now()), def = weeklyFor(day), w = def && weeklyState(S, day);
   if (!def || !w) return "";
-  const tip = tx("Défi de la semaine accompli ! Coffre doré.");
+  // (it. 4240) la bulle explique le défi (avant : la ligne du Journal « accompli ! », trompeuse tant qu'il ne l'est pas)
+  const tip = tx("Un nouveau défi chaque lundi ; accompli, il donne un coffre doré.");
   // (it. 4227) sans emoji (🗓 manque à la police pixel) ; le nom du défi visible sous la barre, pas seulement en bulle
   const name = tx(def.name, { 0: fmt(def.goal) });
   return `<div class="weekly" title="${esc(name + " · " + tip)}"><div class="kv"><span>${w.done ? "✔ " : ""}${tx("Défi de la semaine")}</span><span>${fmt(w.n)} / ${fmt(def.goal)}</span></div>

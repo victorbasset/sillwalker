@@ -4023,5 +4023,6 @@ export const KEYS = [
   "Défi de la semaine : à mi-chemin !",
   "Deux succès pour le défi de la semaine : « Défi relevé » (un défi) et « Un mois de défis » (quatre).",
   "Le défi de la semaine prévient quand tu es à mi-chemin.",
-  "Premier défi de la semaine accompli"
+  "Premier défi de la semaine accompli",
+  "Un nouveau défi chaque lundi ; accompli, il donne un coffre doré."
 ];

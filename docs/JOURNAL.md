@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4240) Bulle du défi de la semaine : « Un nouveau défi chaque lundi ; accompli, il donne un coffre doré. » (avant : la ligne de Journal
+  « accompli ! », trompeuse tant qu'il ne l'est pas) ; 10 langues ; npm test 511.
 - 2026-12-04 (it. 4239) stall-check avec le défi de la semaine : 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-04 (it. 4238) Pour Victor, section 0.1.20 : la suite du défi de la semaine (it. 4226-4237) et l'incident node_modules. Jeu inchangé.
 - 2026-12-04 (it. 4237) Après mi-chemin, édition 315 et Carnet de route : lang-overflow toutes langues propre, autotest 353/353. Jeu inchangé.

@@ -2893,5 +2893,6 @@ export default {
   4018: "Wyzwanie tygodnia: półmetek!",
   4019: "Dwa osiągnięcia za wyzwanie tygodnia: „Wyzwanie podjęte” (jedno wyzwanie) i „Miesiąc wyzwań” (cztery).",
   4020: "Wyzwanie tygodnia daje znać, gdy jesteś w połowie drogi.",
-  4021: "Pierwsze wyzwanie tygodnia ukończone"
+  4021: "Pierwsze wyzwanie tygodnia ukończone",
+  4022: "Nowe wyzwanie w każdy poniedziałek; ukończone daje złotą skrzynię."
 };

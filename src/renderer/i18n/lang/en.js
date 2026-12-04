@@ -2893,5 +2893,6 @@ export default {
   4018: "Weekly challenge: halfway there!",
   4019: "Two achievements for the weekly challenge: “Challenge Accepted” (one challenge) and “A Month of Challenges” (four).",
   4020: "The weekly challenge tells you when you're halfway there.",
-  4021: "First weekly challenge completed"
+  4021: "First weekly challenge completed",
+  4022: "A new challenge every Monday; complete it for a golden chest."
 };
