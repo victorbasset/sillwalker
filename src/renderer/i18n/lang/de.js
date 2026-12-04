@@ -2879,5 +2879,12 @@ export default {
   4004: "Logbuch: Auch der erste besiegte Champion wird eingetragen, selbst wenn er während deiner Abwesenheit fällt.",
   4005: "Erste goldene Truhe",
   4006: "Erstes doppeltes Wunder",
-  4007: "Logbuch: Auch die erste goldene Truhe und das erste doppelte Wunder werden eingetragen."
+  4007: "Logbuch: Auch die erste goldene Truhe und das erste doppelte Wunder werden eingetragen.",
+  4008: "Wochenherausforderung geschafft! Goldene Truhe.",
+  4009: "Wochenherausforderung",
+  4010: "{0} Champions besiegen",
+  4011: "{0} seltene Ereignisse erleben",
+  4012: "{0} Goldkobolde fangen",
+  4013: "{0} schimmernde Monster besiegen",
+  4014: "{0} Truhen öffnen"
 };
