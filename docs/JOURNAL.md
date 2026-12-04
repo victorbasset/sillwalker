@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4168) Avertissements de l'autotest relus : dbus (environnement sans écran), Steam absent (steamclient.so), erreurs SIMULÉES voulues ; le conseil
+  « willReadFrequently » vient des getImageData de selftest.js (le seul du jeu, sprites.js, a déjà SOFT). Rien à corriger dans le jeu. Jeu inchangé.
 - 2026-12-04 (it. 4167) /tmp après la construction à blanc : rien de la construction du jour ; deux restes anciens à moi supprimés (dossier vide du 1/12, dossier personnel
   temporaire de 8 Mo d'un essai de version du 24/11). Jeu inchangé.
 - 2026-12-04 (it. 4166) Construction à blanc avant la sortie (itch-push.sh --dry-run, numéro encore 0.1.18) : Windows 338 Mo, Linux 134 Mo, Mac signé 129 Mo ; AppImage
