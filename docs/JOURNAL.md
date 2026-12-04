@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4071) REVUE GÉNÉRALE : 12 h (graine 7) prêtresse 62, arbalétrier 62, danseuse de lames 65 ; perf bande 20,0 %, panneau 19,5 %, mini 5,5 %,
+  icône 0,6 % (dans le bruit) ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-04 (it. 4070) Suite de l'it. 4069 : autres insertions d'un nom d'élite dans une phrase (toLowerCase, gabarits) : la quête « Vaincre N élites « {0} » »
   cite le nom entre guillemets (un nom convient) ; aucun autre gabarit d'adjectif. Jeu inchangé.
 - 2026-12-04 (it. 4069) Étiquette du champion Héraut : le gabarit « Champion {0} » attend un adjectif (de « {0}er Champion » → « Herolder Champion », pl et ru bancals) ;
