@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4112) Sortie 0.1.19 : liste de version variée (Victor : pas que des événements) : 10 nouveautés, « Le Héraut annonce… » retirée, familier au maximum
+  et relique / sort au maximum ajoutés (phrases des éditions 305-306, déjà traduites) ; accroche du devlog complétée (10 langues). Répétition dans un worktree :
+  npm test 503, autotest 353/353, lang-overflow all propre (fenêtre de version comprise).
 - 2026-12-04 (it. 4111) REVUE GÉNÉRALE : 12 h (graine 7) nécromancien 65, ranger 62, paladin 62 (une graine ; le mur de la zone 62) ; perf bande 19,8 %, panneau 18,9 %,
   mini 5,5 %, icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4110) « Quoi de neuf », édition 306 : relique au dernier niveau et sort au rang 50 fêtés, renforcement de relique en mode mini, compteur des familiers
