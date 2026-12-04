@@ -2980,7 +2980,8 @@ export class Game {
   weeklyDone() {
     const def = weeklyFor(localDayOf(Date.now()));
     this.log(tx("Défi de la semaine accompli ! Coffre doré."));
-    this.emit("weeklyDone", { id: def && def.id });
+    // (it. 4229) accompli pendant l'absence : coffre et Journal, sans la fête (pas de rafale de bannières au retour, comme petMax)
+    if (!this._offline) this.emit("weeklyDone", { id: def && def.id });
     this.openChest({ golden: true });
   }
 

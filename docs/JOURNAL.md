@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4229) Défi de la semaine accompli pendant l'absence : coffre et Journal, sans la fête (this._offline, comme petMax : pas de rafale de
+  bannières au retour), testé ; 511 tests réussis.
 - 2026-12-04 (it. 4228) README : défi de la semaine (ligne des fonctions et weekly.js dans l'arborescence). Jeu inchangé.
 - 2026-12-04 (it. 4227) Défi de la semaine vu en capture (Quêtes, colonne de droite de la Guilde) : 🗓 absent de la police pixel (glyphe étroit) retiré ;
   le nom du défi s'affiche sous la barre (avant, seulement en bulle : le joueur ne savait pas quoi faire). lang-overflow toutes langues propre ; autotest : 1er

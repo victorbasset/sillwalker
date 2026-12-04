@@ -6556,6 +6556,10 @@ test("défi de la semaine (it. 4215) : questProgress le fait avancer, coffre dor
   g.questProgress(def.kind, 3); g.questProgress(def.kind, 3);
   assert.equal(done.length, 1); assert.equal(g.S.weekly.done, true);
   assert.ok((+g.S.stats.chests || 0) > chests0, "coffre ouvert");
+  // (it. 4229) accompli pendant l'absence : le coffre, pas la fête
+  const g2 = new Game(freshState()), done2 = []; g2.on("weeklyDone", (e) => done2.push(e));
+  const c2 = +g2.S.stats.chests || 0; g2._offline = true; g2.questProgress(def.kind, def.goal); g2._offline = false;
+  assert.equal(done2.length, 0); assert.equal(g2.S.weekly.done, true); assert.ok((+g2.S.stats.chests || 0) > c2);
 });
 test("grand graphe allégé (it. 2332) : une ancienne sauvegarde garde ses nœuds encore reliés, les autres repartent", () => {
   const old = ["force-gate", "force-v2-0", "force-v2-1", "force-v2-17", "force-v2-29", "force-r0", "force-r1", "vitality-v0-3", "inconnu"];
