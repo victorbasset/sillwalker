@@ -469,6 +469,12 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   Héraut (élite) qui porte un événement tiré à sa place dans la file (heraldEvent). Fréquence mesurée par scripts/ev-overlap.mjs.
 - Quête dont le texte varie beaucoup (objectif selon un taux, it. 3823) : la mettre au pire cas dans max-save.mjs (it. 3868 : quatre récompenses au
   plus, vérifié sur 20 000 tirages, it. 3869), sinon lang-overflow ne la voit jamais (aucune sauvegarde de test ne l'a).
+- Résumé d'absence (it. 4114-4116) : au pire cas, le russe est au plus juste (une ligne de plus : absence-pire=7-9) ; une nouvelle information s'ajoute
+  de préférence sur une ligne existante (ex. « 🐾 N » sur celle du Grand intendant), sinon sur sa propre ligne seulement quand le résumé est court. Une célébration
+  (bannière, son) déclenchée par la progression hors ligne passe par `this._offline` (posé dans applyOffline AVANT l'expérience des familiers depuis l'it. 4116) :
+  comptée dans le résumé, sans rafale de bannières au retour. Les compteurs franchis par ajout en bloc (`S.stats.kills += kills`) sautent les tests d'égalité
+  (KILL_STEPS === n) : tester l'intervalle (it. 4117, paliers du Carnet).
+- Barre des Familiers (it. 4109) : `.petbar .note` prend toute la largeur (flex-basis 100 %) ; un nouvel élément de la rangée prend sa propre classe.
 - Panneau, clics (it. 1082) : `panel.onClick` traite d'abord tout élément `[data-tab]` comme un lien vers un onglet ; ne jamais mettre `data-tab` sur un bouton d'action (le PNJ ne parlait plus : `data-npc`).
 - Accessibilité (it. 2422-2499) : l'autotest vérifie dans tous les onglets que chaque bouton grisé a une bulle (« Maximum » excepté),
   que tout texte coupé (…) garde une bulle, que tout élément cliquable hors bouton a un tabindex (SVG exclus), que chaque bouton

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4125) CLAUDE.md, pièges connus : résumé d'absence au plus juste en russe, célébrations hors ligne par _offline, compteurs ajoutés en bloc,
+  .petbar .note. Reliques : prochain renforcement déjà visible (Carte « ★ n/5 », panneau). Jeu inchangé.
 - 2026-12-04 (it. 4124) Familiers : le compteur « ★ N / 30 » s'affiche dès le premier familier (« ★ 0 / 30 » : un but visible) et sa bulle donne le plus proche du maximum
   (« Le plus proche : Grillon (niv. 9) », niveau puis expérience), 10 langues ; vérifié en russe (dev-data et un seul familier). npm test 505, autotest 353/353.
 - 2026-12-04 (it. 4123) Sondes après les ajouts visibles du jour (compteur des familiers, note du Carnet) : partie d'une semaine, allemand, 1280 px : CPROBE 0, IPROBE 0.
