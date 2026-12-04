@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4122) Perf de la partie d'une semaine (décision 9 de Pour Victor : ≈ 26 % contre ≈ 20 %) : les nombres de dégâts n'y comptent que ≈ 1,4 point
+  (25,4 / 26,2 % avec, 24,0 / 24,7 % sans, alternés) ; avec le compagnon (≈ 2,5, it. 2984), le reste se répartit dans les effets de combat : pas de gain simple. Jeu inchangé.
 - 2026-12-04 (it. 4121) REVUE GÉNÉRALE : 12 h (graine 7) moine 65, assassin 65, samouraï 74 (une graine ; le mur de la zone 74 passé, comme souvent pour lui) ; perf bande 21,0 %,
   panneau 20,4 %, mini 5,4 %, icône 0,5 % (bruit) ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4120) stall-check après les changements de applyOffline (it. 4114-4117) : 120 parties, 0 figées. Jeu inchangé.
