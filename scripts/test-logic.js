@@ -1738,6 +1738,15 @@ test("panoplie Fanfare des merveilles (it. 4063) : événements rares +30 % à 2
   assert.equal(four.events, 90); assert.equal(four.xp, 15);
 });
 
+test("quête « Vivre N Double prodiges » (it. 4072) : proposée après un premier, avance à chaque Double prodige", () => {
+  const S = freshState(), all = ["kill","hunt","elite","boss","gold","forge","zone","expedition","transmute","loot","event","tap","crit","spell","chest","prey","champion","level","goblin","star","petxp","spend","nugget","perfect","beast","surge","forgemax","smash","shimmer","critchain"];
+  S.stats.eventCombos = 0; for (let i = 0; i < 20; i++) assert.notEqual(makeQuest(S, i, all.slice(1)).kind, "combo", "jamais avant un premier Double prodige (seule autre sorte permise : kill)");
+  S.stats.eventCombos = 1; const q = makeQuest(S, 99, all); assert.equal(q.kind, "combo");
+  const g = new Game(freshState()); g.S.stats.eventCombos = 1; g.S.quests.slots = [{ ...q, progress: 0, goal: 1 }];
+  g.startEvent("goldrain"); g.startEvent("frenzy");
+  assert.equal(g.S.quests.slots[0].progress, 1, "un Double prodige compté");
+});
+
 test("Boussole des merveilles (it. 4020) : pouvoir légendaire, événements rares +50 %", () => {
   const g = new Game(freshState()); g.S.quests.slots = [];
   const base = g.stats().events || 0;

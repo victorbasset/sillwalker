@@ -2830,5 +2830,6 @@ export default {
   3955: "Herold jest zapowiadany banerem, widocznym nawet na małych ekranach.",
   3956: "Dwa wydarzenia naraz: plakietka strefy to pokazuje („Deszcz złota 38 s +1”).",
   3957: "Nigdy dłużej niż {0} min bez rzadkiego wydarzenia: odliczanie widać po najechaniu na „Rzadkie zdarzenia” w Statystykach.",
-  3958: "Czempion herold"
+  3958: "Czempion herold",
+  3959: "Przeżyj {n} podwójny cud|Przeżyj {n} podwójne cuda|Przeżyj {n} podwójnych cudów"
 };

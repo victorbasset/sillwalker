@@ -2830,5 +2830,6 @@ export default {
   3955: "O Arauto é anunciado por um banner, visível até em telas pequenas.",
   3956: "Dois eventos ao mesmo tempo: o selo da zona mostra isso (“Chuva de ouro 38 s +1”).",
   3957: "Nunca mais de {0} min sem evento raro: a contagem aparece ao passar o mouse sobre “Eventos raros” nas Estatísticas.",
-  3958: "Campeão arauto"
+  3958: "Campeão arauto",
+  3959: "Viver {n} Prodígio duplo|Viver {n} Prodígios duplos"
 };

@@ -3960,5 +3960,6 @@ export const KEYS = [
   "Le Héraut est annoncé par une bannière, visible même sur les petits écrans.",
   "Deux événements en même temps : la pastille de la zone le montre (« Pluie d’or 38 s +1 »).",
   "Jamais plus de {0} min sans événement rare : l’échéance s’affiche au survol de « Événements rares » dans les Statistiques.",
-  "Champion héraut"
+  "Champion héraut",
+  "Vivre {n} Double prodige|Vivre {n} Double prodiges"
 ];

@@ -2830,5 +2830,6 @@ export default {
   3955: "The Herald is announced by a banner, visible even on small screens.",
   3956: "Two events at once: the zone badge shows it (“Rain of Gold 38 s +1”).",
   3957: "Never more than {0} min without a rare event: the countdown shows when hovering “Rare events” in Statistics.",
-  3958: "Herald champion"
+  3958: "Herald champion",
+  3959: "Live through {n} Double wonder|Live through {n} Double wonders"
 };

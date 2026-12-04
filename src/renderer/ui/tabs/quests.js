@@ -25,6 +25,7 @@ const KIND_ICON = {
   zone: () => shopIconURL("ws_speed", 4), level: () => shopIconURL("ws_xp", 4), goblin: () => shopIconURL("ws_gold", 4), star: () => shopIconURL("star", 4), petxp: () => shopIconURL("egg", 4), smash: () => shopIconURL("hammer", 4), shimmer: () => shopIconURL("star", 4), spend: () => shopIconURL("bag", 4), nugget: () => shopIconURL("ws_gold", 4), beast: () => shopIconURL("book", 4), surge: () => shopIconURL("ws_speed", 4), forgemax: () => shopIconURL("staranvil", 4), perfect: () => shopIconURL("star", 4), expedition: () => shopIconURL("egg", 4), transmute: () => shopIconURL("chest_iron", 4),
   loot: () => itemIconURL({ icon: "ring", slot: "ring", r: 2 }), // butin rare ou mieux
   event: () => shopIconURL("star", 4), // événements rares
+  combo: () => shopIconURL("c_bolt", 4), // (it. 4072) Double prodige (l'éclair doré du succès Prodige sur prodige)
   chest: () => shopIconURL("chest_wood", 4), // coffres au trésor trouvés (it. 889)
   prey: () => itemIconURL({ icon: "crown", slot: "helm", r: 4 }), // une sorte d'élite précise (it. 946)
   tap: () => itemIconURL({ icon: "gauntlet", slot: "gloves", r: 2 }), // coups au clic : la main du joueur

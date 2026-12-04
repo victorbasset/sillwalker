@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4072) 31e sorte de quête « Vivre N Double prodiges » (quests.js combo, après un premier Double prodige ; 2 coffres et de l'or ; icône c_bolt ;
+  progression dans eventCombo). Page du magasin 30 → 31 sortes de quêtes (10 langues ; ru « 31 вид заданий »). quest-pace 12 h × 6 graines : 12 tirées, 12
+  accomplies, 29 min en moyenne (coffres 30 min, événements 7 min). Test ; npm test 500, autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4071) REVUE GÉNÉRALE : 12 h (graine 7) prêtresse 62, arbalétrier 62, danseuse de lames 65 ; perf bande 20,0 %, panneau 19,5 %, mini 5,5 %,
   icône 0,6 % (dans le bruit) ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-04 (it. 4070) Suite de l'it. 4069 : autres insertions d'un nom d'élite dans une phrase (toLowerCase, gabarits) : la quête « Vaincre N élites « {0} » »

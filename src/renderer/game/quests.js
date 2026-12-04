@@ -149,6 +149,13 @@ export const QUEST_TEMPLATES = {
   // (it. 3660) …et seulement si un palier est proche : au moins deux espèces des zones toutes proches (la zone et les 3 suivantes) à 100
   // victoires au plus de leur prochain palier. En fin de partie, tous les monstres ont passé 1 000 ou 10 000 : la quête restait bloquée
   // (quest-pace BASE=endgame ASCEND=1 : 0 sur 4 accomplies, non finies depuis 4 h 50)
+  // (it. 4072) 31e sorte : vivre un Double prodige (deux événements rares en même temps, it. 4023) ; seulement pour qui en a déjà vécu un :
+  // un objectif de patience (1 à 2,5 par heure en début de partie, ev-overlap.mjs)
+  combo: {
+    ok: (S) => (+(S.stats && S.stats.eventCombos) || 0) >= 1,
+    text: (q) => txn(q.goal, "Vivre {n} Double prodige|Vivre {n} Double prodiges"),
+    make: (S) => ({ goal: 1, reward: { chest: 2, gold: Math.round(goldScale(S) * 120) } }),
+  },
   beast: {
     ok: (S) => bestiaryTiersTotal(S) > 0 && beastTiersNear(S) >= 2,
     text: (q) => txn(q.goal, "Franchir {n} palier du Bestiaire|Franchir {n} paliers du Bestiaire"),
@@ -248,7 +255,7 @@ export function critChainGoal(critPct) {
   const p = Math.min(0.95, Math.max(0.25, (+critPct || 0) / 100));
   return Math.max(3, Math.min(60, Math.floor(Math.log(1 / (600 * (1 - p))) / Math.log(p))));
 }
-const WEIGHTS = { critchain: 1, kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1, beast: 1, surge: 1, forgemax: 1, smash: 1, shimmer: 1 };
+const WEIGHTS = { critchain: 1, kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1, beast: 1, surge: 1, forgemax: 1, smash: 1, shimmer: 1, combo: 1 };
 
 /**
  * Difficulté : 1 à 3 étoiles. Objectif et récompenses multipliés ; les quêtes
