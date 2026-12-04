@@ -34,6 +34,17 @@ function readMeta() {
 
 app.whenReady().then(async () => {
   try {
+    // (it. 4192) --check : la session web est-elle encore valable ? Ouvre seulement le formulaire, n'envoie rien.
+    if (args.includes("--check")) {
+      const tok = fs.readFileSync(path.join(process.env.HOME, ".config", "itch", "web_session"), "utf8").trim();
+      const s0 = session.fromPartition("itch-devlog-check");
+      await s0.cookies.set({ url: "https://itch.io", domain: ".itch.io", name: "itchio", value: tok, secure: true, httpOnly: true });
+      const w0 = new BrowserWindow({ show: false, width: 1280, height: 1000, webPreferences: { session: s0 } });
+      await w0.loadURL(`https://itch.io/dashboard/game/${GAME_ID}/new-devlog?redactor=0`);
+      const ok = await w0.webContents.executeJavaScript(`!!document.querySelector('input[name="post[title]"]')`, true);
+      console.log(ok ? "DEVLOG-SESSION-OK" : "DEVLOG-SESSION-EXPIRÉE");
+      return app.exit(ok ? 0 : 1);
+    }
     if (!version) return fail("version manquante (ex. 0.1.8)");
     const { title, tags } = readMeta();
     const body = fs.readFileSync(path.join(ROOT, "steam", "itch", `devlog-${version}.html`), "utf8");

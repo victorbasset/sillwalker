@@ -30,8 +30,10 @@ DL="${ROOT:-$PWD}/docs/devlog-$VER.md"
 if [ -s "$DL" ] && grep -q "BROUILLON" "$DL"; then echo "docs/devlog-$VER.md porte encore « BROUILLON » : relire titre et tags, retirer la mention ; rien n'est construit ni envoyé"; exit 1; fi
 # (it. 3900) le champ « Titre » est lu jusqu'à la puce suivante (itch-devlog.cjs) : une remarque mise sous le titre partirait avec lui (it. 3898-3899)
 if [ -s "$DL" ]; then TL=$(node -e 'const p=require("fs").readFileSync(process.argv[1],"utf8");const m=p.match(/\*\*Titre :\*\*\s*([\s\S]*?)(?=\n- \*\*|\n\n|$)/);console.log(m?m[1].replace(/\s+/g," ").trim().length:0)' "$DL"); if [ "${TL:-0}" -gt 100 ]; then echo "docs/devlog-$VER.md : titre de $TL caractères (une remarque s'y est collée ?) ; rien n'est construit ni envoyé"; exit 1; fi; fi
+# (it. 4192) session web d'itch.io encore valable ? Sinon le devlog échouerait APRÈS l'envoi des constructions
+if [ -s "$DL" ] && ! xvfb-run -a "${ROOT:-$PWD}/node_modules/.bin/electron" --no-sandbox "${ROOT:-$PWD}/scripts/itch-devlog.cjs" --check 2>/dev/null | grep -q "DEVLOG-SESSION-OK"; then echo "session web d'itch.io expirée (~/.config/itch/web_session) : la redemander à Victor ; rien n'est construit ni envoyé"; exit 1; fi
 rm -rf dist-itch
-npm run -s dist:itch >/dev/null                      # Windows : win-unpacked + zip
+npm run -s dist:itch >/dev/null                     # Windows : win-unpacked + zip
 npm run -s dist:itch:appimage >/dev/null             # Linux : AppImage
 bash scripts/mac-from-linux.sh "$RCS" "$PWD/dist-itch" >/dev/null   # Mac : zip de l'app signée
 LIN=$(mktemp -d); cp "dist-itch/Sillwalker-$VER-linux.AppImage" "$LIN/"; chmod +x "$LIN"/*.AppImage

@@ -344,7 +344,7 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   « itchio » ; itch.io n'a pas d'API de devlog). Préparer donc devlog, texte et couverture AVANT itch-push.sh. Un brouillon de devlog porte « BROUILLON » : itch-push.sh refuse de partir tant
   qu'il reste (it. 3649 : la 0.1.16 a gardé le titre du brouillon de la veille) ; relire titre et tags le jour même. Seul :
   `xvfb-run -a node_modules/.bin/electron --no-sandbox scripts/itch-devlog.cjs <version>` = brouillon, `--publish`, `--edit=<id>` ;
-  un billet déjà public de la version n'est jamais refait (DEVLOG-DÉJÀ). « formulaire introuvable » = session expirée : la redemander.
+  un billet déjà public de la version n'est jamais refait (DEVLOG-DÉJÀ). « formulaire introuvable » = session expirée : la redemander. Contrôle sans rien envoyer : `itch-devlog.cjs --check` (« DEVLOG-SESSION-OK » ; itch-push.sh le fait d'abord, it. 4192).
 - « Quoi de neuf » (game/news.js) : après une série de nouveautés visibles, publier une édition (une liste ajoutée à la
   FIN de NEWS_EDITIONS, textes à traduire ; ne jamais modifier une édition publiée) : Victor et les joueurs la voient
   une fois au lancement suivant, avec les éditions sautées (les 3 dernières, puis d'autres tant que le total reste sous
