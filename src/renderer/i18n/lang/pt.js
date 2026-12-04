@@ -2887,5 +2887,7 @@ export default {
   4012: "Capturar {0} goblins dourados",
   4013: "Derrotar {0} monstros cintilantes",
   4014: "Abrir {0} baús",
-  4015: "Desafio semanal: toda segunda-feira, um objetivo para a semana inteira (elites, campeões, goblins, baús…), acompanhado em Missões; concluído, dá um baú dourado."
+  4015: "Desafio semanal: toda segunda-feira, um objetivo para a semana inteira (elites, campeões, goblins, baús…), acompanhado em Missões; concluído, dá um baú dourado.",
+  4016: "Desafio vencido (um desafio semanal concluído)",
+  4017: "Um mês de desafios (4 desafios semanais concluídos)"
 };

@@ -2887,5 +2887,7 @@ export default {
   4012: "Atrapar {0} goblins dorados",
   4013: "Derrotar a {0} monstruos tornasolados",
   4014: "Abrir {0} cofres",
-  4015: "Desafío semanal: cada lunes, un objetivo para toda la semana (élites, campeones, goblins, cofres…), seguido en Misiones; al completarlo, da un cofre dorado."
+  4015: "Desafío semanal: cada lunes, un objetivo para toda la semana (élites, campeones, goblins, cofres…), seguido en Misiones; al completarlo, da un cofre dorado.",
+  4016: "Desafío superado (un desafío semanal completado)",
+  4017: "Un mes de desafíos (4 desafíos semanales completados)"
 };

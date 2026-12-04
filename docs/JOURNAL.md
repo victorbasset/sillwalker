@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4232) 97e et 98e succès : « Défi relevé » (un défi de la semaine) et « Un mois de défis » (4, progression [n, 4]) ; S.stats.weeklies, 10 langues,
+  icônes (contrat), Steam, checklist (deux nombres à 98 : le test les relit), README, Pour Victor ; test. npm test 511, lang-overflow all propre, autotest 353/353.
 - 2026-12-04 (it. 4231) REVUE GÉNÉRALE (1re avec le défi de la semaine) : 12 h (graine 7) assassin 66, gladiateur 74, chaman 74 ; les deux 74 IDENTIQUES sur
   v0.1.19 (worktree) : le défi ne change pas l'équilibre (palier de la zone 74 sur cette graine). Perf bande 20,1 %, panneau 19,0 %, mini 5,3 %, icône 0,7 % ;
   captures sans erreur ; texte russe propre. Rien à corriger.

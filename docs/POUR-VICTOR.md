@@ -8,6 +8,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 - Défi de la semaine (it. 4214-4223, branche defi-semaine, à fusionner) : un objectif tiré chaque lundi, le même pour tous (élites, champions,
   événements rares, gobelins, monstres chatoyants ou coffres ; ≈ 2,5 jours de jeu), barre dans les Quêtes (panneau de la Guilde), coffre doré, bannière et son.
+- Succès Défi relevé et Un mois de défis (1 et 4 défis de la semaine, WEEKLY_1 et WEEKLY_4 : 98 succès, it. 4232) ; Steam, si déjà saisi : les créer et
+  téléverser leurs icônes (steam/achievement-icons/WEEKLY_*.png).
 
 ## Version 0.1.19 (envoyée le 04/12 vers 18 h 50, it. 4224, devlog https://victor-basset.itch.io/sillwalker/devlog/1831706)
 

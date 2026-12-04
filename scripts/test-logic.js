@@ -6556,6 +6556,9 @@ test("défi de la semaine (it. 4215) : questProgress le fait avancer, coffre dor
   g.questProgress(def.kind, 3); g.questProgress(def.kind, 3);
   assert.equal(done.length, 1); assert.equal(g.S.weekly.done, true);
   assert.ok((+g.S.stats.chests || 0) > chests0, "coffre ouvert");
+  // (it. 4232) succès Défi relevé et Un mois de défis
+  assert.equal(+g.S.stats.weeklies, 1); assert.ok(reachedAchievements(g.S).includes("WEEKLY_1")); assert.ok(!reachedAchievements(g.S).includes("WEEKLY_4"));
+  assert.deepEqual(ACH_PROGRESS.WEEKLY_4(g.S), [1, 4]); g.S.stats.weeklies = 4; assert.ok(reachedAchievements(g.S).includes("WEEKLY_4"));
   // (it. 4229) accompli pendant l'absence : le coffre, pas la fête
   const g2 = new Game(freshState()), done2 = []; g2.on("weeklyDone", (e) => done2.push(e));
   const c2 = +g2.S.stats.chests || 0; g2._offline = true; g2.questProgress(def.kind, def.goal); g2._offline = false;

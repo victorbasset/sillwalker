@@ -2887,5 +2887,7 @@ export default {
   4012: "{0} Goldkobolde fangen",
   4013: "{0} schimmernde Monster besiegen",
   4014: "{0} Truhen öffnen",
-  4015: "Wochenherausforderung: Jeden Montag ein Ziel für die ganze Woche (Elitegegner, Champions, Goldkobolde, Truhen …), verfolgt unter Quests; geschafft, gibt sie eine goldene Truhe."
+  4015: "Wochenherausforderung: Jeden Montag ein Ziel für die ganze Woche (Elitegegner, Champions, Goldkobolde, Truhen …), verfolgt unter Quests; geschafft, gibt sie eine goldene Truhe.",
+  4016: "Herausforderung gemeistert (eine Wochenherausforderung geschafft)",
+  4017: "Ein Monat voller Herausforderungen (4 Wochenherausforderungen geschafft)"
 };

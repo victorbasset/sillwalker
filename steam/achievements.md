@@ -1,6 +1,6 @@
 # Succès Steam : noms dans les 10 langues
 
-Généré par `scripts/steam-achievements.mjs` (96 succès). À recopier dans Steamworks → Stats & Achievements.
+Généré par `scripts/steam-achievements.mjs` (98 succès). À recopier dans Steamworks → Stats & Achievements.
 
 | Identifiant | fr | en | es | pt | de | pl | ru | zh | ja | ko |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,8 @@ Généré par `scripts/steam-achievements.mjs` (96 succès). À recopier dans St
 | `PETS_ALL` | Ménagerie complète | Complete Menagerie | Colección de mascotas completa | Coleção de mascotes completa | Vollständige Menagerie | Pełna menażeria | Полный зверинец | 完整动物园 | 動物園コンプリート | 동물원 완성 |
 | `PETS_MAX_10` | Dresseur accompli (10 familiers au niveau maximum) | Master Tamer (10 pets at max level) | Domador consumado (10 mascotas al nivel máximo) | Domador experiente (10 mascotes no nível máximo) | Meisterzähmer (10 Begleiter auf Höchststufe) | Mistrz tresury (10 pupili na maksymalnym poziomie) | Опытный дрессировщик (10 питомцев на макс. уровне) | 驯兽大师（10 只宠物达到最高等级） | 熟練の調教師（最大レベルのペット10匹） | 숙련된 조련사 (최대 레벨 펫 10마리) |
 | `PETS_MAX_ALL` | Ménagerie parfaite (tous les familiers au niveau maximum) | Perfect Menagerie (every pet at max level) | Colección perfecta (todas las mascotas al nivel máximo) | Coleção perfeita (todos os mascotes no nível máximo) | Perfekte Menagerie (alle Begleiter auf Höchststufe) | Doskonała menażeria (wszystkie pupile na maksymalnym poziomie) | Идеальный зверинец (все питомцы на макс. уровне) | 完美动物园（所有宠物达到最高等级） | 完璧な動物園（すべてのペットが最大レベル） | 완벽한 동물원 (모든 펫 최대 레벨) |
+| `WEEKLY_1` | Défi relevé (un défi de la semaine accompli) | Challenge Accepted (one weekly challenge completed) | Desafío superado (un desafío semanal completado) | Desafio vencido (um desafio semanal concluído) | Herausforderung gemeistert (eine Wochenherausforderung geschafft) | Wyzwanie podjęte (jedno wyzwanie tygodnia ukończone) | Вызов принят (одно испытание недели пройдено) | 挑战完成（完成一次每周挑战） | 挑戦達成（今週の挑戦を1回達成） | 도전 성공 (주간 도전 1회 달성) |
+| `WEEKLY_4` | Un mois de défis (4 défis de la semaine accomplis) | A Month of Challenges (4 weekly challenges completed) | Un mes de desafíos (4 desafíos semanales completados) | Um mês de desafios (4 desafios semanais concluídos) | Ein Monat voller Herausforderungen (4 Wochenherausforderungen geschafft) | Miesiąc wyzwań (4 wyzwania tygodnia ukończone) | Месяц испытаний (4 испытания недели пройдены) | 挑战之月（完成 4 次每周挑战） | 挑戦の月（今週の挑戦を4回達成） | 도전의 한 달 (주간 도전 4회 달성) |
 | `QUESTS_25` | 25 quêtes accomplies | 25 quests completed | 25 misiones completadas | 25 missões concluídas | 25 Quests abgeschlossen | 25 ukończonych zadań | 25 выполненных заданий | 完成 25 个任务 | クエスト 25 個達成 | 퀘스트 25개 완료 |
 | `GOBLIN` | Attrape-gobelin | Goblin Catcher | Cazagoblins | Caçador de goblins | Koboldfänger | Łowca goblinów | Охотник на гоблинов | 哥布林猎人 | ゴブリンハンター | 고블린 사냥꾼 |
 | `POUPOUCE` | Poupouce ?! | Poupouce?! | ¿¡Poupouce!? | Poupouce?! | Poupouce?! | Poupouce?! | Poupouce?! | Poupouce？！ | Poupouce？！ | Poupouce?! |
