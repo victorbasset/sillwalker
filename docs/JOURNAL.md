@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4135) Familiers : « (max) » des cartes devient « ★ max » doré (.tint, assombri en thème clair), assorti au compteur ; même largeur. Captures dans les deux thèmes ;
+  npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4134) save-fuzz après le bonus des familiers au maximum (it. 4128) : semaine « ok balayage (1295 corruptions) », 0.1.2 « ok balayage (1190) ». Jeu inchangé.
 - 2026-12-04 (it. 4133) Devlog 0.1.19 : couverture régénérée (étiquette « Maxed-out pets » au lieu de « Guaranteed events »), titre proposé « … a compass of wonders,
   the Herald and maxed-out pets » : la version ne parle plus que d'événements. Jeu inchangé.

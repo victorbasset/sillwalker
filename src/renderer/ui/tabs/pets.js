@@ -64,7 +64,7 @@ export class PetsTab {
       // Carte compacte (demande 18) : la description d'ambiance passe en infobulle.
       return `<article class="panel petcard${active ? " current" : ""}" title="${esc(p.desc)}"${active ? " data-hs-start" : ""}>
         <div class="detail-head"><img src="${petURL(p.id)}" alt=""><div>
-          <div class="nm">${esc(p.name)} <small>${tx("niv. {0}", { 0: own.lvl })}${maxed ? ` (${tx("max")})` : ""}</small></div></div></div>
+          <div class="nm">${esc(p.name)} <small>${tx("niv. {0}", { 0: own.lvl })}${/* (it. 4135) « ★ max » doré, comme le compteur « ★ N / 30 » (même largeur que « (max) ») */ ""}${maxed ? ` <span class="tint" style="--c:#ffd34d">★${"\u00a0"}${tx("max")}</span>` : ""}</small></div></div></div>
         <ul class="lines"><li><span>${tx("Bonus")}</span><span class="delta-p" title="${esc(describeEffects(p.eff, own.lvl * (petDay && active ? 2 : 1)) + (maxed ? "" : " · " + tx("Niveau suivant") + colon() + describeEffects(p.eff, own.lvl + 1)))}">${esc(describeEffects(p.eff, own.lvl * (petDay && active ? 2 : 1)))}</span></li>
         ${petDay && active ? `<li class="note petday">${esc(tx("×2 aujourd’hui (Jour des familiers)"))}</li>` : "" /* (it. 1706) le bonus affiché est celui qui s'applique */}
         ${maxed ? "" : `<li><span>${tx("Niveau suivant")}</span><span>${esc(describeEffects(p.eff, own.lvl + 1))}</span></li>`}</ul>
