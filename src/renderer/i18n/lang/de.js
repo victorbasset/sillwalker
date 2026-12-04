@@ -2845,5 +2845,7 @@ export default {
   3970: "Neues seltenes Ereignis, der „Heroldszug“: 30 s lang ist das nächste Monster ein Herold, danach jedes achte, und die Ereignisse folgen aufeinander.",
   3971: "{n} Sieg insgesamt|{n} Siege insgesamt",
   3972: "Nächste Siegesmarke: {0} / {1}",
-  3973: "{0} erreicht die Höchststufe!"
+  3973: "{0} erreicht die Höchststufe!",
+  3974: "Logbuch: große Siegesmarken werden eingetragen (1.000, 10.000, 100.000 …), und die nächste steht unten mit deinem Fortschritt.",
+  3975: "Ein Begleiter auf Höchststufe wird gefeiert: Banner auf der Leiste, Moment im Mini-Modus und eine kleine Fanfare."
 };

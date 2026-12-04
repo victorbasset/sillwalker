@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4106) « Quoi de neuf », édition 305 : paliers de victoires du Carnet de route, familier au niveau maximum fêté (10 langues, noms repris des libellés :
+  « Logbook », « Cuaderno de ruta », « Pupil »…). La 0.1.19 sera distribuée avec l'édition 305 (la 0.1.20 prendra after: 305). Autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4105) Familier au niveau maximum (10) fêté : bannière « 🐾 X atteint le niveau maximum ! » et étincelles sur la bande, moment du mode mini, arpège prolongé
   (game.js petMax, une fois au passage 9 → 10 ; test). Capture de 1280 px en allemand ; son rendu par l'autotest (« familier-max »). npm test 503, autotest 353/353.
 - 2026-12-04 (it. 4104) Répétition de la sortie 0.1.19 sur l'état actuel (worktree, release-wire-0119.py : 9 nouveautés reprises, aucune clé nouvelle) :

@@ -2845,5 +2845,7 @@ export default {
   3970: "Nuevo evento raro, el «Desfile de heraldos»: durante 30 s, el próximo monstruo es un Heraldo, luego uno de cada ocho, y los eventos se encadenan.",
   3971: "{n} victoria en total|{n} victorias en total",
   3972: "Próximo hito de victorias: {0} / {1}",
-  3973: "¡{0} alcanza el nivel máximo!"
+  3973: "¡{0} alcanza el nivel máximo!",
+  3974: "Cuaderno de ruta: se anotan los grandes hitos de victorias (1000, 10 000, 100 000…), y el siguiente aparece abajo con tu progreso.",
+  3975: "Una mascota que alcanza el nivel máximo se celebra: estandarte en la franja, momento del modo mini y una pequeña fanfarria."
 };

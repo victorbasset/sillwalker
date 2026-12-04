@@ -3975,5 +3975,7 @@ export const KEYS = [
   "Nouvel événement rare, le « Cortège des hérauts » : pendant 30 s, le prochain monstre est un Héraut, puis un sur huit, et les événements s’enchaînent.",
   "{n} victoire au total|{n} victoires au total",
   "Prochain palier de victoires : {0} / {1}",
-  "{0} atteint le niveau maximum !"
+  "{0} atteint le niveau maximum !",
+  "Carnet de route : les grands paliers de victoires y sont notés (1 000, 10 000, 100 000…), et le prochain s’affiche en bas avec ta progression.",
+  "Un familier qui atteint le niveau maximum est fêté : bannière sur la bande, moment du mode mini et petite fanfare."
 ];

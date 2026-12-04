@@ -2845,5 +2845,7 @@ export default {
   3970: "New rare event, the “Herald Parade”: for 30 s, the next monster is a Herald, then one in eight, and events chain together.",
   3971: "{n} victory in total|{n} victories in total",
   3972: "Next victory milestone: {0} / {1}",
-  3973: "{0} reaches max level!"
+  3973: "{0} reaches max level!",
+  3974: "Logbook: big victory milestones are recorded (1,000, 10,000, 100,000…), and the next one is shown at the bottom with your progress.",
+  3975: "A pet reaching max level is celebrated: a banner on the strip, a mini-mode moment and a little fanfare."
 };

@@ -2845,5 +2845,7 @@ export default {
   3970: "Nowe rzadkie wydarzenie, „Orszak heroldów”: przez 30 s następny potwór jest Heroldem, potem co ósmy, a wydarzenia łączą się w łańcuch.",
   3971: "{n} zwycięstwo łącznie|{n} zwycięstwa łącznie|{n} zwycięstw łącznie",
   3972: "Następny próg zwycięstw: {0} / {1}",
-  3973: "{0} osiąga maksymalny poziom!"
+  3973: "{0} osiąga maksymalny poziom!",
+  3974: "Dziennik podróży: zapisuje wielkie progi zwycięstw (1000, 10 000, 100 000…), a następny widać na dole wraz z twoim postępem.",
+  3975: "Pupil, który osiąga maksymalny poziom, jest świętowany: baner na pasku, chwila w trybie mini i mała fanfara."
 };
