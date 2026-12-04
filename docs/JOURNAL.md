@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4245) perf après le défi dans la bulle du mode mini : bande 19,7 %, panneau 19,1 %, mini 5,2 % (5,3 avant), icône 0,8 % : inchangé. Jeu inchangé.
 - 2026-12-04 (it. 4244) CLAUDE.md, pièges : défi de la semaine (ajout à la fin, gardé à l'ascension, cache, absence, résumé russe). Jeu inchangé.
 - 2026-12-04 (it. 4243) Résumé d'absence : progression du défi de la semaine pendant l'absence (summary.weeklyGain, même semaine), « · 📅 +N » sur la ligne
   Quêtes accomplies (une ligne à part débordait de 7 px en russe, absence-pire ; elle ne reste que sans quête accomplie) ; pire cas (main.js, selftest.js) avec
