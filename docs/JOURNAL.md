@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4161) REVUE GÉNÉRALE : 12 h (graine 7) gladiateur 74, prêtresse 62, lancier 66 (une graine ; murs 62 / 74) ; perf bande 19,6 %, panneau 19,5 %, mini 5,4 %,
+  icône 0,6 % ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4160) Sort au rang 50 : le héros le salue après la bannière (« Ce sort, je le connais par cœur. » / « Plus rien à apprendre : place au spectacle ! »),
   10 langues. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4159) Relique au niveau maximum : le héros la salue après la bannière (« Elle ne pourrait pas briller davantage ! » / « Voilà une relique à son
