@@ -29,6 +29,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   (« Maxed-out pets »), titre proposé « … a compass of wonders, the Herald and maxed-out pets », accroches à jour (quatre nouveaux succès).
   Début d'après-midi (it. 4145-4162) : succès Ménagerie parfaite (96 succès) ; le héros salue familier, relique et sort au maximum ; éditions 310-311 ;
   contrôles avant la sortie (fuzz 1200 parties, stall-check 120, save-fuzz, quest-pace, first-minutes, mémoire et CPU de l'onglet Familiers : ≈ +0,3 point panneau ouvert).
+  Fin d'après-midi (it. 4166-4179) : construction à blanc des trois versions réussie ; nouvelles premières au Carnet de route (premier champion vaincu,
+  premier coffre doré, premier Double prodige) ; éditions 312-313 ; répétition complète de la sortie réussie (it. 4170).
 - Sortie préparée : liste de version (10 nouveautés, dont les maximums fêtés : familier, relique, sort ; it. 4112), script de branchement, couverture, titre et accroches ; répétée dans un worktree sur l'état actuel
   (npm test 501, autotest 353/353, lang-overflow propre). Équilibre vérifié (20 héros ; Gardien et berserker ≈ 69 sur 7 graines).
 

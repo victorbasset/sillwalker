@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4182) Pour Victor : fin d'après-midi (it. 4166-4179) ajoutée à la section 0.1.19. Jeu inchangé.
 - 2026-12-04 (it. 4181) REVUE GÉNÉRALE : 12 h (graine 7) danseuse de lames 66, barde 65, druide 65 ; perf bande 19,4 %, panneau 18,8 %, mini 5,4 %, icône 0,5 % ;
   captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4180) lang-overflow all après les étapes du Carnet (champion, coffre doré, Double prodige) et les éditions 312-313 : aucun défilement ni mot coupé.
