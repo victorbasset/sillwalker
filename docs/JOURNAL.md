@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4261) REVUE GÉNÉRALE : 12 h (graine 7) ranger 65, druide 65, barde 65 ; perf bande 19,8 %, panneau 19,1 %, mini 5,4 %, icône 0,6 % ;
+  captures sans erreur ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4260) lang-overflow toutes langues après l'édition 316 : aucun défilement ni mot coupé. Jeu inchangé.
 - 2026-12-04 (it. 4259) Édition « Quoi de neuf » 316 : nouvelles sortes de défis, annonce du lundi, compte à rebours, mode mini et résumé d'absence (10 langues) ;
   npm test 511 ; lang-overflow en cours.
