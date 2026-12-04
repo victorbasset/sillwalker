@@ -2840,5 +2840,7 @@ export default {
   3965: "The heralds arrive in a parade! So many surprises!",
   3966: "New rare event, the “Herald Parade”: for 30 s, one monster in five is a Herald, and events chain together.",
   3967: "One monster in eight is a Herald!",
-  3968: "New rare event, the “Herald Parade”: for 30 s, one monster in eight is a Herald, and events chain together."
+  3968: "New rare event, the “Herald Parade”: for 30 s, one monster in eight is a Herald, and events chain together.",
+  3969: "The next monster is a Herald, then one in eight!",
+  3970: "New rare event, the “Herald Parade”: for 30 s, the next monster is a Herald, then one in eight, and events chain together."
 };

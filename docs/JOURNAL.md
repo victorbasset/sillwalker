@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4085) Cortège des hérauts : à un sur huit seul, partie d'une heure (zone 39), 3 monstres en 30 s et aucun Héraut (≈ 0,4 en moyenne) : un premier Héraut
+  garanti (R.heraldNext au début de l'événement), puis un sur huit (≈ 1,3 par Cortège, la version « un sur cinq » en donnait ≈ 1). Vérifié en jeu : Héraut → Forge
+  céleste → Double prodige. Textes (événement, édition 304, liste de version) en 10 langues ; test. Répétition complète (worktree branché) : npm test 501,
+  autotest 353/353, lang-overflow all « aucun défilement ni mot coupé ».
 - 2026-12-04 (it. 4084) stall-check STALL_DAYMOD=all (une bénédiction du jour par héros) après le Cortège, la quête « combo » et la panoplie : « 120 parties, 0 figées ».
   Jeu inchangé.
 - 2026-12-04 (it. 4083) Accroches du devlog 0.1.19 : le Cortège des hérauts cité avec la panoplie et le succès (10 langues). Jeu inchangé.

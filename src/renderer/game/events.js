@@ -90,7 +90,7 @@ export const EVENTS = {
   shimmerstorm: { name: "Aurore chatoyante", chance: 0.0015, duration: 30, text: "Un monstre sur dix est chatoyant !", color: "#ffe27a" },
   // (it. 4079) 25e : un monstre ordinaire sur 1 / HERALD_PARADE (8 depuis l'it. 4081 : 5 donnait +2,3 zones au Gardien des étoiles, 7 graines) devient un Héraut (élite, it. 4033) : les événements s'enchaînent (Double et Triple prodiges) ;
   // là où les élites existent ; à la FIN (tirage dans l'ordre)
-  heralds: { name: "Cortège des hérauts", chance: 0.0015, duration: 30, text: "Un monstre sur huit est un Héraut !", color: "#f7a8ff",
+  heralds: { name: "Cortège des hérauts", chance: 0.0015, duration: 30, text: "Le prochain monstre est un Héraut, puis un sur huit !", color: "#f7a8ff",
     req: (S) => S.zone >= ELITE.minZone || (S.prestige && S.prestige.count) > 0 },
 };
 export const HERALD_PARADE = 0.125;

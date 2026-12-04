@@ -2840,5 +2840,7 @@ export default {
   3965: "Heroldowie nadchodzą orszakiem! Ile niespodzianek!",
   3966: "Nowe rzadkie wydarzenie, „Orszak heroldów”: przez 30 s co piąty potwór jest Heroldem, a wydarzenia łączą się w łańcuch.",
   3967: "Co ósmy potwór jest Heroldem!",
-  3968: "Nowe rzadkie wydarzenie, „Orszak heroldów”: przez 30 s co ósmy potwór jest Heroldem, a wydarzenia łączą się w łańcuch."
+  3968: "Nowe rzadkie wydarzenie, „Orszak heroldów”: przez 30 s co ósmy potwór jest Heroldem, a wydarzenia łączą się w łańcuch.",
+  3969: "Następny potwór jest Heroldem, a potem co ósmy!",
+  3970: "Nowe rzadkie wydarzenie, „Orszak heroldów”: przez 30 s następny potwór jest Heroldem, potem co ósmy, a wydarzenia łączą się w łańcuch."
 };

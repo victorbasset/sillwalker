@@ -1751,6 +1751,7 @@ test("Cortège des hérauts (it. 4079, 4081) : un monstre ordinaire sur huit dev
   const g = new Game(freshState()); g.S.quests.slots = []; g.S.zone = 10;
   assert.ok(EVENTS_T.heralds && EVENTS_T.heralds.req(g.S));
   g.startEvent("heralds"); g.R.events.heralds = 30;
+  { g.R.lineup = null; const m0 = g.makeMonster(false); assert.equal(m0.affix, "herald", "(it. 4085) le premier monstre du Cortège est un Héraut"); }
   let n = 0; for (let i = 0; i < 2000; i++) { g.R.lineup = null; const m = g.makeMonster(false); if (m.affix === "herald") { n++; assert.ok(m.elite && m.heraldEv, "élite avec un événement annoncé"); } }
   assert.ok(n > 160 && n < 340, "≈ 1 sur 8 (parmi les ordinaires, it. 4081) : " + n);
 });

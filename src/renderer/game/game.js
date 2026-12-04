@@ -1196,7 +1196,8 @@ export class Game {
     const Z = zoneDef(this.S.zone);
     const slot = boss ? { type: Z.boss, elite: false } : this.lineup()[Math.min(this.S.kills, this.lineup().length - 1)];
     // (it. 4079) Cortège des hérauts : un monstre ordinaire sur cinq devient un Héraut (avant monsterBase : ses statistiques d'élite)
-    if (!boss && !slot.elite && !slot.goblin && !slot.poupouce && !slot.shimmer && (this.R.events.heralds || 0) > 0 && rand() < HERALD_PARADE) { slot.elite = true; slot.affix = "herald"; }
+    // (it. 4085) le premier garanti : à 1 sur 8 seul, un Cortège à la zone 39 (3 monstres en 30 s) ne donnait le plus souvent aucun Héraut
+    if (!boss && !slot.elite && !slot.goblin && !slot.poupouce && !slot.shimmer && (this.R.events.heralds || 0) > 0 && (this.R.heraldNext || rand() < HERALD_PARADE)) { slot.elite = true; slot.affix = "herald"; this.R.heraldNext = false; }
     const b = monsterBase(this.S.zone, boss, slot.type, slot.elite, !boss && slot.champion);
     const mon = Object.assign(b, { type: slot.type, boss, elite: slot.elite, champion: !boss && !!slot.champion, goblin: !!slot.goblin, fleeT: slot.goblin ? GOBLIN.flee : slot.elite && !slot.champion && slot.affix === "fugitive" ? ELITE_AFFIXES.fugitive.flee : 0,
       max: b.hp, t: 0.7, dist: SPAWN_DIST, age: 0, burnT: 0, burnDps: 0, poisonT: 0, poisonStacks: 0,
@@ -2814,6 +2815,7 @@ export class Game {
     this.R.evLast = this.R.time; // (it. 4024) pour l'événement garanti
     (this.R.evSnap ||= {})[id] = this.eventSnap(); // bilan à la fin (eventReport)
     if (id === "spring") this.R.springHeal = 0; // (it. 1398) vie rendue, pour son bilan
+    if (id === "heralds") this.R.heraldNext = true; // (it. 4085) le prochain monstre ordinaire est un Héraut
     if ((id === "bloodmoon" || id === "goblinrush" || id === "tourney") && this.R.lineup && this.R.lineupZone === this.S.zone) {
       // le monstre déjà en combat reste tel quel ; la suite de la file change, redessinée (nouvelle série)
       const R = this.R, from = this.S.kills + (R.mon && !R.mon.boss ? 1 : 0);
