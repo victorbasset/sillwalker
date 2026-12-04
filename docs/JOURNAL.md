@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4273) Défi de la semaine en thème clair (capture des Quêtes) : libellé, compte, barre accent et nom lisibles, sans couleur en dur. Jeu inchangé.
 - 2026-12-04 (it. 4272) --crawl zh (935 clics) et ko (927 clics), partie d'une semaine : aucune erreur. Jeu inchangé.
 - 2026-12-04 (it. 4271) REVUE GÉNÉRALE : 12 h (graine 7) paladin 65, nécromancien 65, prêtresse 62 (mur connu) ; perf bande 19,3 %, panneau 19,1 %, mini 5,2 %,
   icône 0,8 % ; captures sans erreur ; texte russe propre. Rien à corriger.
