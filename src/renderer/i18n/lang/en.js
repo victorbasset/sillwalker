@@ -2873,5 +2873,6 @@ export default {
   3998: "It couldn't shine any brighter!",
   3999: "Now that's a relic at its peak.",
   4000: "I know this spell by heart.",
-  4001: "Nothing left to learn: on with the show!"
+  4001: "Nothing left to learn: on with the show!",
+  4002: "The hero has something to say when a pet, a relic or a spell reaches its maximum."
 };

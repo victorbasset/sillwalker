@@ -4003,5 +4003,6 @@ export const KEYS = [
   "Elle ne pourrait pas briller davantage !",
   "Voilà une relique à son apogée.",
   "Ce sort, je le connais par cœur.",
-  "Plus rien à apprendre : place au spectacle !"
+  "Plus rien à apprendre : place au spectacle !",
+  "Le héros a son mot quand un familier, une relique ou un sort atteint son maximum."
 ];

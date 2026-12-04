@@ -2873,5 +2873,6 @@ export default {
   3998: "Ela não poderia brilhar mais!",
   3999: "Eis uma relíquia no seu auge.",
   4000: "Sei este feitiço de cor.",
-  4001: "Nada mais a aprender: que comece o espetáculo!"
+  4001: "Nada mais a aprender: que comece o espetáculo!",
+  4002: "O herói tem algo a dizer quando um mascote, uma relíquia ou um feitiço chega ao máximo."
 };

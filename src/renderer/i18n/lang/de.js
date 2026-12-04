@@ -2873,5 +2873,6 @@ export default {
   3998: "Heller kann es nicht mehr strahlen!",
   3999: "Ein Relikt auf seinem Höhepunkt.",
   4000: "Diesen Zauber kenne ich auswendig.",
-  4001: "Nichts mehr zu lernen: Vorhang auf!"
+  4001: "Nichts mehr zu lernen: Vorhang auf!",
+  4002: "Der Held meldet sich zu Wort, wenn ein Begleiter, ein Relikt oder ein Zauber sein Maximum erreicht."
 };
