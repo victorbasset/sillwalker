@@ -2901,5 +2901,6 @@ export default {
   4026: "Novo desafio semanal: {0}",
   4027: "Desafio semanal: mais dois tipos (pulverizar monstros, recolher pepitas de ouro), e cada novo desafio é anunciado na segunda-feira.",
   4028: "Desafio concluído: contagem regressiva até o próximo; o progresso também aparece no balão do modo mini e no resumo de ausência.",
-  4029: "Sequência de desafios: {0} semanas! Um baú dourado extra."
+  4029: "Sequência de desafios: {0} semanas! Um baú dourado extra.",
+  4030: "Sequência: {n} semana seguida|Sequência: {n} semanas seguidas"
 };

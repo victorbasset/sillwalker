@@ -2901,5 +2901,6 @@ export default {
   4026: "Nowe wyzwanie tygodnia: {0}",
   4027: "Wyzwanie tygodnia: dwa nowe rodzaje (miażdżenie potworów, zbieranie samorodków złota), a każde nowe wyzwanie jest ogłaszane w poniedziałek.",
   4028: "Wyzwanie ukończone: odliczanie do następnego; postęp widać też w dymku trybu mini i w podsumowaniu nieobecności.",
-  4029: "Seria wyzwań: tygodnie z rzędu: {0}! Dodatkowa złota skrzynia."
+  4029: "Seria wyzwań: tygodnie z rzędu: {0}! Dodatkowa złota skrzynia.",
+  4030: "Seria: {n} tydzień z rzędu|Seria: {n} tygodnie z rzędu|Seria: {n} tygodni z rzędu"
 };

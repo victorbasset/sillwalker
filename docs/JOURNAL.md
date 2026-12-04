@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4264) Série de défis dans la bulle du défi (Quêtes) : « Série : 3 недели подряд / 3 tygodnie z rzędu » (pluriels vérifiés par une sonde ru, pl),
+  seulement si la série est vivante (dernier défi cette semaine ou la précédente) ; npm test 511.
 - 2026-12-04 (it. 4263) Série de défis de la semaine : accomplis des semaines d'affilée (stats.weeklyLast / weeklyStreak, gardés à l'ascension), un coffre doré de plus
   par semaine de série (3 au plus) et « Série de défis : N semaines ! » ; série rompue → 1 ; 10 langues, LOG_KEYS ; test ; npm test 511, save-fuzz ok.
 - 2026-12-04 (it. 4262) save-fuzz avec le défi de la semaine : fin de partie ok (1 246 corruptions), 6 h ok (1 232). Jeu inchangé.
