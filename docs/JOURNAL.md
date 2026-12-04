@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4215) Branche defi-semaine : défi branché sur questProgress, coffre doré à la fin (weeklyDone), S.weekly GARDÉ À L'ASCENSION
+  (trouvé par la mesure : sans cela, 21 gobelins comptés sur 165 en 24 h simulées), objectifs ≈ 2,5 jours (simulate 24 h : 991 élites, 106 champions,
+  645 événements, 168 gobelins, 48 chatoyants, 197 coffres). Restent interface, traductions, tests, mesures sur d'autres héros. master inchangé.
 - 2026-12-04 (it. 4214) Défi de la semaine commencé sur une BRANCHE (defi-semaine, worktree /home/claude/sillwalker-defi ; master gelé pour la sortie) :
   game/weekly.js (lundi = clé, tirage déterministe, S.weekly tolérant, progression plafonnée), vérifié à la main (semaine, remise à zéro, 6 valeurs absurdes ;
   2 ans de tirages : 11 à 24 semaines par défi). À fusionner APRÈS l'étiquette v0.1.19 ; restent : branchement sur questProgress, récompense, interface,
