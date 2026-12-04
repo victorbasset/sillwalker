@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4139) Devlog 0.1.19 généré d'avance dans un worktree (10 nouveautés × 10 langues, rendu relu) ; accroches corrigées : « deux nouveaux succès »
+  (Prodige sur prodige, Dresseur accompli) et le +1 % d'expérience des familiers au maximum, 10 langues. Jeu inchangé.
 - 2026-12-04 (it. 4138) Familier actif : la bulle de la barre d'expérience dit « Niveau maximum dans ≈ N victoires » (1 point par victoire ordinaire), 10 langues et
   pluriels ; vérifié en russe (« ≈ 943 победы »). npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4137) --crawl en polonais sur la fin de partie : « CRAWL-FINI 692 clics en 24 s », aucune erreur ni avertissement. Jeu inchangé.
