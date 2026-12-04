@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4224) SORTIE 0.1.19 : release-wire-0119.py (package.json 0.1.19, RELEASE_0119 after 298, 10 nouveautés), CLAUDE.md « 0.1.20 prendra
+  after: 313 », devlog sans mention de brouillon, texte 10 langues (devlog-html.mjs) ; npm test 509, autotest 353/353 (165 s), lang-overflow toutes langues propre.
 - 2026-12-04 (it. 4223) Branche defi-semaine : lang-overflow complet (10 langues, tous les états, défi dans max-save) : aucun défilement ni mot coupé.
   La branche est prête à fusionner après v0.1.19 (reste une édition « Quoi de neuf » et la capture du panneau). master inchangé.
 - 2026-12-04 (it. 4222) Branche defi-semaine : objectifs recalés sur quatre héros (simulate 24 h : mage, ranger, berserker en plus du guerrier ; champions

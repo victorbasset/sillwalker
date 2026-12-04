@@ -1576,7 +1576,19 @@ const RELEASE_0118 = [
   "Mode mini : les succès obtenus, les reliques, les records d’anéantissement, les quêtes accomplies et les nouveaux sorts y sont enfin fêtés.",
   "Équilibre : le Gardien des étoiles, nettement au-dessus des autres héros, frappe un peu moins fort.",
 ];
-export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }, { version: "0.1.14", after: 212, items: RELEASE_0114 }, { version: "0.1.15", after: 220, items: RELEASE_0115 }, { version: "0.1.16", after: 227, items: RELEASE_0116 }, { version: "0.1.17", after: 258, items: RELEASE_0117 }, { version: "0.1.18", after: 279, items: RELEASE_0118 }];
+const RELEASE_0119 = [
+  "Nouveau pouvoir légendaire, la « Boussole des merveilles » : les événements rares viennent une fois et demie plus souvent.",
+  "« Double prodige » : un événement rare qui commence pendant un autre les fait durer tous les deux 10 s de plus.",
+  "Plus de longues attentes : sans événement rare depuis 8 minutes, la victoire suivante en déclenche un.",
+  "Nouvelle élite, le « Héraut » : aucun danger de plus, et vaincu, il déclenche un événement rare.",
+  "Nouvel événement rare, le « Cortège des hérauts » : pendant 30 s, le prochain monstre est un Héraut, puis un sur huit, et les événements s’enchaînent.",
+  "Nouvelle panoplie, la « Fanfare des merveilles » : des événements rares bien plus fréquents, de l’or puis de l’expérience.",
+  "Nouveau succès, « Prodige sur prodige » : vivre 10 Double prodiges ; leur nombre s’affiche au survol des événements rares dans les Statistiques.",
+  "Nouvelle quête : vivre un Double prodige (proposée dès que tu en as vécu un), deux coffres à la clé.",
+  "Une relique qui atteint son dernier niveau et un sort qui atteint le rang 50 sont fêtés en grand sur la bande ; chaque renforcement de relique apparaît aussi en mode mini.",
+  "Familiers au niveau maximum : chacun donne désormais +1 % d’expérience pour toujours ; le compteur « ★ N / 30 » de l’onglet indique le plus proche, et le Journal annonce chaque nouveau bonus.",
+];
+export const NEWS_RELEASES = [{ version: "0.1.3", after: 32, items: RELEASE_013 }, { version: "0.1.4", after: 58, items: RELEASE_014 }, { version: "0.1.5", after: 101, items: RELEASE_015 }, { version: "0.1.6", after: 114, items: RELEASE_016 }, { version: "0.1.7", after: 132, items: RELEASE_017 }, { version: "0.1.8", after: 152, items: RELEASE_018 }, { version: "0.1.9", after: 176, items: RELEASE_019 }, { version: "0.1.10", after: 183, items: RELEASE_0110 }, { version: "0.1.11", after: 189, items: RELEASE_0111 }, { version: "0.1.12", after: 195, items: RELEASE_0112 }, { version: "0.1.13", after: 202, items: RELEASE_0113 }, { version: "0.1.14", after: 212, items: RELEASE_0114 }, { version: "0.1.15", after: 220, items: RELEASE_0115 }, { version: "0.1.16", after: 227, items: RELEASE_0116 }, { version: "0.1.17", after: 258, items: RELEASE_0117 }, { version: "0.1.18", after: 279, items: RELEASE_0118 }, { version: "0.1.19", after: 298, items: RELEASE_0119 }];
 /** Notes de version à montrer à un joueur qui a lu jusqu'à l'édition `seen` (la plus récente qu'il n'a pas vue), ou null. */
 export function releaseFor(seen = 0) {
   const r = NEWS_RELEASES.filter((x) => seen <= x.after && NEWS_ID > x.after);

@@ -1,4 +1,4 @@
-# Devlog itch.io : version 0.1.19 (BROUILLON)
+# Devlog itch.io : version 0.1.19
 
 Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Reprend les éditions « Quoi de neuf » parues depuis la
 0.1.18 (299 et suivantes), réduites aux nouveautés majeures (NEWS_RELEASES, news.js : RELEASE_0119, after: 298).
