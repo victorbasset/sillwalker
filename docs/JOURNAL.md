@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4271) REVUE GÉNÉRALE : 12 h (graine 7) paladin 65, nécromancien 65, prêtresse 62 (mur connu) ; perf bande 19,3 %, panneau 19,1 %, mini 5,2 %,
+  icône 0,8 % ; captures sans erreur ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4270) mem-watch, panneau ouvert sur les Quêtes (défi de la semaine) 10 min : réel 616-625 Mo, plat (panneau ouvert : repère 580-610). Jeu inchangé.
 - 2026-12-04 (it. 4269) fuzz après la série de défis : 1 200 parties, 0 bloquées. Jeu inchangé.
 - 2026-12-04 (it. 4268) lang-overflow toutes langues après l'édition 317 : aucun défilement ni mot coupé. Jeu inchangé.
