@@ -18,8 +18,10 @@ function weeklyHTML(S) {
   const day = localDayOf(Date.now()), def = weeklyFor(day), w = def && weeklyState(S, day);
   if (!def || !w) return "";
   const tip = tx("Défi de la semaine accompli ! Coffre doré.");
-  return `<div class="weekly" title="${esc(tx(def.name, { 0: fmt(def.goal) }) + " · " + tip)}"><div class="kv"><span>${w.done ? "✔ " : "🗓 "}${tx("Défi de la semaine")}</span><span>${fmt(w.n)} / ${fmt(def.goal)}</span></div>
-        <div class="bar thin"><i style="width:${Math.min(100, (100 * w.n) / def.goal)}%"></i></div></div>`;
+  // (it. 4227) sans emoji (🗓 manque à la police pixel) ; le nom du défi visible sous la barre, pas seulement en bulle
+  const name = tx(def.name, { 0: fmt(def.goal) });
+  return `<div class="weekly" title="${esc(name + " · " + tip)}"><div class="kv"><span>${w.done ? "✔ " : ""}${tx("Défi de la semaine")}</span><span>${fmt(w.n)} / ${fmt(def.goal)}</span></div>
+        <div class="bar thin"><i style="width:${Math.min(100, (100 * w.n) / def.goal)}%"></i></div><small class="wname">${esc(name)}</small></div>`;
 }
 import { lockLink } from "../locks.js";
 import { hasUnlock } from "../../game/unlocks.js";

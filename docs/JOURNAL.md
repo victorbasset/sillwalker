@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4227) Défi de la semaine vu en capture (Quêtes, colonne de droite de la Guilde) : 🗓 absent de la police pixel (glyphe étroit) retiré ;
+  le nom du défi s'affiche sous la barre (avant, seulement en bulle : le joueur ne savait pas quoi faire). lang-overflow toutes langues propre ; autotest : 1er
+  passage 352/353 (le <small> prenait 13,333 px, taille fractionnaire refusée), 13 px fixés, 353/353.
 - 2026-12-04 (it. 4226) Édition « Quoi de neuf » 314 : le défi de la semaine (10 langues, nom de l'onglet Quêtes vérifié dans chacune) ; npm test 511.
   La 0.1.20 prendra after: 313 (CLAUDE.md), donc cette édition y entrera.
 - 2026-12-04 (it. 4225) Build Mac 0.1.19 en ligne (les trois canaux en 0.1.19 à 18 h 56). Fusion de defi-semaine dans master : la branche avait committé le
