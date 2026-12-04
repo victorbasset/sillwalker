@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4205) Pour Victor, section 0.1.19 : le gel de l'après-midi (contrôle de session itch.io, deux défauts du devlog corrigés, répétition réussie). Jeu inchangé.
 - 2026-12-04 (it. 4204) Répétition COMPLÈTE de la sortie dans un git worktree (branchement, titre sans brouillon, texte du devlog, itch-push.sh --dry-run) :
   1re tentative arrêtée par le garde-fou, docs/devlog-0.1.19.md citait encore « BROUILLON » dans sa consigne (ligne 5) : retirer le mot du titre ce soir
   n'aurait pas suffi. Consigne reformulée (une seule mention, dans le titre). 2e tentative : session itch.io valable, trois constructions (Mac signée),

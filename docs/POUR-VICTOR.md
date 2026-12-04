@@ -31,6 +31,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   contrôles avant la sortie (fuzz 1200 parties, stall-check 120, save-fuzz, quest-pace, first-minutes, mémoire et CPU de l'onglet Familiers : ≈ +0,3 point panneau ouvert).
   Fin d'après-midi (it. 4166-4179) : construction à blanc des trois versions réussie ; nouvelles premières au Carnet de route (premier champion vaincu,
   premier coffre doré, premier Double prodige) ; éditions 312-313 ; répétition complète de la sortie réussie (it. 4170).
+  Gel à 16 h 30 (it. 4184-4205) : vérifications seulement (mémoire, textes des 10 langues, crawl, sondes, lang-overflow, autotest 353/353) ;
+  itch-devlog.cjs --check contrôle la session web d'itch.io (valable le 4/12), itch-push.sh le fait avant de construire ; deux défauts du devlog
+  qui auraient bloqué la sortie corrigés (remarque collée au titre, « BROUILLON » cité dans la consigne) ; répétition complète réussie à 16 h 47.
 - Sortie préparée : liste de version (10 nouveautés, dont les maximums fêtés : familier, relique, sort ; it. 4112), script de branchement, couverture, titre et accroches ; répétée dans un worktree sur l'état actuel
   (npm test 501, autotest 353/353, lang-overflow propre). Équilibre vérifié (20 héros ; Gardien et berserker ≈ 69 sur 7 graines).
 
