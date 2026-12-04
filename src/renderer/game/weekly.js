@@ -5,14 +5,15 @@
 // Ne garde dans la sauvegarde que S.weekly = { key, n, done } ; une valeur illisible ou d'une autre semaine repart à zéro.
 
 /** (it. 4215) Objectifs ≈ 2,5 jours de jeu continu : simulate.js 24 h, guerrier neuf = 991 élites, 106 champions, 645 événements,
- *  168 gobelins, 48 chatoyants, 197 coffres. À revoir avec plusieurs héros et une partie avancée avant la sortie 0.1.20.
+ *  168 gobelins, 48 chatoyants, 197 coffres. (it. 4222) mage, ranger, berserker : 1 400-1 600 élites, 196-329 champions, ≈ 710 événements,
+ *  194-247 gobelins, 54-58 chatoyants, 207-224 coffres : objectifs recalés sur la moyenne des quatre (champions : le plus variable, 106 à 329).
  *  Sortes de défis : `kind` = la sorte de progression comptée par game.questProgress ; `goal` = objectif de la semaine. */
 export const WEEKLY = [
-  { id: "elites", kind: "elite", goal: 2500, name: "Vaincre {0} élites" },
-  { id: "champions", kind: "champion", goal: 250, name: "Vaincre {0} champions" },
-  { id: "events", kind: "event", goal: 1600, name: "Vivre {0} événements rares" },
-  { id: "goblins", kind: "goblin", goal: 400, name: "Rattraper {0} gobelins" },
-  { id: "shimmers", kind: "shimmer", goal: 120, name: "Vaincre {0} monstres chatoyants" },
+  { id: "elites", kind: "elite", goal: 3000, name: "Vaincre {0} élites" },
+  { id: "champions", kind: "champion", goal: 500, name: "Vaincre {0} champions" },
+  { id: "events", kind: "event", goal: 1750, name: "Vivre {0} événements rares" },
+  { id: "goblins", kind: "goblin", goal: 500, name: "Rattraper {0} gobelins" },
+  { id: "shimmers", kind: "shimmer", goal: 130, name: "Vaincre {0} monstres chatoyants" },
   { id: "chests", kind: "chest", goal: 500, name: "Ouvrir {0} coffres" },
 ];
 export const WEEKLY_IDS = WEEKLY.map((w) => w.id);
