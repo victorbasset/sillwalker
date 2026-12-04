@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4218) Branche defi-semaine : affichage dans les Quêtes (ligne et barre fine, colonne de droite de la Guilde). Sous la réputation, l'onglet
+  défilait de 18 px (ru, max, 1280 : lang-overflow) ; dans la colonne de droite, ru et de propres. Piège revu : dans un worktree, copier dev-data, sinon
+  lang-overflow ne mesure rien et ne dit rien (1er essai vide). master inchangé.
 - 2026-12-04 (it. 4217) Branche defi-semaine : sept clés traduites (9 langues, termes déjà en jeu), ligne de Journal classée lg-good ; npm test réussi sur
   la branche (511). Reste l'interface (Quêtes : barre du défi). master inchangé.
 - 2026-12-04 (it. 4216) Branche defi-semaine : deux tests (semaine du lundi, tirages figés, état tolérant, plafond ; questProgress, coffre doré une fois,
