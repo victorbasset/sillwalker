@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4078) Perf, partie d'une semaine (PERF_SAVE), bande : actuel 25,55 / 27,01 / 25,97 / 26,17 % (moyenne 26,2) contre v0.1.18 25,61 / 25,61 / 25,98 %
+  (25,7) en git worktree, charge ≈ 1 : dans le bruit, au plus un demi-point (événements plus fréquents : bannières). Quête « zone » longue : déjà tranchée à
+  l'it. 3724 (joueur simulé sans ascension). Jeu inchangé.
 - 2026-12-04 (it. 4077) CLAUDE.md : piège du gabarit « Champion {0} » (adjectif attendu, it. 4069) et repères des mécanismes d'événements rares (it. 4020-4073). Jeu inchangé.
 - 2026-12-04 (it. 4076) Répétition de la sortie 0.1.19 : autotest complet sur le worktree branché, 353/353. Avec l'it. 4075 (lang-overflow), la répétition est faite ;
   à refaire seulement si la liste de version change encore. Jeu inchangé.
