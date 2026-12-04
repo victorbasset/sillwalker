@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4103) README à jour : 16 sortes d'élites (Héraut), Cortège des hérauts, événement garanti, Double / Triple prodige, paliers de victoires du Carnet de route.
+  Idée de 12e panoplie « critiques » (it. 3906) écartée : l'Assassin et le Samouraï couvrent déjà chances et dégâts critiques. Jeu inchangé.
 - 2026-12-04 (it. 4102) fuzz FUZZ_DAYMOD=all (30 graines) après le Cortège des hérauts (makeMonster) : 600 parties, 0 bloquées. Revu : victoires rondes déjà en mode mini
   (it. 3464) et annoncées dans les Chiffres (it. 3467) ; reliques déjà dans le carnet par les chroniques ; titre du devlog 0.1.19 relu. Jeu inchangé.
 - 2026-12-04 (it. 4101) REVUE GÉNÉRALE : 12 h (graine 7) mage 65, prêtresse 64, gladiateur 68 (une graine, dans la moyenne) ; perf bande 20,2 %, panneau 19,1 %, mini 5,3 %,
@@ -12064,7 +12066,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
   seulement juste après le lancement (légendaire et série de critiques en file) ; à mesurer en jeu avant d'agir.
 - CLOS (it. 4021 : dans la tolérance de ±5 zones, voir it. 3889 et 4019) P2 (it. 3971-3972, doublon de l'idée P3 des it. 3835/3840, même mesure : 69,1 sur 7 graines) Gardien des étoiles : la cause est déjà connue (it. 3840 :
   la prime de record lui fait passer le mur de la zone 74 sur la moitié des graines) ; seule reste la décision, après la sortie.
-- P3 (it. 3906, après la sortie 0.1.18 : change la puissance, pas un jour de sortie) 12e panoplie autour des critiques (2 pièces : chances de critique ;
+- ÉCARTÉ (it. 4103 : deux panoplies de critiques existent déjà ; quête et succès de séries faits) P3 (it. 3906, après la sortie 0.1.18 : change la puissance, pas un jour de sortie) 12e panoplie autour des critiques (2 pièces : chances de critique ;
   4 pièces : chainCrit, comme la Lame en cascade), à mesurer sur 7 graines (samouraï et Gardien déjà à +3,6). Variante sans puissance : une 2e quête
   liée aux séries (« atteindre une série de N » sur la course) ou un succès Déluge critique II (50 d'affilée).
 - CLOS (it. 3889 : 69,4 sur 7 graines, +3,6 sur la moyenne 65,8, dans l'écart) P3 (it. 3835) Gardien des étoiles remonté à 69,1 sur 7 graines (66,1 après l'it. 3795 ; moyenne 65,5) : après la sortie 0.1.18, chercher ce qui le
