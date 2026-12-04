@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4207) Polonais, japonais et coréen, fin de partie : aucun français resté (mots latins : HP, Lv, Qa/Qi, noms propres, touches, « pt » = points
+  choisi dans les traductions japonaises). Les 10 langues passées aujourd'hui. Jeu inchangé.
 - 2026-12-04 (it. 4206) fuzz avec les bénédictions du jour (FUZZ_DAYMOD=all, 60 graines) : 1 200 parties, 0 bloquées. Jeu inchangé.
 - 2026-12-04 (it. 4205) Pour Victor, section 0.1.19 : le gel de l'après-midi (contrôle de session itch.io, deux défauts du devlog corrigés, répétition réussie). Jeu inchangé.
 - 2026-12-04 (it. 4204) Répétition COMPLÈTE de la sortie dans un git worktree (branchement, titre sans brouillon, texte du devlog, itch-push.sh --dry-run) :
