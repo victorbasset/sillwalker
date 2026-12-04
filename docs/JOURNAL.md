@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4254) Défis pulvériser (2 200 → 1 500) et pépites (180 → 120) : comme les événements, ils ne comptent qu'en jeu (pépites : clic ou Tamis ;
+  pulvérisations : l'absence compte les victoires en bloc, sans questProgress("smash")).
 - 2026-12-04 (it. 4253) Défi « Vivre N événements rares » : 1 750 → 1 200 (les événements n'arrivent qu'en jeu, pas pendant l'absence : à 12 h de jeu par jour,
   ≈ 5 jours avant, ≈ 3,5 maintenant, comme les autres défis qui avancent aussi hors ligne).
 - 2026-12-04 (it. 4252) --crawl après le défi de la semaine (partie d'une semaine) : fr 930 clics, de 933 clics, aucune erreur. Jeu inchangé.
