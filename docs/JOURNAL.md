@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4222) Branche defi-semaine : objectifs recalés sur quatre héros (simulate 24 h : mage, ranger, berserker en plus du guerrier ; champions
+  106 à 329 selon le héros) : élites 3000, champions 500, événements 1750, gobelins 500, chatoyants 130, coffres 500 ; compteur du défi = statistiques. master inchangé.
 - 2026-12-04 (it. 4221) REVUE GÉNÉRALE : 12 h (graine 7) moine 66, berserker 74 (une graine, palier de la zone 74 ; ≈ 69 sur 7 graines à l'it. 4127, dans la
   tolérance ; aucun réglage le jour d'une sortie), arbalétrier 65 ; perf bande 20,1 %, panneau 19,0 %, mini 5,3 %, icône 0,7 % ; captures sans erreur ;
   texte russe propre. Rien à corriger.
