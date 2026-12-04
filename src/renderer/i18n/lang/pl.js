@@ -2874,5 +2874,6 @@ export default {
   3999: "Oto relikwia u szczytu mocy.",
   4000: "Znam to zaklęcie na pamięć.",
   4001: "Nic więcej do nauki: czas na pokaz!",
-  4002: "Bohater ma coś do powiedzenia, gdy pupil, relikwia lub zaklęcie osiągnie maksimum."
+  4002: "Bohater ma coś do powiedzenia, gdy pupil, relikwia lub zaklęcie osiągnie maksimum.",
+  4003: "Pierwszy czempion pokonany"
 };

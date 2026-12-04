@@ -6506,6 +6506,13 @@ test("Carnet de route (it. 4117) : un palier de victoires franchi pendant l'abse
   assert.deepEqual(g.S.journey.filter((e) => e.k === "kills").map((e) => e.v), [10000]);
   assert.ok(sum.steps.some((e) => e.k === "kills" && e.v === 10000), "dans les étapes du résumé");
 });
+test("Carnet de route (it. 4174) : le premier champion vaincu est noté, une seule fois", () => {
+  const g = new Game(freshState()); g.S.journey = []; g.S.stats.champions = 0;
+  const kill = () => { g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mon.champion = true; g.R.mode = "fight"; g.killMonster(); };
+  kill(); kill();
+  assert.equal(g.S.journey.filter((e) => e.k === "champ").length, 1);
+  assert.ok(journeyText({ k: "champ" }).length > 0);
+});
 test("grand graphe allégé (it. 2332) : une ancienne sauvegarde garde ses nœuds encore reliés, les autres repartent", () => {
   const old = ["force-gate", "force-v2-0", "force-v2-1", "force-v2-17", "force-v2-29", "force-r0", "force-r1", "vitality-v0-3", "inconnu"];
   const kept = sanitizeOuter(old);

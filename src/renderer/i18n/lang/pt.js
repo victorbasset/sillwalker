@@ -2874,5 +2874,6 @@ export default {
   3999: "Eis uma relíquia no seu auge.",
   4000: "Sei este feitiço de cor.",
   4001: "Nada mais a aprender: que comece o espetáculo!",
-  4002: "O herói tem algo a dizer quando um mascote, uma relíquia ou um feitiço chega ao máximo."
+  4002: "O herói tem algo a dizer quando um mascote, uma relíquia ou um feitiço chega ao máximo.",
+  4003: "Primeiro campeão derrotado"
 };

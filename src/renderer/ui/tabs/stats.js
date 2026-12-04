@@ -52,6 +52,7 @@ export function journeyText(e) {
   if (e.k === "lvl") return tx("Niveau {0} atteint", { 0: fmt(e.v) });
   if (e.k === "zone") return tx("Record : zone {0}", { 0: e.v });
   if (e.k === "leg") return tx("Premier objet légendaire");
+  if (e.k === "champ") return tx("Premier champion vaincu"); // (it. 4174)
   if (e.k === "petmax") return tx("Premier familier au niveau maximum : {0}", { 0: (PET_INDEX[e.v] || {}).name || "?" }); // (it. 4140)
   // (it. 4097) grand palier de victoires (game.js JOURNEY_KILLS)
   if (e.k === "kills" && Number.isFinite(+e.v) && +e.v > 0) return txn(+e.v, "{n} victoire au total|{n} victoires au total", { n: fmtFull(+e.v) });

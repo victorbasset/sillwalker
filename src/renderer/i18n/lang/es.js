@@ -2874,5 +2874,6 @@ export default {
   3999: "Esto sí es una reliquia en su apogeo.",
   4000: "Este hechizo me lo sé de memoria.",
   4001: "Nada más que aprender: ¡que empiece el espectáculo!",
-  4002: "El héroe dice algo cuando una mascota, una reliquia o un hechizo llega a su máximo."
+  4002: "El héroe dice algo cuando una mascota, una reliquia o un hechizo llega a su máximo.",
+  4003: "Primer campeón derrotado"
 };

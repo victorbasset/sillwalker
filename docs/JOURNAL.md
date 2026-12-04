@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4174) Carnet de route : « Premier champion vaincu » (une fois, en jeu et pendant l'absence ; milestone("champ")), 10 langues (mot « champion » repris :
+  勇者 en chinois…) ; test. npm test 507, autotest 353/353.
 - 2026-12-04 (it. 4173) Texte non traduit en japonais, partie d'une semaine : seulement HP, pt, Lv (usage japonais), suffixes des grands nombres, noms propres, DEV, touches.
   Propre. Jeu inchangé.
 - 2026-12-04 (it. 4172) --crawl en coréen sur la partie d'une semaine : « CRAWL-FINI 939 clics en 34 s », aucune erreur ni avertissement. Jeu inchangé.

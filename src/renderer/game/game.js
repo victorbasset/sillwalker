@@ -1546,6 +1546,8 @@ export class Game {
       // (it. 1779) le Journal ne promet pas un légendaire perdu (sac plein, règle de Victor)
       if (m.poupouce && this.R.grounded === it.id) this.log(tx("Le légendaire de Poupouce est resté au sol : sac plein."));
     }
+    // (it. 4174) le premier champion vaincu : une étape du Carnet de route
+    if (m.champion && !(S.stats.champions > 0) && !(S.journey || []).some((e) => e && e.k === "champ")) this.milestone("champ");
     if (m.champion) { S.stats.champions = (S.stats.champions || 0) + 1; this.questProgress("champion", 1); this.log(`${tx("Champion vaincu : {0} or et un butin épique !", { 0: fmt(gold) })}`); }
     else if (m.elite) this.logSale("elite", tx("Élites vaincues"), gold); // cumul : une ligne au lieu d'une par élite
     if (m.boss) {
@@ -1789,6 +1791,7 @@ export class Game {
     // (it. 882) Élites rencontrées pendant l'absence, aux mêmes chances qu'en jeu (bénédiction du jour, Appât des
     // champions) : avant, une quête « élites » restait à 0 toute la nuit malgré des milliers de victoires.
     // (it. 1348) l'Encens de chasse compte aussi, au prorata de sa durée restante
+    if (champs && !(S.stats.champions > 0) && !(S.journey || []).some((e) => e && e.k === "champ")) this.milestone("champ"); // (it. 4174) aussi pendant l'absence
     if (champs) { S.stats.champions = (S.stats.champions || 0) + champs; this.questProgress("champion", champs); }
     if (elites) { S.stats.elites += elites; this.questProgress("elite", elites);
       // (it. 946) proies pendant l'absence : chaque élite a une sorte au hasard (1 chance sur na d'être la bonne)
