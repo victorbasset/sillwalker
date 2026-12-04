@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4084) stall-check STALL_DAYMOD=all (une bénédiction du jour par héros) après le Cortège, la quête « combo » et la panoplie : « 120 parties, 0 figées ».
+  Jeu inchangé.
 - 2026-12-04 (it. 4083) Accroches du devlog 0.1.19 : le Cortège des hérauts cité avec la panoplie et le succès (10 langues). Jeu inchangé.
 - 2026-12-04 (it. 4082) Après le Cortège adouci : berserker sur 7 graines 69,7 (Gardien 69,4 à l'it. 4081), dans la tolérance. Répétition complète de la 0.1.19 sur
   l'état actuel (worktree branché, 9 nouveautés) : npm test 501, autotest 353/353, lang-overflow all « aucun défilement ni mot coupé ». Jeu inchangé.
