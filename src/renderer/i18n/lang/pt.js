@@ -2863,5 +2863,7 @@ export default {
   3988: "Mascotes no nível máximo: cada um agora dá +1 % de experiência para sempre; o contador “★ N / 30” da aba indica o mais próximo, e o Diário anuncia cada novo bônus.",
   3989: "Nível máximo em ≈ {n} vitória|Nível máximo em ≈ {n} vitórias",
   3990: "Primeiro mascote no nível máximo: {0}",
-  3991: "Relíquias perfeitas (as quatro no nível 5)"
+  3991: "Relíquias perfeitas (as quatro no nível 5)",
+  3992: "Nova conquista, “Relíquias perfeitas”: as quatro relíquias no nível 5.",
+  3993: "Mascotes: ao passar sobre a barra de experiência do mascote ativo, as vitórias que faltam até o nível máximo; “★ max” dourado nos cartões; o primeiro mascote no máximo entra no Diário de bordo."
 };

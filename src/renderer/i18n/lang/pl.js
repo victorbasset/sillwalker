@@ -2863,5 +2863,7 @@ export default {
   3988: "Pupile na maksymalnym poziomie: każdy daje teraz na zawsze +1 % doświadczenia; licznik „★ N / 30” w zakładce wskazuje najbliższego, a Dziennik ogłasza każdą nową premię.",
   3989: "Maksymalny poziom za ≈ {n} zwycięstwo|Maksymalny poziom za ≈ {n} zwycięstwa|Maksymalny poziom za ≈ {n} zwycięstw",
   3990: "Pierwszy pupil na maksymalnym poziomie: {0}",
-  3991: "Doskonałe relikwie (wszystkie cztery na poziomie 5)"
+  3991: "Doskonałe relikwie (wszystkie cztery na poziomie 5)",
+  3992: "Nowe osiągnięcie, „Doskonałe relikwie”: wszystkie cztery relikwie na poziomie 5.",
+  3993: "Pupile: po najechaniu na pasek doświadczenia aktywnego pupila liczba zwycięstw do maksymalnego poziomu; złote „★ max” na kartach; pierwszy pupil na maksimum trafia do Dziennika podróży."
 };

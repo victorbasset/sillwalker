@@ -2863,5 +2863,7 @@ export default {
   3988: "Mascotas al nivel máximo: cada una da ahora +1 % de experiencia para siempre; el contador «★ N / 30» de la pestaña indica la más cercana y el Diario anuncia cada nueva bonificación.",
   3989: "Nivel máximo en ≈ {n} victoria|Nivel máximo en ≈ {n} victorias",
   3990: "Primera mascota al nivel máximo: {0}",
-  3991: "Reliquias perfectas (las cuatro al nivel 5)"
+  3991: "Reliquias perfectas (las cuatro al nivel 5)",
+  3992: "Nuevo logro, «Reliquias perfectas»: las cuatro reliquias al nivel 5.",
+  3993: "Mascotas: al pasar sobre la barra de experiencia de la mascota activa, las victorias que faltan hasta el nivel máximo; «★ max» dorado en las tarjetas; la primera mascota al máximo entra en el Cuaderno de ruta."
 };
