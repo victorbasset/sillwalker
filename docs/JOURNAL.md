@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4201) Autotest pendant le gel : 353/353 en 163 s (avertissements = échecs simulés attendus). Jeu inchangé.
 - 2026-12-04 (it. 4200) lang-overflow complet (10 langues, tous les états) sur le dernier code avant le gel de 16 h 30 : aucun défilement ni mot coupé. Jeu inchangé.
 - 2026-12-04 (it. 4199) Nombres flottants (float-probe, partie d'une semaine, 1280 px) : 145 nombres, 0 sur bulle ou nom du boss, 17 paires (repère 5-18). Jeu inchangé.
 - 2026-12-04 (it. 4198) Sonde des ⓘ cachés (info-probe, 1280 px) sur la partie d'une semaine et dev-data, avec le compteur ★ des Familiers : IPROBE 0 et 0. Jeu inchangé.
