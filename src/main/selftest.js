@@ -276,12 +276,13 @@ async function runSelfTest(strip) {
   const mSky = [];
   // (it. 1244) et Lune pâle
   // (it. 3770) et l'Aurore chatoyante (it. 3769) : 4e drapeau de la clé de scène
-  for (const ev of ["bloodmoon", "starfall", "palemoon", "shimmerstorm", null]) {
-    await js(`(() => { const E = window.__game.R.events; E.bloodmoon = ${ev === "bloodmoon" ? 20 : 0}; E.starfall = ${ev === "starfall" ? 20 : 0}; E.palemoon = ${ev === "palemoon" ? 20 : 0}; E.shimmerstorm = ${ev === "shimmerstorm" ? 20 : 0}; })()`);
+  // (it. 4092) et le Cortège des hérauts : 5e drapeau
+  for (const ev of ["bloodmoon", "starfall", "palemoon", "shimmerstorm", "heralds", null]) {
+    await js(`(() => { const E = window.__game.R.events; E.bloodmoon = ${ev === "bloodmoon" ? 20 : 0}; E.starfall = ${ev === "starfall" ? 20 : 0}; E.palemoon = ${ev === "palemoon" ? 20 : 0}; E.shimmerstorm = ${ev === "shimmerstorm" ? 20 : 0}; E.heralds = ${ev === "heralds" ? 20 : 0}; })()`);
     await sleep(400);
-    mSky.push(await js("window.__mini.sceneKey.split(':').slice(-4).join(':')"));
+    mSky.push(await js("window.__mini.sceneKey.split(':').slice(-5).join(':')"));
   }
-  check("mode mini : ciel de la Lune de sang, de la Nuée d’étoiles, de la Lune pâle et de l’Aurore chatoyante", mSky.join(" ") === "true:false:false:false false:true:false:false false:false:true:false false:false:false:true false:false:false:false", mSky.join(" "));
+  check("mode mini : ciel de la Lune de sang, de la Nuée d’étoiles, de la Lune pâle, de l’Aurore chatoyante et du Cortège des hérauts", mSky.join(" ") === "true:false:false:false:false false:true:false:false:false false:false:true:false:false false:false:false:true:false false:false:false:false:true false:false:false:false:false", mSky.join(" "));
   // (it. 930) Bulle du mode mini : le prochain déblocage donne aussi le temps estimé au rythme actuel.
   const mEta = await js(`(async () => { const { UNLOCKS } = await import("./game/unlocks.js"); const G = window.__game, S = G.S, M = window.__mini, keepU = S.unlocks, keepG = S.gold, keepB = S.best, keepP = G.R.pace;
     const u = UNLOCKS[UNLOCKS.length - 1]; S.best = Math.max(S.best, u.zone); S.unlocks = Object.fromEntries(UNLOCKS.slice(0, -1).map((x) => [x.id, true])); S.gold = u.price / 2;

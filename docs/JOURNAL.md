@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4092) Cortège des hérauts : guirlande de fanions rose et or dans le ciel, cuite dans le décor (strip.js paradeSky ; mode mini : 5e drapeau de sceneKey) ;
+  capture ; contrôle de l'autotest « ciel des événements en mode mini » étendu au Cortège (slice(-5)). npm test 501, autotest 353/353.
 - 2026-12-04 (it. 4091) REVUE GÉNÉRALE : 12 h (graine 7) lancier 74, artificier 69, chaman 69 (une graine ; tableau des 20 héros de l'it. 4081 et 7 graines à l'it. 4086) ;
   perf bande 19,4 %, panneau 19,1 %, mini 5,4 %, icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre.
 - 2026-12-04 (it. 4090) Pour Victor, section 0.1.19 : état final du Cortège (premier Héraut garanti puis un sur huit), sortie préparée et répétée, équilibre vérifié.

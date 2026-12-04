@@ -213,7 +213,8 @@ export class MiniRenderer {
     // (it. 918) ciel des événements, comme sur la bande (it. 916-917) : Lune de sang rouge, Nuée d'étoiles constellée
     const blood = (R.events.bloodmoon || 0) > 0, starry = (R.events.starfall || 0) > 0, pale = (R.events.palemoon || 0) > 0;
     const aurora = (R.events.shimmerstorm || 0) > 0; // (it. 3769) Aurore chatoyante, comme sur la bande (it. 3753)
-    const key = S.zone + ":" + this.cssDpr + ":" + blood + ":" + starry + ":" + pale + ":" + aurora;
+    const parade = (R.events.heralds || 0) > 0; // (it. 4092) Cortège des hérauts, comme sur la bande
+    const key = S.zone + ":" + this.cssDpr + ":" + blood + ":" + starry + ":" + pale + ":" + aurora + ":" + parade;
     if (key !== this.sceneKey) {
       this.sceneKey = key;
       const ctx = this.base.ctx;
@@ -227,6 +228,12 @@ export class MiniRenderer {
         ctx.fillStyle = "rgba(200, 210, 235, 0.22)"; ctx.fillRect(0, 0, SCENE_W, GROUND);
         const cx = Math.round(SCENE_W * 0.3 / P) * P, cy = 3 * P;
         for (let y = -2; y <= 2; y++) for (let x = -2; x <= 2; x++) if (x * x + y * y <= 5) { ctx.fillStyle = x > 0 ? "#b9bfd6" : "#f2f4ff"; ctx.fillRect(cx + x * P, cy + y * P, P, P); }
+      }
+      if (parade) { // (it. 4092) fanions rose et or en guirlande
+        for (let x = 3 * P, i = 0; x < SCENE_W; x += 6 * P, i++) {
+          ctx.fillStyle = i % 2 ? "rgba(255, 211, 77, 0.5)" : "rgba(247, 168, 255, 0.5)";
+          for (let r = 0; r < 2; r++) ctx.fillRect(x - (1 - r) * P, (6 + r) * P, (3 - 2 * r) * P, P);
+        }
       }
       if (aurora) { // deux voiles ondulants, vert d'eau puis or
         for (const [col, row, ph] of [["rgba(120, 240, 200, 0.26)", 7, 0], ["rgba(255, 226, 122, 0.24)", 9, 1.7]]) {

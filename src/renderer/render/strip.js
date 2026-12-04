@@ -965,6 +965,16 @@ export class StripRenderer {
         ctx.fillStyle = x > 0 ? "#b9bfd6" : "#f2f4ff"; ctx.fillRect(cx + x * P, cy + y * P, P, P);
       }
     }
+    if (this.paradeSky) { // (it. 4092) Cortège des hérauts : guirlande de fanions (rose, or) tendue sous la rangée d'informations, cuite dans le décor
+      const y0 = 11 * P, step = 6 * P;
+      ctx.fillStyle = "rgba(255, 240, 220, 0.25)";
+      for (let x = 0; x < this.W; x += P) ctx.fillRect(x, y0 + Math.round(Math.abs(Math.sin(x / (step * 2) * Math.PI)) * 2) * P, P, P);
+      for (let x = step / 2, i = 0; x < this.W; x += step, i++) {
+        const sag = Math.round(Math.abs(Math.sin(x / (step * 2) * Math.PI)) * 2) * P;
+        ctx.fillStyle = i % 2 ? "rgba(255, 211, 77, 0.5)" : "rgba(247, 168, 255, 0.5)";
+        for (let r = 0; r < 3; r++) ctx.fillRect(x - (2 - r) * P, y0 + sag + (r + 1) * P, (5 - 2 * r) * P, P);
+      }
+    }
     if (this.auroraSky) { // (it. 3753) Aurore chatoyante : deux voiles ondulants en pixels (vert d'eau, puis or), cuits dans le décor
       const bands = [["rgba(120, 240, 200, 0.24)", 10, 0.045, 0], ["rgba(255, 226, 122, 0.22)", 13, 0.06, 1.7]]; // sous la rangée d'informations
       for (const [col, row, k, ph] of bands) {
@@ -1486,6 +1496,8 @@ export class StripRenderer {
     if (pale !== !!this.paleSky) { this.paleSky = pale; this.drawBase(); this.fadeT = 0.5; }
     const aurora = (R.events.shimmerstorm || 0) > 0; // (it. 3753) Aurore chatoyante, même principe
     if (aurora !== !!this.auroraSky) { this.auroraSky = aurora; this.drawBase(); this.fadeT = 0.5; }
+    const parade = (R.events.heralds || 0) > 0; // (it. 4092) Cortège des hérauts, même principe
+    if (parade !== !!this.paradeSky) { this.paradeSky = parade; this.drawBase(); this.fadeT = 0.5; }
     this.updateFx(dt);
     this.juice.update(dt);
     // Tremblement de la scène (boss vaincu, coup dévastateur, légendaire, coffre) : par pas de 3 px.
