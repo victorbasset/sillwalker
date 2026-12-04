@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4104) Répétition de la sortie 0.1.19 sur l'état actuel (worktree, release-wire-0119.py : 9 nouveautés reprises, aucune clé nouvelle) :
+  npm test 502, autotest 353/353. Jeu inchangé.
 - 2026-12-04 (it. 4103) README à jour : 16 sortes d'élites (Héraut), Cortège des hérauts, événement garanti, Double / Triple prodige, paliers de victoires du Carnet de route.
   Idée de 12e panoplie « critiques » (it. 3906) écartée : l'Assassin et le Samouraï couvrent déjà chances et dégâts critiques. Jeu inchangé.
 - 2026-12-04 (it. 4102) fuzz FUZZ_DAYMOD=all (30 graines) après le Cortège des hérauts (makeMonster) : 600 parties, 0 bloquées. Revu : victoires rondes déjà en mode mini
