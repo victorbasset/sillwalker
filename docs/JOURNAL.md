@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4220) Branche defi-semaine : défi accompli fêté (bannière dorée et étincelles, mode mini, montée de six notes, rendu dans l'autotest) ;
+  autotest de la branche 353/353. Reste pour demain : capture du panneau, lang-overflow toutes langues, quest-pace / simulate sur plusieurs héros pour les
+  objectifs, édition « Quoi de neuf », fusion après v0.1.19. master inchangé.
 - 2026-12-04 (it. 4219) Branche defi-semaine : save-fuzz avec un défi dans la sauvegarde, ok (1 288 corruptions) ; max-save met le défi à un près ;
   progression bornée à l'objectif dans weeklyState (une sauvegarde abîmée pouvait afficher « 2 499 / 120 »), testé. master inchangé.
 - 2026-12-04 (it. 4218) Branche defi-semaine : affichage dans les Quêtes (ligne et barre fine, colonne de droite de la Guilde). Sous la réputation, l'onglet
