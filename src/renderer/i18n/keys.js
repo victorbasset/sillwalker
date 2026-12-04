@@ -4009,5 +4009,12 @@ export const KEYS = [
   "Carnet de route : le premier champion vaincu y entre aussi, même s’il tombe pendant ton absence.",
   "Premier coffre doré",
   "Premier Double prodige",
-  "Carnet de route : le premier coffre doré et le premier Double prodige y entrent aussi."
+  "Carnet de route : le premier coffre doré et le premier Double prodige y entrent aussi.",
+  "Défi de la semaine accompli ! Coffre doré.",
+  "Défi de la semaine",
+  "Vaincre {0} champions",
+  "Vivre {0} événements rares",
+  "Rattraper {0} gobelins",
+  "Vaincre {0} monstres chatoyants",
+  "Ouvrir {0} coffres"
 ];

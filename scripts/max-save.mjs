@@ -58,5 +58,8 @@ s.stats.grounded = 987654; // (it. 2567) ligne « Laissés au sol (sac plein) »
 // (it. 2973) montants des suffixes prolongés (it. 2972 : Ud à Vg), parmi les plus larges : « 888.00Qid », « 888.00Sxd »,
 // « 888.00Qad » (or, or gagné au total, plus gros coup ; une semaine de jeu en est à ≈ 2e39 d'or)
 s.gold = 8.88e50; s.stats.goldTotal = 8.88e53; s.stats.maxHit = 8.88e47;
+// (it. 4219) défi de la semaine presque accompli (la semaine en cours, à un près de son objectif)
+{ const { weeklyFor, weekKey, localDayOf } = await import("../src/renderer/game/weekly.js");
+  const day = localDayOf(Date.now()); s.weekly = { key: weekKey(day), n: weeklyFor(day).goal - 1, done: false }; }
 fs.writeFileSync(process.argv[2], JSON.stringify(s));
 console.log("ok", s.skills.outer.length + " nœuds", Object.keys(s.bestiary).length, CODEX_ENTRIES.length, POWERS.length, ACHIEVEMENTS.length);

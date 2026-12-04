@@ -2879,5 +2879,12 @@ export default {
   4004: "Dziennik podróży: trafia do niego też pierwszy pokonany czempion, nawet podczas twojej nieobecności.",
   4005: "Pierwsza złota skrzynia",
   4006: "Pierwszy podwójny cud",
-  4007: "Dziennik podróży: trafiają do niego też pierwsza złota skrzynia i pierwszy podwójny cud."
+  4007: "Dziennik podróży: trafiają do niego też pierwsza złota skrzynia i pierwszy podwójny cud.",
+  4008: "Wyzwanie tygodnia ukończone! Złota skrzynia.",
+  4009: "Wyzwanie tygodnia",
+  4010: "Pokonaj czempionów: {0}",
+  4011: "Przeżyj rzadkie wydarzenia: {0}",
+  4012: "Złap złote gobliny: {0}",
+  4013: "Pokonaj lśniące potwory: {0}",
+  4014: "Otwórz skrzynie: {0}"
 };

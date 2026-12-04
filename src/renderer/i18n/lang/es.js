@@ -2879,5 +2879,12 @@ export default {
   4004: "Cuaderno de ruta: también se anota el primer campeón derrotado, aunque caiga durante tu ausencia.",
   4005: "Primer cofre dorado",
   4006: "Primer Doble prodigio",
-  4007: "Cuaderno de ruta: también se anotan el primer cofre dorado y el primer Doble prodigio."
+  4007: "Cuaderno de ruta: también se anotan el primer cofre dorado y el primer Doble prodigio.",
+  4008: "¡Desafío semanal completado! Cofre dorado.",
+  4009: "Desafío semanal",
+  4010: "Derrotar a {0} campeones",
+  4011: "Vivir {0} eventos raros",
+  4012: "Atrapar {0} goblins dorados",
+  4013: "Derrotar a {0} monstruos tornasolados",
+  4014: "Abrir {0} cofres"
 };

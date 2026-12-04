@@ -2879,5 +2879,12 @@ export default {
   4004: "Logbook: your first champion defeated is recorded too, even if it falls while you're away.",
   4005: "First golden chest",
   4006: "First Double wonder",
-  4007: "Logbook: your first golden chest and first Double wonder are recorded too."
+  4007: "Logbook: your first golden chest and first Double wonder are recorded too.",
+  4008: "Weekly challenge complete! Golden chest.",
+  4009: "Weekly challenge",
+  4010: "Defeat {0} champions",
+  4011: "Live through {0} rare events",
+  4012: "Catch {0} golden goblins",
+  4013: "Defeat {0} shimmering monsters",
+  4014: "Open {0} chests"
 };

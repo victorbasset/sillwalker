@@ -2879,5 +2879,12 @@ export default {
   4004: "Diário de bordo: o primeiro campeão derrotado também é anotado, mesmo que caia enquanto você está fora.",
   4005: "Primeiro baú dourado",
   4006: "Primeiro Prodígio duplo",
-  4007: "Diário de bordo: o primeiro baú dourado e o primeiro Prodígio duplo também são anotados."
+  4007: "Diário de bordo: o primeiro baú dourado e o primeiro Prodígio duplo também são anotados.",
+  4008: "Desafio semanal concluído! Baú dourado.",
+  4009: "Desafio semanal",
+  4010: "Derrotar {0} campeões",
+  4011: "Viver {0} eventos raros",
+  4012: "Capturar {0} goblins dourados",
+  4013: "Derrotar {0} monstros cintilantes",
+  4014: "Abrir {0} baús"
 };
