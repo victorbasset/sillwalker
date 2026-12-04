@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4221) REVUE GÉNÉRALE : 12 h (graine 7) moine 66, berserker 74 (une graine, palier de la zone 74 ; ≈ 69 sur 7 graines à l'it. 4127, dans la
+  tolérance ; aucun réglage le jour d'une sortie), arbalétrier 65 ; perf bande 20,1 %, panneau 19,0 %, mini 5,3 %, icône 0,7 % ; captures sans erreur ;
+  texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4220) Branche defi-semaine : défi accompli fêté (bannière dorée et étincelles, mode mini, montée de six notes, rendu dans l'autotest) ;
   autotest de la branche 353/353. Reste pour demain : capture du panneau, lang-overflow toutes langues, quest-pace / simulate sur plusieurs héros pour les
   objectifs, édition « Quoi de neuf », fusion après v0.1.19. master inchangé.
