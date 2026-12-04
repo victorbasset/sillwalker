@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4111) REVUE GÉNÉRALE : 12 h (graine 7) nécromancien 65, ranger 62, paladin 62 (une graine ; le mur de la zone 62) ; perf bande 19,8 %, panneau 18,9 %,
+  mini 5,5 %, icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4110) « Quoi de neuf », édition 306 : relique au dernier niveau et sort au rang 50 fêtés, renforcement de relique en mode mini, compteur des familiers
   au maximum (10 langues). La 0.1.19 partira avec l'édition 306 (la 0.1.20 prendra after: 306). Autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4109) Familiers : « ★ 17 / 30 » (familiers au niveau maximum) dans la barre de l'onglet, après le ⓘ des œufs, bulle traduite (10 langues).
