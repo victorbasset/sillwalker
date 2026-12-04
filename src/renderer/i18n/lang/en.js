@@ -2886,5 +2886,6 @@ export default {
   4011: "Live through {0} rare events",
   4012: "Catch {0} golden goblins",
   4013: "Defeat {0} shimmering monsters",
-  4014: "Open {0} chests"
+  4014: "Open {0} chests",
+  4015: "Weekly challenge: every Monday, one goal for the whole week (elites, champions, goblins, chests…), tracked in Quests; complete it for a golden chest."
 };

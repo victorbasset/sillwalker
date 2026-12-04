@@ -2886,5 +2886,6 @@ export default {
   4011: "Vivir {0} eventos raros",
   4012: "Atrapar {0} goblins dorados",
   4013: "Derrotar a {0} monstruos tornasolados",
-  4014: "Abrir {0} cofres"
+  4014: "Abrir {0} cofres",
+  4015: "Desafío semanal: cada lunes, un objetivo para toda la semana (élites, campeones, goblins, cofres…), seguido en Misiones; al completarlo, da un cofre dorado."
 };

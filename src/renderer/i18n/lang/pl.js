@@ -2886,5 +2886,6 @@ export default {
   4011: "Przeżyj rzadkie wydarzenia: {0}",
   4012: "Złap złote gobliny: {0}",
   4013: "Pokonaj lśniące potwory: {0}",
-  4014: "Otwórz skrzynie: {0}"
+  4014: "Otwórz skrzynie: {0}",
+  4015: "Wyzwanie tygodnia: w każdy poniedziałek jeden cel na cały tydzień (elity, czempioni, gobliny, skrzynie…), śledzony w Zadaniach; ukończone daje złotą skrzynię."
 };

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4226) Édition « Quoi de neuf » 314 : le défi de la semaine (10 langues, nom de l'onglet Quêtes vérifié dans chacune) ; npm test 511.
+  La 0.1.20 prendra after: 313 (CLAUDE.md), donc cette édition y entrera.
 - 2026-12-04 (it. 4225) Build Mac 0.1.19 en ligne (les trois canaux en 0.1.19 à 18 h 56). Fusion de defi-semaine dans master : la branche avait committé le
   lien node_modules du worktree (git add -A ; .gitignore « node_modules/ » ne couvre pas un lien) et la fusion a remplacé le vrai node_modules par ce lien.
   Réparé : lien retiré de git, .gitignore « node_modules » ajouté, npm ci ; npm test 511, autotest 353/353 (175 s). Piège noté dans CLAUDE.md.

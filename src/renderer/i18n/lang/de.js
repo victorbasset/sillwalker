@@ -2886,5 +2886,6 @@ export default {
   4011: "{0} seltene Ereignisse erleben",
   4012: "{0} Goldkobolde fangen",
   4013: "{0} schimmernde Monster besiegen",
-  4014: "{0} Truhen öffnen"
+  4014: "{0} Truhen öffnen",
+  4015: "Wochenherausforderung: Jeden Montag ein Ziel für die ganze Woche (Elitegegner, Champions, Goldkobolde, Truhen …), verfolgt unter Quests; geschafft, gibt sie eine goldene Truhe."
 };

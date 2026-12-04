@@ -4016,5 +4016,6 @@ export const KEYS = [
   "Vivre {0} événements rares",
   "Rattraper {0} gobelins",
   "Vaincre {0} monstres chatoyants",
-  "Ouvrir {0} coffres"
+  "Ouvrir {0} coffres",
+  "Défi de la semaine : chaque lundi, un objectif pour toute la semaine (élites, champions, gobelins, coffres…), suivi dans les Quêtes ; accompli, il donne un coffre doré."
 ];
