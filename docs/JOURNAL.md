@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4083) Accroches du devlog 0.1.19 : le Cortège des hérauts cité avec la panoplie et le succès (10 langues). Jeu inchangé.
 - 2026-12-04 (it. 4082) Après le Cortège adouci : berserker sur 7 graines 69,7 (Gardien 69,4 à l'it. 4081), dans la tolérance. Répétition complète de la 0.1.19 sur
   l'état actuel (worktree branché, 9 nouveautés) : npm test 501, autotest 353/353, lang-overflow all « aucun défilement ni mot coupé ». Jeu inchangé.
 - 2026-12-04 (it. 4081) REVUE GÉNÉRALE : 12 h (graine 7) cryomancien 74, berserker 76, Gardien des étoiles 77 (bien au-dessus d'avant le Cortège) ; perf bande 19,6 %, panneau
