@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4195) --crawl sur la partie d'une semaine en allemand et en japonais : 932 et 954 clics, aucune erreur. Jeu inchangé.
 - 2026-12-04 (it. 4194) save-fuzz sur les parties d'une heure et de 6 h (les deux bases pas encore passées aujourd'hui) : ok balayage (1 162 et 1 232 corruptions). Jeu inchangé.
 - 2026-12-04 (it. 4193) Répétition de la sortie dans un git worktree (après les ajouts depuis l'it. 4170) : release-wire-0119.py branche la 0.1.19
   (after 298, 10 nouveautés, toutes déjà traduites), 313 éditions ; npm test 509 réussis. Prêt pour ce soir.
