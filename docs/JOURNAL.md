@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4136) Texte non traduit, état maximal (max-save) en russe après les textes du jour : seulement les suffixes des grands nombres (décision 5), Sillwalker,
+  Poupouce, DEV, touches. Propre. Jeu inchangé.
 - 2026-12-04 (it. 4135) Familiers : « (max) » des cartes devient « ★ max » doré (.tint, assombri en thème clair), assorti au compteur ; même largeur. Captures dans les deux thèmes ;
   npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4134) save-fuzz après le bonus des familiers au maximum (it. 4128) : semaine « ok balayage (1295 corruptions) », 0.1.2 « ok balayage (1190) ». Jeu inchangé.
