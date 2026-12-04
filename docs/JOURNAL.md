@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4090) Pour Victor, section 0.1.19 : état final du Cortège (premier Héraut garanti puis un sur huit), sortie préparée et répétée, équilibre vérifié.
 - 2026-12-04 (it. 4089) fight-odds (guerrier, 12 h × 3 graines) : Héraut 25 % de défaites (Prodigue 26 %, élites en moyenne 28 %), le plus de victoires (101, Cortège) :
   « sans danger de plus » tenu. Normaux 0 %, champions 41 %, boss 57 %. Jeu inchangé.
 - 2026-12-04 (it. 4088) --dump-text de l'état maximal (max-save) en coréen et japonais après les textes de la nuit : seulement HP, Lv, Spd, pt, suffixes des grands nombres,
