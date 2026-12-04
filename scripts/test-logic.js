@@ -324,6 +324,13 @@ test("champions (it. 2874) : plus coriaces qu'une élite, moins qu'un boss de le
   assert.ok(ch.hp < boss.hp && ch.atk <= boss.atk * 1.01, "pas plus fort que le boss de la zone");
 });
 
+test("familiers au maximum (it. 4128) : +1 % d'expérience chacun pour toujours, valeurs abîmées ignorées", () => {
+  const S = freshState(); S.pets.owned = {}; S.pets.active = null;
+  const base = heroStats(S, S.equip).xp;
+  S.pets.owned = { cat: { lvl: 10, xp: 0 }, fox: { lvl: 10, xp: 0 }, owl: { lvl: 9, xp: 0 }, raven: { lvl: "abîmé" }, moth: null };
+  assert.deepEqual(M_pets_js.petsMaxedEffects(S), { xp: 2 });
+  assert.equal(heroStats(S, S.equip).xp - base, 2, "compté dans les statistiques du héros");
+});
 test("absence (it. 4114) : un familier arrivé au niveau maximum pendant l'absence est cité dans le résumé, pas ceux qui l'étaient déjà", () => {
   const g = new Game(freshState()); g.S.zone = g.S.best = 20; g.S.lvl = 60; g.invalidateStats();
   g.S.pets.owned = { cat: { lvl: PET_MAX_LVL - 1, xp: 0 }, fox: { lvl: PET_MAX_LVL, xp: 0 } }; g.S.pets.active = "cat";

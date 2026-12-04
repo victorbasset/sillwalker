@@ -82,6 +82,14 @@ export const PET_INDEX = Object.fromEntries(PETS.map((p) => [p.id, p]));
 export const petXpNeed = (lvl) => Math.round(25 * Math.pow(lvl, 1.6));
 
 /** Bonus du familier actif. */
+/** (it. 4128) collection : chaque familier au niveau maximum donne ce bonus pour toujours (comme les événements vus au Bestiaire). */
+export const PET_MAX_BONUS = { xp: 1 };
+export function petsMaxedEffects(S) {
+  const owned = (S && S.pets && S.pets.owned) || {}, out = {};
+  const n = Object.values(owned).filter((o) => o && +o.lvl >= PET_MAX_LVL).length;
+  if (n) for (const k in PET_MAX_BONUS) out[k] = PET_MAX_BONUS[k] * n;
+  return out;
+}
 export function petEffects(S) {
   const P = S.pets, out = {};
   const id = P && P.active, own = id && P.owned[id], def = id && PET_INDEX[id];

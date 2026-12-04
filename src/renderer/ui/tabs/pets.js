@@ -2,7 +2,7 @@
 import { npcHTML } from "../npc.js";
 import { subtabsHTML } from "../subtabs.js";
 import { t as tx, txn, lc, colon } from "../../i18n/index.js";
-import { PETS, PET_MAX_LVL, EGG_CHANCE, petXpNeed, EXPEDITIONS, expeditionMin } from "../../game/pets.js";
+import { PETS, PET_MAX_LVL, EGG_CHANCE, petXpNeed, EXPEDITIONS, expeditionMin, PET_MAX_BONUS, petsMaxedEffects } from "../../game/pets.js";
 import { describeEffects } from "../../game/talents.js";
 import { activeDayMod } from "../../game/daymods.js";
 import { esc, uH, uMin, countdown } from "../../game/format.js";
@@ -48,7 +48,9 @@ export class PetsTab {
     // (it. 4124) le plus proche du maximum (niveau, puis expérience) : un but en vue dans la bulle du compteur
     let near = null;
     for (const p of PETS) { const o = P.owned[p.id]; if (!o || !(o.lvl < PET_MAX_LVL)) continue; const k = o.lvl + Math.min(0.99, (+o.xp || 0) / Math.max(1, petXpNeed(o.lvl))); if (!near || k > near.k) near = { p, o, k }; }
-    const maxTip = tx("Familiers au niveau maximum : {0} / {1}", { 0: maxN, 1: PETS.length }) + (near ? " · " + tx("Le plus proche : {0} (niv. {1})", { 0: near.p.name, 1: near.o.lvl }) : "");
+    const maxTip = tx("Familiers au niveau maximum : {0} / {1}", { 0: maxN, 1: PETS.length }) + (near ? " · " + tx("Le plus proche : {0} (niv. {1})", { 0: near.p.name, 1: near.o.lvl }) : "")
+      // (it. 4128) le bonus de la collection
+      + " · " + tx("Chaque familier au niveau maximum donne {0} pour toujours. Bonus actuel : {1}.", { 0: describeEffects(PET_MAX_BONUS), 1: describeEffects(petsMaxedEffects(S)) || "—" });
     const cards = [...PETS].sort((a, b) => (P.owned[b.id] ? 1 : 0) - (P.owned[a.id] ? 1 : 0)).map((p) => { // trouvés d’abord
       const own = P.owned[p.id], active = P.active === p.id;
       if (!own) {

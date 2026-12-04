@@ -7,7 +7,7 @@ import {
 import { classDef, CLASSES, DUO, duoSynergy, duoCover, duoGuard } from "./classes.js";
 import { talentEffects } from "./talents.js";
 import { powerEffects } from "./powers.js";
-import { petEffects } from "./pets.js";
+import { petEffects, petsMaxedEffects } from "./pets.js";
 import { prestigeEffects } from "./prestige.js";
 import { bestiaryEffects } from "./bestiary.js";
 import { skillTreeEffects } from "./skilltree.js";
@@ -134,7 +134,7 @@ export function heroStats(S, equip = S.equip, { buffs = true } = {}) {
   // Toutes les sources de bonus : classe + talents, pouvoirs légendaires,
   // familier actif, constellations, bestiaire (puis élixirs ci-dessous).
   const t = talentEffects(S);
-  for (const src of [powerEffects(equip), setEffects(equip), petEffects(S), prestigeEffects(S), bestiaryEffects(S), skillTreeEffects(S), dayModEffects(S), codexEffects(S), workshopEffects(S), guildEffects(S), eventsSeenEffects(S), affixesSeenEffects(S), blessingsSeenEffects(S)]) {
+  for (const src of [powerEffects(equip), setEffects(equip), petEffects(S), prestigeEffects(S), bestiaryEffects(S), skillTreeEffects(S), dayModEffects(S), codexEffects(S), workshopEffects(S), guildEffects(S), eventsSeenEffects(S), affixesSeenEffects(S), blessingsSeenEffects(S), petsMaxedEffects(S)]) {
     for (const k in src) t[k] = (t[k] || 0) + src[k];
   }
   // Compagnon du duo : une part de sa capacité (demande 17).

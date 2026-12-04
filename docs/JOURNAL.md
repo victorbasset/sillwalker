@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4128) Familiers : chaque familier au niveau maximum donne +1 % d'expérience pour toujours (pets.js PET_MAX_BONUS, petsMaxedEffects, compté dans
+  rules.js comme les événements vus au Bestiaire) ; bonus expliqué dans la bulle du « ★ N / 30 » (10 langues) ; test. balance.mjs 12 : +0,8 zone (bruit) ; semaine guerrier 361.
+  README. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4127) Tableau des 20 héros avant la sortie (12 h, graines 7/3/11) : moyenne 66,3, de mage 63,3 à samouraï 73,0 (+6,7). Samouraï sur 7 graines
   (71/74/74/65/71/71/68) : 70,6, +4,3, dans la tolérance de ±5 (it. 3889) ; l'écart venait des paliers (mur 74). Aucun réglage. Jeu inchangé.
 - 2026-12-04 (it. 4126) lang-overflow all après le compteur des familiers affiché dès le premier familier (it. 4124) : aucun défilement ni mot coupé. Jeu inchangé.
