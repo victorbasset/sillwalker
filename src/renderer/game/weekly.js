@@ -80,6 +80,12 @@ export function weeklyProgress(S, day, kind, n = 1) {
   return false;
 }
 
+/** (it. 4250) Secondes jusqu'au prochain lundi à minuit (heure locale) : le défi suivant. */
+export function weeklyNextIn(ms) {
+  const d = new Date(ms), back = (d.getDay() + 6) % 7, next = new Date(d.getFullYear(), d.getMonth(), d.getDate() - back + 7);
+  return Math.max(0, Math.round((next.getTime() - ms) / 1000));
+}
+
 /** Jour local « AAAA-MM-JJ » d'un instant (même format que app.js localDay ; Date.now() suit l'horloge virtuelle des scripts). */
 let dayMin = NaN, dayStr = "";
 export function localDayOf(ms) {

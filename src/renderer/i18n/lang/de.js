@@ -2896,5 +2896,6 @@ export default {
   4021: "Erste Wochenherausforderung geschafft",
   4022: "Jeden Montag eine neue Herausforderung; geschafft, gibt sie eine goldene Truhe.",
   4023: "{0} Monster zermalmen",
-  4024: "{0} Goldnuggets aufheben"
+  4024: "{0} Goldnuggets aufheben",
+  4025: "Neue Herausforderung in {0}"
 };

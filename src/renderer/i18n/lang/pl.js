@@ -2896,5 +2896,6 @@ export default {
   4021: "Pierwsze wyzwanie tygodnia ukończone",
   4022: "Nowe wyzwanie w każdy poniedziałek; ukończone daje złotą skrzynię.",
   4023: "Zmiażdż potwory: {0}",
-  4024: "Zbierz samorodki złota: {0}"
+  4024: "Zbierz samorodki złota: {0}",
+  4025: "Nowe wyzwanie za {0}"
 };

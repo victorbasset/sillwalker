@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4250) Défi de la semaine accompli : « Nouveau défi dans 50 h 35 min » à la place du nom (weeklyNextIn, prochain lundi minuit local ; testé
+  sur trois instants), 10 langues ; sonde en, ru ; npm test 511.
 - 2026-12-04 (it. 4249) Autotest après la ligne du défi sur une seule ligne : 353/353. (Précision sur l'it. 4248 : c'était le compte « 47 / 130 » qui passait
   à la ligne à côté du long mot allemand, d'où 39 px ; aucun mot coupé, ce qui explique que lang-overflow ne l'ait pas signalé.) Jeu inchangé.
 - 2026-12-04 (it. 4248) Défi de la semaine, sonde (scratch wkprobe : objectif forcé à 3 000) : en allemand « Wochenherausforderung » (un seul mot) passait sur DEUX

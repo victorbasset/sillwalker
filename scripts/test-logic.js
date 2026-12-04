@@ -2105,7 +2105,7 @@ test("ascension : éclats, conservation, constellations", () => {
 import { SKILL_TREE, SKILL_NODE_COUNT, skillPointsTotal, skillPointsFree, activeSkillSet, canTakeSkill } from "../src/renderer/game/skilltree.js";
 import { ruAdjective, itemName, itemKindLine as itemKindLineNb } from "../src/renderer/i18n/data.js";
 import { rollItem } from "../src/renderer/game/rules.js";
-import { WEEKLY, weekKey, weeklyFor, weeklyState, weeklyProgress, localDayOf } from "../src/renderer/game/weekly.js";
+import { WEEKLY, weekKey, weeklyFor, weeklyState, weeklyProgress, localDayOf, weeklyNextIn } from "../src/renderer/game/weekly.js";
 import { NPCS, npcFor, npcLine } from "../src/renderer/game/npcs.js";
 import { SKILL_GRAPH, SKILL_GRAPH_COUNT, flowerComplete, graphPointsTotal, graphPointsFree, canTakeGraph, activeGraphSet, skillGraphEffects, graphLayer, nextGraphNode, graphNodeEffects, graphSpendable, graphSurplus, GRAPH_MAX_TAKE, SURPLUS_BONUS, DEFAULT_BRANCH, graphPathTo, sanitizeOuter } from "../src/renderer/game/skillgraph.js";
 
@@ -6550,6 +6550,10 @@ test("défi de la semaine (it. 4214-4216) : semaine du lundi, même défi toute 
   // (it. 4219) au-delà de l'objectif (sauvegarde abîmée) : ramené à l'objectif, compté comme accompli
   S.weekly = { key: weekKey(day), n: 1e9, done: false }; weeklyState(S, day); assert.equal(S.weekly.n, def.goal); assert.equal(S.weekly.done, true);
   assert.ok(WEEKLY.every((w) => w.goal > 0 && w.kind && w.name.includes("{0}")));
+  // (it. 4250) prochain lundi minuit : vendredi midi → 2 jours et demi ; dimanche 23 h → 1 h ; lundi 0 h 30 → presque 7 jours
+  assert.equal(weeklyNextIn(new Date(2026, 11, 4, 12).getTime()), 2.5 * 86400);
+  assert.equal(weeklyNextIn(new Date(2026, 11, 6, 23).getTime()), 3600);
+  assert.equal(weeklyNextIn(new Date(2026, 11, 7, 0, 30).getTime()), 7 * 86400 - 1800);
 });
 test("défi de la semaine (it. 4215) : questProgress le fait avancer, coffre doré une fois, gardé à l'ascension", () => {
   const g = new Game(freshState()); const def = weeklyFor(localDayOf(Date.now()));

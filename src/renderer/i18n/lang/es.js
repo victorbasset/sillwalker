@@ -2896,5 +2896,6 @@ export default {
   4021: "Primer desafío semanal completado",
   4022: "Un desafío nuevo cada lunes; al completarlo, da un cofre dorado.",
   4023: "Pulverizar {0} monstruos",
-  4024: "Recoger {0} pepitas de oro"
+  4024: "Recoger {0} pepitas de oro",
+  4025: "Nuevo desafío en {0}"
 };

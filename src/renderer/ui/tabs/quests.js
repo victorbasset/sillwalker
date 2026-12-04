@@ -11,7 +11,7 @@ import { describeEffects } from "../../game/talents.js";
 import { fmt, esc, durText } from "../../game/format.js";
 import { shopIconURL, spellIconURL } from "../../render/shopart.js";
 import { itemIconURL } from "../../render/sprites.js";
-import { weeklyFor, weeklyState, localDayOf } from "../../game/weekly.js";
+import { weeklyFor, weeklyState, localDayOf, weeklyNextIn } from "../../game/weekly.js";
 
 /** (it. 4218) Défi de la semaine : une ligne et une barre fine dans le panneau de la Guilde (pas de hauteur en plus pour l'onglet). */
 function weeklyHTML(S) {
@@ -22,7 +22,7 @@ function weeklyHTML(S) {
   // (it. 4227) sans emoji (🗓 manque à la police pixel) ; le nom du défi visible sous la barre, pas seulement en bulle
   const name = tx(def.name, { 0: fmt(def.goal) });
   return `<div class="weekly" title="${esc(name + " · " + tip)}"><div class="kv"><span>${w.done ? "✔ " : ""}${tx("Défi de la semaine")}</span><span>${fmt(w.n)} / ${fmt(def.goal)}</span></div>
-        <div class="bar thin"><i style="width:${Math.min(100, (100 * w.n) / def.goal)}%"></i></div><small class="wname">${esc(name)}</small></div>`;
+        <div class="bar thin"><i style="width:${Math.min(100, (100 * w.n) / def.goal)}%"></i></div><small class="wname">${esc(w.done ? tx("Nouveau défi dans {0}", { 0: durText(Math.max(60, weeklyNextIn(Date.now()))) }) : name)}</small></div>`; // (it. 4250) accompli : l'attente du suivant
 }
 import { lockLink } from "../locks.js";
 import { hasUnlock } from "../../game/unlocks.js";
