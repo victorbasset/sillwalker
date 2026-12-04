@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4260) lang-overflow toutes langues après l'édition 316 : aucun défilement ni mot coupé. Jeu inchangé.
 - 2026-12-04 (it. 4259) Édition « Quoi de neuf » 316 : nouvelles sortes de défis, annonce du lundi, compte à rebours, mode mini et résumé d'absence (10 langues) ;
   npm test 511 ; lang-overflow en cours.
 - 2026-12-04 (it. 4258) Bannières du défi (nouveau, mi-chemin) sur la bande à 1280 px : hud-probe + émission des deux événements, ru HPROBE 0 / 83, de 0 / 86.
