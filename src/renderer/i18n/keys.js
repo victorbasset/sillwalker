@@ -3964,5 +3964,8 @@ export const KEYS = [
   "Vivre {n} Double prodige|Vivre {n} Double prodiges",
   "Triple prodige !",
   "Nouvelle quête : vivre un Double prodige (proposée dès que tu en as vécu un), deux coffres à la clé.",
-  "Trois événements rares en même temps : c’est un « Triple prodige ! », fêté en grand."
+  "Trois événements rares en même temps : c’est un « Triple prodige ! », fêté en grand.",
+  "Cortège des hérauts",
+  "Un monstre sur cinq est un Héraut !",
+  "Les hérauts arrivent en cortège ! Que de surprises !"
 ];

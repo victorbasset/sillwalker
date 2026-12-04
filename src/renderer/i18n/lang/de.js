@@ -2834,5 +2834,8 @@ export default {
   3959: "{n} doppeltes Wunder erleben|{n} doppelte Wunder erleben",
   3960: "Dreifaches Wunder!",
   3961: "Neue Quest: ein doppeltes Wunder erleben (sobald du eines erlebt hast), mit zwei Truhen als Belohnung.",
-  3962: "Drei seltene Ereignisse gleichzeitig: ein „Dreifaches Wunder!“, groß gefeiert."
+  3962: "Drei seltene Ereignisse gleichzeitig: ein „Dreifaches Wunder!“, groß gefeiert.",
+  3963: "Heroldszug",
+  3964: "Jedes fünfte Monster ist ein Herold!",
+  3965: "Die Herolde kommen im Zug! So viele Überraschungen!"
 };

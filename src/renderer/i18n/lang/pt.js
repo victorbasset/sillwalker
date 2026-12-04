@@ -2834,5 +2834,8 @@ export default {
   3959: "Viver {n} Prodígio duplo|Viver {n} Prodígios duplos",
   3960: "Prodígio triplo!",
   3961: "Nova missão: viver um Prodígio duplo (aparece assim que você tiver vivido um), com dois baús de recompensa.",
-  3962: "Três eventos raros ao mesmo tempo: é um “Prodígio triplo!”, comemorado em grande estilo."
+  3962: "Três eventos raros ao mesmo tempo: é um “Prodígio triplo!”, comemorado em grande estilo.",
+  3963: "Cortejo dos arautos",
+  3964: "Um monstro em cada cinco é um Arauto!",
+  3965: "Os arautos chegam em cortejo! Quantas surpresas!"
 };

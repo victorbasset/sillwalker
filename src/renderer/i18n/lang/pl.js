@@ -2834,5 +2834,8 @@ export default {
   3959: "Przeżyj {n} podwójny cud|Przeżyj {n} podwójne cuda|Przeżyj {n} podwójnych cudów",
   3960: "Potrójny cud!",
   3961: "Nowe zadanie: przeżyj podwójny cud (pojawia się, gdy przeżyjesz pierwszy), w nagrodę dwie skrzynie.",
-  3962: "Trzy rzadkie wydarzenia naraz: to „Potrójny cud!”, świętowany z rozmachem."
+  3962: "Trzy rzadkie wydarzenia naraz: to „Potrójny cud!”, świętowany z rozmachem.",
+  3963: "Orszak heroldów",
+  3964: "Co piąty potwór jest Heroldem!",
+  3965: "Heroldowie nadchodzą orszakiem! Ile niespodzianek!"
 };

@@ -5,6 +5,12 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4079) 25e événement rare, le « Cortège des hérauts » (events.js heralds, HERALD_PARADE 0,2, à la FIN de la liste) : un monstre ordinaire sur cinq
+  devient un Héraut (game.js makeMonster, AVANT monsterBase : placé après, seule la file changeait, 8 Hérauts sur 2 000 au test) ; son « heralds », réplique ;
+  10 langues ; page du magasin 24 → 25 (pl « 25 rzadkich wydarzeń », ru « 25 редких событий »), checklist ; test. fuzz 0 bloquée, autotest 353/353.
+  lang-overflow : Bestiaire > Événements rares défilait à 1280 px (4e rangée, jusqu'à 102 px en es, état max) ; essai à 132 px annulé (la classe .evgrid sert aussi
+  aux capacités des boss, qui défilaient à leur tour) ; remède : .evlist.hscroll, 3 rangées en colonnes de 175 px qui défilent sur le côté sous 1467 px (comme
+  les monstres) ; capture 1280 px ; lang-overflow all « aucun défilement ni mot coupé ».
 - 2026-12-04 (it. 4078) Perf, partie d'une semaine (PERF_SAVE), bande : actuel 25,55 / 27,01 / 25,97 / 26,17 % (moyenne 26,2) contre v0.1.18 25,61 / 25,61 / 25,98 %
   (25,7) en git worktree, charge ≈ 1 : dans le bruit, au plus un demi-point (événements plus fréquents : bannières). Quête « zone » longue : déjà tranchée à
   l'it. 3724 (joueur simulé sans ascension). Jeu inchangé.

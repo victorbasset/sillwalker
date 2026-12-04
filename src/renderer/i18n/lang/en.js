@@ -2834,5 +2834,8 @@ export default {
   3959: "Live through {n} Double wonder|Live through {n} Double wonders",
   3960: "Triple wonder!",
   3961: "New quest: live through a Double wonder (offered once you've had one), with two chests as the reward.",
-  3962: "Three rare events at once: it's a “Triple wonder!”, celebrated in style."
+  3962: "Three rare events at once: it's a “Triple wonder!”, celebrated in style.",
+  3963: "Herald Parade",
+  3964: "One monster in five is a Herald!",
+  3965: "The heralds arrive in a parade! So many surprises!"
 };

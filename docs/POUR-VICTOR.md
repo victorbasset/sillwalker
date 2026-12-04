@@ -13,6 +13,7 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Échéance de l’événement garanti (« 🌠 ≤ N min ») dans les bulles du mode mini et des Statistiques (it. 4037).
 - 12e panoplie, la Fanfare des merveilles (it. 4063) : événements rares +30 % / +90 %, or puis expérience.
 - 31e sorte de quête, « Vivre N Double prodiges » (it. 4072), après un premier Double prodige ; page du magasin : 31 sortes de quêtes.
+- 25e événement rare, le Cortège des hérauts (it. 4079) : un monstre sur cinq devient un Héraut pendant 30 s ; page du magasin : 25 événements rares.
 
 - Équilibre vérifié (it. 4009, 12 h, 7 graines) : les 20 héros dans ±5 zones de la moyenne (samouraï +3,6, Gardien des étoiles +3,4, mage −3,3) ; pas de réglage.
 

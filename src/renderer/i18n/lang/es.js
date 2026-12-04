@@ -2834,5 +2834,8 @@ export default {
   3959: "Vivir {n} Doble prodigio|Vivir {n} Dobles prodigios",
   3960: "¡Triple prodigio!",
   3961: "Nueva misión: vivir un Doble prodigio (aparece en cuanto hayas vivido uno), con dos cofres de recompensa.",
-  3962: "Tres eventos raros a la vez: es un «¡Triple prodigio!», celebrado a lo grande."
+  3962: "Tres eventos raros a la vez: es un «¡Triple prodigio!», celebrado a lo grande.",
+  3963: "Desfile de heraldos",
+  3964: "¡Uno de cada cinco monstruos es un Heraldo!",
+  3965: "¡Los heraldos llegan en desfile! ¡Cuántas sorpresas!"
 };

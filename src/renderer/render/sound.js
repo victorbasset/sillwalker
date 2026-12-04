@@ -202,6 +202,7 @@ export class Sound {
       case "tourney": this.noise(0, 0.05, 0.1, 900, 0.8); [N.C5, N.C5, N.G5, N.C6].forEach((f, i) => this.tone(f, 0.06 + i * 0.1, i === 3 ? 0.45 : 0.08, "sawtooth", 0.08)); break; // (it. 3270) trompette d'arène
       case "petfest": [N.E5, N.G5, N.C6, N.E6].forEach((f, i) => this.tone(f, 0.05 + i * 0.08, 0.12, "triangle", 0.07)); break; // (it. 3318) petite fanfare légère
       case "skyforge": [N.C5, N.C5, N.G5].forEach((f, i) => this.tone(f, 0.05 + i * 0.12, 0.1, "square", 0.06)); this.noise(0.3, 0.04, 0.08, 3000, 0.6); break; // (it. 3361) coups d'enclume
+      case "heralds": [N.C5, N.G5, N.C6].forEach((f, i) => this.tone(f, i * 0.14, 0.12, "triangle", 0.1)); this.tone(N.G5, 0.42, 0.4, "triangle", 0.1); break; // (it. 4079) fanfare de trompes
       case "shimmerstorm": [N.E5, N.G5, N.C6, N.E6, N.G6].forEach((f, i) => this.tone(f, 0.05 + i * 0.07, 0.16, "sine", 0.06)); break; // (it. 3734) arpège scintillant
       case "greathunt": [N.C5, N.E5, N.G5, N.C6].forEach((f, i) => this.tone(f, 0.05 + i * 0.09, 0.14, "triangle", 0.07)); break; // (it. 3576) cor de chasse
       case "nest": for (let i = 0; i < 3; i++) this.tone(2000 + i * 300, i * 0.13, 0.08, "sine", 0.17, 1.4); break; // pépiements
