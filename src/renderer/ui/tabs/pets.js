@@ -5,7 +5,7 @@ import { t as tx, txn, lc, colon } from "../../i18n/index.js";
 import { PETS, PET_MAX_LVL, EGG_CHANCE, petXpNeed, EXPEDITIONS, expeditionMin, PET_MAX_BONUS, petsMaxedEffects } from "../../game/pets.js";
 import { describeEffects } from "../../game/talents.js";
 import { activeDayMod } from "../../game/daymods.js";
-import { esc, uH, uMin, countdown } from "../../game/format.js";
+import { esc, uH, uMin, countdown, fmt } from "../../game/format.js";
 
 const left = (ms) => countdown(ms / 1000); // (it. 2786-2787) format.js
 const dur = (min) => (min >= 60 ? uH(min / 60) : uMin(min));
@@ -60,6 +60,8 @@ export class PetsTab {
           <p class="delta-p" title="${esc(tx("au niveau {0} : {1}", { 0: PET_MAX_LVL, 1: describeEffects(p.eff, PET_MAX_LVL) }))}">${esc(tx("Bonus au niveau 1 : {0}", { 0: describeEffects(p.eff) }))}</p>
           <p class="note">${tx("Sort d’un œuf : boss ({0} %), élites ({1} %) ou quêtes.", { 0: Math.round(EGG_CHANCE.boss * 100), 1: Math.round(EGG_CHANCE.elite * 100) })}</p></article>`;
       }
+      // (it. 4138) victoires ordinaires qui restent jusqu'au niveau maximum (1 point d'expérience chacune pour le familier actif)
+      let toMax = -Math.floor(+own.xp || 0); for (let l = own.lvl; l < PET_MAX_LVL; l++) toMax += petXpNeed(l); toMax = Math.max(1, toMax);
       const maxed = own.lvl >= PET_MAX_LVL, need = petXpNeed(own.lvl), petDay = !!activeDayMod(this.game.S)?.pets;
       // Carte compacte (demande 18) : la description d'ambiance passe en infobulle.
       return `<article class="panel petcard${active ? " current" : ""}" title="${esc(p.desc)}"${active ? " data-hs-start" : ""}>
@@ -68,7 +70,7 @@ export class PetsTab {
         <ul class="lines"><li><span>${tx("Bonus")}</span><span class="delta-p" title="${esc(describeEffects(p.eff, own.lvl * (petDay && active ? 2 : 1)) + (maxed ? "" : " · " + tx("Niveau suivant") + colon() + describeEffects(p.eff, own.lvl + 1)))}">${esc(describeEffects(p.eff, own.lvl * (petDay && active ? 2 : 1)))}</span></li>
         ${petDay && active ? `<li class="note petday">${esc(tx("×2 aujourd’hui (Jour des familiers)"))}</li>` : "" /* (it. 1706) le bonus affiché est celui qui s'applique */}
         ${maxed ? "" : `<li><span>${tx("Niveau suivant")}</span><span>${esc(describeEffects(p.eff, own.lvl + 1))}</span></li>`}</ul>
-        ${maxed ? "" : `<div class="kv"><span>${tx("Expérience")}</span><span>${Math.floor(own.xp)} / ${need}</span></div><div class="bar" title="${esc(tx("Expérience") + colon() + Math.floor(own.xp) + " / " + need)}"><i style="width:${(100 * own.xp) / need}%"></i></div>`}
+        ${maxed ? "" : `<div class="kv"><span>${tx("Expérience")}</span><span>${Math.floor(own.xp)} / ${need}</span></div><div class="bar" title="${esc(tx("Expérience") + colon() + Math.floor(own.xp) + " / " + need + (active ? " · " + txn(toMax, "Niveau maximum dans ≈ {n} victoire|Niveau maximum dans ≈ {n} victoires", { n: fmt(toMax) }) : ""))}"><i style="width:${(100 * own.xp) / need}%"></i></div>`}
         <div class="row">${active ? `<button disabled>${tx("Compagnon actuel")}</button>` : (this.game.S.pets.exp || {})[p.id] ? "" : `<button data-action="p-set" data-id="${p.id}">${tx("Emmener")}</button>`}</div>
         ${this.expeditionHTML(p, active)}
       </article>`;

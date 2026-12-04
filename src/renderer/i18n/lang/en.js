@@ -2860,5 +2860,6 @@ export default {
   3985: "Closest: {0} (lv. {1})",
   3986: "Each pet at max level gives {0} forever. Current bonus: {1}.",
   3987: "Pet at max level: {0}, {1} forever ({2} / {3}).",
-  3988: "Pets at max level: each one now gives +1% experience forever; the “★ N / 30” counter in the tab shows the closest one, and the Log announces each new bonus."
+  3988: "Pets at max level: each one now gives +1% experience forever; the “★ N / 30” counter in the tab shows the closest one, and the Log announces each new bonus.",
+  3989: "Max level in ≈ {n} victory|Max level in ≈ {n} victories"
 };
