@@ -167,6 +167,8 @@ Trois affichages (bouton sur la bande / l'encart, panneau, ou menu de l'icône d
   bonus de collection reste). Le héros le fête d'une réplique.
 - **Forge** : améliorer (+1 à +10) ou réforger les bonus secondaires ; vente automatique jusqu'aux rares.
 - **Récompense quotidienne** : série de 7 jours consécutifs, coffre royal le 7e jour.
+- **Défi de la semaine** (it. 4214-4227) : chaque lundi, un objectif pour toute la semaine, le même pour tous (élites, champions, événements rares, gobelins,
+  monstres chatoyants ou coffres ; ≈ 2,5 jours de jeu), suivi dans la colonne de droite de la Guilde (Quêtes) ; accompli, un coffre doré et une fête.
 - **Bénédiction du jour** : un modificateur différent chaque jour (fortune, savoir, grande chasse, vent, furie, rempart, fête des gobelins, trésors : coffres ×3, prodiges : événements rares ×2, ombres : esquive et riposte, champions : champions ×4, géants : +50 % de dégâts contre les boss, élan : premier coup et coups au clic +100 %, sang : vol de vie +5 % et dégâts critiques +25 %, arcanes : sorts rechargés 50 % plus vite), saluée par le héros. Chaque bénédiction vécue donne +1 % d'expérience pour toujours (collection dans Bestiaire > Bénédictions du jour, compte dans Statistiques). Le 16e, le Jour de Poupouce, rend Poupouce dix fois plus fréquent. Le 17e, le Jour des familiers, double le bonus du familier actif ; le 18e, le Jour des étoiles, donne +50 % d'éclats d'étoile à l'ascension ; le 19e, le Jour du zèle, fait avancer les quêtes deux fois plus vite ; le 20e, le Jour de la forge, divise par deux le prix de la forge ; le 21e, le Jour des voyages, raccourcit de moitié les expéditions des familiers (it. 3346) ; le 22e, le Jour du marché, met potions, coffres et œufs à moitié prix (it. 3389) ; le 23e, le Jour du torrent, double le délai des déferlements et l'or de leurs paliers (it. 3587).
 - **Statistiques** : records, compteurs de l'aventure (dont la collection de panoplies) et liste des succès.
 - **10 langues** : anglais (par défaut), chinois simplifié, russe, espagnol, portugais (Brésil), allemand, japonais,
@@ -268,6 +270,7 @@ src/
       talents.js          arbres de talents et effets
       shop.js             catalogue de la boutique et prix
       quests.js           modèles de quêtes et récompenses
+      weekly.js           défi de la semaine (tirage du lundi, progression)
       pets.js             familiers
       powers.js           pouvoirs des objets légendaires
       bestiary.js         paliers du bestiaire
