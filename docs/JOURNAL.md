@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4129) Journal : « Familier au niveau maximum : X, +1 % d'expérience pour toujours (N / 30). » au moment où le bonus de collection est gagné
+  (aussi hors ligne), classé avec les étapes (log.js lg-mile), 10 langues ; test. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4128) Familiers : chaque familier au niveau maximum donne +1 % d'expérience pour toujours (pets.js PET_MAX_BONUS, petsMaxedEffects, compté dans
   rules.js comme les événements vus au Bestiaire) ; bonus expliqué dans la bulle du « ★ N / 30 » (10 langues) ; test. balance.mjs 12 : +0,8 zone (bruit) ; semaine guerrier 361.
   README. npm test 506, autotest 353/353.

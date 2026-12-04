@@ -2858,5 +2858,6 @@ export default {
   3983: "Nova conquista, “Domador experiente”: 10 mascotes no nível máximo.",
   3984: "Ao voltar de uma ausência, o resumo conta os mascotes que chegaram ao nível máximo, e um marco de vitórias alcançado durante a ausência é anotado no Diário de bordo.",
   3985: "O mais próximo: {0} (nv. {1})",
-  3986: "Cada mascote no nível máximo dá {0} para sempre. Bônus atual: {1}."
+  3986: "Cada mascote no nível máximo dá {0} para sempre. Bônus atual: {1}.",
+  3987: "Mascote no nível máximo: {0}, {1} para sempre ({2} / {3})."
 };

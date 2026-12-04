@@ -23,7 +23,7 @@ const LOG_KEYS = [
   ["lg-mile", ["Relique obtenue : {0} ! {1}", "Relique renforcée : {0}, niveau {1} / {2} (effet +{3} %).",
     "Ascension n° {0} : {1} et {2}. Une nouvelle aventure commence{3} !", "Héros libéré : {0} ! Choisis-le dans l’onglet Héros pour ta prochaine ascension.",
     "Le Briseur d’Étoiles est vaincu ! Le ciel se rallume.", "Le Briseur d’Étoiles, vaincu une fois de plus.",
-    "Nouvelle bénédiction vécue : {0} pour toujours ({1} / {2}).", "Panoplie complétée pour la première fois : {0} pour toujours.",
+    "Nouvelle bénédiction vécue : {0} pour toujours ({1} / {2}).", "Familier au niveau maximum : {0}, {1} pour toujours ({2} / {3}).", "Panoplie complétée pour la première fois : {0} pour toujours.",
     "Débloqué : {0} !", "Guilde : tu deviens {0} ! Bonus permanent augmenté{1}.", "Talent ultime débloqué : ", "Nouveau sort appris : {0} !",
     // (it. 1844) succès (écrit par app.js)
     "🏆 Succès : {0}",

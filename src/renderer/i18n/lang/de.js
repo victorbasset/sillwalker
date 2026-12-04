@@ -2858,5 +2858,6 @@ export default {
   3983: "Neuer Erfolg, „Meisterzähmer“: 10 Begleiter auf Höchststufe.",
   3984: "Nach einer Abwesenheit zählt die Zusammenfassung die Begleiter, die die Höchststufe erreicht haben, und eine währenddessen erreichte Siegesmarke wird im Logbuch eingetragen.",
   3985: "Am nächsten: {0} (Stufe {1})",
-  3986: "Jeder Begleiter auf Höchststufe gibt dauerhaft {0}. Aktueller Bonus: {1}."
+  3986: "Jeder Begleiter auf Höchststufe gibt dauerhaft {0}. Aktueller Bonus: {1}.",
+  3987: "Begleiter auf Höchststufe: {0}, dauerhaft {1} ({2} / {3})."
 };

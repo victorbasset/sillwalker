@@ -2858,5 +2858,6 @@ export default {
   3983: "New achievement, “Master Tamer”: 10 pets at max level.",
   3984: "When you come back, the summary counts the pets that reached max level, and a victory milestone crossed while you were away is recorded in the Logbook.",
   3985: "Closest: {0} (lv. {1})",
-  3986: "Each pet at max level gives {0} forever. Current bonus: {1}."
+  3986: "Each pet at max level gives {0} forever. Current bonus: {1}.",
+  3987: "Pet at max level: {0}, {1} forever ({2} / {3})."
 };
