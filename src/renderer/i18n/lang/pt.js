@@ -2875,5 +2875,6 @@ export default {
   4000: "Sei este feitiço de cor.",
   4001: "Nada mais a aprender: que comece o espetáculo!",
   4002: "O herói tem algo a dizer quando um mascote, uma relíquia ou um feitiço chega ao máximo.",
-  4003: "Primeiro campeão derrotado"
+  4003: "Primeiro campeão derrotado",
+  4004: "Diário de bordo: o primeiro campeão derrotado também é anotado, mesmo que caia enquanto você está fora."
 };

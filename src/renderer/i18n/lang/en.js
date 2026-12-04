@@ -2875,5 +2875,6 @@ export default {
   4000: "I know this spell by heart.",
   4001: "Nothing left to learn: on with the show!",
   4002: "The hero has something to say when a pet, a relic or a spell reaches its maximum.",
-  4003: "First champion defeated"
+  4003: "First champion defeated",
+  4004: "Logbook: your first champion defeated is recorded too, even if it falls while you're away."
 };

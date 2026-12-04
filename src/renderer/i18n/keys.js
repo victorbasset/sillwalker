@@ -4005,5 +4005,6 @@ export const KEYS = [
   "Ce sort, je le connais par cœur.",
   "Plus rien à apprendre : place au spectacle !",
   "Le héros a son mot quand un familier, une relique ou un sort atteint son maximum.",
-  "Premier champion vaincu"
+  "Premier champion vaincu",
+  "Carnet de route : le premier champion vaincu y entre aussi, même s’il tombe pendant ton absence."
 ];
