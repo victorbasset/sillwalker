@@ -2849,5 +2849,6 @@ export default {
   3974: "Cuaderno de ruta: se anotan los grandes hitos de victorias (1000, 10 000, 100 000…), y el siguiente aparece abajo con tu progreso.",
   3975: "Una mascota que alcanza el nivel máximo se celebra: estandarte en la franja, momento del modo mini y una pequeña fanfarria.",
   3976: "{0}: ¡nivel máximo!",
-  3977: "{0}: ¡rango máximo!"
+  3977: "{0}: ¡rango máximo!",
+  3978: "Mascotas al nivel máximo: {0} / {1}"
 };

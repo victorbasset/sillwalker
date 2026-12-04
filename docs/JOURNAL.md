@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4109) Familiers : « ★ 17 / 30 » (familiers au niveau maximum) dans la barre de l'onglet, après le ⓘ des œufs, bulle traduite (10 langues).
+  Classe propre .petmax (.petbar .note prend toute la largeur : 1 220 px au premier essai). Capture allemande 1280 px ; npm test 503, autotest 353/353.
 - 2026-12-04 (it. 4108) Sorts : le rang 50 (maximum) fêté par une grande bannière « {sort} : rang maximum ! » et des étincelles (avant : le bandeau « recharge −10 % »
   des paliers) ; moment du mode mini. 10 langues (mot du rang repris de « Sort {0} : rang {1}. ») ; capture allemande à 1280 px. npm test 503, autotest 353/353.
 - 2026-12-04 (it. 4107) Reliques : le niveau 5 (maximum) annoncé comme tel sur la bande (« ✦ Drone stellaire : niveau maximum ! », étincelles dorées) ; chaque
