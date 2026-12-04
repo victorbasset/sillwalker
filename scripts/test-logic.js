@@ -6564,6 +6564,8 @@ test("défi de la semaine (it. 4215) : questProgress le fait avancer, coffre dor
   g.questProgress(def.kind, 3); g.questProgress(def.kind, 3);
   assert.equal(done.length, 1); assert.equal(g.S.weekly.done, true);
   assert.ok((+g.S.stats.chests || 0) > chests0, "coffre ouvert");
+  // (it. 4257) le nouveau défi est annoncé une fois, à la première progression de la semaine
+  assert.equal(g.S.log.filter((l) => String(l.t ?? l.text ?? l).startsWith(tT("Nouveau défi de la semaine : {0}", { 0: "" }).trim())).length, 1, "annoncé une fois");
   // (it. 4234) à mi-chemin : une fois, avant la fin (le premier appel a franchi la moitié)
   assert.equal(g.S.log.filter((l) => String(l.t ?? l.text ?? l) === tT("Défi de la semaine : à mi-chemin !")).length, 1, "mi-chemin noté une fois");
   // (it. 4236) le premier défi accompli entre au Carnet de route, une seule fois

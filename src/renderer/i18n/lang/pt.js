@@ -2897,5 +2897,6 @@ export default {
   4022: "Um novo desafio toda segunda-feira; concluído, ele dá um baú dourado.",
   4023: "Pulverizar {0} monstros",
   4024: "Recolher {0} pepitas de ouro",
-  4025: "Novo desafio em {0}"
+  4025: "Novo desafio em {0}",
+  4026: "Novo desafio semanal: {0}"
 };

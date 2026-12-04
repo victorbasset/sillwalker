@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4257) Défi de la semaine annoncé : « Nouveau défi de la semaine : … » (Journal, bannière, moment du mode mini) à la première progression de la
+  semaine ; sans fête pendant l'absence ; 10 langues, LOG_KEYS ; test (une fois). npm test 511, autotest 353/353 sans erreur.
 - 2026-12-04 (it. 4256) first-minutes après la soirée (défi de la semaine dans questProgress) : 1er objet 53-79 s, 1er boss 68-86 s, coffre doré 304-344 s,
   zone 10-11 et niveau 17-18 à 15 min (3 graines) : début de partie normal. Jeu inchangé.
 - 2026-12-04 (it. 4255) CLAUDE.md : règle des objectifs du défi pour les sortes qui n'avancent qu'en jeu. Jeu inchangé.

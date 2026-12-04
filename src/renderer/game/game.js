@@ -91,7 +91,7 @@ import { fmt, fmtFull, durText, uH, uMin, dec, unit, fmtRound } from "./format.j
 import { BESTIARY_TIERS, BESTIARY_BONUS, bestiaryTiersTotal, SHIMMER_BONUS } from "./bestiary.js";
 import { SPELL_INDEX, SPELL_MAX, classSpells, spellPrice, spellRank, spellValue, spellCd, spellScale, PARTNER_SPELL, pierceTargets, PIERCE_FALLOFF } from "./spells.js";
 import { UNLOCK_INDEX, hasUnlock, unlockAvailable, nextUnlock, recordZone } from "./unlocks.js";
-import { weeklyProgress, weeklyFor, localDayOf } from "./weekly.js";
+import { weeklyProgress, weeklyFor, localDayOf, weekKey } from "./weekly.js";
 
 const TAP_DMG = 0.25, TAP_INTERVAL = 0.25; // coup bonus au clic sur le monstre
 
@@ -3141,7 +3141,13 @@ export class Game {
 
   questProgress(kind, n, type) {
     // (it. 4215) défi de la semaine : mêmes sortes de progression que les quêtes
-    const wd = localDayOf(Date.now()), wDef = weeklyFor(wd), w0 = wDef && wDef.kind === kind ? +(this.S.weekly?.n) || 0 : -1;
+    const wd = localDayOf(Date.now()), wDef = weeklyFor(wd);
+    // (it. 4257) nouvelle semaine (ou tout premier défi) : on l'annonce à la première progression de la sorte du défi
+    if (wDef && wDef.kind === kind && this.S.weekly?.key !== weekKey(wd)) {
+      this.log(tx("Nouveau défi de la semaine : {0}", { 0: tx(wDef.name, { 0: fmt(wDef.goal) }) }));
+      if (!this._offline) this.emit("weeklyNew", { id: wDef.id });
+    }
+    const w0 = wDef && wDef.kind === kind && this.S.weekly?.key === weekKey(wd) ? +(this.S.weekly?.n) || 0 : wDef && wDef.kind === kind ? 0 : -1;
     if (weeklyProgress(this.S, wd, kind, n)) this.weeklyDone();
     // (it. 4234) à mi-chemin : un petit signe d'anticipation (une fois par semaine ; pas pendant l'absence)
     else if (w0 >= 0 && w0 < wDef.goal / 2 && (+this.S.weekly?.n || 0) >= wDef.goal / 2) {

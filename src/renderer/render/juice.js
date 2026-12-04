@@ -17,6 +17,7 @@ import { EVENTS } from "../game/events.js";
 import { BOSS_MECHANICS, agreeDefeated } from "../game/bosses.js";
 import { UNLOCK_INDEX } from "../game/unlocks.js";
 import { fmt, fmtFull, durText, fmtRound, unit, uS } from "../game/format.js";
+import { WEEKLY } from "../game/weekly.js"; // (it. 4257) annonce du défi de la semaine
 import { SHIMMER_BONUS } from "../game/bestiary.js";
 import { GLOW_PER_SHARD } from "../game/prestige.js";
 import { itemIconURL, classPortraitURL, npcURL } from "./sprites.js";
@@ -273,6 +274,7 @@ export class Juice {
     // (it. 3579) objet forgé au maximum (+10)
     // (it. 4105) familier au niveau maximum
     g.on("petMax", ({ pet }) => { this.banner(`🐾 ${tx("{0} atteint le niveau maximum !", { 0: pet.name })}`, "#9fe0a8", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#9fe0a8", 16); });
+    g.on("weeklyNew", ({ id }) => { const w = WEEKLY.find((x) => x.id === id); if (w) this.banner("📅 " + tx("Nouveau défi de la semaine : {0}", { 0: tx(w.name, { 0: fmt(w.goal) }) }), "#ffd76a", this.s.heroX + 70); }); // (it. 4257)
     g.on("weeklyHalf", () => this.banner(tx("Défi de la semaine : à mi-chemin !"), "#ffd76a", this.s.heroX + 70)); // (it. 4234)
     g.on("weeklyDone", () => { this.banner(`🗓 ${tx("Défi de la semaine accompli ! Coffre doré.")}`, "#ffd76a", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#ffd76a", 22); }); // (it. 4220)
     g.on("forgeMax", ({ name }) => { this.banner(`🔨 ${tx("Forge au maximum : {0} +10 !", { 0: name })}`, "#ffb347", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffb347", 16); });

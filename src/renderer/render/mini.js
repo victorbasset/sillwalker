@@ -26,7 +26,7 @@ import { agreeDefeated, BOSS_MECHANICS } from "../game/bosses.js"; // (it. 966) 
 import { isRanged } from "../game/classes.js";
 import { activeDayMod, dayModFor, DAY_MODS } from "../game/daymods.js";
 import { dayModNotes } from "../ui/daymodnotes.js";
-import { weeklyFor, weekKey, localDayOf } from "../game/weekly.js";
+import { weeklyFor, weekKey, localDayOf, WEEKLY } from "../game/weekly.js";
 import { stuckTipsText } from "../ui/stucktips.js";
 
 export const MINI_H = 64;
@@ -101,6 +101,7 @@ export class MiniRenderer {
     game.on("kill", ({ mon, smash, over }) => { if (mon && mon.affix === "fugitive") this.showMoment("🎯 " + tx("Attrapé !")); else if (smash === 2) this.showMoment("💥 " + tx("Anéanti !") + " ×" + fmt(Math.round(over || 0))); });
     game.on("fleeSoon", () => this.showMoment("💨 " + tx("Il va filer !"))); // (it. 3607) Fugitif : 5 s avant sa fuite
     game.on("petMax", ({ pet }) => this.showMoment("🐾 " + tx("{0} atteint le niveau maximum !", { 0: pet.name }))); // (it. 4105)
+    game.on("weeklyNew", ({ id }) => { const w = WEEKLY.find((x) => x.id === id); if (w) this.showMoment(tx("Nouveau défi de la semaine : {0}", { 0: tx(w.name, { 0: fmt(w.goal) }) })); }); // (it. 4257)
     game.on("weeklyHalf", () => this.showMoment(tx("Défi de la semaine : à mi-chemin !"))); // (it. 4234)
     game.on("weeklyDone", () => this.showMoment("🗓 " + tx("Défi de la semaine accompli ! Coffre doré."))); // (it. 4220)
     game.on("forgeMax", ({ name }) => this.showMoment("🔨 " + tx("Forge au maximum : {0} +10 !", { 0: name }))); // (it. 3580)

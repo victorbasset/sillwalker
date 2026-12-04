@@ -4027,5 +4027,6 @@ export const KEYS = [
   "Un nouveau défi chaque lundi ; accompli, il donne un coffre doré.",
   "Pulvériser {0} monstres",
   "Ramasser {0} pépites d’or",
-  "Nouveau défi dans {0}"
+  "Nouveau défi dans {0}",
+  "Nouveau défi de la semaine : {0}"
 ];

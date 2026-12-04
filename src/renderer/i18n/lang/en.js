@@ -2897,5 +2897,6 @@ export default {
   4022: "A new challenge every Monday; complete it for a golden chest.",
   4023: "Smash {0} monsters",
   4024: "Pick up {0} gold nuggets",
-  4025: "New challenge in {0}"
+  4025: "New challenge in {0}",
+  4026: "New weekly challenge: {0}"
 };
