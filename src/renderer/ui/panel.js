@@ -597,7 +597,8 @@ export class Panel {
         ${sum.perfects ? `<li><span class="tint" style="--c:#ffd34d">✦ ${tx("Objets parfaits")}</span><b>${fmt(sum.perfects)}</b></li>` : "" /* (it. 3463) */}
         ${sum.powers > 0 ? `<li><span class="tint" style="--c:#ffb733">★ ${tx("Nouveaux pouvoirs légendaires")}</span><b>${fmt(sum.powers)}</b></li>` : "" /* (it. 3545) */}
         ${sum.beastTiers > 0 ? `<li><span class="tint" style="--c:#e8d2a0">📖 ${tx("Paliers du Bestiaire")}</span><b>${fmt(sum.beastTiers)}</b></li>` : "" /* (it. 3509) */}
-        ${sum.questsDone ? `<li><span>${tx("Quêtes accomplies")}</span><b>${sum.questsDone}</b></li>` : ""}
+        ${sum.questsDone ? `<li><span>${tx("Quêtes accomplies")}</span><b>${sum.questsDone}${sum.weeklyGain > 0 ? ` · <span title="${esc(tx("Défi de la semaine"))}">📅 +${fmt(sum.weeklyGain)}</span>` : "" /* (it. 4243) sur la même ligne : le résumé est au plus juste en russe */}</b></li>` : ""}
+        ${!sum.questsDone && sum.weeklyGain > 0 ? `<li><span>${tx("Défi de la semaine")}</span><b>+${fmt(sum.weeklyGain)}</b></li>` : "" /* (it. 4243) */}
         ${sum.spells ? `<li><span>${tx("Grimoire des sorts")}</span><b>${txn(sum.spells, "+{n} rang de sort|+{n} rangs de sorts")}</b></li>` : ""}
         ${sum.forged ? `<li><span>${tx("Maître de forge")}</span><b>${txn(sum.forged, "+{n} amélioration|+{n} améliorations")}</b></li>` : ""}
         ${sum.anviled ? `<li><span>${tx("Forgeron des astres")}</span><b>${txn(sum.anviled, "+{n} objet remonté|+{n} objets remontés")}</b></li>` : ""}

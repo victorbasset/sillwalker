@@ -1806,6 +1806,8 @@ export class Game {
     const crits = Math.floor(kills * Math.min(1, Math.max(0, hs.crit) / 100));
     if (crits) { S.stats.crits = (+S.stats.crits || 0) + crits; this.questProgress("crit", crits); }
     // (it. 4114) familiers arrivés au niveau maximum pendant l'absence (combats et expéditions récupérées) : dans le résumé
+    // (it. 4243) défi de la semaine avant l'absence (même semaine seulement), pour « 🗓 +N » dans le résumé
+    const wk0 = S.weekly && typeof S.weekly === "object" ? { key: S.weekly.key, n: +S.weekly.n || 0 } : null;
     const petMax0 = new Set(Object.keys(S.pets.owned).filter((id) => S.pets.owned[id] && S.pets.owned[id].lvl >= PET_MAX_LVL));
     this._offline = true; // (it. 4116) dès ici : un familier arrivé au maximum pendant l'absence est dans le résumé, sans bannière au retour (comme les objets parfaits)
     this.petGainXp(Math.floor(kills / 2));
@@ -1905,6 +1907,7 @@ export class Game {
       seconds: sec, duration: durText(sec), zone: zoneName(S.zone),
       // (it. 3257) l'absence a traversé minuit : le résumé annonce la bénédiction du nouveau jour
       newDay: new Date(Date.now() - sec * 1000).toDateString() !== new Date().toDateString(),
+      weeklyGain: S.weekly && wk0 && S.weekly.key === wk0.key ? Math.max(0, (+S.weekly.n || 0) - wk0.n) : 0, // (it. 4243)
       kills, gold, petGold, questsDone: Math.max(0, S.quests.slots.filter(questDone).length - qDone0), xp, newLevel: S.lvl > lvl0 ? S.lvl : 0, kept: S.bag.filter((i) => !bagBefore.has(i.id)).length, best, feathers, chests, goldenChests: Math.max(0, (+S.stats.goldenChests || 0) - golden0),
       steps: (S.journey || []).slice(journey0),
       capped, capH: Math.round(this.offlineCapS() / 3600), bestItemId: bestItem ? bestItem.id : null, bestLostName: bestLost ? itemName(bestLost) : null, bestLostR: bestLost ? bestLost.r : -1, onGround, forged, anviled, transmuted, petWork, herbs, traded, spells, elites, champions: champs,

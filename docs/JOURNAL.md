@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4243) Résumé d'absence : progression du défi de la semaine pendant l'absence (summary.weeklyGain, même semaine), « · 📅 +N » sur la ligne
+  Quêtes accomplies (une ligne à part débordait de 7 px en russe, absence-pire ; elle ne reste que sans quête accomplie) ; pire cas (main.js, selftest.js) avec
+  weeklyGain ; lang-overflow ru/pl/de propre, npm test 511, autotest 353/353.
 - 2026-12-04 (it. 4242) Défi de la semaine dans la bulle du mode mini (« Weekly challenge: Defeat 130 shimmering monsters (0 / 130) », lecture seule),
   vérifié par une mise en scène ; npm test 511.
 - 2026-12-04 (it. 4241) REVUE GÉNÉRALE : 12 h (graine 7) lancier 66, gardien des étoiles 67, artificier 65 ; perf bande 19,1 %, panneau 19,3 %, mini 5,3 %,
