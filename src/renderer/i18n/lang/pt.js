@@ -2892,5 +2892,6 @@ export default {
   4017: "Um mês de desafios (4 desafios semanais concluídos)",
   4018: "Desafio semanal: na metade do caminho!",
   4019: "Duas conquistas para o desafio semanal: “Desafio vencido” (um desafio) e “Um mês de desafios” (quatro).",
-  4020: "O desafio semanal avisa quando você está na metade do caminho."
+  4020: "O desafio semanal avisa quando você está na metade do caminho.",
+  4021: "Primeiro desafio semanal concluído"
 };

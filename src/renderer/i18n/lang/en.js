@@ -2892,5 +2892,6 @@ export default {
   4017: "A Month of Challenges (4 weekly challenges completed)",
   4018: "Weekly challenge: halfway there!",
   4019: "Two achievements for the weekly challenge: “Challenge Accepted” (one challenge) and “A Month of Challenges” (four).",
-  4020: "The weekly challenge tells you when you're halfway there."
+  4020: "The weekly challenge tells you when you're halfway there.",
+  4021: "First weekly challenge completed"
 };

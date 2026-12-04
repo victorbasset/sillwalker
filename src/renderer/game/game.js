@@ -2979,6 +2979,8 @@ export class Game {
   /** (it. 4215) Défi de la semaine accompli : un coffre doré, une ligne de Journal, un événement pour la fête à l'écran. */
   weeklyDone() {
     const def = weeklyFor(localDayOf(Date.now()));
+    // (it. 4236) le premier défi accompli : une étape du Carnet de route
+    if (!(+this.S.stats.weeklies > 0) && !(this.S.journey || []).some((e) => e && e.k === "weekly")) this.milestone("weekly");
     this.S.stats.weeklies = (+this.S.stats.weeklies || 0) + 1; // (it. 4232) pour les succès Défi relevé / Un mois de défis
     this.log(tx("Défi de la semaine accompli ! Coffre doré."));
     // (it. 4229) accompli pendant l'absence : coffre et Journal, sans la fête (pas de rafale de bannières au retour, comme petMax)

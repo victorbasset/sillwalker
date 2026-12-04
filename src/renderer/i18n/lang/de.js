@@ -2892,5 +2892,6 @@ export default {
   4017: "Ein Monat voller Herausforderungen (4 Wochenherausforderungen geschafft)",
   4018: "Wochenherausforderung: Halbzeit!",
   4019: "Zwei Erfolge für die Wochenherausforderung: „Herausforderung gemeistert“ (eine) und „Ein Monat voller Herausforderungen“ (vier).",
-  4020: "Die Wochenherausforderung meldet sich bei Halbzeit."
+  4020: "Die Wochenherausforderung meldet sich bei Halbzeit.",
+  4021: "Erste Wochenherausforderung geschafft"
 };
