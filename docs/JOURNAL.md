@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4123) Sondes après les ajouts visibles du jour (compteur des familiers, note du Carnet) : partie d'une semaine, allemand, 1280 px : CPROBE 0, IPROBE 0.
+  Niveaux ronds déjà fêtés (bande, mode mini tous les 50, fanfare tous les 100). Jeu inchangé.
 - 2026-12-04 (it. 4122) Perf de la partie d'une semaine (décision 9 de Pour Victor : ≈ 26 % contre ≈ 20 %) : les nombres de dégâts n'y comptent que ≈ 1,4 point
   (25,4 / 26,2 % avec, 24,0 / 24,7 % sans, alternés) ; avec le compagnon (≈ 2,5, it. 2984), le reste se répartit dans les effets de combat : pas de gain simple. Jeu inchangé.
 - 2026-12-04 (it. 4121) REVUE GÉNÉRALE : 12 h (graine 7) moine 65, assassin 65, samouraï 74 (une graine ; le mur de la zone 74 passé, comme souvent pour lui) ; perf bande 21,0 %,
