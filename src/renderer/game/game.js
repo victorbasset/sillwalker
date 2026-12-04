@@ -16,6 +16,8 @@ import { itemName } from "../i18n/data.js";
 import { openTabs, tabReady, eggsAllowed, fixQuestEgg, statsFull } from "./tabs.js";
 import { takeNewChronicles, FINAL_BOSS, isFinalZone, storyWon } from "./story.js";
 const JOURNEY_MAX = 120, JOURNEY_LEVELS = [10, 25, 50, 100, 250, 500, 1000, 2000, 5000];
+// (it. 4097) grands paliers de victoires notés dans le Carnet de route (parmi KILL_STEPS : les plus ronds seulement, pour ne pas noyer le carnet)
+export const JOURNEY_KILLS = [1000, 10000, 100000, 1e6, 1e7];
 /** Record de zone noté au carnet : tous les 5 jusqu'à la zone 50, puis tous les 10. */
 export const journeyZoneStep = (z) => z % (z <= 50 ? 5 : 10) === 0;
 import { t as tx, txn, tr, fsp, colon, lc, csep, cend, wsp } from "../i18n/index.js";
@@ -1445,6 +1447,7 @@ export class Game {
     if (KILL_STEPS.includes(S.stats.kills)) {
       this.log(txn(S.stats.kills, "{n} victoire au total : un coffre au trésor en récompense !|{n} victoires au total : un coffre au trésor en récompense !", { n: fmtFull(S.stats.kills) }));
       this.emit("killStep", { n: S.stats.kills });
+      if (JOURNEY_KILLS.includes(S.stats.kills)) this.milestone("kills", S.stats.kills);
       this.openChest();
     }
     if (m.elite) S.stats.elites++;

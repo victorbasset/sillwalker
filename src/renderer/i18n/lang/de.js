@@ -2842,5 +2842,6 @@ export default {
   3967: "Jedes achte Monster ist ein Herold!",
   3968: "Neues seltenes Ereignis, der „Heroldszug“: 30 s lang ist jedes achte Monster ein Herold, und die Ereignisse folgen aufeinander.",
   3969: "Das nächste Monster ist ein Herold, danach jedes achte!",
-  3970: "Neues seltenes Ereignis, der „Heroldszug“: 30 s lang ist das nächste Monster ein Herold, danach jedes achte, und die Ereignisse folgen aufeinander."
+  3970: "Neues seltenes Ereignis, der „Heroldszug“: 30 s lang ist das nächste Monster ein Herold, danach jedes achte, und die Ereignisse folgen aufeinander.",
+  3971: "{n} Sieg insgesamt|{n} Siege insgesamt"
 };

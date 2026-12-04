@@ -52,6 +52,8 @@ export function journeyText(e) {
   if (e.k === "lvl") return tx("Niveau {0} atteint", { 0: fmt(e.v) });
   if (e.k === "zone") return tx("Record : zone {0}", { 0: e.v });
   if (e.k === "leg") return tx("Premier objet légendaire");
+  // (it. 4097) grand palier de victoires (game.js JOURNEY_KILLS)
+  if (e.k === "kills" && Number.isFinite(+e.v) && +e.v > 0) return txn(+e.v, "{n} victoire au total|{n} victoires au total", { n: fmtFull(+e.v) });
   if (e.k === "cls") return tx("Héros libéré : {0}", { 0: (CLASSES[e.v] || {}).name || "?" });
   if (e.k === "asc") return tx("Ascension n° {0}", { 0: e.v });
   if (e.k === "set") return tx("Panoplie complétée : {0}", { 0: (SETS[e.v] || {}).name || "?" });

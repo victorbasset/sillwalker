@@ -54,7 +54,8 @@ import * as M_skilltree_js from "../src/renderer/game/skilltree.js";
 import { nextHint, markHint } from "../src/renderer/ui/hints.js";
 import { fmt as fmtN, fmtShort as fmtS, fmtFull as fmtFullF, durText, unit as unitF, countdown, eventHudText } from "../src/renderer/game/format.js";
 import { EXPEDITION_FIND } from "../src/renderer/game/pets.js";
-import { Game, journeyZoneStep, OVERKILL, PREY_QUEST_BOOST } from "../src/renderer/game/game.js";
+import { Game, journeyZoneStep, OVERKILL, PREY_QUEST_BOOST, JOURNEY_KILLS } from "../src/renderer/game/game.js";
+import { journeyText } from "../src/renderer/ui/tabs/stats.js";
 import { PACK_ARTS as PACK_ARTS1904 } from "../src/renderer/game/game.js";
 import { bossHpFactor as bossHpFactor2058 } from "../src/renderer/game/story.js";
 import { climateGesture as climateGesture2023, gestureOf as gestureOf2024, gestureMotion as gestureMotion2025 } from "../src/renderer/render/monlife.js";
@@ -6439,6 +6440,15 @@ test("Carnet de route (it. 2322) : un palier de niveau n'est noté qu'une fois, 
   g.noteLevels(1, 30); const n1 = g.S.journey.filter((e) => e.k === "lvl").length;
   assert.equal(n1, 2, "niveaux 10 et 25");
   g.noteLevels(1, 60); assert.deepEqual(g.S.journey.filter((e) => e.k === "lvl").map((e) => e.v), [10, 25, 50], "après l'ascension : seul 50 s'ajoute");
+});
+test("Carnet de route (it. 4097) : les grands paliers de victoires y sont notés, pas les petits", () => {
+  const g = new Game(freshState()); g.S.journey = [];
+  const kill = () => { g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); };
+  for (const n of [500, 1000, 1001, 2500, 10000]) { g.S.stats.kills = n - 1; kill(); }
+  assert.deepEqual(g.S.journey.filter((e) => e.k === "kills").map((e) => e.v), [1000, 10000]);
+  assert(JOURNEY_KILLS.every((n) => M_events_js.KILL_STEPS.includes(n)), "chaque palier du carnet est une victoire ronde fêtée (KILL_STEPS)");
+  assert.equal(journeyText({ k: "kills", v: 10000 }), "10,000 victories in total", "texte (langue des tests : anglais)");
+  assert.equal(journeyText({ k: "kills", v: "abc" }), "", "valeur abîmée : ligne ignorée");
 });
 test("grand graphe allégé (it. 2332) : une ancienne sauvegarde garde ses nœuds encore reliés, les autres repartent", () => {
   const old = ["force-gate", "force-v2-0", "force-v2-1", "force-v2-17", "force-v2-29", "force-r0", "force-r1", "vitality-v0-3", "inconnu"];

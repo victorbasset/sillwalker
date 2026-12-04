@@ -2842,5 +2842,6 @@ export default {
   3967: "Um monstro em cada oito é um Arauto!",
   3968: "Novo evento raro, o “Cortejo dos arautos”: por 30 s, um monstro em cada oito é um Arauto, e os eventos se encadeiam.",
   3969: "O próximo monstro é um Arauto, depois um em cada oito!",
-  3970: "Novo evento raro, o “Cortejo dos arautos”: por 30 s, o próximo monstro é um Arauto, depois um em cada oito, e os eventos se encadeiam."
+  3970: "Novo evento raro, o “Cortejo dos arautos”: por 30 s, o próximo monstro é um Arauto, depois um em cada oito, e os eventos se encadeiam.",
+  3971: "{n} vitória no total|{n} vitórias no total"
 };

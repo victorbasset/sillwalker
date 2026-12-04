@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4097) Carnet de route : les grands paliers de victoires (1 000, 10 000, 100 000, 1 M, 10 M ; game.js JOURNEY_KILLS, parmi KILL_STEPS) y sont notés
+  (« 10 000 victoires au total », 10 langues, pluriels ru/pl) ; test par de vraies victoires (500 et 2 500 non notées). npm test 502, autotest 353/353.
 - 2026-12-04 (it. 4096) hud-probe avec un Cortège des hérauts forcé (fanions, bannières des Hérauts) : HPROBE 0 / 85 et 0 / 265 à 1280 px (dev-data, semaine),
   0 / 87 et 0 / 251 à 1920 px. Jeu inchangé.
 - 2026-12-04 (it. 4095) mem-watch mode mini 10 min : réel 517-527 Mo de 360 à 570 s, plat (repère 505-531). Jeu inchangé.
