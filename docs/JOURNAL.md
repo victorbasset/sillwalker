@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4152) quest-pace avant la sortie (6 h, départ 6 h + ascension, graines 1-3) : 17 sortes tirées ; non finies seulement expédition et forge (le joueur
+  simulé n'en fait pas, it. 3725), une chasse (lente, décision 3 de Pour Victor) et une zone (plateau après ascension). Jeu inchangé.
 - 2026-12-04 (it. 4151) REVUE GÉNÉRALE : 12 h (graine 7) chaman 74, gardien des étoiles 67, berserker 74 (une graine ; le mur 74 passé, comme au tableau de l'it. 4127) ;
   perf bande 19,3 %, panneau 18,7 %, mini 5,3 %, icône 0,7 % ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4150) CLAUDE.md : repère mem-watch de l'onglet Familiers (660-690 Mo, plat). Jeu inchangé.
