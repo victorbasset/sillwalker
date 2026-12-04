@@ -6542,6 +6542,8 @@ test("défi de la semaine (it. 4214-4216) : semaine du lundi, même défi toute 
   assert.equal(weeklyProgress(S, day, def.kind, 5), true);
   assert.equal(weeklyProgress(S, day, def.kind, 1), false); assert.equal(S.weekly.n, def.goal);
   weeklyState(S, "2026-12-08"); assert.equal(S.weekly.n, 0); assert.equal(S.weekly.done, false);
+  // (it. 4219) au-delà de l'objectif (sauvegarde abîmée) : ramené à l'objectif, compté comme accompli
+  S.weekly = { key: weekKey(day), n: 1e9, done: false }; weeklyState(S, day); assert.equal(S.weekly.n, def.goal); assert.equal(S.weekly.done, true);
   assert.ok(WEEKLY.every((w) => w.goal > 0 && w.kind && w.name.includes("{0}")));
 });
 test("défi de la semaine (it. 4215) : questProgress le fait avancer, coffre doré une fois, gardé à l'ascension", () => {

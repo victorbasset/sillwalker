@@ -45,8 +45,10 @@ export function weeklyState(S, day) {
   if (!w || typeof w !== "object" || w.key !== key) S.weekly = { key, n: 0, done: false };
   else {
     if (!(Number.isFinite(+w.n) && +w.n >= 0)) w.n = 0;
-    w.n = Math.floor(+w.n);
-    w.done = w.done === true;
+    // (it. 4219) jamais au-delà de l'objectif de la semaine (sauvegarde abîmée ou d'une autre version)
+    const def = weeklyFor(day);
+    w.n = Math.min(Math.floor(+w.n), def ? def.goal : 0);
+    w.done = w.done === true || (!!def && w.n >= def.goal);
   }
   return S.weekly;
 }
