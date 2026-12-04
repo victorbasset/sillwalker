@@ -283,7 +283,8 @@ export class Juice {
     });
     g.on("event", ({ id }) => { const ev = EVENTS[id]; this.banner(`${ev.name}${fsp()}! ${ev.text}`, ev.color, this.s.heroX + 60, true); this.flash(ev.color, 0.2); });
     // (it. 4023) Double prodige : seconde bannière, dorée, sous celle de l'événement
-    g.on("eventCombo", ({ extra }) => this.banner("✦ " + tx("Double prodige !") + " +" + uS(extra), "#ffd34d", this.s.heroX + 60));
+    // (it. 4073) trois événements ou plus : « Triple prodige ! », en grand
+    g.on("eventCombo", ({ n, extra }) => this.banner("✦ " + (n >= 3 ? tx("Triple prodige !") : tx("Double prodige !")) + " +" + uS(extra), "#ffd34d", this.s.heroX + 60, n >= 3));
     g.on("unlock", ({ id }) => {
       const u = UNLOCK_INDEX[id];
       this.banner(`🔓 ${tx("Débloqué : {0} !", { 0: u ? u.name : id })}`, "#ffd34d", this.s.heroX + 80, true);

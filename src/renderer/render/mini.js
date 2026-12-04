@@ -87,7 +87,7 @@ export class MiniRenderer {
     game.on("setBonus", ({ id, n }) => { if (SETS[id]) this.showMoment("◆ " + tx("{0} : bonus {1} pièces !", { 0: SETS[id].name, 1: n })); });
     game.on("bossNemesis", ({ name, fem, gender }) => this.showMoment(agreeDefeated(tx(fem ? "{0} enfin vaincue !" : "{0} enfin vaincu !", { 0: name }), gender)));
     game.on("event", ({ id }) => { const ev = EVENTS[id]; if (ev) this.showMoment(ev.name + fsp() + "!", ev.text); });
-    game.on("eventCombo", ({ extra }) => this.showMoment("✦ " + tx("Double prodige !"), "+" + uS(extra))); // (it. 4023)
+    game.on("eventCombo", ({ n, extra }) => this.showMoment("✦ " + (n >= 3 ? tx("Triple prodige !") : tx("Double prodige !")), "+" + uS(extra))); // (it. 4023, 4073)
     game.on("starbreaker", ({ first }) => { if (first) this.showMoment("✦ " + tx("Le Briseur d’Étoiles est vaincu")); });
     game.on("chronicle", ({ ids }) => { const c = CHRONICLES.find((x) => x.id === ids[0]); if (c) this.showMoment("📜 " + tx(c.title)); });
     // Onglet débloqué : la bulle de la bande n'est pas visible en mode mini, l'annonce passe par la scène.

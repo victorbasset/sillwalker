@@ -2831,5 +2831,6 @@ export default {
   3956: "Zwei Ereignisse gleichzeitig: Die Zonenplakette zeigt es an („Goldregen 38 s +1“).",
   3957: "Nie mehr als {0} Min. ohne seltenes Ereignis: Die Restzeit erscheint beim Überfahren von „Seltene Ereignisse“ in den Statistiken.",
   3958: "Herold-Champion",
-  3959: "{n} doppeltes Wunder erleben|{n} doppelte Wunder erleben"
+  3959: "{n} doppeltes Wunder erleben|{n} doppelte Wunder erleben",
+  3960: "Dreifaches Wunder!"
 };

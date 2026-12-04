@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4073) « Triple prodige ! » : trois événements ou plus en même temps (0 à 2 fois par heure en début de partie, it. 4023) ; bannière en grand et moment du
+  mode mini (le Double prodige inchangé) ; capture avec trois événements forcés. 10 langues ; npm test 500, autotest 353/353.
 - 2026-12-04 (it. 4072) 31e sorte de quête « Vivre N Double prodiges » (quests.js combo, après un premier Double prodige ; 2 coffres et de l'or ; icône c_bolt ;
   progression dans eventCombo). Page du magasin 30 → 31 sortes de quêtes (10 langues ; ru « 31 вид заданий »). quest-pace 12 h × 6 graines : 12 tirées, 12
   accomplies, 29 min en moyenne (coffres 30 min, événements 7 min). Test ; npm test 500, autotest 353/353, lang-overflow all propre.
