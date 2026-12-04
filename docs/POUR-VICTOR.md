@@ -9,6 +9,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - Événements rares (it. 4020-4029) : pouvoir légendaire Boussole des merveilles (36e), Double prodige (deux événements en même temps durent 10 s de plus),
   événement garanti après 8 min sans événement, succès Prodige sur prodige (10 Double prodiges, EVENT_COMBOS_10 : 93 succès ; Steam, si déjà saisi : le créer
   et téléverser son icône).
+- Succès Dresseur accompli (10 familiers au niveau maximum, PETS_MAX_10 : 94 succès, it. 4118) ; Steam, si déjà saisi : le créer et téléverser son icône
+  (steam/achievement-icons/PETS_MAX_10.png et _gray).
 - 16e sorte d’élite, le Héraut (it. 4033) : aucun danger de plus ; vaincu, il déclenche un événement rare, annoncé à son arrivée (it. 4044-4047). Page du magasin : 16 sortes d’élites.
 - Échéance de l’événement garanti (« 🌠 ≤ N min ») dans les bulles du mode mini et des Statistiques (it. 4037).
 - 12e panoplie, la Fanfare des merveilles (it. 4063) : événements rares +30 % / +90 %, or puis expérience.

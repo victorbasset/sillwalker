@@ -1717,6 +1717,12 @@ test("événement garanti (it. 4024) : sans événement depuis EVENT_PITY.gap s,
 
 test("succès Prodige sur prodige (it. 4029) : 10 Double prodiges", () => {
   const S = freshState();
+  // (it. 4118) Dresseur accompli : 10 familiers au niveau maximum
+  S.pets.owned = Object.fromEntries(["cat", "fox", "owl", "turtle", "rabbit", "raven", "dragon", "fairy", "moth"].map((id) => [id, { lvl: 10, xp: 0 }]));
+  S.pets.owned.slimepet = { lvl: 9, xp: 0 };
+  assert.ok(!reachedAchievements(S).includes("PETS_MAX_10")); assert.deepEqual(ACH_PROGRESS.PETS_MAX_10(S), [9, 10]);
+  S.pets.owned.slimepet.lvl = 10; assert.ok(reachedAchievements(S).includes("PETS_MAX_10"));
+  S.pets.owned.slimepet = null; S.pets.owned.hedgehog = { lvl: "abîmé" }; assert.deepEqual(ACH_PROGRESS.PETS_MAX_10(S), [9, 10], "valeurs abîmées ignorées");
   S.stats.eventCombos = 9; assert.ok(!reachedAchievements(S).includes("EVENT_COMBOS_10")); assert.deepEqual(ACH_PROGRESS.EVENT_COMBOS_10(S), [9, 10]);
   S.stats.eventCombos = 10; assert.ok(reachedAchievements(S).includes("EVENT_COMBOS_10"));
   S.stats.eventCombos = "abîmé"; assert.deepEqual(ACH_PROGRESS.EVENT_COMBOS_10(S), [0, 10]);

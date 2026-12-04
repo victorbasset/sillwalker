@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4118) 94e succès, « Dresseur accompli » : 10 familiers au niveau maximum (progression [n, 10] : annoncé à portée), 10 langues, icône (chenil),
+  steam/achievements.md, checklist, README, Pour Victor (à créer dans Steamworks). Test (valeurs abîmées). npm test 505, autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4117) Carnet de route : un palier de victoires franchi pendant l'absence est noté (en jeu, il l'est à la victoire exacte, que l'ajout en bloc
   hors ligne sautait) et figure dans les étapes du résumé d'absence ; coffre des victoires rondes hors ligne inchangé (équilibre). Test. npm test 505, autotest 353/353.
 - 2026-12-04 (it. 4116) Familier au maximum pendant l'absence : plus de bannière au retour (rafale si plusieurs), le résumé suffit, comme les objets parfaits ;

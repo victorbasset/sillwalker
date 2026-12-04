@@ -2853,5 +2853,6 @@ export default {
   3978: "Mascotas al nivel máximo: {0} / {1}",
   3979: "Una reliquia que llega a su último nivel y un hechizo que llega al rango 50 se celebran a lo grande en la franja; cada mejora de reliquia también aparece en el modo mini.",
   3980: "Mascotas: el número de mascotas al nivel máximo aparece arriba de la pestaña («★ 17 / 30»).",
-  3981: "Mascotas al nivel máximo"
+  3981: "Mascotas al nivel máximo",
+  3982: "Domador consumado (10 mascotas al nivel máximo)"
 };

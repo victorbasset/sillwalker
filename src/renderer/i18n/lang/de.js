@@ -2853,5 +2853,6 @@ export default {
   3978: "Begleiter auf Höchststufe: {0} / {1}",
   3979: "Ein Relikt auf seiner letzten Stufe und ein Zauber auf Rang 50 werden auf der Leiste groß gefeiert; jede Relikt-Verstärkung erscheint auch im Mini-Modus.",
   3980: "Begleiter: Die Zahl der Begleiter auf Höchststufe steht oben im Reiter („★ 17 / 30“).",
-  3981: "Begleiter auf Höchststufe"
+  3981: "Begleiter auf Höchststufe",
+  3982: "Meisterzähmer (10 Begleiter auf Höchststufe)"
 };

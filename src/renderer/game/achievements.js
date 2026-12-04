@@ -3,7 +3,9 @@
 import { EVENTS } from "./events.js";
 import { DAY_MOD_KEYS } from "./daymods.js";
 import { TREES } from "./talents.js";
-import { PETS } from "./pets.js";
+import { PETS, PET_MAX_LVL } from "./pets.js";
+/** (it. 4118) familiers au niveau maximum (valeurs abîmées ignorées) */
+const petsMaxed = (S) => Object.values((S.pets && S.pets.owned) || {}).filter((o) => o && +o.lvl >= PET_MAX_LVL).length;
 import { MONSTERS, ZONES, ELITE_AFFIXES, affixWins } from "./data.js";
 import { UNLOCKS } from "./unlocks.js";
 import { CLASS_KEYS, duoSynergy } from "./classes.js";
@@ -51,6 +53,7 @@ export const ACHIEVEMENTS = [
   { id: "ASCENSION_5",     name: "Cinq ascensions",    test: (S) => (S.prestige?.count || 0) >= 5 },
   { id: "PET_FIRST",       name: "Premier familier",   test: (S) => Object.keys(S.pets?.owned || {}).length >= 1 },
   { id: "PETS_ALL",        name: "Ménagerie complète", test: (S) => PETS.every((p) => S.pets?.owned?.[p.id]) },
+  { id: "PETS_MAX_10",     name: "Dresseur accompli (10 familiers au niveau maximum)", test: (S) => petsMaxed(S) >= 10 }, // (it. 4118)
   { id: "QUESTS_25",       name: "25 quêtes accomplies", test: (S) => (S.quests?.completed || 0) >= 25 },
   { id: "GOBLIN",          name: "Attrape-gobelin",    test: (S) => (S.stats.goblins || 0) >= 1 },
   { id: "POUPOUCE",        name: "Poupouce ?!",        desc: "Vaincre Poupouce, un monstre très rare qui laisse un objet légendaire.", test: (S) => (+S.stats.poupouce || 0) >= 1 }, // (it. 1576) monstre rare (data.js)
@@ -191,6 +194,7 @@ export const ACH_PROGRESS = {
   ELITE_HUNTER: (S) => [S.stats.elites || 0, 10],
   ASCENSION_5: (S) => [(S.prestige && S.prestige.count) || 0, 5],
   PETS_ALL: (S) => [Object.keys((S.pets && S.pets.owned) || {}).length, PETS.length],
+  PETS_MAX_10: (S) => [Math.min(10, petsMaxed(S)), 10], // (it. 4118)
   QUESTS_25: (S) => [(S.quests && S.quests.completed) || 0, 25],
   BESTIARY_ALL: (S) => [Object.keys(MONSTERS).filter((k) => (S.bestiary && S.bestiary[k]) > 0).length, Object.keys(MONSTERS).length],
   SKILL_100: (S) => [Math.max(0, activeSkillSet(S).size - 1), 100],
