@@ -328,7 +328,9 @@ test("absence (it. 4114) : un familier arrivé au niveau maximum pendant l'absen
   const g = new Game(freshState()); g.S.zone = g.S.best = 20; g.S.lvl = 60; g.invalidateStats();
   g.S.pets.owned = { cat: { lvl: PET_MAX_LVL - 1, xp: 0 }, fox: { lvl: PET_MAX_LVL, xp: 0 } }; g.S.pets.active = "cat";
   g.petGainXp = function (n) { this.petAddXp(this.S.pets.active, 1e12); };
+  let banners = 0; g.on("petMax", () => banners++);
   const sum = g.applyOffline(3600);
+  assert.equal(banners, 0, "(it. 4116) pas de bannière au retour : le résumé suffit");
   assert.equal(g.S.pets.owned.cat.lvl, PET_MAX_LVL);
   assert.equal(sum.petMaxed.length, 1, "le chaton seul (le renardeau l'était déjà)");
   const g2 = new Game(freshState()); g2.S.zone = g2.S.best = 20; g2.S.lvl = 60; g2.invalidateStats();

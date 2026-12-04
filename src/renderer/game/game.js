@@ -1801,6 +1801,7 @@ export class Game {
     if (crits) { S.stats.crits = (+S.stats.crits || 0) + crits; this.questProgress("crit", crits); }
     // (it. 4114) familiers arrivés au niveau maximum pendant l'absence (combats et expéditions récupérées) : dans le résumé
     const petMax0 = new Set(Object.keys(S.pets.owned).filter((id) => S.pets.owned[id] && S.pets.owned[id].lvl >= PET_MAX_LVL));
+    this._offline = true; // (it. 4116) dès ici : un familier arrivé au maximum pendant l'absence est dans le résumé, sans bannière au retour (comme les objets parfaits)
     this.petGainXp(Math.floor(kills / 2));
     S.xp += xp;
     while (S.xp >= xpNeed(S.lvl)) { S.xp -= xpNeed(S.lvl); S.lvl++; }
@@ -3490,7 +3491,7 @@ export class Game {
       this.emit("petLevel", { pet: PET_INDEX[id] });
       this.logReplace("pet:" + id, `${PET_INDEX[id].name} ${tx("passe au niveau {0}.", { 0: own.lvl })}`);
       // (it. 4105) niveau maximum atteint : un vrai palier, fêté (bannière, mode mini), pas un niveau parmi d'autres
-      if (own.lvl >= PET_MAX_LVL) this.emit("petMax", { pet: PET_INDEX[id] });
+      if (own.lvl >= PET_MAX_LVL && !this._offline) this.emit("petMax", { pet: PET_INDEX[id] });
     }
     if (own.lvl >= PET_MAX_LVL) own.xp = 0;
   }
