@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4189) Espagnol et portugais, fin de partie : aucun mot français resté (niveau, familier, coffre, quête, succès, relique, victoire, monstre…). Jeu inchangé.
 - 2026-12-04 (it. 4188) Texte chinois de la partie d'une semaine : suffixes des grands nombres, noms propres, DEV, touches, et « Language / Langue » (titre fixe et
   voulu du réglage de langue, settings.js). Propre. Jeu inchangé.
 - 2026-12-04 (it. 4187) Texte allemand de la fin de partie : aucun mot français resté (seulement Zone, des, du, qui sont allemands). Jeu inchangé.
