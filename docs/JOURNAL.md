@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4212) Défi de la semaine (idée pour la 0.1.20) : plan noté (clé de semaine, tirage façon dayModFor, S.weekly tolérant, compteurs
+  questProgress, contrôles à faire). Jeu inchangé.
 - 2026-12-04 (it. 4211) REVUE GÉNÉRALE : 12 h (graine 7) samouraï 66, prêtresse 62 (le mur de la zone 62, connu : it. 3646/3744), cryomancien 66 ; perf bande 20,1 %,
   panneau 19,5 %, mini 5,5 %, icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4210) Idée 3 de la 0.1.20 (record personnel en direct) écartée : déjà faite (hitRecord, it. 3409 ; overkillRecord, it. 3657). Les records
@@ -12248,7 +12250,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 - P2 (it. 4209, pour la 0.1.20 : la 0.1.19 a surtout donné des événements, des familiers et des maximums ; varier) Trois sortes de nouveautés à peser demain matin :
   1) DÉFI DE LA SEMAINE (anticipation, objectif long) : un objectif tiré le lundi (ex. « 3 Double prodiges », « 50 élites », « record +5 zones »), barre dans
   les Quêtes, gros coffre le dimanche ; calendrier déterministe comme daymods.js (tirage par numéro de semaine, rien à sauvegarder sauf la progression).
-  Vérifier quest-pace (durées) et que l'absence le fait avancer. 2) VITRINE DES TROPHÉES (collection qui se remplit) : dans Statistiques, une étagère des
+  Vérifier quest-pace (durées) et que l'absence le fait avancer.
+  (it. 4212) Plan : clé de semaine = lundi local « AAAA-MM-JJ » ; défi = DEFIS[fnv(clé + "#w") % n] (fnv et principe du réservoir de daymods.js
+  dayModFor : AJOUTER à la fin pour ne pas rebattre les semaines passées) ; S.weekly = { key, n, done } lu avec tolérance (clé différente =
+  remise à zéro) ; compteurs via questProgress déjà appelé partout (élites, Double prodiges, champions, coffres) ; objectif ≈ 2-3 jours de jeu
+  (quest-pace pour chiffrer) ; coffre doré à la fin ; max-save au pire cas, lang-overflow, save-fuzz (nouvelle donnée). 2) VITRINE DES TROPHÉES (collection qui se remplit) : dans Statistiques, une étagère des
   plus beaux exploits datés (premier légendaire, plus grosse série de critiques, plus long combat de boss, plus gros coup) ; une case vide grisée dit
   ce qui manque. Données déjà là en partie (S.journey, S.stats). 3) ÉCARTÉ (it. 4210 : existe déjà, game.js noteHit « hitRecord » it. 3409 et « overkillRecord » it. 3657 ; records gardés aussi : bestSurge,
   biggestBoss, bestStreak, bestSpell, utiles pour la vitrine du 2)) RECORD PERSONNEL BATTU EN DIRECT (chiffre qui grimpe) : « Nouveau record : plus gros
