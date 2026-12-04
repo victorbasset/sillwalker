@@ -2903,5 +2903,6 @@ export default {
   4028: "Challenge complete: a countdown to the next one; its progress also shows in the mini mode tooltip and the away summary.",
   4029: "Challenge streak: {0} weeks! An extra golden chest.",
   4030: "Streak: {n} week in a row|Streak: {n} weeks in a row",
-  4031: "Challenge streak: completing the weekly challenge several weeks in a row gives an extra golden chest per week of streak (up to three)."
+  4031: "Challenge streak: completing the weekly challenge several weeks in a row gives an extra golden chest per week of streak (up to three).",
+  4032: "Treasurer's Key"
 };

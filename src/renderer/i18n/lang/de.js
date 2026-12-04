@@ -2903,5 +2903,6 @@ export default {
   4028: "Herausforderung geschafft: Countdown bis zur nächsten; der Fortschritt steht auch im Tooltip des Mini-Modus und in der Abwesenheitsübersicht.",
   4029: "Herausforderungs-Serie: {0} Wochen! Eine goldene Truhe extra.",
   4030: "Serie: {n} Woche am Stück|Serie: {n} Wochen am Stück",
-  4031: "Herausforderungs-Serie: Wer die Wochenherausforderung mehrere Wochen am Stück schafft, erhält pro Serienwoche eine goldene Truhe extra (bis zu drei)."
+  4031: "Herausforderungs-Serie: Wer die Wochenherausforderung mehrere Wochen am Stück schafft, erhält pro Serienwoche eine goldene Truhe extra (bis zu drei).",
+  4032: "Schlüssel des Schatzmeisters"
 };

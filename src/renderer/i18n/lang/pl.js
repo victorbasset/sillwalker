@@ -2903,5 +2903,6 @@ export default {
   4028: "Wyzwanie ukończone: odliczanie do następnego; postęp widać też w dymku trybu mini i w podsumowaniu nieobecności.",
   4029: "Seria wyzwań: tygodnie z rzędu: {0}! Dodatkowa złota skrzynia.",
   4030: "Seria: {n} tydzień z rzędu|Seria: {n} tygodnie z rzędu|Seria: {n} tygodni z rzędu",
-  4031: "Seria wyzwań: ukończenie wyzwania tygodnia kilka tygodni z rzędu daje dodatkową złotą skrzynię za każdy tydzień serii (najwyżej trzy)."
+  4031: "Seria wyzwań: ukończenie wyzwania tygodnia kilka tygodni z rzędu daje dodatkową złotą skrzynię za każdy tydzień serii (najwyżej trzy).",
+  4032: "Klucz skarbnika"
 };

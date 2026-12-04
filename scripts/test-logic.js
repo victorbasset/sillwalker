@@ -1790,6 +1790,14 @@ test("Cortège des hérauts (it. 4079, 4081) : un monstre ordinaire sur huit dev
   assert.ok(n > 160 && n < 340, "≈ 1 sur 8 (parmi les ordinaires, it. 4081) : " + n);
 });
 
+test("Clé du trésorier (it. 4282) : pouvoir légendaire, coffres au trésor +30 %", () => {
+  const g = new Game(freshState()); g.S.quests.slots = [];
+  const base = g.stats().chests || 0;
+  const it = g.newItem(4); it.power = "p_keys"; g.S.equip[it.slot] = it; g.invalidateStats();
+  assert.equal((g.stats().chests || 0) - base, 30);
+  assert.ok(POWER_INDEX.p_keys && POWER_INDEX.p_keys.eff.gold === 10);
+});
+
 test("Boussole des merveilles (it. 4020) : pouvoir légendaire, événements rares +50 %", () => {
   const g = new Game(freshState()); g.S.quests.slots = [];
   const base = g.stats().events || 0;

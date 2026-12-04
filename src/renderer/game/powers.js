@@ -44,6 +44,8 @@ export const POWERS = [
   { id: "p_cascade", name: "Lame en cascade",    eff: { chainCrit: 3, crit: 5 } },
   // (it. 4020) événements rares (Pluie d'or, Frénésie…) une fois et demie plus fréquents : plus de surprises ; même statistique que le Grillon
   { id: "p_compass", name: "Boussole des merveilles", eff: { events: 50, gold: 10 } },
+  // (it. 4282) coffres au trésor 30 % plus fréquents (même statistique que la Pie) : plus de coffres, donc le coffre doré garanti arrive plus vite
+  { id: "p_keys", name: "Clé du trésorier", eff: { chests: 30, gold: 10 } },
 ];
 export const POWER_INDEX = Object.fromEntries(POWERS.map((p) => [p.id, p]));
 

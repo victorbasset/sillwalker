@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4282) 37e pouvoir légendaire, « Clé du trésorier » (p_keys) : coffres au trésor +30 % (statistique chests, celle de la Pie) et or +10 % ; 10 langues
+  (aucune collision), test, README. npm test 512, lang-overflow toutes langues propre (grille des pouvoirs du Bestiaire au maximum). Une autre sorte de nouveauté
+  que le défi de la semaine pour la 0.1.20.
 - 2026-12-05 (it. 4281) REVUE GÉNÉRALE : 12 h (graine 7) samouraï 66, berserker 74 (palier, comme la veille), cryomancien 66 ; perf bande 19,6 %, panneau 19,2 %,
   mini 5,3 %, icône 0,5 % ; captures sans erreur ; texte russe propre. Rien à corriger.
 - 2026-12-05 (it. 4280) Pour Victor : préparation de la 0.1.20. Idée écartée : annonce de « plusieurs victoires d'un coup » (les combats sont un par un ; la série de
