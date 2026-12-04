@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4158) Familier au niveau maximum : le héros le salue 1,2 s après la bannière (« Au sommet de ton art, mon ami ! » / « Personne n’a un compagnon
+  pareil. », réplique ordinaire), 10 langues. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4157) Rythme de rendu des Familiers : comptes à rebours sans reconstruction (tick), reconstruction seulement quand l'état change (dirty, ≈ à chaque
   victoire), comme les autres onglets ; pas de gain simple pour les 0,3 point de l'it. 4156. Jeu inchangé.
 - 2026-12-04 (it. 4156) Perf panneau ouvert sur les Familiers : actuel 21,1 / 21,2 %, commit d'avant la journée 20,6 / 20,5 % ; ancien pets.js seul sur l'état actuel : 20,85 / 20,85 %.

@@ -2867,5 +2867,7 @@ export default {
   3992: "Nuevo logro, «Reliquias perfectas»: las cuatro reliquias al nivel 5.",
   3993: "Mascotas: al pasar sobre la barra de experiencia de la mascota activa, las victorias que faltan hasta el nivel máximo; «★ max» dorado en las tarjetas; la primera mascota al máximo entra en el Cuaderno de ruta.",
   3994: "Colección perfecta (todas las mascotas al nivel máximo)",
-  3995: "Nuevo logro, «Colección perfecta»: todas las mascotas al nivel máximo, el camino más largo de la colección."
+  3995: "Nuevo logro, «Colección perfecta»: todas las mascotas al nivel máximo, el camino más largo de la colección.",
+  3996: "¡En la cima de tu arte, amigo!",
+  3997: "Nadie tiene un compañero como tú."
 };

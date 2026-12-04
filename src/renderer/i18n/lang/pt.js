@@ -2867,5 +2867,7 @@ export default {
   3992: "Nova conquista, “Relíquias perfeitas”: as quatro relíquias no nível 5.",
   3993: "Mascotes: ao passar sobre a barra de experiência do mascote ativo, as vitórias que faltam até o nível máximo; “★ max” dourado nos cartões; o primeiro mascote no máximo entra no Diário de bordo.",
   3994: "Coleção perfeita (todos os mascotes no nível máximo)",
-  3995: "Nova conquista, “Coleção perfeita”: todos os mascotes no nível máximo, o caminho mais longo da coleção."
+  3995: "Nova conquista, “Coleção perfeita”: todos os mascotes no nível máximo, o caminho mais longo da coleção.",
+  3996: "No auge da sua arte, meu amigo!",
+  3997: "Ninguém tem um companheiro assim."
 };

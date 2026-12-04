@@ -2867,5 +2867,7 @@ export default {
   3992: "New achievement, “Perfect Relics”: all four relics at level 5.",
   3993: "Pets: hover the active pet’s experience bar to see the victories left until max level; a golden “★ max” on the cards; the first pet at max level goes into the Logbook.",
   3994: "Perfect Menagerie (every pet at max level)",
-  3995: "New achievement, “Perfect Menagerie”: every pet at max level, the longest road of the collection."
+  3995: "New achievement, “Perfect Menagerie”: every pet at max level, the longest road of the collection.",
+  3996: "At the top of your game, my friend!",
+  3997: "Nobody has a companion like you."
 };

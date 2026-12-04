@@ -64,6 +64,7 @@ const SPEECH = {
   critChain: [tx("Je suis en feu !"), tx("Personne ne m’arrête !")], // (it. 3822) record de série de critiques (it. 3814)
   critChainEnd: [tx("Belle série ! On remet ça."), tx("La chance tourne… pour l’instant.")], // (it. 3922) longue série brisée (20 ou plus)
   achievement: [tx("Encore un trophée !"), tx("Celui-là, il va dans ma collection.")], // (it. 3995) succès obtenu
+  petMax: [tx("Au sommet de ton art, mon ami !"), tx("Personne n’a un compagnon pareil.")], // (it. 4158) familier au niveau maximum
   recordPrize: [tx("Un coffre pour la peine ? Je prends !"), tx("Dix zones de plus, un coffre de plus !")],
   // (it. 1277) un champion vaincu (environ un monstre sur 200) : un moment rare, il le dit
   champion: [tx("Un champion de moins !"), tx("À genoux, champion !")],
@@ -320,6 +321,7 @@ export class StripRenderer {
       g.on(ev, () => { this.petJoy = g.R.time; });
     g.on("classUnlock", () => this.say(SPEECH.freed, true));
     g.on("egg", () => this.say(SPEECH.egg));
+    g.on("petMax", () => setTimeout(() => this.say(SPEECH.petMax), 1200)); // (it. 4158) après la bannière ; réplique ordinaire
     g.on("flee", ({ mon }) => { if (mon && mon.affix === "fugitive") setTimeout(() => this.say(SPEECH.fugitiveLost), 600); }); // (it. 3620)
     g.on("firstKill", () => setTimeout(() => this.say(SPEECH.firstKill, true), 4000)); // (it. 3548) après la bannière et la réplique d'accueil
     g.on("bagFull", () => this.say(SPEECH.bag)); // ordinaire : au plus une réplique toutes les 45 s // ordinaire : pas de bulle sur le nom d'un boss
