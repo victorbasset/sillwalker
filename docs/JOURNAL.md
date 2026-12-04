@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4242) Défi de la semaine dans la bulle du mode mini (« Weekly challenge: Defeat 130 shimmering monsters (0 / 130) », lecture seule),
+  vérifié par une mise en scène ; npm test 511.
 - 2026-12-04 (it. 4241) REVUE GÉNÉRALE : 12 h (graine 7) lancier 66, gardien des étoiles 67, artificier 65 ; perf bande 19,1 %, panneau 19,3 %, mini 5,3 %,
   icône 0,8 % ; captures sans erreur ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4240) Bulle du défi de la semaine : « Un nouveau défi chaque lundi ; accompli, il donne un coffre doré. » (avant : la ligne de Journal

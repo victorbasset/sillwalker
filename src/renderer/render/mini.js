@@ -26,6 +26,7 @@ import { agreeDefeated, BOSS_MECHANICS } from "../game/bosses.js"; // (it. 966) 
 import { isRanged } from "../game/classes.js";
 import { activeDayMod, dayModFor, DAY_MODS } from "../game/daymods.js";
 import { dayModNotes } from "../ui/daymodnotes.js";
+import { weeklyFor, weekKey, localDayOf } from "../game/weekly.js";
 import { stuckTipsText } from "../ui/stucktips.js";
 
 export const MINI_H = 64;
@@ -489,6 +490,9 @@ export class MiniRenderer {
       if (+S.stats.chests > 0) { const gi = goldenChestIn(S); tip.push("✦ " + tx("Coffre doré garanti") + colon() + txn(gi, "≤ {n} coffre|≤ {n} coffres", { n: fmt(gi) })); }
       // (it. 4037) échéance de l'événement rare garanti (it. 4024) : l'anticipation
       { const pi = this.game.eventPityIn?.(); if (pi != null) tip.push("🌠 " + tx("Événement rare garanti") + colon() + "≤ " + uMin(pi)); }
+      // (it. 4242) défi de la semaine : aussi dans la bulle du mode mini (lecture seule, l'état d'une autre semaine compte pour 0)
+      { const d = localDayOf(Date.now()), w = weeklyFor(d), st = S.weekly, n = st && st.key === weekKey(d) ? Math.min(+st.n || 0, w ? w.goal : 0) : 0;
+        if (w) tip.push((n >= w.goal ? "✔ " : "") + tx("Défi de la semaine") + colon() + tx(w.name, { 0: fmt(w.goal) }) + " (" + fmt(n) + " / " + fmt(w.goal) + ")"); }
       // (it. 3955) le succès le plus proche (60 % au moins), recalculé toutes les 5 s au plus
       if (!this._nearAt || Date.now() - this._nearAt > 5000) {
         this._nearAt = Date.now(); this._nearTxt = "";
