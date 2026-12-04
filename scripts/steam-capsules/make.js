@@ -28,7 +28,7 @@ const SIZES = [
   ["update-0.1.16", 1920, 1080, "update", { ver: "0.1.16", tags: "Surges|A runaway elite|A new rare event|The Master's Hammer" }], // (it. 3526) brouillon ; (it. 3625) étiquettes de la journée
   ["update-0.1.17", 1920, 1080, "update", { ver: "0.1.17", tags: "Overwhelming blows|Golden chests|Shimmering monsters|A corsair's set" }], // (it. 3679) brouillon ; (it. 3707) chatoyants
   ["update-0.1.18", 1920, 1080, "update", { ver: "0.1.18", tags: "Record bonuses|Critical streaks|Cascading Blade|A new quest" }], // (it. 3853) brouillon, à revoir le 3 décembre
-  ["update-0.1.19", 1920, 1080, "update", { ver: "0.1.19", tags: "Compass of Wonders|Double wonders|The Herald|Guaranteed events" }], // (it. 4056) brouillon, à revoir le 4 décembre
+  ["update-0.1.19", 1920, 1080, "update", { ver: "0.1.19", tags: "Compass of Wonders|Double wonders|The Herald|Maxed-out pets" }], // (it. 4056) ; (it. 4133) « Maxed-out pets » : la version ne parle pas que d’événements
 ].filter(([name]) => !process.env.ONLY || name === process.env.ONLY); // ONLY=<nom> : une seule image
 app.whenReady().then(async () => {
   fs.mkdirSync(OUT, { recursive: true });

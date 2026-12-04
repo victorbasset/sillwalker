@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4133) Devlog 0.1.19 : couverture régénérée (étiquette « Maxed-out pets » au lieu de « Guaranteed events »), titre proposé « … a compass of wonders,
+  the Herald and maxed-out pets » : la version ne parle plus que d'événements. Jeu inchangé.
 - 2026-12-04 (it. 4132) Pour Victor : résumé du matin (Carnet, maximums fêtés, bonus des familiers au maximum, seul changement d'équilibre, éditions 305-308). Jeu inchangé.
 - 2026-12-04 (it. 4131) REVUE GÉNÉRALE : 12 h (graine 7) druide 65, barde 65, danseuse de lames 66 ; perf bande 19,4 %, panneau 19,0 %, mini 5,4 %, icône 0,5 % ;
   captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
