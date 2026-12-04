@@ -2105,6 +2105,7 @@ test("ascension : éclats, conservation, constellations", () => {
 import { SKILL_TREE, SKILL_NODE_COUNT, skillPointsTotal, skillPointsFree, activeSkillSet, canTakeSkill } from "../src/renderer/game/skilltree.js";
 import { ruAdjective, itemName, itemKindLine as itemKindLineNb } from "../src/renderer/i18n/data.js";
 import { rollItem } from "../src/renderer/game/rules.js";
+import { WEEKLY, weekKey, weeklyFor, weeklyState, weeklyProgress, localDayOf } from "../src/renderer/game/weekly.js";
 import { NPCS, npcFor, npcLine } from "../src/renderer/game/npcs.js";
 import { SKILL_GRAPH, SKILL_GRAPH_COUNT, flowerComplete, graphPointsTotal, graphPointsFree, canTakeGraph, activeGraphSet, skillGraphEffects, graphLayer, nextGraphNode, graphNodeEffects, graphSpendable, graphSurplus, GRAPH_MAX_TAKE, SURPLUS_BONUS, DEFAULT_BRANCH, graphPathTo, sanitizeOuter } from "../src/renderer/game/skillgraph.js";
 
@@ -6524,6 +6525,34 @@ test("Carnet de route (it. 4179) : le premier Double prodige est noté, une seul
   g.eventCombo(["goldrain", "frenzy"]); g.eventCombo(["goldrain", "frenzy"]);
   assert.equal(g.S.journey.filter((e) => e.k === "combo").length, 1);
   assert.ok(journeyText({ k: "combo" }).length > 0);
+});
+test("défi de la semaine (it. 4214-4216) : semaine du lundi, même défi toute la semaine, état tolérant, plafonné", () => {
+  assert.equal(weekKey("2026-12-04"), "2026-11-30"); assert.equal(weekKey("2026-11-30"), "2026-11-30"); assert.equal(weekKey("2026-12-06"), "2026-11-30");
+  assert.equal(weekKey("2026-12-07"), "2026-12-07"); assert.equal(weekKey("??"), null);
+  assert.equal(weeklyFor("2026-12-01").id, weeklyFor("2026-12-06").id);
+  // tirages déjà vécus : jamais changés par un ajout (toujours AJOUTER à la fin de WEEKLY)
+  assert.equal(weeklyFor("2026-01-05").id, "goblins"); assert.equal(weeklyFor("2026-11-30").id, "shimmers");
+  for (const bad of [null, 3, "x", { key: "2026-12-07", n: "abc" }, { key: "2026-12-07", n: -4, done: "oui" }, { key: "2026-12-07", n: Infinity }]) {
+    const S = { weekly: bad }; const w = weeklyState(S, "2026-12-08");
+    assert.ok(w && Number.isInteger(w.n) && w.n >= 0 && typeof w.done === "boolean", JSON.stringify(bad));
+  }
+  const day = "2026-12-04", def = weeklyFor(day), S = {};
+  assert.equal(weeklyProgress(S, day, "inconnu", 5), false);
+  assert.equal(weeklyProgress(S, day, def.kind, def.goal - 1), false);
+  assert.equal(weeklyProgress(S, day, def.kind, 5), true);
+  assert.equal(weeklyProgress(S, day, def.kind, 1), false); assert.equal(S.weekly.n, def.goal);
+  weeklyState(S, "2026-12-08"); assert.equal(S.weekly.n, 0); assert.equal(S.weekly.done, false);
+  assert.ok(WEEKLY.every((w) => w.goal > 0 && w.kind && w.name.includes("{0}")));
+});
+test("défi de la semaine (it. 4215) : questProgress le fait avancer, coffre doré une fois, gardé à l'ascension", () => {
+  const g = new Game(freshState()); const def = weeklyFor(localDayOf(Date.now()));
+  const done = []; g.on("weeklyDone", (e) => done.push(e));
+  const chests0 = +g.S.stats.chests || 0;
+  g.questProgress(def.kind, def.goal - 1); assert.equal(done.length, 0);
+  g.S.zone = g.S.best = 40; assert.ok(g.ascend()); assert.equal(g.S.weekly.n, def.goal - 1, "gardé à l'ascension");
+  g.questProgress(def.kind, 3); g.questProgress(def.kind, 3);
+  assert.equal(done.length, 1); assert.equal(g.S.weekly.done, true);
+  assert.ok((+g.S.stats.chests || 0) > chests0, "coffre ouvert");
 });
 test("grand graphe allégé (it. 2332) : une ancienne sauvegarde garde ses nœuds encore reliés, les autres repartent", () => {
   const old = ["force-gate", "force-v2-0", "force-v2-1", "force-v2-17", "force-v2-29", "force-r0", "force-r1", "vitality-v0-3", "inconnu"];
