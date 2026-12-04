@@ -2838,5 +2838,7 @@ export default {
   3963: "Cortejo dos arautos",
   3964: "Um monstro em cada cinco é um Arauto!",
   3965: "Os arautos chegam em cortejo! Quantas surpresas!",
-  3966: "Novo evento raro, o “Cortejo dos arautos”: por 30 s, um monstro em cada cinco é um Arauto, e os eventos se encadeiam."
+  3966: "Novo evento raro, o “Cortejo dos arautos”: por 30 s, um monstro em cada cinco é um Arauto, e os eventos se encadeiam.",
+  3967: "Um monstro em cada oito é um Arauto!",
+  3968: "Novo evento raro, o “Cortejo dos arautos”: por 30 s, um monstro em cada oito é um Arauto, e os eventos se encadeiam."
 };

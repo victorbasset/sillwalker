@@ -88,12 +88,12 @@ export const EVENTS = {
   greathunt: { name: "Battue", chance: 0.0015, duration: 30, text: "Chaque victoire compte trois fois au Bestiaire !", color: "#d9a066" },
   // (it. 3734) 24e : un monstre sur SHIMMER.storm est chatoyant (dix fois l'or, collection du Bestiaire) ; à la FIN
   shimmerstorm: { name: "Aurore chatoyante", chance: 0.0015, duration: 30, text: "Un monstre sur dix est chatoyant !", color: "#ffe27a" },
-  // (it. 4079) 25e : un monstre ordinaire sur HERALD_PARADE devient un Héraut (élite, it. 4033) : les événements s'enchaînent (Double et Triple prodiges) ;
+  // (it. 4079) 25e : un monstre ordinaire sur 1 / HERALD_PARADE (8 depuis l'it. 4081 : 5 donnait +2,3 zones au Gardien des étoiles, 7 graines) devient un Héraut (élite, it. 4033) : les événements s'enchaînent (Double et Triple prodiges) ;
   // là où les élites existent ; à la FIN (tirage dans l'ordre)
-  heralds: { name: "Cortège des hérauts", chance: 0.0015, duration: 30, text: "Un monstre sur cinq est un Héraut !", color: "#f7a8ff",
+  heralds: { name: "Cortège des hérauts", chance: 0.0015, duration: 30, text: "Un monstre sur huit est un Héraut !", color: "#f7a8ff",
     req: (S) => S.zone >= ELITE.minZone || (S.prestige && S.prestige.count) > 0 },
 };
-export const HERALD_PARADE = 0.2;
+export const HERALD_PARADE = 0.125;
 /** (it. 3409) Record de coup : célébré s'il bat l'ancien d'au moins `factor`, une fois toutes les `gap` secondes au plus. */
 export const HIT_RECORD = { factor: 1.25, gap: 60 };
 /** (it. 3406) Série de victoires : +goldPer % d'or par tranche de 10 victoires d'affilée (cap % au plus) ; paliers célébrés. */

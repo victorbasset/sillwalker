@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4081) REVUE GÉNÉRALE : 12 h (graine 7) cryomancien 74, berserker 76, Gardien des étoiles 77 (bien au-dessus d'avant le Cortège) ; perf bande 19,6 %, panneau
+  18,5 %, mini 5,3 % ; captures sans erreur ; texte russe propre. balance.mjs contre 729382c0 incohérent (69,6 → 65,3, une graine : la quête « combo » et le Cortège
+  changent le tirage) ; tableau des 20 héros (7/3/11) : moyenne 67,2 (65,8 à l'it. 4068), Gardien des étoiles +6,1, berserker +5,1. Sur 7 graines, avec / sans
+  Cortège : Gardien 72,9 / 70,6, berserker 71,0 / 69,3 (≈ +2). Cortège adouci : un monstre sur HUIT (HERALD_PARADE 0,2 → 0,125) : Gardien 69,4 sur 7 graines.
+  Textes (événement, édition 304 pas encore distribuée, liste de version) : « sur huit », 10 langues ; test ajusté. npm test 501.
 - 2026-12-04 (it. 4080) « Quoi de neuf » édition 304 (Cortège des hérauts) ; liste de version 0.1.19 : 9 nouveautés. Répétition refaite dans un worktree : branché
   (9 reprises), npm test 501, lang-overflow all (éditions et fenêtre de version comprises) « aucun défilement ni mot coupé ».
 - 2026-12-04 (it. 4079) 25e événement rare, le « Cortège des hérauts » (events.js heralds, HERALD_PARADE 0,2, à la FIN de la liste) : un monstre ordinaire sur cinq

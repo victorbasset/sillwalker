@@ -1747,12 +1747,12 @@ test("quête « Vivre N Double prodiges » (it. 4072) : proposée après un prem
   assert.equal(g.S.quests.slots[0].progress, 1, "un Double prodige compté");
 });
 
-test("Cortège des hérauts (it. 4079) : un monstre ordinaire sur cinq devient un Héraut", () => {
+test("Cortège des hérauts (it. 4079, 4081) : un monstre ordinaire sur huit devient un Héraut", () => {
   const g = new Game(freshState()); g.S.quests.slots = []; g.S.zone = 10;
   assert.ok(EVENTS_T.heralds && EVENTS_T.heralds.req(g.S));
   g.startEvent("heralds"); g.R.events.heralds = 30;
   let n = 0; for (let i = 0; i < 2000; i++) { g.R.lineup = null; const m = g.makeMonster(false); if (m.affix === "herald") { n++; assert.ok(m.elite && m.heraldEv, "élite avec un événement annoncé"); } }
-  assert.ok(n > 300 && n < 520, "≈ 1 sur 5 (parmi les ordinaires) : " + n);
+  assert.ok(n > 160 && n < 340, "≈ 1 sur 8 (parmi les ordinaires, it. 4081) : " + n);
 });
 
 test("Boussole des merveilles (it. 4020) : pouvoir légendaire, événements rares +50 %", () => {

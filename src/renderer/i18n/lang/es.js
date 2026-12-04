@@ -2838,5 +2838,7 @@ export default {
   3963: "Desfile de heraldos",
   3964: "¡Uno de cada cinco monstruos es un Heraldo!",
   3965: "¡Los heraldos llegan en desfile! ¡Cuántas sorpresas!",
-  3966: "Nuevo evento raro, el «Desfile de heraldos»: durante 30 s, uno de cada cinco monstruos es un Heraldo y los eventos se encadenan."
+  3966: "Nuevo evento raro, el «Desfile de heraldos»: durante 30 s, uno de cada cinco monstruos es un Heraldo y los eventos se encadenan.",
+  3967: "¡Uno de cada ocho monstruos es un Heraldo!",
+  3968: "Nuevo evento raro, el «Desfile de heraldos»: durante 30 s, uno de cada ocho monstruos es un Heraldo y los eventos se encadenan."
 };
