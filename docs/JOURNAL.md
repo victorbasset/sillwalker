@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4204) Répétition COMPLÈTE de la sortie dans un git worktree (branchement, titre sans brouillon, texte du devlog, itch-push.sh --dry-run) :
+  1re tentative arrêtée par le garde-fou, docs/devlog-0.1.19.md citait encore « BROUILLON » dans sa consigne (ligne 5) : retirer le mot du titre ce soir
+  n'aurait pas suffi. Consigne reformulée (une seule mention, dans le titre). 2e tentative : session itch.io valable, trois constructions (Mac signée),
+  essai de l'AppImage ok (2 monstres en 30 s), rien envoyé ; 3 min. Jeu inchangé.
 - 2026-12-04 (it. 4203) Répétition du texte du devlog dans un git worktree : devlog-html.mjs écrit 10 nouveautés × 10 langues (100 lignes, 24,6 ko), sans
   « undefined » ni gabarit {0} restant. Jeu inchangé.
 - 2026-12-04 (it. 4202) Devlog 0.1.19 relu avant la sortie : la ligne « Titre » portait encore « (proposition revue…, à relire le soir) », qui serait partie avec
