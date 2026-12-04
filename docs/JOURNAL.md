@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4279) Couverture du devlog 0.1.20 (make.js update-0.1.20 : Weekly challenge · Golden chests · Streaks · 2 achievements), relue en image, copiée en
+  steam/itch/cover-0.1.20.png. Jeu inchangé.
 - 2026-12-05 (it. 4278) Devlog 0.1.20 en brouillon (docs/devlog-0.1.20.md, BROUILLON seulement dans le titre ; titre « Sillwalker 0.1.20 – the weekly challenge ») et
   accroches 10 langues (steam/itch/intros-0.1.20.json). Restent couverture, nouveautés du jour. Jeu inchangé.
 - 2026-12-05 (it. 4277) Sortie 0.1.20 préparée : scripts/release-wire-0120.py (RELEASE_0120 after 313, package.json 0.1.20, tests de version) et docs/release-0120.json
