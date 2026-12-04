@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4088) --dump-text de l'état maximal (max-save) en coréen et japonais après les textes de la nuit : seulement HP, Lv, Spd, pt, suffixes des grands nombres,
+  noms propres et touches. Jeu inchangé.
 - 2026-12-04 (it. 4087) first-minutes après les nouveautés des événements : premier événement 151-388 s (151-316 le 3/12), coffre 304-344 s, prime de record 641-716 s,
   zone 10-11 en 15 min (9-10 avant) : début de partie inchangé. Jeu inchangé.
 - 2026-12-04 (it. 4086) Après le Héraut garanti du Cortège (it. 4085), 7 graines, 12 h : Gardien des étoiles 69,1, berserker 68,9 (69,4 / 69,7 juste avant) : dans la
