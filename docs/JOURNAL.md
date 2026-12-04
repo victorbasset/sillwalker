@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4239) stall-check avec le défi de la semaine : 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-04 (it. 4238) Pour Victor, section 0.1.20 : la suite du défi de la semaine (it. 4226-4237) et l'incident node_modules. Jeu inchangé.
 - 2026-12-04 (it. 4237) Après mi-chemin, édition 315 et Carnet de route : lang-overflow toutes langues propre, autotest 353/353. Jeu inchangé.
 - 2026-12-04 (it. 4236) Carnet de route : « Premier défi de la semaine accompli » (étape weekly, une fois), 10 langues ; test ; npm test 511.
