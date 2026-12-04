@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4255) CLAUDE.md : règle des objectifs du défi pour les sortes qui n'avancent qu'en jeu. Jeu inchangé.
 - 2026-12-04 (it. 4254) Défis pulvériser (2 200 → 1 500) et pépites (180 → 120) : comme les événements, ils ne comptent qu'en jeu (pépites : clic ou Tamis ;
   pulvérisations : l'absence compte les victoires en bloc, sans questProgress("smash")).
 - 2026-12-04 (it. 4253) Défi « Vivre N événements rares » : 1 750 → 1 200 (les événements n'arrivent qu'en jeu, pas pendant l'absence : à 12 h de jeu par jour,

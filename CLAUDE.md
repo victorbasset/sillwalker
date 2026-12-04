@@ -459,7 +459,9 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
 - Défi de la semaine (it. 4214-4243, game/weekly.js) : AJOUTER un défi à la FIN de WEEKLY : tirage par réservoir (WEEKLY_BASE = 6, chaque
   ajout prend une semaine sur rang + 1, comme daymods.js ; un test fige trois semaines ; vérifier la semaine en cours et la suivante) ; S.weekly est recopié à l'ascension (game.js, liste des champs gardés : sans cela, remis à zéro) ; avancé par questProgress, donc
   date et tirage en cache (sans cache, simulate 12 h +17 %) ; accompli ou à mi-chemin pendant l'absence : coffre et Journal sans fête (this._offline) ;
-  progression de l'absence sur la ligne « Quêtes accomplies » du résumé (une ligne de plus déborde en russe). Objectifs ≈ 2,5 jours sur 4 héros.
+  progression de l'absence sur la ligne « Quêtes accomplies » du résumé (une ligne de plus déborde en russe). Objectifs ≈ 2,5 jours sur 4 héros (simulate 24 h) ;
+  une sorte qui n'avance qu'en jeu (événements, pulvérisations, pépites : rien pendant l'absence) a un objectif plus bas (it. 4253-4254) : vérifier, pour un
+  nouveau défi, si l'absence appelle questProgress pour sa sorte (applyOffline).
 - Branche dans un git worktree (it. 4214-4225) : le lien `node_modules` qu'on y crée n'est PAS couvert par `node_modules/` du .gitignore (un lien
   n'est pas un dossier) ; un `git add -A` sur la branche l'a committé et la fusion dans master a REMPLACÉ le vrai node_modules par ce lien (git jette
   les fichiers ignorés) : `npm ci` pour réparer. Depuis, .gitignore porte aussi `node_modules` ; sur une branche, `git add` des fichiers nommés.
