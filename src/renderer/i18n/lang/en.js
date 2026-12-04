@@ -2847,5 +2847,6 @@ export default {
   3972: "Next victory milestone: {0} / {1}",
   3973: "{0} reaches max level!",
   3974: "Logbook: big victory milestones are recorded (1,000, 10,000, 100,000…), and the next one is shown at the bottom with your progress.",
-  3975: "A pet reaching max level is celebrated: a banner on the strip, a mini-mode moment and a little fanfare."
+  3975: "A pet reaching max level is celebrated: a banner on the strip, a mini-mode moment and a little fanfare.",
+  3976: "{0}: max level!"
 };

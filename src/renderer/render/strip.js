@@ -29,7 +29,7 @@ import { fmt, fmtShort, uS, eventHudText, unit } from "../game/format.js";
 import { heroHeadURL } from "./trayicons.js";
 import { recordZone } from "../game/unlocks.js";
 import { SPELL_INDEX, SPELL_MAX, spellRank } from "../game/spells.js";
-import { RELICS, majorBoss, hasRelic, relicUpgradable, ECHO_OUTLINE } from "../game/relics.js";
+import { RELICS, RELIC_MAX_LV, majorBoss, hasRelic, relicUpgradable, ECHO_OUTLINE } from "../game/relics.js";
 import { natureOf, lifeSeed, lifeOffset, TIMID, PREDATORS, gestureOf, gestureMotion } from "./monlife.js";
 import { monSkillOf, elementOf } from "../game/monskills.js";
 import { PACK_ARTS } from "../game/game.js";
@@ -472,7 +472,10 @@ export class StripRenderer {
     // Relique renforcée (it. 608) : nouvelle victoire contre son gardien.
     g.on("relicUp", ({ id, lv }) => {
       if (!this.active || !RELICS[id]) return;
-      this.juice.banner(`✦ ${tx("{0} : niveau {1} !", { 0: tx(RELICS[id].name), 1: lv })}`, "#ffd34d", this.heroX + 80, true);
+      // (it. 4107) dernier niveau : annoncé comme tel, avec des étincelles
+      const max = lv >= RELIC_MAX_LV;
+      this.juice.banner(`✦ ${max ? tx("{0} : niveau maximum !", { 0: tx(RELICS[id].name) }) : tx("{0} : niveau {1} !", { 0: tx(RELICS[id].name), 1: lv })}`, "#ffd34d", this.heroX + 80, true);
+      if (max && this.juice.full) this.juice.sparkles(this.heroX + 14, this.ground - 34, "#ffd34d", 18);
     });
     g.on("telegraph", () => this.float(this.monX() + 20, 6, "!", "#ffe27a", true));
     g.on("smash", ({ dmg }) => { this.shake(0.3); this.flash = 0.25; this.float(this.heroX + 16, 36, "-" + fmt(Math.round(dmg)) + fsp() + "!", "#ff4a4a", true); });

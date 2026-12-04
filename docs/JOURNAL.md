@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4107) Reliques : le niveau 5 (maximum) annoncé comme tel sur la bande (« ✦ Drone stellaire : niveau maximum ! », étincelles dorées) ; chaque
+  renforcement a aussi son moment en mode mini (rien avant). 10 langues ; capture russe à 1280 px. npm test 503, autotest 353/353.
 - 2026-12-04 (it. 4106) « Quoi de neuf », édition 305 : paliers de victoires du Carnet de route, familier au niveau maximum fêté (10 langues, noms repris des libellés :
   « Logbook », « Cuaderno de ruta », « Pupil »…). La 0.1.19 sera distribuée avec l'édition 305 (la 0.1.20 prendra after: 305). Autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4105) Familier au niveau maximum (10) fêté : bannière « 🐾 X atteint le niveau maximum ! » et étincelles sur la bande, moment du mode mini, arpège prolongé

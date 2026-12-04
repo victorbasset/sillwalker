@@ -9,7 +9,7 @@ import { todoLabel } from "../ui/todo.js";
 import { SETS } from "../game/sets.js";
 import { EVENTS, surgeHud, surgeGap, goldenChestIn } from "../game/events.js";
 import { PIXEL as P } from "./art.js";
-import { majorBoss, ECHO_OUTLINE, RELICS } from "../game/relics.js";
+import { majorBoss, ECHO_OUTLINE, RELICS, RELIC_MAX_LV } from "../game/relics.js";
 import { buildSpriteSet, buildHeroSprites, outlinedFrames, glowFrames, isDarkSprite } from "./sprites.js";
 import { heroVisual, visualKey } from "./equipvis.js";
 import { fmt, fmtFull, fmtShort, uS, uMin, durText, listJoin, unit, fmtRound } from "../game/format.js";
@@ -115,6 +115,8 @@ export class MiniRenderer {
     game.on("critChain", ({ n }) => this.showMoment("⚡ " + tx("Série de critiques record : ×{0} !", { 0: n })));
     // (it. 3987) moments forts fêtés seulement sur la bande (cinématique, bannière) : le mode mini les montre aussi
     game.on("relic", ({ id }) => { if (RELICS[id]) this.showMoment("✦ " + tx("Relique obtenue : {0} !", { 0: tx(RELICS[id].name) })); });
+    // (it. 4107) relique renforcée (sur la bande : bannière depuis l'it. 608)
+    game.on("relicUp", ({ id, lv }) => { if (RELICS[id]) this.showMoment("✦ " + (lv >= RELIC_MAX_LV ? tx("{0} : niveau maximum !", { 0: tx(RELICS[id].name) }) : tx("{0} : niveau {1} !", { 0: tx(RELICS[id].name), 1: lv }))); });
     // (it. 3988) quête accomplie et nouveau sort : seulement sur la bande jusqu'ici (nombre flottant, bannière)
     game.on("questDone", () => this.showMoment("📜 " + tx("Quête accomplie !")));
     game.on("egg", () => this.showMoment("🥚 " + tx("Un œuf !"))); // (it. 3993) un œuf trouvé : la collection des familiers avance
