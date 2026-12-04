@@ -2843,5 +2843,6 @@ export default {
   3968: "Nuevo evento raro, el «Desfile de heraldos»: durante 30 s, uno de cada ocho monstruos es un Heraldo y los eventos se encadenan.",
   3969: "¡El próximo monstruo es un Heraldo, y luego uno de cada ocho!",
   3970: "Nuevo evento raro, el «Desfile de heraldos»: durante 30 s, el próximo monstruo es un Heraldo, luego uno de cada ocho, y los eventos se encadenan.",
-  3971: "{n} victoria en total|{n} victorias en total"
+  3971: "{n} victoria en total|{n} victorias en total",
+  3972: "Próximo hito de victorias: {0} / {1}"
 };

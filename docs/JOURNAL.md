@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4098) Carnet de route : note « Prochain palier de victoires : 13 479 / 100 000 » (dès 100 victoires, JOURNEY_KILLS), sur la même ligne que
+  « Prochaine étape : zone N » (deux lignes faisaient défiler le carnet plein à 1280 px : pt, de, ru fin et max, stats-journey=9-20). lang-overflow all puis pt,de,ru propres ; npm test 502.
 - 2026-12-04 (it. 4097) Carnet de route : les grands paliers de victoires (1 000, 10 000, 100 000, 1 M, 10 M ; game.js JOURNEY_KILLS, parmi KILL_STEPS) y sont notés
   (« 10 000 victoires au total », 10 langues, pluriels ru/pl) ; test par de vraies victoires (500 et 2 500 non notées). npm test 502, autotest 353/353.
 - 2026-12-04 (it. 4096) hud-probe avec un Cortège des hérauts forcé (fanions, bannières des Hérauts) : HPROBE 0 / 85 et 0 / 265 à 1280 px (dev-data, semaine),

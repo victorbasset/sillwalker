@@ -18,7 +18,7 @@ import { describeEffects } from "../../game/talents.js";
 import { tabReady, statsFull, STATS_FULL_ZONE } from "../../game/tabs.js";
 
 import { fmt, fmtShort, fmtFull, esc, dec, unit, uH, uMin, durText, fmtRound } from "../../game/format.js";
-import { journeyZoneStep } from "../../game/game.js";
+import { journeyZoneStep, JOURNEY_KILLS } from "../../game/game.js";
 
 // (it. 3467) victoires : la prochaine victoire ronde (it. 3464, bannière et coffre) en vue, ce qu'il reste en bulle (anticipation)
 // (it. 3467) ligne à part : collée au total, la valeur passait sur l'étiquette en russe à 1280 px
@@ -68,9 +68,13 @@ function journeyHTML(S) {
   try { const f = new Intl.DateTimeFormat(LOCALES[getLang()] || undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); date = (t) => f.format(new Date(t)); } catch { /* Intl indisponible */ }
   // (it. 2315) la prochaine zone qui ajoutera une étape (toutes les 5 zones, puis toutes les 10 après la 50 : game.js) : un but visible
   let nextStep = 0; for (let z = (S.best || 0) + 1; z <= (S.best || 0) + 10; z++) if (journeyZoneStep(z)) { nextStep = z; break; }
+  // (it. 4098) et le prochain palier de victoires du carnet (game.js JOURNEY_KILLS), à partir de 100 victoires : un but qui grimpe
+  const kills = Math.max(0, Math.floor(+(S.stats && S.stats.kills)) || 0), nextKills = kills >= 100 ? JOURNEY_KILLS.find((n) => n > kills) || 0 : 0;
+  // une seule ligne pour les deux (it. 4098 : deux lignes faisaient défiler le carnet plein à 1280 px en pt, de, ru)
+  const nextNotes = [nextStep && esc(tx("Prochaine étape : zone {0}", { 0: nextStep })), nextKills && esc(tx("Prochain palier de victoires : {0} / {1}", { 0: fmtFull(kills), 1: fmtFull(nextKills) }))].filter(Boolean);
   return `<article class="panel journey"><h2><span class="hicon"><img src="${shopIconURL("map", 3)}" alt="">${tx("Carnet de route")}</span></h2>
     ${J.length ? `<ul class="lines">${J.map((e) => `<li><span>${esc(journeyText(e))}</span><b class="note">${esc(date(e.t))}</b></li>`).join("")}</ul>`
-      : `<p class="note">${tx("Les grandes étapes de ta partie apparaîtront ici.")}</p>`}${nextStep ? `<p class="note">${tx("Prochaine étape : zone {0}", { 0: nextStep })}</p>` : ""}</article>`;
+      : `<p class="note">${tx("Les grandes étapes de ta partie apparaîtront ici.")}</p>`}${nextNotes.length ? `<p class="note">${nextNotes.join(" · ")}</p>` : ""}</article>`;
 }
 
 export class StatsTab {
