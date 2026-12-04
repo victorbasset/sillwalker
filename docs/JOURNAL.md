@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4249) Autotest après la ligne du défi sur une seule ligne : 353/353. (Précision sur l'it. 4248 : c'était le compte « 47 / 130 » qui passait
+  à la ligne à côté du long mot allemand, d'où 39 px ; aucun mot coupé, ce qui explique que lang-overflow ne l'ait pas signalé.) Jeu inchangé.
 - 2026-12-04 (it. 4248) Défi de la semaine, sonde (scratch wkprobe : objectif forcé à 3 000) : en allemand « Wochenherausforderung » (un seul mot) passait sur DEUX
   lignes dans la colonne de 220 px, même avec l'objectif 130 (lang-overflow ne le voyait pas : ni défilement, ni mot coupé signalé). Ligne fixée sur une seule ligne
   (libellé raccourci par « … », compte jamais coupé) : 20 px en de pour 47 / 130 et 2.999 / 3.000 ; lang-overflow de, ru propre.
