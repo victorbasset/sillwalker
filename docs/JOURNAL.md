@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4289) Devlog 0.1.20 : édition 318 dans la liste du brouillon, accroches 10 langues complétées par la Clé du trésorier. Jeu inchangé.
 - 2026-12-05 (it. 4288) Répétition de la 0.1.20 dans un worktree (7 nouveautés, dev-data copiée) : branchée, npm test 512, lang-overflow toutes langues sans défaut
   (fenêtre de version comprise). Jeu inchangé.
 - 2026-12-05 (it. 4287) Édition « Quoi de neuf » 318 : la Clé du trésorier (10 langues) ; ajoutée aussi à docs/release-0120.json (7 nouveautés) ; npm test 512.
