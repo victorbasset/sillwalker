@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4206) fuzz avec les bénédictions du jour (FUZZ_DAYMOD=all, 60 graines) : 1 200 parties, 0 bloquées. Jeu inchangé.
 - 2026-12-04 (it. 4205) Pour Victor, section 0.1.19 : le gel de l'après-midi (contrôle de session itch.io, deux défauts du devlog corrigés, répétition réussie). Jeu inchangé.
 - 2026-12-04 (it. 4204) Répétition COMPLÈTE de la sortie dans un git worktree (branchement, titre sans brouillon, texte du devlog, itch-push.sh --dry-run) :
   1re tentative arrêtée par le garde-fou, docs/devlog-0.1.19.md citait encore « BROUILLON » dans sa consigne (ligne 5) : retirer le mot du titre ce soir
