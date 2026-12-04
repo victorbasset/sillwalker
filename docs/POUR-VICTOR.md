@@ -6,6 +6,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 ## Prochaine version 0.1.20 (en préparation)
 
+- Sortie préparée dans la nuit du 4 au 5 (it. 4277-4279) : scripts/release-wire-0120.py et docs/release-0120.json (6 nouveautés : le défi de la semaine), répétés
+  dans un worktree (npm test 511) ; devlog en brouillon (titre « Sillwalker 0.1.20 – the weekly challenge »), accroches 10 langues, couverture.
 - Défi de la semaine (it. 4214-4223, branche defi-semaine, à fusionner) : un objectif tiré chaque lundi, le même pour tous (élites, champions,
   événements rares, gobelins, monstres chatoyants ou coffres ; ≈ 2,5 jours de jeu), barre dans les Quêtes (panneau de la Guilde), coffre doré, bannière et son.
 - Succès Défi relevé et Un mois de défis (1 et 4 défis de la semaine, WEEKLY_1 et WEEKLY_4 : 98 succès, it. 4232) ; Steam, si déjà saisi : les créer et

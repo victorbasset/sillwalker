@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4280) Pour Victor : préparation de la 0.1.20. Idée écartée : annonce de « plusieurs victoires d'un coup » (les combats sont un par un ; la série de
+  victoires existe déjà, bestStreak). Jeu inchangé.
 - 2026-12-05 (it. 4279) Couverture du devlog 0.1.20 (make.js update-0.1.20 : Weekly challenge · Golden chests · Streaks · 2 achievements), relue en image, copiée en
   steam/itch/cover-0.1.20.png. Jeu inchangé.
 - 2026-12-05 (it. 4278) Devlog 0.1.20 en brouillon (docs/devlog-0.1.20.md, BROUILLON seulement dans le titre ; titre « Sillwalker 0.1.20 – the weekly challenge ») et
