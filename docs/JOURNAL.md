@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4247) Après les deux nouveaux défis : lang-overflow toutes langues propre, autotest 353/353. Jeu inchangé.
 - 2026-12-04 (it. 4246) Défi de la semaine : tirage par RÉSERVOIR (WEEKLY_BASE 6 ; avant, fnv % longueur : tout ajout aurait rebattu toutes les semaines,
   la règle « ajouter à la fin » ne suffisait pas) ; deux défis ajoutés : pulvériser 2 200 monstres, ramasser 180 pépites (simulate 24 h ; étoiles écartées : il
   faut cliquer). Semaines figées inchangées (5/1 gobelins, 30/11 chatoyants), 7/12 = pulvériser ; les 8 tombent en deux ans ; 10 langues ; npm test 511.
