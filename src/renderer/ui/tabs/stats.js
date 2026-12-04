@@ -74,7 +74,7 @@ function journeyHTML(S) {
   const nextNotes = [nextStep && esc(tx("Prochaine étape : zone {0}", { 0: nextStep })), nextKills && esc(tx("Prochain palier de victoires : {0} / {1}", { 0: fmtFull(kills), 1: fmtFull(nextKills) }))].filter(Boolean);
   return `<article class="panel journey"><h2><span class="hicon"><img src="${shopIconURL("map", 3)}" alt="">${tx("Carnet de route")}</span></h2>
     ${J.length ? `<ul class="lines">${J.map((e) => `<li><span>${esc(journeyText(e))}</span><b class="note">${esc(date(e.t))}</b></li>`).join("")}</ul>`
-      : `<p class="note">${tx("Les grandes étapes de ta partie apparaîtront ici.")}</p>`}${nextNotes.length ? `<p class="note">${nextNotes.join(" · ")}</p>` : ""}</article>`;
+      : `<p class="note">${tx("Les grandes étapes de ta partie apparaîtront ici.")}</p>`}${nextNotes.length ? `<p class="note">${nextNotes.map((t) => `<span>${t}</span>`).join(" · ")}</p>` : ""}</article>`;
 }
 
 export class StatsTab {
