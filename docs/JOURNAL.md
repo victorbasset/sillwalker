@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4237) Après mi-chemin, édition 315 et Carnet de route : lang-overflow toutes langues propre, autotest 353/353. Jeu inchangé.
 - 2026-12-04 (it. 4236) Carnet de route : « Premier défi de la semaine accompli » (étape weekly, une fois), 10 langues ; test ; npm test 511.
 - 2026-12-04 (it. 4235) Édition « Quoi de neuf » 315 : les deux succès du défi de la semaine et l'annonce de la mi-chemin (10 langues, noms cités vérifiés
   par i18n-quotes) ; npm test 511.
