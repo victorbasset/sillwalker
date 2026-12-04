@@ -3494,6 +3494,8 @@ export class Game {
       this.logReplace("pet:" + id, `${PET_INDEX[id].name} ${tx("passe au niveau {0}.", { 0: own.lvl })}`);
       // (it. 4105) niveau maximum atteint : un vrai palier, fêté (bannière, mode mini), pas un niveau parmi d'autres
       if (own.lvl >= PET_MAX_LVL && !this._offline) this.emit("petMax", { pet: PET_INDEX[id] });
+      // (it. 4140) le premier familier au niveau maximum : une étape du Carnet de route
+      if (own.lvl >= PET_MAX_LVL && !(this.S.journey || []).some((e) => e && e.k === "petmax")) this.milestone("petmax", id);
       // (it. 4129) le bonus de la collection (it. 4128), dit au moment où il est gagné
       if (own.lvl >= PET_MAX_LVL) this.log(tx("Familier au niveau maximum : {0}, {1} pour toujours ({2} / {3}).", { 0: PET_INDEX[id].name, 1: describeEffects(PET_MAX_BONUS), 2: Object.values(this.S.pets.owned).filter((o) => o && +o.lvl >= PET_MAX_LVL).length, 3: Object.keys(PET_INDEX).length }));
     }

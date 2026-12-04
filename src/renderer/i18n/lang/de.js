@@ -2861,5 +2861,6 @@ export default {
   3986: "Jeder Begleiter auf Höchststufe gibt dauerhaft {0}. Aktueller Bonus: {1}.",
   3987: "Begleiter auf Höchststufe: {0}, dauerhaft {1} ({2} / {3}).",
   3988: "Begleiter auf Höchststufe: Jeder gibt jetzt dauerhaft +1 % Erfahrung; der Zähler „★ N / 30“ im Reiter zeigt den nächsten, und das Protokoll meldet jeden neuen Bonus.",
-  3989: "Höchststufe in ≈ {n} Sieg|Höchststufe in ≈ {n} Siegen"
+  3989: "Höchststufe in ≈ {n} Sieg|Höchststufe in ≈ {n} Siegen",
+  3990: "Erster Begleiter auf Höchststufe: {0}"
 };

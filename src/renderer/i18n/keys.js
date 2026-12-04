@@ -3991,5 +3991,6 @@ export const KEYS = [
   "Chaque familier au niveau maximum donne {0} pour toujours. Bonus actuel : {1}.",
   "Familier au niveau maximum : {0}, {1} pour toujours ({2} / {3}).",
   "Familiers au niveau maximum : chacun donne désormais +1 % d’expérience pour toujours ; le compteur « ★ N / 30 » de l’onglet indique le plus proche, et le Journal annonce chaque nouveau bonus.",
-  "Niveau maximum dans ≈ {n} victoire|Niveau maximum dans ≈ {n} victoires"
+  "Niveau maximum dans ≈ {n} victoire|Niveau maximum dans ≈ {n} victoires",
+  "Premier familier au niveau maximum : {0}"
 ];

@@ -2861,5 +2861,6 @@ export default {
   3986: "Każdy pupil na maksymalnym poziomie daje na zawsze {0}. Obecna premia: {1}.",
   3987: "Pupil na maksymalnym poziomie: {0}, na zawsze {1} ({2} / {3}).",
   3988: "Pupile na maksymalnym poziomie: każdy daje teraz na zawsze +1 % doświadczenia; licznik „★ N / 30” w zakładce wskazuje najbliższego, a Dziennik ogłasza każdą nową premię.",
-  3989: "Maksymalny poziom za ≈ {n} zwycięstwo|Maksymalny poziom za ≈ {n} zwycięstwa|Maksymalny poziom za ≈ {n} zwycięstw"
+  3989: "Maksymalny poziom za ≈ {n} zwycięstwo|Maksymalny poziom za ≈ {n} zwycięstwa|Maksymalny poziom za ≈ {n} zwycięstw",
+  3990: "Pierwszy pupil na maksymalnym poziomie: {0}"
 };

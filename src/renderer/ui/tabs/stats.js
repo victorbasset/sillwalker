@@ -12,7 +12,7 @@ import { codexCounts } from "../../game/codex.js";
 import { SET_KEYS, SETS } from "../../game/sets.js";
 import { EVENTS, FEATHER, STAR, CHEST, KILL_STEPS, goldenChestIn, SHIMMER } from "../../game/events.js";
 import { GOBLIN, ELITE, CHAMPION, POUPOUCE, affixWins } from "../../game/data.js";
-import { EGG_CHANCE } from "../../game/pets.js";
+import { EGG_CHANCE, PET_INDEX } from "../../game/pets.js";
 import { activeDayMod, DAY_MODS, blessingsSeenEffects } from "../../game/daymods.js";
 import { describeEffects } from "../../game/talents.js";
 import { tabReady, statsFull, STATS_FULL_ZONE } from "../../game/tabs.js";
@@ -52,6 +52,7 @@ export function journeyText(e) {
   if (e.k === "lvl") return tx("Niveau {0} atteint", { 0: fmt(e.v) });
   if (e.k === "zone") return tx("Record : zone {0}", { 0: e.v });
   if (e.k === "leg") return tx("Premier objet légendaire");
+  if (e.k === "petmax") return tx("Premier familier au niveau maximum : {0}", { 0: (PET_INDEX[e.v] || {}).name || "?" }); // (it. 4140)
   // (it. 4097) grand palier de victoires (game.js JOURNEY_KILLS)
   if (e.k === "kills" && Number.isFinite(+e.v) && +e.v > 0) return txn(+e.v, "{n} victoire au total|{n} victoires au total", { n: fmtFull(+e.v) });
   if (e.k === "cls") return tx("Héros libéré : {0}", { 0: (CLASSES[e.v] || {}).name || "?" });

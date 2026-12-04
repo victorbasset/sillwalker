@@ -6477,6 +6477,10 @@ test("familier au niveau maximum (it. 4105) : fêté une seule fois, au passage 
   assert.deepEqual(got, [id], "une fois, en passant de 9 à 10");
   g.petAddXp(id, 1e12); assert.equal(got.length, 1, "déjà au maximum : rien");
   assert.equal(g.S.log.filter((l) => /max level/.test(typeof l === "string" ? l : l.t || l.text || JSON.stringify(l))).length, 1, "(it. 4129) une ligne du Journal avec le bonus");
+  assert.equal((g.S.journey || []).filter((e) => e.k === "petmax").length, 1, "(it. 4140) une étape du Carnet");
+  const other = Object.keys(M_pets_js.PET_INDEX).find((k) => k !== id); g.S.pets.owned[other] = { lvl: PET_MAX_LVL - 1, xp: 0 }; g.petAddXp(other, 1e12);
+  assert.equal((g.S.journey || []).filter((e) => e.k === "petmax").length, 1, "le premier seulement");
+  assert.equal(journeyText({ k: "petmax", v: id }).length > 0, true);
 });
 test("Carnet de route (it. 4097) : les grands paliers de victoires y sont notés, pas les petits", () => {
   const g = new Game(freshState()); g.S.journey = [];

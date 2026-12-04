@@ -2861,5 +2861,6 @@ export default {
   3986: "Cada mascote no nível máximo dá {0} para sempre. Bônus atual: {1}.",
   3987: "Mascote no nível máximo: {0}, {1} para sempre ({2} / {3}).",
   3988: "Mascotes no nível máximo: cada um agora dá +1 % de experiência para sempre; o contador “★ N / 30” da aba indica o mais próximo, e o Diário anuncia cada novo bônus.",
-  3989: "Nível máximo em ≈ {n} vitória|Nível máximo em ≈ {n} vitórias"
+  3989: "Nível máximo em ≈ {n} vitória|Nível máximo em ≈ {n} vitórias",
+  3990: "Primeiro mascote no nível máximo: {0}"
 };
