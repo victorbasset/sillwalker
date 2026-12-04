@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4253) Défi « Vivre N événements rares » : 1 750 → 1 200 (les événements n'arrivent qu'en jeu, pas pendant l'absence : à 12 h de jeu par jour,
+  ≈ 5 jours avant, ≈ 3,5 maintenant, comme les autres défis qui avancent aussi hors ligne).
 - 2026-12-04 (it. 4252) --crawl après le défi de la semaine (partie d'une semaine) : fr 930 clics, de 933 clics, aucune erreur. Jeu inchangé.
 - 2026-12-04 (it. 4251) REVUE GÉNÉRALE : 12 h (graine 7) guerrier 65, mage 65, lame dansante 66 ; perf bande 19,6 %, panneau 19,1 %, mini 5,3 %, icône 0,7 % ;
   captures sans erreur ; texte russe propre. Rien à corriger.

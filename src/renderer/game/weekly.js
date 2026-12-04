@@ -11,7 +11,8 @@
 export const WEEKLY = [
   { id: "elites", kind: "elite", goal: 3000, name: "Vaincre {0} élites" },
   { id: "champions", kind: "champion", goal: 500, name: "Vaincre {0} champions" },
-  { id: "events", kind: "event", goal: 1750, name: "Vivre {0} événements rares" },
+  // (it. 4253) les événements rares n'arrivent qu'en jeu (pas pendant l'absence, contrairement aux autres sortes) : objectif plus bas
+  { id: "events", kind: "event", goal: 1200, name: "Vivre {0} événements rares" },
   { id: "goblins", kind: "goblin", goal: 500, name: "Rattraper {0} gobelins" },
   { id: "shimmers", kind: "shimmer", goal: 130, name: "Vaincre {0} monstres chatoyants" },
   { id: "chests", kind: "chest", goal: 500, name: "Ouvrir {0} coffres" },
