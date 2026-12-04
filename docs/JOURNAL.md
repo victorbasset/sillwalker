@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4093) --crawl en russe sur la partie d'une semaine : « CRAWL-FINI 947 clics en 34 s », aucune erreur ni avertissement. Jeu inchangé.
 - 2026-12-04 (it. 4092) Cortège des hérauts : guirlande de fanions rose et or dans le ciel, cuite dans le décor (strip.js paradeSky ; mode mini : 5e drapeau de sceneKey) ;
   capture ; contrôle de l'autotest « ciel des événements en mode mini » étendu au Cortège (slice(-5)). npm test 501, autotest 353/353.
 - 2026-12-04 (it. 4091) REVUE GÉNÉRALE : 12 h (graine 7) lancier 74, artificier 69, chaman 69 (une graine ; tableau des 20 héros de l'it. 4081 et 7 graines à l'it. 4086) ;
