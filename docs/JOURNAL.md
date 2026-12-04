@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4265) Autotest après la série de défis : 353/353 ; README et Pour Victor (fin de soirée du défi de la semaine) à jour.
 - 2026-12-04 (it. 4264) Série de défis dans la bulle du défi (Quêtes) : « Série : 3 недели подряд / 3 tygodnie z rzędu » (pluriels vérifiés par une sonde ru, pl),
   seulement si la série est vivante (dernier défi cette semaine ou la précédente) ; npm test 511.
 - 2026-12-04 (it. 4263) Série de défis de la semaine : accomplis des semaines d'affilée (stats.weeklyLast / weeklyStreak, gardés à l'ascension), un coffre doré de plus

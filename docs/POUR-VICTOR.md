@@ -12,6 +12,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   téléverser leurs icônes (steam/achievement-icons/WEEKLY_*.png).
 - Défi de la semaine, suite (it. 4226-4237) : nom du défi visible sous la barre ; « à mi-chemin ! » (bannière et Journal, une fois) ; premier défi au Carnet de route ;
   accompli pendant l'absence : coffre sans fête au retour ; calcul de la date mis en cache (la simulation avait ralenti de 17 %) ; éditions « Quoi de neuf » 314-315.
+  Fin de soirée (it. 4240-4264) : bulle explicative ; progression dans la bulle du mode mini et le résumé d'absence ; tirage par réservoir (comme les
+  bénédictions) et deux défis de plus (pulvériser, pépites) ; objectifs plus bas pour ce qui n'avance qu'en jeu ; annonce du nouveau défi le lundi ; compte à
+  rebours du suivant ; SÉRIE de semaines d'affilée : un coffre doré de plus par semaine (3 au plus) ; éditions 316.
   Fusionné dans master le 04/12 au soir ; incident : la fusion a remplacé node_modules du serveur par un lien (réinstallé par npm ci, rien côté jeu).
 
 ## Version 0.1.19 (envoyée le 04/12 vers 18 h 50, it. 4224, devlog https://victor-basset.itch.io/sillwalker/devlog/1831706)
