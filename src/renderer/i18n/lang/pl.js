@@ -2890,5 +2890,7 @@ export default {
   4015: "Wyzwanie tygodnia: w każdy poniedziałek jeden cel na cały tydzień (elity, czempioni, gobliny, skrzynie…), śledzony w Zadaniach; ukończone daje złotą skrzynię.",
   4016: "Wyzwanie podjęte (jedno wyzwanie tygodnia ukończone)",
   4017: "Miesiąc wyzwań (4 wyzwania tygodnia ukończone)",
-  4018: "Wyzwanie tygodnia: półmetek!"
+  4018: "Wyzwanie tygodnia: półmetek!",
+  4019: "Dwa osiągnięcia za wyzwanie tygodnia: „Wyzwanie podjęte” (jedno wyzwanie) i „Miesiąc wyzwań” (cztery).",
+  4020: "Wyzwanie tygodnia daje znać, gdy jesteś w połowie drogi."
 };

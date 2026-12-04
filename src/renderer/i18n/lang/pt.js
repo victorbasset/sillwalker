@@ -2890,5 +2890,7 @@ export default {
   4015: "Desafio semanal: toda segunda-feira, um objetivo para a semana inteira (elites, campeões, goblins, baús…), acompanhado em Missões; concluído, dá um baú dourado.",
   4016: "Desafio vencido (um desafio semanal concluído)",
   4017: "Um mês de desafios (4 desafios semanais concluídos)",
-  4018: "Desafio semanal: na metade do caminho!"
+  4018: "Desafio semanal: na metade do caminho!",
+  4019: "Duas conquistas para o desafio semanal: “Desafio vencido” (um desafio) e “Um mês de desafios” (quatro).",
+  4020: "O desafio semanal avisa quando você está na metade do caminho."
 };

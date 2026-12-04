@@ -2890,5 +2890,7 @@ export default {
   4015: "Weekly challenge: every Monday, one goal for the whole week (elites, champions, goblins, chests…), tracked in Quests; complete it for a golden chest.",
   4016: "Challenge Accepted (one weekly challenge completed)",
   4017: "A Month of Challenges (4 weekly challenges completed)",
-  4018: "Weekly challenge: halfway there!"
+  4018: "Weekly challenge: halfway there!",
+  4019: "Two achievements for the weekly challenge: “Challenge Accepted” (one challenge) and “A Month of Challenges” (four).",
+  4020: "The weekly challenge tells you when you're halfway there."
 };

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4235) Édition « Quoi de neuf » 315 : les deux succès du défi de la semaine et l'annonce de la mi-chemin (10 langues, noms cités vérifiés
+  par i18n-quotes) ; npm test 511.
 - 2026-12-04 (it. 4234) Défi de la semaine à mi-chemin : bannière dorée (bande), moment (mode mini) et ligne de Journal, une fois par semaine, sans fête pendant
   l'absence ; 10 langues, LOG_KEYS ; test (une seule ligne). npm test 511, autotest 353/353.
 - 2026-12-04 (it. 4233) save-fuzz après weekly et stats.weeklies : dev ok (1 288 corruptions), semaine ok (1 295). Jeu inchangé.

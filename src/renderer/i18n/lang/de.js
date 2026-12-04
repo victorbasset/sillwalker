@@ -2890,5 +2890,7 @@ export default {
   4015: "Wochenherausforderung: Jeden Montag ein Ziel für die ganze Woche (Elitegegner, Champions, Goldkobolde, Truhen …), verfolgt unter Quests; geschafft, gibt sie eine goldene Truhe.",
   4016: "Herausforderung gemeistert (eine Wochenherausforderung geschafft)",
   4017: "Ein Monat voller Herausforderungen (4 Wochenherausforderungen geschafft)",
-  4018: "Wochenherausforderung: Halbzeit!"
+  4018: "Wochenherausforderung: Halbzeit!",
+  4019: "Zwei Erfolge für die Wochenherausforderung: „Herausforderung gemeistert“ (eine) und „Ein Monat voller Herausforderungen“ (vier).",
+  4020: "Die Wochenherausforderung meldet sich bei Halbzeit."
 };
