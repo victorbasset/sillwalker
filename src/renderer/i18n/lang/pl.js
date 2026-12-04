@@ -2898,5 +2898,7 @@ export default {
   4023: "Zmiażdż potwory: {0}",
   4024: "Zbierz samorodki złota: {0}",
   4025: "Nowe wyzwanie za {0}",
-  4026: "Nowe wyzwanie tygodnia: {0}"
+  4026: "Nowe wyzwanie tygodnia: {0}",
+  4027: "Wyzwanie tygodnia: dwa nowe rodzaje (miażdżenie potworów, zbieranie samorodków złota), a każde nowe wyzwanie jest ogłaszane w poniedziałek.",
+  4028: "Wyzwanie ukończone: odliczanie do następnego; postęp widać też w dymku trybu mini i w podsumowaniu nieobecności."
 };

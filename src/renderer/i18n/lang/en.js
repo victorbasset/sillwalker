@@ -2898,5 +2898,7 @@ export default {
   4023: "Smash {0} monsters",
   4024: "Pick up {0} gold nuggets",
   4025: "New challenge in {0}",
-  4026: "New weekly challenge: {0}"
+  4026: "New weekly challenge: {0}",
+  4027: "Weekly challenge: two more kinds (smash monsters, pick up gold nuggets), and each new challenge is announced on Monday.",
+  4028: "Challenge complete: a countdown to the next one; its progress also shows in the mini mode tooltip and the away summary."
 };

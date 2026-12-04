@@ -4028,5 +4028,7 @@ export const KEYS = [
   "Pulvériser {0} monstres",
   "Ramasser {0} pépites d’or",
   "Nouveau défi dans {0}",
-  "Nouveau défi de la semaine : {0}"
+  "Nouveau défi de la semaine : {0}",
+  "Défi de la semaine : deux sortes de plus (pulvériser des monstres, ramasser des pépites d’or), et chaque nouveau défi est annoncé le lundi.",
+  "Défi accompli : le compte à rebours jusqu’au suivant ; sa progression aussi dans la bulle du mode mini et le résumé d’absence."
 ];

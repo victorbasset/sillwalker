@@ -2898,5 +2898,7 @@ export default {
   4023: "Pulverizar {0} monstros",
   4024: "Recolher {0} pepitas de ouro",
   4025: "Novo desafio em {0}",
-  4026: "Novo desafio semanal: {0}"
+  4026: "Novo desafio semanal: {0}",
+  4027: "Desafio semanal: mais dois tipos (pulverizar monstros, recolher pepitas de ouro), e cada novo desafio é anunciado na segunda-feira.",
+  4028: "Desafio concluído: contagem regressiva até o próximo; o progresso também aparece no balão do modo mini e no resumo de ausência."
 };
