@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4131) REVUE GÉNÉRALE : 12 h (graine 7) druide 65, barde 65, danseuse de lames 66 ; perf bande 19,4 %, panneau 19,0 %, mini 5,4 %, icône 0,5 % ;
+  captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4130) « Quoi de neuf », édition 308 : familiers au niveau maximum (+1 % d'expérience chacun, le plus proche dans la bulle, annonce au Journal),
   10 langues (noms du Journal repris : Log, Diario, Diário, Protokoll, Dziennik, Журнал…). Liste de version 0.1.19 : cette phrase remplace celle du familier fêté (10 nouveautés).
   La 0.1.19 partira avec l'édition 308 (0.1.20 : after: 308). Dépôt et répétition (worktree) : npm test 506, autotest 353/353, lang-overflow all propre.
