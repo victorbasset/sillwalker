@@ -587,6 +587,7 @@ export class Sound {
     on("egg", 1000, () => { this.noise(0, 0.03, 0.12, 3000, 2); this.noise(0.08, 0.03, 0.1, 3400, 2); [N.E6, N.G6].forEach((f, i) => this.tone(f, 0.18 + i * 0.08, 0.18, "sine", 0.1)); }); // coquille, puis surprise
     on("shardDrop", 300, () => { this.tone(N.E6 * 1.5, 0, 0.35, "sine", 0.07); this.tone(N.E6 * 2.25, 0.05, 0.3, "sine", 0.03); }); // éclat d'étoile
     on("petLevel", 1000, () => [N.G5, N.C6, N.E6].forEach((f, i) => this.tone(f, i * 0.06, 0.12, "triangle", 0.12))); // le familier grandit
+    on("petMax", 1000, () => [N.G5, N.C6, N.E6, N.G6, N.C6 * 2].forEach((f, i) => this.tone(f, 0.25 + i * 0.07, i === 4 ? 0.4 : 0.14, "triangle", 0.1))); // (it. 4105) niveau maximum : l'arpège continue, après celui du niveau
     on("transmute", 600, () => { this.whoosh(0, 0.5, 600, 3000, 0.15, 3); [N.C6, N.E6, N.G6].forEach((f, i) => this.tone(f, 0.35 + i * 0.05, 0.2, "sine", 0.07)); }); // tourbillon magique
     on("daily", 3000, () => [N.C5, N.E5, N.G5, N.C6, N.G5, N.C6].forEach((f, i) => this.tone(f, i * 0.08, 0.16, "triangle", 0.12))); // récompense du jour
     // Gestion (satisfaction, demande C) : équiper cliquette (plus brillant pour un objet rare), vendre fait tinter

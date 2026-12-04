@@ -3974,5 +3974,6 @@ export const KEYS = [
   "Le prochain monstre est un Héraut, puis un sur huit !",
   "Nouvel événement rare, le « Cortège des hérauts » : pendant 30 s, le prochain monstre est un Héraut, puis un sur huit, et les événements s’enchaînent.",
   "{n} victoire au total|{n} victoires au total",
-  "Prochain palier de victoires : {0} / {1}"
+  "Prochain palier de victoires : {0} / {1}",
+  "{0} atteint le niveau maximum !"
 ];

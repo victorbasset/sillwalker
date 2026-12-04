@@ -2844,5 +2844,6 @@ export default {
   3969: "The next monster is a Herald, then one in eight!",
   3970: "New rare event, the “Herald Parade”: for 30 s, the next monster is a Herald, then one in eight, and events chain together.",
   3971: "{n} victory in total|{n} victories in total",
-  3972: "Next victory milestone: {0} / {1}"
+  3972: "Next victory milestone: {0} / {1}",
+  3973: "{0} reaches max level!"
 };

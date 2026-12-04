@@ -1308,6 +1308,8 @@ async function runSelfTest(strip) {
     for (const id of ["coin", "loot", "legendary", "level", "boss", "champion", "chest", "star", "quest", "ascend", "jackpot"]) await render("play-" + id, (s) => s.play(id));
     for (const n of [5, 25]) await render("play-surge-" + n, (s) => s.play("surge", n)); // (it. 3527)
     await render("play-forgeMax", (s) => s.play("forgeMax")); // (it. 3592)
+    // (it. 4105) familier au niveau maximum : son du niveau puis l'arpège du maximum, ensemble
+    await render("familier-max", (s) => { const h = {}; s.bind({ on: (e, fn) => { h[e] = fn; }, R: { events: {} }, S: window.__game.S, zoneDef: () => null }); clearInterval(s.ambT); h.petLevel({ pet: {} }); h.petMax({ pet: {} }); });
     await render("play-smash", (s) => s.play("smash")); // (it. 3652) coup démesuré
     await render("play-annihilate", (s) => s.play("annihilate"));
     await render("play-shimmer", (s) => s.play("shimmer")); // (it. 3714) monstre chatoyant

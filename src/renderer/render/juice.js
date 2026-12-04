@@ -271,6 +271,8 @@ export class Juice {
       this.coins(this.s.heroX + 18, this.ground() - 20, 10, false);
     });
     // (it. 3579) objet forgé au maximum (+10)
+    // (it. 4105) familier au niveau maximum
+    g.on("petMax", ({ pet }) => { this.banner(`🐾 ${tx("{0} atteint le niveau maximum !", { 0: pet.name })}`, "#9fe0a8", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#9fe0a8", 16); });
     g.on("forgeMax", ({ name }) => { this.banner(`🔨 ${tx("Forge au maximum : {0} +10 !", { 0: name })}`, "#ffb347", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffb347", 16); });
     g.on("ascend", ({ count, gain } = {}) => { // nouvelle course : moment marquant, mais bref
       this.banner(`✦ ${txn(gain || 0, "Ascension n° {0} ! +{n} éclat d’étoile|Ascension n° {0} ! +{n} éclats d’étoile", { 0: count })}`, "#c9b8ff", this.s.heroX + 40, true);

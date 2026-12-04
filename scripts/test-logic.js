@@ -53,7 +53,7 @@ import { makeQuest, isQuestTarget } from "../src/renderer/game/quests.js";
 import * as M_skilltree_js from "../src/renderer/game/skilltree.js";
 import { nextHint, markHint } from "../src/renderer/ui/hints.js";
 import { fmt as fmtN, fmtShort as fmtS, fmtFull as fmtFullF, durText, unit as unitF, countdown, eventHudText } from "../src/renderer/game/format.js";
-import { EXPEDITION_FIND } from "../src/renderer/game/pets.js";
+import { EXPEDITION_FIND, PET_MAX_LVL } from "../src/renderer/game/pets.js";
 import { Game, journeyZoneStep, OVERKILL, PREY_QUEST_BOOST, JOURNEY_KILLS } from "../src/renderer/game/game.js";
 import { journeyText } from "../src/renderer/ui/tabs/stats.js";
 import { PACK_ARTS as PACK_ARTS1904 } from "../src/renderer/game/game.js";
@@ -6440,6 +6440,16 @@ test("Carnet de route (it. 2322) : un palier de niveau n'est noté qu'une fois, 
   g.noteLevels(1, 30); const n1 = g.S.journey.filter((e) => e.k === "lvl").length;
   assert.equal(n1, 2, "niveaux 10 et 25");
   g.noteLevels(1, 60); assert.deepEqual(g.S.journey.filter((e) => e.k === "lvl").map((e) => e.v), [10, 25, 50], "après l'ascension : seul 50 s'ajoute");
+});
+test("familier au niveau maximum (it. 4105) : fêté une seule fois, au passage du niveau 10", () => {
+  const g = new Game(freshState()); const got = [];
+  g.on("petMax", ({ pet }) => got.push(pet.id));
+  const id = Object.keys(g.S.pets.owned)[0] || "cat";
+  g.S.pets.owned[id] ||= { lvl: 1, xp: 0 }; g.S.pets.owned[id].lvl = PET_MAX_LVL - 2; g.S.pets.owned[id].xp = 0;
+  g.petAddXp(id, 1e12);
+  assert.equal(g.S.pets.owned[id].lvl, PET_MAX_LVL);
+  assert.deepEqual(got, [id], "une fois, en passant de 9 à 10");
+  g.petAddXp(id, 1e12); assert.equal(got.length, 1, "déjà au maximum : rien");
 });
 test("Carnet de route (it. 4097) : les grands paliers de victoires y sont notés, pas les petits", () => {
   const g = new Game(freshState()); g.S.journey = [];

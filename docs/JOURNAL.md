@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4105) Familier au niveau maximum (10) fêté : bannière « 🐾 X atteint le niveau maximum ! » et étincelles sur la bande, moment du mode mini, arpège prolongé
+  (game.js petMax, une fois au passage 9 → 10 ; test). Capture de 1280 px en allemand ; son rendu par l'autotest (« familier-max »). npm test 503, autotest 353/353.
 - 2026-12-04 (it. 4104) Répétition de la sortie 0.1.19 sur l'état actuel (worktree, release-wire-0119.py : 9 nouveautés reprises, aucune clé nouvelle) :
   npm test 502, autotest 353/353. Jeu inchangé.
 - 2026-12-04 (it. 4103) README à jour : 16 sortes d'élites (Héraut), Cortège des hérauts, événement garanti, Double / Triple prodige, paliers de victoires du Carnet de route.

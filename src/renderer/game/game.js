@@ -4,7 +4,7 @@
 // Événements : log(msg), change(), spawn(mon), heroAttack({dmg,crit,mon,extra,first}),
 // heroHurt({dmg}), dodge(), riposte({dmg}), potion({heal}), secondWind(),
 // kill({mon,gold}), loot({item}), levelUp({lvl}), heroDown(), respawn(), classChange(),
-// flee({mon}) (gobelin enfui), egg(), petLevel({pet}), questDone({quest}), ascend(),
+// flee({mon}) (gobelin enfui), egg(), petLevel({pet}), petMax({pet}), questDone({quest}), ascend(),
 // shield({amount}), absorb({amount}), minion({dmg}), event({id}), eventEnd({id}),
 // feather({speed}), star(), starCaught({gold}), starMissed(), zoneUp({zone, record}),
 // bossSkill({id}), telegraph(), smash({dmg}), bossShieldHit({amount}).
@@ -3486,6 +3486,8 @@ export class Game {
       this.invalidateStats();
       this.emit("petLevel", { pet: PET_INDEX[id] });
       this.logReplace("pet:" + id, `${PET_INDEX[id].name} ${tx("passe au niveau {0}.", { 0: own.lvl })}`);
+      // (it. 4105) niveau maximum atteint : un vrai palier, fêté (bannière, mode mini), pas un niveau parmi d'autres
+      if (own.lvl >= PET_MAX_LVL) this.emit("petMax", { pet: PET_INDEX[id] });
     }
     if (own.lvl >= PET_MAX_LVL) own.xp = 0;
   }
