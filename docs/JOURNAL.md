@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4086) Après le Héraut garanti du Cortège (it. 4085), 7 graines, 12 h : Gardien des étoiles 69,1, berserker 68,9 (69,4 / 69,7 juste avant) : dans la
+  tolérance. Jeu inchangé.
 - 2026-12-04 (it. 4085) Cortège des hérauts : à un sur huit seul, partie d'une heure (zone 39), 3 monstres en 30 s et aucun Héraut (≈ 0,4 en moyenne) : un premier Héraut
   garanti (R.heraldNext au début de l'événement), puis un sur huit (≈ 1,3 par Cortège, la version « un sur cinq » en donnait ≈ 1). Vérifié en jeu : Héraut → Forge
   céleste → Double prodige. Textes (événement, édition 304, liste de version) en 10 langues ; test. Répétition complète (worktree branché) : npm test 501,
