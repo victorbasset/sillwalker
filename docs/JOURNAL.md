@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4141) REVUE GÉNÉRALE : 12 h (graine 7) arbalétrier 65, guerrier 65, cryomancien 66 ; perf bande 19,5 %, panneau 19,7 %, mini 5,2 %, icône 0,87 %
+  (remesurée deux fois : 0,50 / 0,53, bruit ; pas d'effet du bonus des familiers) ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4140) Carnet de route : « Premier familier au niveau maximum : X » (une fois, game.js milestone("petmax")), 10 langues ; test. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4139) Devlog 0.1.19 généré d'avance dans un worktree (10 nouveautés × 10 langues, rendu relu) ; accroches corrigées : « deux nouveaux succès »
   (Prodige sur prodige, Dresseur accompli) et le +1 % d'expérience des familiers au maximum, 10 langues. Jeu inchangé.
