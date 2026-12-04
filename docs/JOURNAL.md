@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4231) REVUE GÉNÉRALE (1re avec le défi de la semaine) : 12 h (graine 7) assassin 66, gladiateur 74, chaman 74 ; les deux 74 IDENTIQUES sur
+  v0.1.19 (worktree) : le défi ne change pas l'équilibre (palier de la zone 74 sur cette graine). Perf bande 20,1 %, panneau 19,0 %, mini 5,3 %, icône 0,7 % ;
+  captures sans erreur ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4230) Défi de la semaine : fuzz 1 200 parties, 0 bloquées ; mais simulate 12 h 7,25 s contre 6,21 s pour v0.1.19 (worktree) : questProgress
   recalculait date, lundi et tirage à chaque victoire. Cache (jour à la minute, tirage par jour) : 5,67 et 6,12 s, au niveau de v0.1.19 ; 511 tests réussis.
 - 2026-12-04 (it. 4229) Défi de la semaine accompli pendant l'absence : coffre et Journal, sans la fête (this._offline, comme petMax : pas de rafale de
