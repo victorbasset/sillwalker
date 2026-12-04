@@ -2866,5 +2866,6 @@ export default {
   3991: "Perfekte Relikte (alle vier auf Stufe 5)",
   3992: "Neuer Erfolg, „Perfekte Relikte“: alle vier Relikte auf Stufe 5.",
   3993: "Begleiter: Beim Überfahren der Erfahrungsleiste des aktiven Begleiters die Siege bis zur Höchststufe; goldenes „★ max“ auf den Karten; der erste Begleiter auf Höchststufe kommt ins Logbuch.",
-  3994: "Perfekte Menagerie (alle Begleiter auf Höchststufe)"
+  3994: "Perfekte Menagerie (alle Begleiter auf Höchststufe)",
+  3995: "Neuer Erfolg, „Perfekte Menagerie“: alle Begleiter auf Höchststufe, der längste Weg der Sammlung."
 };

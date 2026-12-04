@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4147) « Quoi de neuf », édition 310 : succès Ménagerie parfaite (10 langues). La 0.1.19 partira avec l'édition 310 (0.1.20 : after: 310).
+  npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4146) Accroches du devlog 0.1.19 : « quatre nouveaux succès » (avec Ménagerie parfaite), 10 langues. Jeu inchangé.
 - 2026-12-04 (it. 4145) 96e succès, « Ménagerie parfaite » : tous les familiers au niveau maximum (progression [n, PETS.length]), 10 langues, icône (chenil), Steam,
   checklist, README, Pour Victor ; test. npm test 506, autotest 353/353, lang-overflow all propre.
