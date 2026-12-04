@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4113) Perf de la partie d'une semaine, état actuel contre le commit d'avant la journée (it. 4091, worktree), alternés : bande 25,0 / 26,4 % (nouveau)
+  contre 26,4 / 26,5 % (ancien), mode mini 6,8 / 6,9 contre 6,9 / 6,6 : aucun surcoût des ajouts de la nuit. Jeu inchangé.
 - 2026-12-04 (it. 4112) Sortie 0.1.19 : liste de version variée (Victor : pas que des événements) : 10 nouveautés, « Le Héraut annonce… » retirée, familier au maximum
   et relique / sort au maximum ajoutés (phrases des éditions 305-306, déjà traduites) ; accroche du devlog complétée (10 langues). Répétition dans un worktree :
   npm test 503, autotest 353/353, lang-overflow all propre (fenêtre de version comprise).
