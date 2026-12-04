@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4281) REVUE GÉNÉRALE : 12 h (graine 7) samouraï 66, berserker 74 (palier, comme la veille), cryomancien 66 ; perf bande 19,6 %, panneau 19,2 %,
+  mini 5,3 %, icône 0,5 % ; captures sans erreur ; texte russe propre. Rien à corriger.
 - 2026-12-05 (it. 4280) Pour Victor : préparation de la 0.1.20. Idée écartée : annonce de « plusieurs victoires d'un coup » (les combats sont un par un ; la série de
   victoires existe déjà, bestStreak). Jeu inchangé.
 - 2026-12-05 (it. 4279) Couverture du devlog 0.1.20 (make.js update-0.1.20 : Weekly challenge · Golden chests · Streaks · 2 achievements), relue en image, copiée en
