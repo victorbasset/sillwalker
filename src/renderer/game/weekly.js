@@ -32,10 +32,14 @@ export function weekKey(day) {
   return new Date(d.getTime() - back * 86400000).toISOString().slice(0, 10);
 }
 
-/** Défi de la semaine qui contient ce jour (null si la date est illisible). */
+/** Défi de la semaine qui contient ce jour (null si la date est illisible). (it. 4230) Mis en cache par jour : appelé à chaque
+ *  progression de quête (questProgress), soit à chaque victoire ; sans cache, une simulation de 12 h prenait ≈ 15 % de plus. */
+let forDay = null, forDef = null;
 export function weeklyFor(day) {
+  if (day === forDay) return forDef;
   const key = weekKey(day);
-  return key ? WEEKLY[fnv(key + "#w") % WEEKLY.length] : null;
+  forDay = day; forDef = key ? WEEKLY[fnv(key + "#w") % WEEKLY.length] : null;
+  return forDef;
 }
 
 /** État lu avec tolérance : remis à zéro si absent, illisible ou d'une autre semaine. */
@@ -66,7 +70,12 @@ export function weeklyProgress(S, day, kind, n = 1) {
 }
 
 /** Jour local « AAAA-MM-JJ » d'un instant (même format que app.js localDay ; Date.now() suit l'horloge virtuelle des scripts). */
+let dayMin = NaN, dayStr = "";
 export function localDayOf(ms) {
+  // (it. 4230) même minute : même jour (cache ; un changement de jour est vu dans la minute)
+  const m = Math.floor(ms / 60000);
+  if (m === dayMin) return dayStr;
   const d = new Date(ms);
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  dayMin = m; dayStr = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  return dayStr;
 }
