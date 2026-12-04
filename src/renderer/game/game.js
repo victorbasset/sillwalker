@@ -91,6 +91,7 @@ import { fmt, fmtFull, durText, uH, uMin, dec, unit, fmtRound } from "./format.j
 import { BESTIARY_TIERS, BESTIARY_BONUS, bestiaryTiersTotal, SHIMMER_BONUS } from "./bestiary.js";
 import { SPELL_INDEX, SPELL_MAX, classSpells, spellPrice, spellRank, spellValue, spellCd, spellScale, PARTNER_SPELL, pierceTargets, PIERCE_FALLOFF } from "./spells.js";
 import { UNLOCK_INDEX, hasUnlock, unlockAvailable, nextUnlock, recordZone } from "./unlocks.js";
+import { weeklyProgress, weeklyFor, localDayOf } from "./weekly.js";
 
 const TAP_DMG = 0.25, TAP_INTERVAL = 0.25; // coup bonus au clic sur le monstre
 
@@ -2975,6 +2976,14 @@ export class Game {
    * Série de jours consécutifs : la récompense grandit, le 7e jour donne un coffre
    * royal (épique ou légendaire), puis la série repart. Renvoie la récompense ou null.
    */
+  /** (it. 4215) Défi de la semaine accompli : un coffre doré, une ligne de Journal, un événement pour la fête à l'écran. */
+  weeklyDone() {
+    const def = weeklyFor(localDayOf(Date.now()));
+    this.log(tx("Défi de la semaine accompli ! Coffre doré."));
+    this.emit("weeklyDone", { id: def && def.id });
+    this.openChest({ golden: true });
+  }
+
   claimDaily(today) {
     const D = (this.S.daily ||= { last: null, streak: 0 });
     // (it. 1238) nouvelle bénédiction : statistiques recalculées tout de suite (changed() ne vide pas le cache : à minuit,
@@ -3124,6 +3133,8 @@ export class Game {
   }
 
   questProgress(kind, n, type) {
+    // (it. 4215) défi de la semaine : mêmes sortes de progression que les quêtes
+    if (weeklyProgress(this.S, localDayOf(Date.now()), kind, n)) this.weeklyDone();
     for (const q of this.S.quests.slots) {
       if (q.kind !== kind || questDone(q)) continue;
       if ((kind === "hunt" || kind === "prey") && q.type !== type) continue;
@@ -3607,7 +3618,7 @@ export class Game {
       autoSell: { ...old.autoSell }, autoAdvance: old.autoAdvance,
       // Commodités sans risque, gardées (sinon à recocher à chaque course) : rachat des potions.
       autoPotions: !!old.autoPotions,
-      stats: old.stats, bossDefeats: old.bossDefeats || {}, guild: old.guild, codex: old.codex, codexPerfect: old.codexPerfect || {}, powersSeen: old.powersSeen, setsDone: old.setsDone || {}, tabsOpen: old.tabsOpen || {}, journey: old.journey || [], story: old.story || { intro: true, read: {} }, nextId: old.nextId, log: old.log, skills: old.skills, speed: old.speed, settings: old.settings, daily: old.daily,
+      stats: old.stats, weekly: old.weekly /* (it. 4215) défi de la semaine : gardé à l'ascension */, bossDefeats: old.bossDefeats || {}, guild: old.guild, codex: old.codex, codexPerfect: old.codexPerfect || {}, powersSeen: old.powersSeen, setsDone: old.setsDone || {}, tabsOpen: old.tabsOpen || {}, journey: old.journey || [], story: old.story || { intro: true, read: {} }, nextId: old.nextId, log: old.log, skills: old.skills, speed: old.speed, settings: old.settings, daily: old.daily,
       // (it. 1122) choix des paliers de maîtrise : gardés (avant : perdus à chaque ascension, à refaire à chaque course)
       masteryPicks: old.masteryPicks || {},
       masteryChosen: old.masteryChosen || {},
