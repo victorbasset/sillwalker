@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4248) Défi de la semaine, sonde (scratch wkprobe : objectif forcé à 3 000) : en allemand « Wochenherausforderung » (un seul mot) passait sur DEUX
+  lignes dans la colonne de 220 px, même avec l'objectif 130 (lang-overflow ne le voyait pas : ni défilement, ni mot coupé signalé). Ligne fixée sur une seule ligne
+  (libellé raccourci par « … », compte jamais coupé) : 20 px en de pour 47 / 130 et 2.999 / 3.000 ; lang-overflow de, ru propre.
 - 2026-12-04 (it. 4247) Après les deux nouveaux défis : lang-overflow toutes langues propre, autotest 353/353. Jeu inchangé.
 - 2026-12-04 (it. 4246) Défi de la semaine : tirage par RÉSERVOIR (WEEKLY_BASE 6 ; avant, fnv % longueur : tout ajout aurait rebattu toutes les semaines,
   la règle « ajouter à la fin » ne suffisait pas) ; deux défis ajoutés : pulvériser 2 200 monstres, ramasser 180 pépites (simulate 24 h ; étoiles écartées : il

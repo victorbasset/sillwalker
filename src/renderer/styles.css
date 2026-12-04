@@ -240,6 +240,9 @@ button.close { padding: 2px 9px; font-weight: 700; }
 .bar.thin { height: 5px; margin: 2px 0 6px; } /* (it. 4218) défi de la semaine, panneau de la Guilde */
 .guild .gside .weekly { width: 220px; } /* (it. 4218) défi de la semaine : colonne de droite, la hauteur de l'onglet ne change pas */
 .guild .gside .weekly .kv { gap: 8px; }
+/* (it. 4248) une seule ligne : « Wochenherausforderung » (sans espace) passait sur deux lignes à 220 px ; le libellé se raccourcit, le compte jamais */
+.guild .gside .weekly .kv > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.guild .gside .weekly .kv > span:last-child { flex: none; white-space: nowrap; }
 .guild .gside .weekly .wname { display: block; margin-top: -4px; font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 /* (it. 1802, demande de Victor) l'expérience en violet partout, comme la jauge de la bande et la barre du mode mini */
 .bar > i#xpbar { background: #b48cff; }
