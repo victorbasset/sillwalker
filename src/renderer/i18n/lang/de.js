@@ -2837,5 +2837,6 @@ export default {
   3962: "Drei seltene Ereignisse gleichzeitig: ein „Dreifaches Wunder!“, groß gefeiert.",
   3963: "Heroldszug",
   3964: "Jedes fünfte Monster ist ein Herold!",
-  3965: "Die Herolde kommen im Zug! So viele Überraschungen!"
+  3965: "Die Herolde kommen im Zug! So viele Überraschungen!",
+  3966: "Neues seltenes Ereignis, der „Heroldszug“: 30 s lang ist jedes fünfte Monster ein Herold, und die Ereignisse folgen aufeinander."
 };

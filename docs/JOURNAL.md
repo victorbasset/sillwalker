@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4080) « Quoi de neuf » édition 304 (Cortège des hérauts) ; liste de version 0.1.19 : 9 nouveautés. Répétition refaite dans un worktree : branché
+  (9 reprises), npm test 501, lang-overflow all (éditions et fenêtre de version comprises) « aucun défilement ni mot coupé ».
 - 2026-12-04 (it. 4079) 25e événement rare, le « Cortège des hérauts » (events.js heralds, HERALD_PARADE 0,2, à la FIN de la liste) : un monstre ordinaire sur cinq
   devient un Héraut (game.js makeMonster, AVANT monsterBase : placé après, seule la file changeait, 8 Hérauts sur 2 000 au test) ; son « heralds », réplique ;
   10 langues ; page du magasin 24 → 25 (pl « 25 rzadkich wydarzeń », ru « 25 редких событий »), checklist ; test. fuzz 0 bloquée, autotest 353/353.

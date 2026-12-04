@@ -2837,5 +2837,6 @@ export default {
   3962: "Três eventos raros ao mesmo tempo: é um “Prodígio triplo!”, comemorado em grande estilo.",
   3963: "Cortejo dos arautos",
   3964: "Um monstro em cada cinco é um Arauto!",
-  3965: "Os arautos chegam em cortejo! Quantas surpresas!"
+  3965: "Os arautos chegam em cortejo! Quantas surpresas!",
+  3966: "Novo evento raro, o “Cortejo dos arautos”: por 30 s, um monstro em cada cinco é um Arauto, e os eventos se encadeiam."
 };

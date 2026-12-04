@@ -2837,5 +2837,6 @@ export default {
   3962: "Three rare events at once: it's a “Triple wonder!”, celebrated in style.",
   3963: "Herald Parade",
   3964: "One monster in five is a Herald!",
-  3965: "The heralds arrive in a parade! So many surprises!"
+  3965: "The heralds arrive in a parade! So many surprises!",
+  3966: "New rare event, the “Herald Parade”: for 30 s, one monster in five is a Herald, and events chain together."
 };

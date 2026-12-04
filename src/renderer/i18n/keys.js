@@ -3967,5 +3967,6 @@ export const KEYS = [
   "Trois événements rares en même temps : c’est un « Triple prodige ! », fêté en grand.",
   "Cortège des hérauts",
   "Un monstre sur cinq est un Héraut !",
-  "Les hérauts arrivent en cortège ! Que de surprises !"
+  "Les hérauts arrivent en cortège ! Que de surprises !",
+  "Nouvel événement rare, le « Cortège des hérauts » : pendant 30 s, un monstre sur cinq est un Héraut, et les événements s’enchaînent."
 ];

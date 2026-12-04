@@ -2837,5 +2837,6 @@ export default {
   3962: "Trzy rzadkie wydarzenia naraz: to „Potrójny cud!”, świętowany z rozmachem.",
   3963: "Orszak heroldów",
   3964: "Co piąty potwór jest Heroldem!",
-  3965: "Heroldowie nadchodzą orszakiem! Ile niespodzianek!"
+  3965: "Heroldowie nadchodzą orszakiem! Ile niespodzianek!",
+  3966: "Nowe rzadkie wydarzenie, „Orszak heroldów”: przez 30 s co piąty potwór jest Heroldem, a wydarzenia łączą się w łańcuch."
 };

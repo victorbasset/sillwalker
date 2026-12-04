@@ -27,3 +27,4 @@ et relire titre et tags le jour même (it. 3649). Répétition le matin dans un 
 - 302·0 panoplie Fanfare des merveilles (12e) ; 302·1 bannière du Héraut ; 302·2 « +1 » quand deux événements tournent. Hors édition : nombres en vol qui
   redescendent quand la pastille s'élargit (it. 4060).
 - 303·0 quête « Vivre N Double prodiges » (31e sorte) ; 303·1 Triple prodige. Hors édition : astuce de l'événement garanti, étiquette du champion Héraut.
+- 304·0 événement rare Cortège des hérauts (25e) ; hors édition : Bestiaire > Événements rares en rangée latérale sur écran de portable.
