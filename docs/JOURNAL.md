@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4210) Idée 3 de la 0.1.20 (record personnel en direct) écartée : déjà faite (hitRecord, it. 3409 ; overkillRecord, it. 3657). Les records
+  gardés (maxHit, bestOverkill, bestSurge, biggestBoss, bestStreak, bestSpell) nourriront la vitrine des trophées. Jeu inchangé.
 - 2026-12-04 (it. 4209) Idées pour la 0.1.20 notées (défi de la semaine, vitrine des trophées, record personnel en direct), pour varier après une 0.1.19
   centrée sur les événements, les familiers et les maximums. Jeu inchangé.
 - 2026-12-04 (it. 4208) mem-watch du mode mini 10 min : réel 514-533 Mo, sans croissance (repère it. 2293 : 505-518). Jeu inchangé.
@@ -12246,7 +12248,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
   les Quêtes, gros coffre le dimanche ; calendrier déterministe comme daymods.js (tirage par numéro de semaine, rien à sauvegarder sauf la progression).
   Vérifier quest-pace (durées) et que l'absence le fait avancer. 2) VITRINE DES TROPHÉES (collection qui se remplit) : dans Statistiques, une étagère des
   plus beaux exploits datés (premier légendaire, plus grosse série de critiques, plus long combat de boss, plus gros coup) ; une case vide grisée dit
-  ce qui manque. Données déjà là en partie (S.journey, S.stats). 3) RECORD PERSONNEL BATTU EN DIRECT (chiffre qui grimpe) : « Nouveau record : plus gros
+  ce qui manque. Données déjà là en partie (S.journey, S.stats). 3) ÉCARTÉ (it. 4210 : existe déjà, game.js noteHit « hitRecord » it. 3409 et « overkillRecord » it. 3657 ; records gardés aussi : bestSurge,
+  biggestBoss, bestStreak, bestSpell, utiles pour la vitrine du 2)) RECORD PERSONNEL BATTU EN DIRECT (chiffre qui grimpe) : « Nouveau record : plus gros
   coup ! » quand un coup dépasse le précédent (bannière discrète, une fois par minute au plus). Ne pas en faire un 2e succès « à portée ».
 - FAIT (it. 4060 : reclampFloats aussi quand la pastille de gauche s'élargit ; 6 mesures sur 6 à 0) P3 (it. 4039 : remesuré après la marge du nom du boss, 5 mesures : 4 à 0, 1 avec un petit nombre « 4,22 Md » à y 22, soit 3-4 px sur la rangée ; une sonde
   qui attrape chaque nombre sous une pastille n'en voit aucun en 3 essais ; rétrogradé) P2 (it. 4038) Bande à 1280 px, partie d'une semaine, pendant une Frénésie (attaques ×2) face au boss : 1 mesure sur 3 de scripts/stage/hud-probe-events.js
