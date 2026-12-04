@@ -2832,5 +2832,7 @@ export default {
   3957: "Nunca mais de {0} min sem evento raro: a contagem aparece ao passar o mouse sobre “Eventos raros” nas Estatísticas.",
   3958: "Campeão arauto",
   3959: "Viver {n} Prodígio duplo|Viver {n} Prodígios duplos",
-  3960: "Prodígio triplo!"
+  3960: "Prodígio triplo!",
+  3961: "Nova missão: viver um Prodígio duplo (aparece assim que você tiver vivido um), com dois baús de recompensa.",
+  3962: "Três eventos raros ao mesmo tempo: é um “Prodígio triplo!”, comemorado em grande estilo."
 };

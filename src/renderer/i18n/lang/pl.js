@@ -2832,5 +2832,7 @@ export default {
   3957: "Nigdy dłużej niż {0} min bez rzadkiego wydarzenia: odliczanie widać po najechaniu na „Rzadkie zdarzenia” w Statystykach.",
   3958: "Czempion herold",
   3959: "Przeżyj {n} podwójny cud|Przeżyj {n} podwójne cuda|Przeżyj {n} podwójnych cudów",
-  3960: "Potrójny cud!"
+  3960: "Potrójny cud!",
+  3961: "Nowe zadanie: przeżyj podwójny cud (pojawia się, gdy przeżyjesz pierwszy), w nagrodę dwie skrzynie.",
+  3962: "Trzy rzadkie wydarzenia naraz: to „Potrójny cud!”, świętowany z rozmachem."
 };

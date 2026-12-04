@@ -3962,5 +3962,7 @@ export const KEYS = [
   "Jamais plus de {0} min sans événement rare : l’échéance s’affiche au survol de « Événements rares » dans les Statistiques.",
   "Champion héraut",
   "Vivre {n} Double prodige|Vivre {n} Double prodiges",
-  "Triple prodige !"
+  "Triple prodige !",
+  "Nouvelle quête : vivre un Double prodige (proposée dès que tu en as vécu un), deux coffres à la clé.",
+  "Trois événements rares en même temps : c’est un « Triple prodige ! », fêté en grand."
 ];

@@ -2832,5 +2832,7 @@ export default {
   3957: "Never more than {0} min without a rare event: the countdown shows when hovering “Rare events” in Statistics.",
   3958: "Herald champion",
   3959: "Live through {n} Double wonder|Live through {n} Double wonders",
-  3960: "Triple wonder!"
+  3960: "Triple wonder!",
+  3961: "New quest: live through a Double wonder (offered once you've had one), with two chests as the reward.",
+  3962: "Three rare events at once: it's a “Triple wonder!”, celebrated in style."
 };

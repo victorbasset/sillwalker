@@ -2832,5 +2832,7 @@ export default {
   3957: "Nunca más de {0} min sin evento raro: la cuenta atrás aparece al pasar el ratón por «Eventos raros» en Estadísticas.",
   3958: "Campeón heraldo",
   3959: "Vivir {n} Doble prodigio|Vivir {n} Dobles prodigios",
-  3960: "¡Triple prodigio!"
+  3960: "¡Triple prodigio!",
+  3961: "Nueva misión: vivir un Doble prodigio (aparece en cuanto hayas vivido uno), con dos cofres de recompensa.",
+  3962: "Tres eventos raros a la vez: es un «¡Triple prodigio!», celebrado a lo grande."
 };

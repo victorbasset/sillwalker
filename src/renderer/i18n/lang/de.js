@@ -2832,5 +2832,7 @@ export default {
   3957: "Nie mehr als {0} Min. ohne seltenes Ereignis: Die Restzeit erscheint beim Überfahren von „Seltene Ereignisse“ in den Statistiken.",
   3958: "Herold-Champion",
   3959: "{n} doppeltes Wunder erleben|{n} doppelte Wunder erleben",
-  3960: "Dreifaches Wunder!"
+  3960: "Dreifaches Wunder!",
+  3961: "Neue Quest: ein doppeltes Wunder erleben (sobald du eines erlebt hast), mit zwei Truhen als Belohnung.",
+  3962: "Drei seltene Ereignisse gleichzeitig: ein „Dreifaches Wunder!“, groß gefeiert."
 };

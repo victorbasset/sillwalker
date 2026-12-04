@@ -6,6 +6,7 @@
   "Nouvelle élite, le « Héraut » : aucun danger de plus, et vaincu, il déclenche un événement rare.",
   "Nouvelle panoplie, la « Fanfare des merveilles » : des événements rares bien plus fréquents, de l’or puis de l’expérience.",
   "Nouveau succès, « Prodige sur prodige » : vivre 10 Double prodiges ; leur nombre s’affiche au survol des événements rares dans les Statistiques.",
+  "Nouvelle quête : vivre un Double prodige (proposée dès que tu en as vécu un), deux coffres à la clé.",
   "Le Héraut annonce l’événement qu’il porte dès son arrivée (réplique du héros, moment du mode mini)."
  ],
  "en": [
@@ -15,6 +16,7 @@
   "New elite, the “Herald”: no extra danger, and when defeated it triggers a rare event.",
   "New set, the “Fanfare of Wonders”: much more frequent rare events, gold, then experience.",
   "New achievement, “Wonder upon Wonder”: live through 10 Double wonders; their count shows when hovering rare events in Statistics.",
+  "New quest: live through a Double wonder (offered once you've had one), with two chests as the reward.",
   "The Herald announces the event it carries as soon as it arrives (hero's line, mini mode moment)."
  ],
  "es": [
@@ -24,6 +26,7 @@
   "Nueva élite, el «Heraldo»: sin peligro extra y, al ser derrotado, desencadena un evento raro.",
   "Nuevo conjunto, la «Fanfarria de las maravillas»: eventos raros mucho más frecuentes, oro y luego experiencia.",
   "Nuevo logro, «Prodigio tras prodigio»: vive 10 dobles prodigios; su número aparece al pasar el ratón por los eventos raros en Estadísticas.",
+  "Nueva misión: vivir un Doble prodigio (aparece en cuanto hayas vivido uno), con dos cofres de recompensa.",
   "El Heraldo anuncia el evento que lleva en cuanto llega (frase del héroe, momento del modo mini)."
  ],
  "pt": [
@@ -33,6 +36,7 @@
   "Nova elite, o “Arauto”: nenhum perigo a mais e, quando derrotado, desencadeia um evento raro.",
   "Novo conjunto, a “Fanfarra das maravilhas”: eventos raros bem mais frequentes, ouro e depois experiência.",
   "Nova conquista, “Prodígio sobre prodígio”: viva 10 prodígios duplos; o número deles aparece ao passar o mouse sobre os eventos raros nas Estatísticas.",
+  "Nova missão: viver um Prodígio duplo (aparece assim que você tiver vivido um), com dois baús de recompensa.",
   "O Arauto anuncia o evento que carrega assim que chega (fala do herói, momento do modo mini)."
  ],
  "de": [
@@ -42,6 +46,7 @@
   "Neue Elite, der „Herold“: keine zusätzliche Gefahr, und besiegt löst er ein seltenes Ereignis aus.",
   "Neues Set, die „Fanfare der Wunder“: viel häufigere seltene Ereignisse, Gold und dann Erfahrung.",
   "Neuer Erfolg, „Wunder über Wunder“: Erlebe 10 doppelte Wunder; ihre Zahl erscheint beim Überfahren der seltenen Ereignisse in den Statistiken.",
+  "Neue Quest: ein doppeltes Wunder erleben (sobald du eines erlebt hast), mit zwei Truhen als Belohnung.",
   "Der Herold verkündet bei seiner Ankunft das Ereignis, das er bringt (Satz des Helden, Moment im Mini-Modus)."
  ],
  "pl": [
@@ -51,6 +56,7 @@
   "Nowa elita, „Herold”: bez dodatkowego zagrożenia, a pokonany wywołuje rzadkie wydarzenie.",
   "Nowy komplet, „Fanfara cudów”: znacznie częstsze rzadkie wydarzenia, złoto, a potem doświadczenie.",
   "Nowe osiągnięcie, „Cud za cudem”: przeżyj 10 podwójnych cudów; ich liczba pojawia się po najechaniu na rzadkie wydarzenia w Statystykach.",
+  "Nowe zadanie: przeżyj podwójny cud (pojawia się, gdy przeżyjesz pierwszy), w nagrodę dwie skrzynie.",
   "Herold zapowiada niesione wydarzenie zaraz po przybyciu (kwestia bohatera, moment w trybie mini)."
  ],
  "ru": [
@@ -60,6 +66,7 @@
   "Новая элита, «Глашатай»: без дополнительной опасности, а побеждённый вызывает редкое событие.",
   "Новый комплект, «Фанфары чудес»: редкие события гораздо чаще, золото, а затем опыт.",
   "Новое достижение, «Чудо за чудом»: переживите 10 двойных чудес; их число видно при наведении на редкие события в Статистике.",
+  "Новое задание: пережить двойное чудо (появляется после первого), в награду два сундука.",
   "Глашатай объявляет своё событие сразу по прибытии (реплика героя, момент мини-режима)."
  ],
  "zh": [
@@ -69,6 +76,7 @@
   "新精英“传令者”：没有额外危险，被击败时会触发一个稀有事件。",
   "新套装“奇观号角”：稀有事件大幅增多，先加金币，再加经验。",
   "新成就“奇观连奇观”：经历 10 次双重奇观；在统计中悬停稀有事件即可看到次数。",
+  "新任务：经历一次双重奇观（经历过一次后出现），奖励两个宝箱。",
   "传令者一出现就会宣告它带来的事件（英雄台词、迷你模式提示）。"
  ],
  "ja": [
@@ -78,6 +86,7 @@
   "新エリート「先触れ」：追加の危険はなく、倒すとレアイベントが発生する。",
   "新セット「驚異のファンファーレ」：レアイベントが大幅に増え、ゴールド、さらに経験値も。",
   "新実績「奇跡に次ぐ奇跡」：ダブルの奇跡を10回体験しよう。回数は統計のレアイベントにカーソルを合わせると表示される。",
+  "新クエスト：ダブルの奇跡を体験する（一度体験すると出現）、報酬は宝箱2つ。",
   "先触れは登場するとすぐに運んでくるイベントを告げる（ヒーローのセリフ、ミニモードの演出）。"
  ],
  "ko": [
@@ -87,6 +96,7 @@
   "새 정예 '전령': 추가 위험은 없고, 쓰러뜨리면 희귀 이벤트가 발동한다.",
   "새 세트 '경이의 팡파르': 희귀 이벤트가 훨씬 자주, 골드에 이어 경험치까지.",
   "새 업적 '기적 위의 기적': 이중 기적을 10번 경험하자. 횟수는 통계에서 희귀 이벤트에 마우스를 올리면 보인다.",
+  "새 퀘스트: 이중 기적 경험하기 (한 번 경험하면 등장), 보상은 상자 두 개.",
   "전령은 등장하자마자 가져온 이벤트를 알린다 (영웅의 대사, 미니 모드 알림)."
  ]
 }
