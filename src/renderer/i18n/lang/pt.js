@@ -2904,5 +2904,6 @@ export default {
   4029: "Sequência de desafios: {0} semanas! Um baú dourado extra.",
   4030: "Sequência: {n} semana seguida|Sequência: {n} semanas seguidas",
   4031: "Sequência de desafios: concluir o desafio semanal várias semanas seguidas dá um baú dourado extra por semana de sequência (até três).",
-  4032: "Chave do tesoureiro"
+  4032: "Chave do tesoureiro",
+  4033: "Novo poder lendário, a Chave do tesoureiro: baús do tesouro 30 % mais frequentes (o baú dourado garantido chega antes) e +10 % de ouro."
 };

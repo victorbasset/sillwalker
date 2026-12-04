@@ -4034,5 +4034,6 @@ export const KEYS = [
   "Série de défis : {0} semaines ! Coffre doré en plus.",
   "Série : {n} semaine d’affilée|Série : {n} semaines d’affilée",
   "Série de défis : un défi de la semaine accompli plusieurs semaines d’affilée donne un coffre doré de plus par semaine de série (trois au plus).",
-  "Clé du trésorier"
+  "Clé du trésorier",
+  "Nouveau pouvoir légendaire, la Clé du trésorier : coffres au trésor 30 % plus fréquents (le coffre doré garanti arrive plus vite) et +10 % d’or."
 ];

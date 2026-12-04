@@ -2904,5 +2904,6 @@ export default {
   4029: "Challenge streak: {0} weeks! An extra golden chest.",
   4030: "Streak: {n} week in a row|Streak: {n} weeks in a row",
   4031: "Challenge streak: completing the weekly challenge several weeks in a row gives an extra golden chest per week of streak (up to three).",
-  4032: "Treasurer's Key"
+  4032: "Treasurer's Key",
+  4033: "New legendary power, the Treasurer's Key: treasure chests 30% more frequent (the guaranteed golden chest comes sooner) and +10% gold."
 };

@@ -2904,5 +2904,6 @@ export default {
   4029: "Racha de desafíos: ¡{0} semanas! Un cofre dorado extra.",
   4030: "Racha: {n} semana seguida|Racha: {n} semanas seguidas",
   4031: "Racha de desafíos: completar el desafío semanal varias semanas seguidas da un cofre dorado extra por semana de racha (hasta tres).",
-  4032: "Llave del tesorero"
+  4032: "Llave del tesorero",
+  4033: "Nuevo poder legendario, la Llave del tesorero: cofres del tesoro un 30 % más frecuentes (el cofre dorado garantizado llega antes) y +10 % de oro."
 };

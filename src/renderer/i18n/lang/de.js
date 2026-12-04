@@ -2904,5 +2904,6 @@ export default {
   4029: "Herausforderungs-Serie: {0} Wochen! Eine goldene Truhe extra.",
   4030: "Serie: {n} Woche am Stück|Serie: {n} Wochen am Stück",
   4031: "Herausforderungs-Serie: Wer die Wochenherausforderung mehrere Wochen am Stück schafft, erhält pro Serienwoche eine goldene Truhe extra (bis zu drei).",
-  4032: "Schlüssel des Schatzmeisters"
+  4032: "Schlüssel des Schatzmeisters",
+  4033: "Neue legendäre Kraft, der Schlüssel des Schatzmeisters: Schatztruhen 30 % häufiger (die garantierte goldene Truhe kommt früher) und +10 % Gold."
 };
