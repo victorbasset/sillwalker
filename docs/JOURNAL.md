@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4187) Texte allemand de la fin de partie : aucun mot français resté (seulement Zone, des, du, qui sont allemands). Jeu inchangé.
 - 2026-12-04 (it. 4186) README, Carnet de route : premières du jour (champion, coffre doré, Double prodige, familier au maximum). Jeu inchangé.
 - 2026-12-04 (it. 4185) Nombre de succès dans les textes publics : la page du magasin n'en cite aucun ; steam/achievements.md dit 96 ; Pour Victor garde les nombres datés
   de chaque itération (voulu). Rien à corriger. Jeu inchangé.
