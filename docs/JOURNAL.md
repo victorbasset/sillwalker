@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4171) REVUE GÉNÉRALE : 12 h (graine 7) artificier 65, assassin 66, mage 65 ; perf bande 18,8 %, panneau 18,6 %, mini 5,2 %, icône 0,6 % ;
+  captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4170) Répétition complète de la sortie 0.1.19 sur l'état de 14 h (worktree, 10 nouveautés reprises) : npm test 506, autotest 353/353, lang-overflow all
   propre. Prête pour ce soir. Jeu inchangé.
 - 2026-12-04 (it. 4169) Familiers au maximum dans les Statistiques : écarté (panneau au plus juste à l'état maximal ; la bulle de la ligne des expéditions porte déjà le
