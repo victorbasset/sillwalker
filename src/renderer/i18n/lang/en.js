@@ -2900,5 +2900,6 @@ export default {
   4025: "New challenge in {0}",
   4026: "New weekly challenge: {0}",
   4027: "Weekly challenge: two more kinds (smash monsters, pick up gold nuggets), and each new challenge is announced on Monday.",
-  4028: "Challenge complete: a countdown to the next one; its progress also shows in the mini mode tooltip and the away summary."
+  4028: "Challenge complete: a countdown to the next one; its progress also shows in the mini mode tooltip and the away summary.",
+  4029: "Challenge streak: {0} weeks! An extra golden chest."
 };

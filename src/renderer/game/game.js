@@ -2986,9 +2986,17 @@ export class Game {
     if (!(+this.S.stats.weeklies > 0) && !(this.S.journey || []).some((e) => e && e.k === "weekly")) this.milestone("weekly");
     this.S.stats.weeklies = (+this.S.stats.weeklies || 0) + 1; // (it. 4232) pour les succès Défi relevé / Un mois de défis
     this.log(tx("Défi de la semaine accompli ! Coffre doré."));
+    // (it. 4263) série de semaines d'affilée : un coffre doré de plus par semaine de série (jusqu'à 3)
+    const key = weekKey(localDayOf(Date.now())), prev = weekKey(localDayOf(Date.now() - 7 * 86400000));
+    const st = this.S.stats;
+    st.weeklyStreak = st.weeklyLast === prev ? Math.min(99, (Math.floor(+st.weeklyStreak) || 0) + 1) : st.weeklyLast === key ? Math.max(1, Math.floor(+st.weeklyStreak) || 1) : 1;
+    st.weeklyLast = key;
+    const extra = Math.min(3, st.weeklyStreak - 1);
+    if (extra > 0) this.log(tx("Série de défis : {0} semaines ! Coffre doré en plus.", { 0: st.weeklyStreak }));
     // (it. 4229) accompli pendant l'absence : coffre et Journal, sans la fête (pas de rafale de bannières au retour, comme petMax)
     if (!this._offline) this.emit("weeklyDone", { id: def && def.id });
     this.openChest({ golden: true });
+    for (let i = 0; i < extra; i++) this.openChest({ golden: true }); // (it. 4263)
   }
 
   claimDaily(today) {

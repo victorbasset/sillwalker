@@ -6573,6 +6573,12 @@ test("défi de la semaine (it. 4215) : questProgress le fait avancer, coffre dor
   // (it. 4232) succès Défi relevé et Un mois de défis
   assert.equal(+g.S.stats.weeklies, 1); assert.ok(reachedAchievements(g.S).includes("WEEKLY_1")); assert.ok(!reachedAchievements(g.S).includes("WEEKLY_4"));
   assert.deepEqual(ACH_PROGRESS.WEEKLY_4(g.S), [1, 4]); g.S.stats.weeklies = 4; assert.ok(reachedAchievements(g.S).includes("WEEKLY_4"));
+  // (it. 4263) série : la semaine d'avant accomplie → 2 semaines, deux coffres dorés de plus que le premier ? un seul en plus
+  { const g3 = new Game(freshState()), d3 = localDayOf(Date.now());
+    g3.S.stats.weeklyLast = weekKey(localDayOf(Date.now() - 7 * 86400000)); g3.S.stats.weeklyStreak = 1;
+    const c3 = +g3.S.stats.chests || 0; g3.weeklyDone();
+    assert.equal(g3.S.stats.weeklyStreak, 2); assert.equal(g3.S.stats.weeklyLast, weekKey(d3)); assert.equal((+g3.S.stats.chests || 0) - c3, 2, "coffre + 1 de série");
+    const g4 = new Game(freshState()); g4.S.stats.weeklyLast = "2020-01-06"; g4.S.stats.weeklyStreak = 7; g4.weeklyDone(); assert.equal(g4.S.stats.weeklyStreak, 1, "série rompue"); }
   // (it. 4229) accompli pendant l'absence : le coffre, pas la fête
   const g2 = new Game(freshState()), done2 = []; g2.on("weeklyDone", (e) => done2.push(e));
   const c2 = +g2.S.stats.chests || 0; g2._offline = true; g2.questProgress(def.kind, def.goal); g2._offline = false;

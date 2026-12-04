@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4263) Série de défis de la semaine : accomplis des semaines d'affilée (stats.weeklyLast / weeklyStreak, gardés à l'ascension), un coffre doré de plus
+  par semaine de série (3 au plus) et « Série de défis : N semaines ! » ; série rompue → 1 ; 10 langues, LOG_KEYS ; test ; npm test 511, save-fuzz ok.
 - 2026-12-04 (it. 4262) save-fuzz avec le défi de la semaine : fin de partie ok (1 246 corruptions), 6 h ok (1 232). Jeu inchangé.
 - 2026-12-04 (it. 4261) REVUE GÉNÉRALE : 12 h (graine 7) ranger 65, druide 65, barde 65 ; perf bande 19,8 %, panneau 19,1 %, mini 5,4 %, icône 0,6 % ;
   captures sans erreur ; texte russe propre. Rien à corriger.

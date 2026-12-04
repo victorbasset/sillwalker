@@ -30,7 +30,7 @@ const LOG_KEYS = [
     // (it. 3942) succès à portée (90 %)
     "Succès à portée : {0} ({1} / {2})"], []],
   ["lg-epic", [], [3]],
-  ["lg-good", ["Quête accomplie ! Récompense à réclamer.", "Défi de la semaine accompli ! Coffre doré.", "Nouveau défi de la semaine : {0}", "Défi de la semaine : à mi-chemin !", "revient de {0} : +{1} or{2}{3} !", "L’œuf éclot : {0} !", "L’œuf éclot : encore un {0} ! Ton {1} gagne de l’expérience.", "Un œuf !",
+  ["lg-good", ["Quête accomplie ! Récompense à réclamer.", "Défi de la semaine accompli ! Coffre doré.", "Série de défis : {0} semaines ! Coffre doré en plus.", "Nouveau défi de la semaine : {0}", "Défi de la semaine : à mi-chemin !", "revient de {0} : +{1} or{2}{3} !", "L’œuf éclot : {0} !", "L’œuf éclot : encore un {0} ! Ton {1} gagne de l’expérience.", "Un œuf !",
     // (it. 1845) récompense de connexion du jour (une fois par jour)
     "Récompense du jour {0}/7 : +{1} or{2}{3}."], []],
 ];

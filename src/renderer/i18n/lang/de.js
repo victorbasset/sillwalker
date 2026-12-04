@@ -2900,5 +2900,6 @@ export default {
   4025: "Neue Herausforderung in {0}",
   4026: "Neue Wochenherausforderung: {0}",
   4027: "Wochenherausforderung: zwei Arten mehr (Monster zermalmen, Goldnuggets aufheben), und jede neue Herausforderung wird am Montag angekündigt.",
-  4028: "Herausforderung geschafft: Countdown bis zur nächsten; der Fortschritt steht auch im Tooltip des Mini-Modus und in der Abwesenheitsübersicht."
+  4028: "Herausforderung geschafft: Countdown bis zur nächsten; der Fortschritt steht auch im Tooltip des Mini-Modus und in der Abwesenheitsübersicht.",
+  4029: "Herausforderungs-Serie: {0} Wochen! Eine goldene Truhe extra."
 };
