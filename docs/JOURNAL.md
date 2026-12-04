@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4186) README, Carnet de route : premières du jour (champion, coffre doré, Double prodige, familier au maximum). Jeu inchangé.
 - 2026-12-04 (it. 4185) Nombre de succès dans les textes publics : la page du magasin n'en cite aucun ; steam/achievements.md dit 96 ; Pour Victor garde les nombres datés
   de chaque itération (voulu). Rien à corriger. Jeu inchangé.
 - 2026-12-04 (it. 4184) mem-watch bande 10 min avec les ajouts du jour : réel 592-596 Mo de 420 à 570 s (nuit : 583-591), plat à 1 % près (bruit du ramasse-miettes). Jeu inchangé.

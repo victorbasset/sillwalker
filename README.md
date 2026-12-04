@@ -179,7 +179,8 @@ Trois affichages (bouton sur la bande / l'encart, panneau, ou menu de l'icône d
   ordinaires sont réduits (35 % au départ, plein régime en zone 15 ; `earlyPace`, rules.js) : moins d'objets et de
   déblocages d'un coup. Aucun effet après une ascension ; la progression sur 12 h est inchangée.
 - **Carnet de route** (Statistiques) : les grandes étapes datées de la partie (niveaux ronds, records tous les 5
-  zones puis tous les 10 après la zone 50, premier légendaire, héros libérés, ascensions, 1 000 / 10 000 / 100 000… victoires, it. 4097), gardées à l'ascension ;
+  zones puis tous les 10 après la zone 50, premier légendaire, premier champion, premier coffre doré, premier Double prodige, premier familier au niveau maximum, héros libérés, ascensions,
+  1 000 / 10 000 / 100 000… victoires, it. 4097-4179), gardées à l'ascension ;
   en bas, la prochaine étape de zone et le prochain palier de victoires (it. 4098).
 - **Onglets progressifs** : un nouveau joueur ne voit que l'Aventure et les Réglages ; les autres onglets s'ouvrent
   selon le record de zone, espacés pour laisser le temps de s'habituer (Talents zone 2, Quêtes 5, Boutique 8, Classe 10,
