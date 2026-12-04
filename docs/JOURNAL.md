@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4173) Texte non traduit en japonais, partie d'une semaine : seulement HP, pt, Lv (usage japonais), suffixes des grands nombres, noms propres, DEV, touches.
+  Propre. Jeu inchangé.
 - 2026-12-04 (it. 4172) --crawl en coréen sur la partie d'une semaine : « CRAWL-FINI 939 clics en 34 s », aucune erreur ni avertissement. Jeu inchangé.
 - 2026-12-04 (it. 4171) REVUE GÉNÉRALE : 12 h (graine 7) artificier 65, assassin 66, mage 65 ; perf bande 18,8 %, panneau 18,6 %, mini 5,2 %, icône 0,6 % ;
   captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
