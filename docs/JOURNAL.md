@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4120) stall-check après les changements de applyOffline (it. 4114-4117) : 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-04 (it. 4119) « Quoi de neuf », édition 307 : succès Dresseur accompli, familiers au maximum dans le résumé d'absence et paliers de victoires notés hors ligne
   (10 langues, noms cités tels que traduits). La 0.1.19 partira avec l'édition 307 (la 0.1.20 prendra after: 307). Autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4118) 94e succès, « Dresseur accompli » : 10 familiers au niveau maximum (progression [n, 10] : annoncé à portée), 10 langues, icône (chenil),
