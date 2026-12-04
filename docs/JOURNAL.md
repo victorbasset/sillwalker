@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4102) fuzz FUZZ_DAYMOD=all (30 graines) après le Cortège des hérauts (makeMonster) : 600 parties, 0 bloquées. Revu : victoires rondes déjà en mode mini
+  (it. 3464) et annoncées dans les Chiffres (it. 3467) ; reliques déjà dans le carnet par les chroniques ; titre du devlog 0.1.19 relu. Jeu inchangé.
 - 2026-12-04 (it. 4101) REVUE GÉNÉRALE : 12 h (graine 7) mage 65, prêtresse 64, gladiateur 68 (une graine, dans la moyenne) ; perf bande 20,2 %, panneau 19,1 %, mini 5,3 %,
   icône 0,5 % ; captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4100) lang-overflow all après les it. 4097-4099 (Carnet de route : palier de victoires sur la ligne de la prochaine étape) : aucun défilement ni mot coupé. Jeu inchangé.
