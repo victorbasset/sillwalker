@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4256) first-minutes après la soirée (défi de la semaine dans questProgress) : 1er objet 53-79 s, 1er boss 68-86 s, coffre doré 304-344 s,
+  zone 10-11 et niveau 17-18 à 15 min (3 graines) : début de partie normal. Jeu inchangé.
 - 2026-12-04 (it. 4255) CLAUDE.md : règle des objectifs du défi pour les sortes qui n'avancent qu'en jeu. Jeu inchangé.
 - 2026-12-04 (it. 4254) Défis pulvériser (2 200 → 1 500) et pépites (180 → 120) : comme les événements, ils ne comptent qu'en jeu (pépites : clic ou Tamis ;
   pulvérisations : l'absence compte les victoires en bloc, sans questProgress("smash")).
