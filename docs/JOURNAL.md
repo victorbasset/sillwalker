@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4198) Sonde des ⓘ cachés (info-probe, 1280 px) sur la partie d'une semaine et dev-data, avec le compteur ★ des Familiers : IPROBE 0 et 0. Jeu inchangé.
 - 2026-12-04 (it. 4197) Sonde des textes rognés (clip-probe, 1280 px, tous les onglets) sur la partie d'une semaine en allemand et en russe : CPROBE 0 et 0. Jeu inchangé.
 - 2026-12-04 (it. 4196) Sonde de la rangée d'informations avec événements forcés (hud-probe-events, 1280 px) : HPROBE 0 / 312 (semaine), 0 / 112 (dev-data). Jeu inchangé.
 - 2026-12-04 (it. 4195) --crawl sur la partie d'une semaine en allemand et en japonais : 932 et 954 clics, aucune erreur. Jeu inchangé.
