@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4163) Répliques du jour (it. 4158-4160) : bulle sur une ligne (.speech nowrap, 12 px), la plus longue (allemand, ≈ 44 caractères, ≈ 270 px) dans la
+  longueur des répliques existantes ; capture forcée sans effet (délai de 45 s entre répliques ordinaires). Rien à corriger. Jeu inchangé.
 - 2026-12-04 (it. 4162) « Quoi de neuf », édition 311 : le héros salue familier, relique et sort au maximum (10 langues). La 0.1.19 partira avec l'édition 311
   (0.1.20 : after: 311). npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4161) REVUE GÉNÉRALE : 12 h (graine 7) gladiateur 74, prêtresse 62, lancier 66 (une graine ; murs 62 / 74) ; perf bande 19,6 %, panneau 19,5 %, mini 5,4 %,
