@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4153) Quête de zone (record + 2 ou 3) restée 154 min dans quest-pace : plateau après ascension, pas impossible (changeable d'un clic) ; rien à corriger.
+  first-minutes : premières récompenses 53-79 s, zone 10-11 et niveau 17-18 à 15 min, comme avant. Jeu inchangé.
 - 2026-12-04 (it. 4152) quest-pace avant la sortie (6 h, départ 6 h + ascension, graines 1-3) : 17 sortes tirées ; non finies seulement expédition et forge (le joueur
   simulé n'en fait pas, it. 3725), une chasse (lente, décision 3 de Pour Victor) et une zone (plateau après ascension). Jeu inchangé.
 - 2026-12-04 (it. 4151) REVUE GÉNÉRALE : 12 h (graine 7) chaman 74, gardien des étoiles 67, berserker 74 (une graine ; le mur 74 passé, comme au tableau de l'it. 4127) ;
