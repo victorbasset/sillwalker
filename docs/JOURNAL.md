@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4208) mem-watch du mode mini 10 min : réel 514-533 Mo, sans croissance (repère it. 2293 : 505-518). Jeu inchangé.
 - 2026-12-04 (it. 4207) Polonais, japonais et coréen, fin de partie : aucun français resté (mots latins : HP, Lv, Qa/Qi, noms propres, touches, « pt » = points
   choisi dans les traductions japonaises). Les 10 langues passées aujourd'hui. Jeu inchangé.
 - 2026-12-04 (it. 4206) fuzz avec les bénédictions du jour (FUZZ_DAYMOD=all, 60 graines) : 1 200 parties, 0 bloquées. Jeu inchangé.
