@@ -11,6 +11,16 @@ import { describeEffects } from "../../game/talents.js";
 import { fmt, esc, durText } from "../../game/format.js";
 import { shopIconURL, spellIconURL } from "../../render/shopart.js";
 import { itemIconURL } from "../../render/sprites.js";
+import { weeklyFor, weeklyState, localDayOf } from "../../game/weekly.js";
+
+/** (it. 4218) Défi de la semaine : une ligne et une barre fine dans le panneau de la Guilde (pas de hauteur en plus pour l'onglet). */
+function weeklyHTML(S) {
+  const day = localDayOf(Date.now()), def = weeklyFor(day), w = def && weeklyState(S, day);
+  if (!def || !w) return "";
+  const tip = tx("Défi de la semaine accompli ! Coffre doré.");
+  return `<div class="weekly" title="${esc(tx(def.name, { 0: fmt(def.goal) }) + " · " + tip)}"><div class="kv"><span>${w.done ? "✔ " : "🗓 "}${tx("Défi de la semaine")}</span><span>${fmt(w.n)} / ${fmt(def.goal)}</span></div>
+        <div class="bar thin"><i style="width:${Math.min(100, (100 * w.n) / def.goal)}%"></i></div></div>`;
+}
 import { lockLink } from "../locks.js";
 import { hasUnlock } from "../../game/unlocks.js";
 import { tabOpen } from "../../game/tabs.js";
@@ -77,6 +87,7 @@ export class QuestsTab {
         <div class="bar"><i style="width:${(100 * gr.into) / gr.need}%"></i></div>
         <p class="note tight">${tx("Bonus permanent (gardé à l’ascension) :")} <b class="delta-p">${bonus ? esc(describeEffects(bonus)) : tx("aucun")}</b> ${tx("· rang suivant : {0} et un coffre.", { 0: esc(describeEffects(GUILD_BONUS)) })}</p></div>
       <div class="gside">
+        ${weeklyHTML(S)}
         ${hasUnlock(S, "questDesk") ? `<label class="toggle"><input type="checkbox" data-action="q-auto"${S.quests.auto ? " checked" : ""}> ${tx("Réclamer automatiquement")}</label>
         ${g.questsReady() > 1 ? `<button data-action="q-claimall" class="primary">${tx("Tout réclamer ({0})", { 0: g.questsReady() })}</button>` : ""}` : lockLink(S, "questDesk")}
       </div>
