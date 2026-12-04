@@ -66,6 +66,7 @@ const SPEECH = {
   achievement: [tx("Encore un trophée !"), tx("Celui-là, il va dans ma collection.")], // (it. 3995) succès obtenu
   petMax: [tx("Au sommet de ton art, mon ami !"), tx("Personne n’a un compagnon pareil.")], // (it. 4158) familier au niveau maximum
   relicMax: [tx("Elle ne pourrait pas briller davantage !"), tx("Voilà une relique à son apogée.")], // (it. 4159) relique au niveau maximum
+  spellMax: [tx("Ce sort, je le connais par cœur."), tx("Plus rien à apprendre : place au spectacle !")], // (it. 4160) sort au rang maximum
   recordPrize: [tx("Un coffre pour la peine ? Je prends !"), tx("Dix zones de plus, un coffre de plus !")],
   // (it. 1277) un champion vaincu (environ un monstre sur 200) : un moment rare, il le dit
   champion: [tx("Un champion de moins !"), tx("À genoux, champion !")],
@@ -427,7 +428,7 @@ export class StripRenderer {
     g.on("spellLearned", ({ id, rank }) => {
       const sp = SPELL_INDEX[id]; if (!sp || !this.active) return;
       // (it. 4108) dernier rang : annoncé comme tel, en grand, avec des étincelles (la recharge raccourcit aussi, comme à chaque palier de 10)
-      if (rank >= SPELL_MAX) { this.juice.banner(tx("{0} : rang maximum !", { 0: tr(sp.name) }), sp.color, this.heroX + 80, true); if (this.juice.full) this.juice.sparkles(this.heroX + 16, this.ground - 30, sp.color, 16); return; }
+      if (rank >= SPELL_MAX) { this.juice.banner(tx("{0} : rang maximum !", { 0: tr(sp.name) }), sp.color, this.heroX + 80, true); if (this.juice.full) this.juice.sparkles(this.heroX + 16, this.ground - 30, sp.color, 16); setTimeout(() => this.say(SPEECH.spellMax), 1200); return; }
       // Palier (tous les 10 rangs, it. 507) : la recharge raccourcit, un bandeau le dit.
       if (rank > 1 && rank % 10 === 0) { this.juice.banner(tx("{0} : recharge −10 % !", { 0: tr(sp.name) }), sp.color, this.heroX + 80, false); return; }
       if (rank !== 1) return;

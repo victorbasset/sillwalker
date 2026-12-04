@@ -2871,5 +2871,7 @@ export default {
   3996: "Na szczycie formy, przyjacielu!",
   3997: "Nikt nie ma takiego towarzysza.",
   3998: "Jaśniej już nie zabłyśnie!",
-  3999: "Oto relikwia u szczytu mocy."
+  3999: "Oto relikwia u szczytu mocy.",
+  4000: "Znam to zaklęcie na pamięć.",
+  4001: "Nic więcej do nauki: czas na pokaz!"
 };

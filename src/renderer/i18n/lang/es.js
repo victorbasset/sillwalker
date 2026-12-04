@@ -2871,5 +2871,7 @@ export default {
   3996: "¡En la cima de tu arte, amigo!",
   3997: "Nadie tiene un compañero como tú.",
   3998: "¡No podría brillar más!",
-  3999: "Esto sí es una reliquia en su apogeo."
+  3999: "Esto sí es una reliquia en su apogeo.",
+  4000: "Este hechizo me lo sé de memoria.",
+  4001: "Nada más que aprender: ¡que empiece el espectáculo!"
 };

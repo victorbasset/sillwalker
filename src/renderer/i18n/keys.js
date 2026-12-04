@@ -4001,5 +4001,7 @@ export const KEYS = [
   "Au sommet de ton art, mon ami !",
   "Personne n’a un compagnon pareil.",
   "Elle ne pourrait pas briller davantage !",
-  "Voilà une relique à son apogée."
+  "Voilà une relique à son apogée.",
+  "Ce sort, je le connais par cœur.",
+  "Plus rien à apprendre : place au spectacle !"
 ];

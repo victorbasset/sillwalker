@@ -2871,5 +2871,7 @@ export default {
   3996: "At the top of your game, my friend!",
   3997: "Nobody has a companion like you.",
   3998: "It couldn't shine any brighter!",
-  3999: "Now that's a relic at its peak."
+  3999: "Now that's a relic at its peak.",
+  4000: "I know this spell by heart.",
+  4001: "Nothing left to learn: on with the show!"
 };

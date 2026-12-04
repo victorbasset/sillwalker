@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4160) Sort au rang 50 : le héros le salue après la bannière (« Ce sort, je le connais par cœur. » / « Plus rien à apprendre : place au spectacle ! »),
+  10 langues. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4159) Relique au niveau maximum : le héros la salue après la bannière (« Elle ne pourrait pas briller davantage ! » / « Voilà une relique à son
   apogée. »), 10 langues. npm test 506, autotest 353/353.
 - 2026-12-04 (it. 4158) Familier au niveau maximum : le héros le salue 1,2 s après la bannière (« Au sommet de ton art, mon ami ! » / « Personne n’a un compagnon

@@ -2871,5 +2871,7 @@ export default {
   3996: "Auf dem Gipfel deines Könnens, mein Freund!",
   3997: "So einen Gefährten hat sonst niemand.",
   3998: "Heller kann es nicht mehr strahlen!",
-  3999: "Ein Relikt auf seinem Höhepunkt."
+  3999: "Ein Relikt auf seinem Höhepunkt.",
+  4000: "Diesen Zauber kenne ich auswendig.",
+  4001: "Nichts mehr zu lernen: Vorhang auf!"
 };
