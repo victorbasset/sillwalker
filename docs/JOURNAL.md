@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4290) Texte du devlog 0.1.20 répété (worktree, après branchement) : 7 nouveautés × 10 langues, 70 lignes, aucun gabarit ni « undefined » ;
+  titre lu par le script : 40 caractères. Jeu inchangé.
 - 2026-12-05 (it. 4289) Devlog 0.1.20 : édition 318 dans la liste du brouillon, accroches 10 langues complétées par la Clé du trésorier. Jeu inchangé.
 - 2026-12-05 (it. 4288) Répétition de la 0.1.20 dans un worktree (7 nouveautés, dev-data copiée) : branchée, npm test 512, lang-overflow toutes langues sans défaut
   (fenêtre de version comprise). Jeu inchangé.
