@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4191) REVUE GÉNÉRALE : 12 h (graine 7) nécromancien 65, paladin 65, ranger 65 ; perf bande 19,3 %, panneau 19,1 %, mini 5,4 %, icône 0,5 % ;
+  captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4190) Anglais, partie d'une semaine : aucun mot français ; seuls accents « Português » et « Français » (noms des langues dans le sélecteur). Jeu inchangé.
 - 2026-12-04 (it. 4189) Espagnol et portugais, fin de partie : aucun mot français resté (niveau, familier, coffre, quête, succès, relique, victoire, monstre…). Jeu inchangé.
 - 2026-12-04 (it. 4188) Texte chinois de la partie d'une semaine : suffixes des grands nombres, noms propres, DEV, touches, et « Language / Langue » (titre fixe et
