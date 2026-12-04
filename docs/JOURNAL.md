@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4214) Défi de la semaine commencé sur une BRANCHE (defi-semaine, worktree /home/claude/sillwalker-defi ; master gelé pour la sortie) :
+  game/weekly.js (lundi = clé, tirage déterministe, S.weekly tolérant, progression plafonnée), vérifié à la main (semaine, remise à zéro, 6 valeurs absurdes ;
+  2 ans de tirages : 11 à 24 semaines par défi). À fusionner APRÈS l'étiquette v0.1.19 ; restent : branchement sur questProgress, récompense, interface,
+  traductions, test-logic, quest-pace pour les objectifs. Jeu de master inchangé.
 - 2026-12-04 (it. 4213) Vitrine des trophées (idée 0.1.20) : records déjà affichés en lignes dans Statistiques ; la vitrine n'apporterait que la forme et la date.
   Priorité notée au défi de la semaine. Jeu inchangé.
 - 2026-12-04 (it. 4212) Défi de la semaine (idée pour la 0.1.20) : plan noté (clé de semaine, tirage façon dayModFor, S.weekly tolérant, compteurs
