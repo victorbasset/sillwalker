@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4100) lang-overflow all après les it. 4097-4099 (Carnet de route : palier de victoires sur la ligne de la prochaine étape) : aucun défilement ni mot coupé. Jeu inchangé.
 - 2026-12-04 (it. 4099) Autotest « Carnet de route : la prochaine étape est annoncée » cassé par l'it. 4098 (il lisait le DERNIER nombre de la note, devenu le palier
   de victoires : « 57 0 ») : chaque partie de la note dans son <span>, le contrôle lit la première. Autotest 353/353 ; save-fuzz semaine sans défaut.
 - 2026-12-04 (it. 4098) Carnet de route : note « Prochain palier de victoires : 13 479 / 100 000 » (dès 100 victoires, JOURNEY_KILLS), sur la même ligne que
