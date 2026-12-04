@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4219) Branche defi-semaine : save-fuzz avec un défi dans la sauvegarde, ok (1 288 corruptions) ; max-save met le défi à un près ;
+  progression bornée à l'objectif dans weeklyState (une sauvegarde abîmée pouvait afficher « 2 499 / 120 »), testé. master inchangé.
 - 2026-12-04 (it. 4218) Branche defi-semaine : affichage dans les Quêtes (ligne et barre fine, colonne de droite de la Guilde). Sous la réputation, l'onglet
   défilait de 18 px (ru, max, 1280 : lang-overflow) ; dans la colonne de droite, ru et de propres. Piège revu : dans un worktree, copier dev-data, sinon
   lang-overflow ne mesure rien et ne dit rien (1er essai vide). master inchangé.
