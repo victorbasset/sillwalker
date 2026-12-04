@@ -4,10 +4,11 @@ Publié automatiquement par scripts/itch-push.sh (scripts/itch-devlog.cjs). Repr
 0.1.18 (299 et suivantes), réduites aux nouveautés majeures (NEWS_RELEASES, news.js : RELEASE_0119, after: 298).
 Brouillon commencé le 3 décembre au soir (it. 4026) ; à compléter avec les éditions du 4 décembre, puis retirer « BROUILLON »
 et relire titre et tags le jour même (it. 3649). Répétition le matin dans un git worktree (it. 3909) : liste d'au moins 6 nouveautés.
+Titre proposé le 4 décembre au matin (it. 4133), remarque sortie de sa ligne à l'it. 4202 (elle serait partie avec le titre).
 
 ## Publication sur itch.io
 
-- **Titre :** Sillwalker 0.1.19 – a compass of wonders, the Herald and maxed-out pets (proposition revue le 4 décembre au matin, it. 4133, à relire le soir)
+- **Titre :** Sillwalker 0.1.19 – a compass of wonders, the Herald and maxed-out pets
 - **Image de couverture :** steam/itch/cover-0.1.19.png (1920 × 1080 ; `ONLY=update-0.1.19 electron scripts/steam-capsules/make.js <dossier>`)
 - **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
   cozy game, gamedev
