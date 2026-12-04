@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4185) Nombre de succès dans les textes publics : la page du magasin n'en cite aucun ; steam/achievements.md dit 96 ; Pour Victor garde les nombres datés
+  de chaque itération (voulu). Rien à corriger. Jeu inchangé.
 - 2026-12-04 (it. 4184) mem-watch bande 10 min avec les ajouts du jour : réel 592-596 Mo de 420 à 570 s (nuit : 583-591), plat à 1 % près (bruit du ramasse-miettes). Jeu inchangé.
 - 2026-12-04 (it. 4183) stall-check STALL_DAYMOD=all avant le gel : 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-04 (it. 4182) Pour Victor : fin d'après-midi (it. 4166-4179) ajoutée à la section 0.1.19. Jeu inchangé.
