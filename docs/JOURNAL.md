@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4251) REVUE GÉNÉRALE : 12 h (graine 7) guerrier 65, mage 65, lame dansante 66 ; perf bande 19,6 %, panneau 19,1 %, mini 5,3 %, icône 0,7 % ;
+  captures sans erreur ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4250) Défi de la semaine accompli : « Nouveau défi dans 50 h 35 min » à la place du nom (weeklyNextIn, prochain lundi minuit local ; testé
   sur trois instants), 10 langues ; sonde en, ru ; npm test 511.
 - 2026-12-04 (it. 4249) Autotest après la ligne du défi sur une seule ligne : 353/353. (Précision sur l'it. 4248 : c'était le compte « 47 / 130 » qui passait
