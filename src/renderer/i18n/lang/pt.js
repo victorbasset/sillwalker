@@ -2850,5 +2850,7 @@ export default {
   3975: "Um mascote que chega ao nível máximo é celebrado: faixa na barra, momento do modo mini e uma pequena fanfarra.",
   3976: "{0}: nível máximo!",
   3977: "{0}: nível máximo!",
-  3978: "Mascotes no nível máximo: {0} / {1}"
+  3978: "Mascotes no nível máximo: {0} / {1}",
+  3979: "Uma relíquia que chega ao último nível e um feitiço que chega ao nível 50 são celebrados em grande estilo na barra; cada melhoria de relíquia também aparece no modo mini.",
+  3980: "Mascotes: o número de mascotes no nível máximo aparece no topo da aba (“★ 17 / 30”)."
 };

@@ -3980,5 +3980,7 @@ export const KEYS = [
   "Un familier qui atteint le niveau maximum est fêté : bannière sur la bande, moment du mode mini et petite fanfare.",
   "{0} : niveau maximum !",
   "{0} : rang maximum !",
-  "Familiers au niveau maximum : {0} / {1}"
+  "Familiers au niveau maximum : {0} / {1}",
+  "Une relique qui atteint son dernier niveau et un sort qui atteint le rang 50 sont fêtés en grand sur la bande ; chaque renforcement de relique apparaît aussi en mode mini.",
+  "Familiers : le nombre de familiers au niveau maximum s’affiche en haut de l’onglet (« ★ 17 / 30 »)."
 ];

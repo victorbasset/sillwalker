@@ -2850,5 +2850,7 @@ export default {
   3975: "Ein Begleiter auf Höchststufe wird gefeiert: Banner auf der Leiste, Moment im Mini-Modus und eine kleine Fanfare.",
   3976: "{0}: Höchststufe!",
   3977: "{0}: Höchstrang!",
-  3978: "Begleiter auf Höchststufe: {0} / {1}"
+  3978: "Begleiter auf Höchststufe: {0} / {1}",
+  3979: "Ein Relikt auf seiner letzten Stufe und ein Zauber auf Rang 50 werden auf der Leiste groß gefeiert; jede Relikt-Verstärkung erscheint auch im Mini-Modus.",
+  3980: "Begleiter: Die Zahl der Begleiter auf Höchststufe steht oben im Reiter („★ 17 / 30“)."
 };

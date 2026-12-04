@@ -2850,5 +2850,7 @@ export default {
   3975: "Pupil, który osiąga maksymalny poziom, jest świętowany: baner na pasku, chwila w trybie mini i mała fanfara.",
   3976: "{0}: maksymalny poziom!",
   3977: "{0}: maksymalny poziom!",
-  3978: "Pupile na maksymalnym poziomie: {0} / {1}"
+  3978: "Pupile na maksymalnym poziomie: {0} / {1}",
+  3979: "Relikwia na ostatnim poziomie i zaklęcie na poziomie 50 są hucznie świętowane na pasku; każde wzmocnienie relikwii widać też w trybie mini.",
+  3980: "Pupile: liczba pupili na maksymalnym poziomie jest widoczna na górze zakładki („★ 17 / 30”)."
 };

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4110) « Quoi de neuf », édition 306 : relique au dernier niveau et sort au rang 50 fêtés, renforcement de relique en mode mini, compteur des familiers
+  au maximum (10 langues). La 0.1.19 partira avec l'édition 306 (la 0.1.20 prendra after: 306). Autotest 353/353, lang-overflow all propre.
 - 2026-12-04 (it. 4109) Familiers : « ★ 17 / 30 » (familiers au niveau maximum) dans la barre de l'onglet, après le ⓘ des œufs, bulle traduite (10 langues).
   Classe propre .petmax (.petbar .note prend toute la largeur : 1 220 px au premier essai). Capture allemande 1280 px ; npm test 503, autotest 353/353.
 - 2026-12-04 (it. 4108) Sorts : le rang 50 (maximum) fêté par une grande bannière « {sort} : rang maximum ! » et des étincelles (avant : le bandeau « recharge −10 % »
