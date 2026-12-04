@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4157) Rythme de rendu des Familiers : comptes à rebours sans reconstruction (tick), reconstruction seulement quand l'état change (dirty, ≈ à chaque
+  victoire), comme les autres onglets ; pas de gain simple pour les 0,3 point de l'it. 4156. Jeu inchangé.
 - 2026-12-04 (it. 4156) Perf panneau ouvert sur les Familiers : actuel 21,1 / 21,2 %, commit d'avant la journée 20,6 / 20,5 % ; ancien pets.js seul sur l'état actuel : 20,85 / 20,85 %.
   Les ajouts de l'onglet (compteur, plus proche, victoires restantes, « ★ max ») coûtent ≈ 0,3 point, panneau ouvert sur cet onglet seulement ; gardé. Jeu inchangé.
 - 2026-12-04 (it. 4155) fuzz 60 graines avec les changements de la journée : 1200 parties, 0 bloquées. Jeu inchangé.
