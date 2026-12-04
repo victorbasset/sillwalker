@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4225) Build Mac 0.1.19 en ligne (les trois canaux en 0.1.19 à 18 h 56). Fusion de defi-semaine dans master : la branche avait committé le
+  lien node_modules du worktree (git add -A ; .gitignore « node_modules/ » ne couvre pas un lien) et la fusion a remplacé le vrai node_modules par ce lien.
+  Réparé : lien retiré de git, .gitignore « node_modules » ajouté, npm ci ; npm test 511, autotest 353/353 (175 s). Piège noté dans CLAUDE.md.
 - 2026-12-04 (it. 4224, suite) 0.1.19 ENVOYÉE (étiquette v0.1.19, e3623dcc) : itch-push.sh --dry-run puis envoi ; Windows et Linux 0.1.19 à 18 h 51 (Mac en
   traitement) ; Médias/dist-itch avec SHA256-0.1.19.txt ; devlog publié https://victor-basset.itch.io/sillwalker/devlog/1831706 (couverture envoyée).
 - 2026-12-04 (it. 4224) SORTIE 0.1.19 : release-wire-0119.py (package.json 0.1.19, RELEASE_0119 after 298, 10 nouveautés), CLAUDE.md « 0.1.20 prendra

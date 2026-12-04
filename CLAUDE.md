@@ -456,6 +456,9 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   window.__checkAchievements (dev) annule ce délai pour l'autotest.
 - Sons (it. 3974) : tone() ignore toute note au-delà de 18 kHz (le partiel ×5,4 d'une pièce montée d'une octave dépassait la moitié de la fréquence
   d'échantillonnage : avertissement « outside nominal range » à l'autotest). Un avertissement de logs/selftest-last.log se lit après chaque série.
+- Branche dans un git worktree (it. 4214-4225) : le lien `node_modules` qu'on y crée n'est PAS couvert par `node_modules/` du .gitignore (un lien
+  n'est pas un dossier) ; un `git add -A` sur la branche l'a committé et la fusion dans master a REMPLACÉ le vrai node_modules par ce lien (git jette
+  les fichiers ignorés) : `npm ci` pour réparer. Depuis, .gitignore porte aussi `node_modules` ; sur une branche, `git add` des fichiers nommés.
 - Sortie, répétition (it. 3909) : brancher la version dans un git worktree (scripts/release-wire-0118.py pour la 0.1.18 : clés, traductions,
   NEWS_RELEASES, package.json, tests de version) puis npm test et lang-overflow : la répétition du matin a trouvé une liste trop courte (5 nouveautés,
   le test en exige 6) qui aurait bloqué la sortie du soir. Faire de même le matin de chaque sortie.
