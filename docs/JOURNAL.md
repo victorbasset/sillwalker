@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4216) Branche defi-semaine : deux tests (semaine du lundi, tirages figés, état tolérant, plafond ; questProgress, coffre doré une fois,
+  gardé à l'ascension) ; 511 tests réussis sur la branche. Restent la traduction de la ligne de Journal (et LOG_KEYS), l'interface. master inchangé.
 - 2026-12-04 (it. 4215) Branche defi-semaine : défi branché sur questProgress, coffre doré à la fin (weeklyDone), S.weekly GARDÉ À L'ASCENSION
   (trouvé par la mesure : sans cela, 21 gobelins comptés sur 165 en 24 h simulées), objectifs ≈ 2,5 jours (simulate 24 h : 991 élites, 106 champions,
   645 événements, 168 gobelins, 48 chatoyants, 197 coffres). Restent interface, traductions, tests, mesures sur d'autres héros. master inchangé.
