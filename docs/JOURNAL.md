@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4169) Familiers au maximum dans les Statistiques : écarté (panneau au plus juste à l'état maximal ; la bulle de la ligne des expéditions porte déjà le
+  prochain succès par line()) ; le compteur « ★ N / 30 » de l'onglet suffit. Jeu inchangé.
 - 2026-12-04 (it. 4168) Avertissements de l'autotest relus : dbus (environnement sans écran), Steam absent (steamclient.so), erreurs SIMULÉES voulues ; le conseil
   « willReadFrequently » vient des getImageData de selftest.js (le seul du jeu, sprites.js, a déjà SOFT). Rien à corriger dans le jeu. Jeu inchangé.
 - 2026-12-04 (it. 4167) /tmp après la construction à blanc : rien de la construction du jour ; deux restes anciens à moi supprimés (dossier vide du 1/12, dossier personnel
