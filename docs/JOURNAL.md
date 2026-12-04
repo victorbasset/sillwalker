@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-04 (it. 4132) Pour Victor : résumé du matin (Carnet, maximums fêtés, bonus des familiers au maximum, seul changement d'équilibre, éditions 305-308). Jeu inchangé.
 - 2026-12-04 (it. 4131) REVUE GÉNÉRALE : 12 h (graine 7) druide 65, barde 65, danseuse de lames 66 ; perf bande 19,4 %, panneau 19,0 %, mini 5,4 %, icône 0,5 % ;
   captures sans erreur ni avertissement ; texte russe propre. Rien à corriger.
 - 2026-12-04 (it. 4130) « Quoi de neuf », édition 308 : familiers au niveau maximum (+1 % d'expérience chacun, le plus proche dans la bulle, annonce au Journal),

@@ -17,6 +17,11 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 - 31e sorte de quête, « Vivre N Double prodiges » (it. 4072), après un premier Double prodige ; page du magasin : 31 sortes de quêtes.
 - 25e événement rare, le Cortège des hérauts (it. 4079, réglé aux it. 4081 et 4085) : le prochain monstre est un Héraut, puis un sur huit, pendant 30 s ;
   page du magasin : 25 événements rares. « Un sur cinq » donnait +2 zones au Gardien des étoiles ; « un sur huit » seul ne donnait souvent aucun Héraut.
+- Matin du 4/12 (it. 4092-4130), d'autres sortes de nouveautés que les événements :
+  Carnet de route : paliers de victoires (1 000, 10 000…) et le prochain en bas ; familier, relique et sort au MAXIMUM fêtés (bannière, mode mini, son) ;
+  familiers au maximum comptés (« ★ N / 30 », le plus proche en bulle) et dans le résumé d'absence ; CHACUN DONNE +1 % D'EXPÉRIENCE POUR TOUJOURS (it. 4128,
+  seul changement d'équilibre du jour : +0,8 zone en 12 h, bruit) ; fanions dans le ciel pendant le Cortège. Éditions « Quoi de neuf » 305 à 308.
+  Équilibre avant la sortie (it. 4127) : 20 héros, moyenne 66,3 ; samouraï 70,6 sur 7 graines (+4,3, dans la tolérance).
 - Sortie préparée : liste de version (10 nouveautés, dont les maximums fêtés : familier, relique, sort ; it. 4112), script de branchement, couverture, titre et accroches ; répétée dans un worktree sur l'état actuel
   (npm test 501, autotest 353/353, lang-overflow propre). Équilibre vérifié (20 héros ; Gardien et berserker ≈ 69 sur 7 graines).
 
