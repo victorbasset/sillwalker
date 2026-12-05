@@ -118,6 +118,9 @@ export const HINTS = [
   // (it. 4066) l'événement garanti (it. 4024) et son échéance (it. 4037, au survol) : une fois, après quelques événements vécus
   { id: "eventPity", tab: "stats", text: tx("Jamais plus de {0} min sans événement rare : l’échéance s’affiche au survol de « Événements rares » dans les Statistiques.", { 0: Math.round(EVENT_PITY.gap / 60) }),
     when: (g) => statsFull(g.S) && (+g.S.stats.events || 0) >= 3 },
+  // (it. 4337) Carapace dorée (it. 4312) : une fois, après la 2e carapace (la 1re a la réplique du héros) ; les clics comptent aussi
+  { id: "goldshell", tab: null, text: tx("Les boss des zones 5, 15, 25… se couvrent d’or : pendant que la carapace brille, chaque coup, et chaque clic, fait jaillir des pièces."),
+    when: (g) => (+g.S.stats.goldShells || 0) >= 2 },
 ];
 
 /** Clé « déjà vu » : une fois pour toutes, ou une fois par course (perRun). */

@@ -2924,5 +2924,6 @@ export default {
   4049: "Makellos ×{1}! +{0} Gold",
   4050: "Goldpanzer: Hat der Boss sein ganzes Gold abgegeben, lässt „Ader erschöpft!“ einen Münzregen mit der Summe des Kampfes sprudeln.",
   4051: "Makellose Siege in Folge: „Makellos ×3!“ auf der Leiste, und ihre Zahl beim Überfahren von „Besiegte Bosse“ in der Statistik.",
-  4052: "Gold auf seinem Panzer! Jeder Treffer schlägt etwas los: schnell zuschlagen!"
+  4052: "Gold auf seinem Panzer! Jeder Treffer schlägt etwas los: schnell zuschlagen!",
+  4053: "Die Bosse der Zonen 5, 15, 25 … bedecken sich mit Gold: Solange der Panzer glänzt, lässt jeder Treffer, und jeder Klick, Münzen hervorsprudeln."
 };
