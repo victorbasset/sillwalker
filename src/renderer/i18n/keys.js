@@ -4081,5 +4081,6 @@ export const KEYS = [
   "Série de {0} victoires d’affilée",
   "Séries : la série en cours et son bonus d’or au survol de « Meilleure série de victoires » ; le Carnet de route garde vos séries de 100, 250, 500… victoires ; le mode mini annonce aussi le record en vue.",
   "Victoires d’affilée : +1 % d’or toutes les 10 (jusqu’à +30 %) et un coffre au trésor à 50, 100, 250… La série s’arrête à la première défaite.",
-  "Défi de la semaine presque accompli !"
+  "Défi de la semaine presque accompli !",
+  "Défi de la semaine : « presque accompli » annoncé à 90 % ; une astuce explique le bonus d’or des victoires d’affilée."
 ];

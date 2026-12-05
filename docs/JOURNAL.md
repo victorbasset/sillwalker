@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4407) Édition 331 (défi de la semaine presque accompli, astuce du bonus des séries ; it. 4404, 4406), 10 langues ; notée dans le devlog 0.1.20.
+  npm test 522, autotest 353/353, lang-overflow all propre. Dernière nouveauté avant la sortie de ce soir (gel à 16 h 30).
 - 2026-12-05 (it. 4406) Défi de la semaine à 90 % : « Défi de la semaine presque accompli ! » (bannière, trois notes, moment du mode mini, Journal), une fois par
   semaine, jamais avec la fin (un bond 60 → 100 % n'annonce que la fin), rien hors ligne. Clé 4079, 10 langues (ja reprend « 今週の挑戦 »). Test ; weeklyNear ajouté
   au test « pas de fête au retour ». npm test 522, autotest 353/353, lang-overflow all propre.

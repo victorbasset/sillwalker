@@ -37,4 +37,5 @@ et relire titre et tags le jour même. Répétition le matin dans un git worktre
 - 328·0 records personnels datés au survol, record de moins de 24 h en vert (Statistiques).
 - 329·0 record de série en vue (à 5 victoires) et nouveau record de série fêté.
 - 330·0 série en cours au survol, grandes séries au Carnet de route, record en vue en mode mini.
+- 331·0 défi de la semaine presque accompli (90 %), astuce sur le bonus des séries.
 Hors édition : premier défi au Carnet de route, sons de la mi-chemin et du nouveau défi, objectifs plus bas pour ce qui n'avance qu'en jeu.
