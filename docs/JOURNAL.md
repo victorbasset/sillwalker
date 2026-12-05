@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4348) save-fuzz après les compteurs de la nuit (perfectBoss, goldShells, goldVeins) : fin ok (1 246), 6h ok (1 232). Jeu inchangé.
 - 2026-12-05 (it. 4347) CLAUDE.md : pièges des capacités de boss (ORDER redistribue tout ; Carapace dorée en plus, cut 0 et pourquoi ; compteurs). first-minutes
   revu : première récompense 53-79 s, puis niveaux et récompenses toutes les 30-60 s. Jeu inchangé.
 - 2026-12-05 (it. 4346) Répétition de la 0.1.20 avec 11 nouveautés (worktree) : npm test 516, lang-overflow 10 langues 1920 / 1366 / 1280 propre (fenêtre de
