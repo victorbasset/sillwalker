@@ -163,6 +163,7 @@ const GROUND = 96, CONTACT = 44;
 const eliteColor = (m) => (m.champion ? "#c08cff" : "#ffd34d");
 /** Contour du bouclier du héros et de la carapace des boss. */
 const SHIELD_BLUE = "#9fd8ff";
+const GOLD_SHELL = "#ffd34d"; // (it. 4312) Carapace dorée
 /** Halo des objets légendaires sur le héros. */
 const LEGEND_GOLD = "#ffc23d";
 /** Combat de boss : les barres de vie sous les pieds, à cette distance du sol (it. 580). */
@@ -403,7 +404,7 @@ export class StripRenderer {
       }
     });
     g.on("bossSkill", ({ id }) => {
-      const label = { enrage: [tx("ENRAGÉ !"), "#ff4a4a"], shell: [tx("Carapace !"), "#9fd8ff"], mirror: [tx("Miroir !"), "#e0d8ff"], frost: [tx("Gelé !"), "#bfe8ff"], smash: ["", ""], fury: [tx("Fureur !"), "#ff9a4a"], bulwark: [tx("Peau de pierre brisée !"), "#c9ced6"], curse: [tx("Maudit !"), "#b07cff"], curseBlocked: [tx("Malédiction repoussée !"), "#bfefff"], venomBlocked: [tx("Venin repoussé !"), "#bfefff"], tenacious: [tx("Il se relève !"), "#ff9a4a"] }[id];
+      const label = { enrage: [tx("ENRAGÉ !"), "#ff4a4a"], shell: [tx("Carapace !"), "#9fd8ff"], mirror: [tx("Miroir !"), "#e0d8ff"], goldshell: [tx("Carapace dorée !"), "#ffd34d"], frost: [tx("Gelé !"), "#bfe8ff"], smash: ["", ""], fury: [tx("Fureur !"), "#ff9a4a"], bulwark: [tx("Peau de pierre brisée !"), "#c9ced6"], curse: [tx("Maudit !"), "#b07cff"], curseBlocked: [tx("Malédiction repoussée !"), "#bfefff"], venomBlocked: [tx("Venin repoussé !"), "#bfefff"], tenacious: [tx("Il se relève !"), "#ff9a4a"] }[id];
       if (id === "tenacious") { this.shake(0.25); if (this.active && this.juice.full) this.juice.sparkles(this.monX() + 20, this.ground - 30, "#ff9a4a", 10); }
       if (id === "venom") { this.float(this.heroX + 10, 30, tx("Empoisonné !"), "#8fe36a", true); if (this.active && this.juice.full) this.juice.sparkles(this.heroX + 18, this.ground - 30, "#8fe36a", 8); return; }
       if (id === "silence") { this.float(this.heroX + 10, 30, tx("Silence !"), "#c9b8f0", true); return; }
@@ -493,6 +494,8 @@ export class StripRenderer {
     g.on("telegraph", () => this.float(this.monX() + 20, 6, "!", "#ffe27a", true));
     g.on("smash", ({ dmg }) => { this.shake(0.3); this.flash = 0.25; this.float(this.heroX + 16, 36, "-" + fmt(Math.round(dmg)) + fsp() + "!", "#ff4a4a", true); });
     g.on("bossShieldHit", () => { this.monHit = 0.06; });
+    // (it. 4312) Carapace dorée : chaque coup fait jaillir de l'or (pièces de juice.js ; nombre doré au-dessus du boss un coup sur deux)
+    g.on("goldShellHit", ({ gold }) => { this.monHit = 0.06; if (this.active && this.juice.full) this.juice.coins(this.monX() + 10, this.ground - 30, 3); if ((this.goldShellN = (this.goldShellN || 0) + 1) % 2) this.float(this.monX() + 8, 34, "+" + fmt(gold), "#ffd34d"); });
     g.on("mirrorHit", ({ dmg }) => { this.flash = Math.max(this.flash, 0.08); this.float(this.heroX + 16, 44, "-" + fmt(Math.round(dmg)), "#e0d8ff", false, true); });
     g.on("kill", ({ mon }) => { if (mon && mon.affix === "fugitive") this.float(this.monX() + 14, 40, tx("Attrapé !"), "#7fe0ff", true); }); // (it. 3608) Fugitif vaincu à temps
     // (it. 3686) monstre chatoyant : annoncé quand il entre au combat
@@ -1770,9 +1773,13 @@ export class StripRenderer {
       const burning = !!(fighting && R.mon.burnT > 0);
       if (a.flame.hidden === burning) { a.flame.hidden = !burning; mark("flame"); }
       const enraged = !!(fighting && R.mon.enraged), shelled = !!(fighting && R.mon.shell > 0);
+      const gilded = !shelled && !!(fighting && R.mon.goldShell > 0); // (it. 4312) Carapace dorée : contour or
       if (a.el.classList.contains("enraged") !== enraged) { a.el.classList.toggle("enraged", enraged); mark("boss"); }
       // carapace : contour bleu dessiné dans l'image (it. 596), plus de filtre CSS
-      if (a.el.classList.contains("shelled") !== shelled) { a.el.classList.toggle("shelled", shelled); a.reframe(shelled ? outlinedFrames(a.base, SHIELD_BLUE, this.dpr) : null); mark("boss"); }
+      if (a.el.classList.contains("shelled") !== shelled || a.el.classList.contains("gilded") !== gilded) {
+        a.el.classList.toggle("shelled", shelled); a.el.classList.toggle("gilded", gilded);
+        a.reframe(shelled ? outlinedFrames(a.base, SHIELD_BLUE, this.dpr) : gilded ? outlinedFrames(a.base, GOLD_SHELL, this.dpr) : null); mark("boss");
+      }
       const poisoned = !!(fighting && (R.mon.poisonT > 0 || R.mon.venomT > 0));
       if (a.el.classList.contains("poisoned") !== poisoned) { a.el.classList.toggle("poisoned", poisoned); mark("poison"); }
       // Effets des sorts sur le monstre (demande Q) : étourdi, ralenti, affaibli.

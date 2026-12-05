@@ -1534,6 +1534,13 @@ input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 12p
   [data-pane="bestiary"] .setgrid.evgrid.evlist.hscroll { grid-auto-flow: column; grid-template-rows: repeat(3, auto); grid-template-columns: none; grid-auto-columns: 175px; }
 }
 @container panel (min-width: 1468px) { .evlist.hscroll { overflow: visible; cursor: auto; padding-bottom: 0; } }
+/* (it. 4312) 16 capacités de boss (Carapace dorée) : sur écran de portable, 2 rangées qui défilent sur le côté (une 3e rangée faisait défiler
+   l'onglet jusqu'à 106 px, français, 1280 px) */
+.mechlist.hscroll { display: grid !important; }
+@container panel (max-width: 1467px) {
+  [data-pane="bestiary"] .setgrid.evgrid.mechlist.hscroll { grid-auto-flow: column; grid-template-rows: repeat(2, auto); grid-template-columns: none; grid-auto-columns: 175px; }
+}
+@container panel (min-width: 1468px) { .mechlist.hscroll { overflow: visible; cursor: auto; padding-bottom: 0; } }
 /* (it. 3670) 11 panoplies, et ici aussi (la règle des 230 px ci-dessus l'emportait sur celle du haut de fichier) */
 @container panel (max-width: 1467px) { [data-pane="bestiary"] .setgrid.setsgrid { grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); } }
 /* (it. 4033) 16 sortes d'élites : 6 colonnes à 1280 px (5 avant : une 4e rangée, 3 px de défilement en russe) */

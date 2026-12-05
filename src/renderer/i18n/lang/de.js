@@ -2914,5 +2914,9 @@ export default {
   4039: "{n} Boss besiegen, ohne LP zu verlieren|{n} Bosse besiegen, ohne LP zu verlieren",
   4040: "Neue Quest nach einem Aufstieg: Bosse besiegen, ohne LP zu verlieren (32. Questart).",
   4041: "Erfolg Ohne einen Kratzer: 100 Bosse besiegt, ohne LP zu verlieren (99 Erfolge).",
-  4042: "Kein Kratzer! Und eine Handvoll Gold extra."
+  4042: "Kein Kratzer! Und eine Handvoll Gold extra.",
+  4043: "Goldpanzer",
+  4044: "Bedeckt sich alle 10 s für 3 s mit Gold: Jeder Treffer, den er dann einsteckt, lässt Gold hervorsprudeln.",
+  4045: "Goldpanzer!",
+  4046: "Neue Bossfähigkeit, der Goldpanzer (Zonen 5, 15, 25 …): Alle 10 s bedeckt sich der Boss mit Gold, und jeder Treffer lässt Münzen hervorsprudeln."
 };

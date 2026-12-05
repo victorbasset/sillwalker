@@ -88,6 +88,9 @@ export const BOSS_MECHANICS = {
   chains: { name: "Chaînes du Geôlier", desc: "Toutes les 10 s, enchaîne le héros pendant 1,5 s : il ne frappe plus (ses sorts et les coups au clic passent toujours)." },
   ashes: { name: "Renaître des cendres", desc: "À 50 % de vie, s’embrase : regagne 20 % de ses PV et frappe 25 % plus fort jusqu’à la fin du combat." },
   eclipse: { name: "Éclipse", desc: "Toutes les 12 s, plonge le combat dans le noir pendant 3 s : le héros rate la moitié de ses coups (les coups au clic touchent toujours)." },
+  // (it. 4312) 21e capacité, la seule qui RÉCOMPENSE : donnée EN PLUS aux boss des zones 5, 15, 25… (bossMechanics) ; l'ajouter à ORDER
+  // redistribuerait les capacités de tous les boss
+  goldshell: { name: "Carapace dorée", desc: "Toutes les 10 s, se couvre d’or pendant 3 s : chaque coup qui le frappe alors fait jaillir de l’or." },
   shards: { name: "Ciel brisé", desc: "Toutes les 10 s, fait tomber trois éclats d’étoile : trois coups à 60 % de son attaque, chacun esquivable." },
 };
 /** (it. 1849) Pouvoirs uniques : Chaînes (Geôlier), Cendres (Reine), Éclipse (Chevalier), Ciel brisé (Briseur). */
@@ -99,6 +102,10 @@ export const SHARDS = { every: 10, first: 7, n: 3, mult: 0.6 };
 /** Cuirasse : réduction des dégâts au-dessus du seuil de PV. */
 export const BULWARK = { above: 0.7, cut: 0.3 };
 export const FURY = { every: 5, speed: 0.9, max: 6 };
+/** (it. 4312) Carapace dorée : toutes les `every` s (la première après `first`), `s` s ; dégâts reçus ×(1 − cut) ; chaque coup du héros fait
+ *  jaillir `gold` × l'or du boss, `cap` × son or au plus par combat. cut 0 : avec la moitié des dégâts (cut 0,5), les boss 65 et 75 devenaient
+ *  des murs (balance 12 h −1,5, guerrier 71 → 62) ; une capacité qui RÉCOMPENSE seulement. */
+export const GOLDSHELL = { every: 10, first: 4, s: 3, cut: 0, gold: 0.05, cap: 0.6 };
 const ORDER = ["enrage", "smash", "shell", "regen", "mirror", "drain", "frost", "evasive", "fury", "bulwark", "curse", "tenacious", "venom", "scales", "fireproof"];
 /** (it. 3383) Ignifugé : part des dégâts de brûlure et de poison qui passe. */
 export const FIREPROOF = { keep: 0.5 };
@@ -163,5 +170,6 @@ export function bossMechanics(z) {
   const mb = majorBoss(z); if (mb) return mb.mech.slice();
   const i = (z - 1) % ORDER.length, list = [ORDER[i]];
   if (z > ZONES.length) list.push(ORDER[(i + 3) % ORDER.length]); // 2e boucle : deux capacités
+  if (z % 10 === 5) list.push("goldshell"); // (it. 4312) en plus : zones 5, 15, 25… (ni boss majeur ni Briseur)
   return list;
 }

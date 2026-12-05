@@ -4044,5 +4044,9 @@ export const KEYS = [
   "Vaincre {n} boss sans perdre un PV|Vaincre {n} boss sans perdre un PV",
   "Nouvelle quête après une ascension : vaincre des boss sans perdre un PV (32e sorte de quête).",
   "Succès Sans une égratignure : 100 boss vaincus sans perdre un PV (99 succès).",
-  "Pas une égratignure ! Et une poignée d’or en plus."
+  "Pas une égratignure ! Et une poignée d’or en plus.",
+  "Carapace dorée",
+  "Toutes les 10 s, se couvre d’or pendant 3 s : chaque coup qui le frappe alors fait jaillir de l’or.",
+  "Carapace dorée !",
+  "Nouvelle capacité de boss, la Carapace dorée (zones 5, 15, 25…) : toutes les 10 s, le boss se couvre d’or et chaque coup qui le frappe fait jaillir des pièces."
 ];

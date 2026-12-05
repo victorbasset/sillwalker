@@ -2914,5 +2914,9 @@ export default {
   4039: "Defeat {n} boss without losing any HP|Defeat {n} bosses without losing any HP",
   4040: "New quest after an ascension: defeat bosses without losing any HP (32nd kind of quest).",
   4041: "Not a Scratch achievement: 100 bosses defeated without losing any HP (99 achievements).",
-  4042: "Not a scratch! And an extra handful of gold."
+  4042: "Not a scratch! And an extra handful of gold.",
+  4043: "Golden Shell",
+  4044: "Every 10 s, covers itself in gold for 3 s: every hit it takes then makes gold burst out.",
+  4045: "Golden Shell!",
+  4046: "New boss ability, the Golden Shell (zones 5, 15, 25…): every 10 s, the boss covers itself in gold and every hit on it makes coins burst out."
 };

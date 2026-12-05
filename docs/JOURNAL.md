@@ -5,6 +5,13 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4312) 21e capacité de boss, la Carapace dorée (goldshell), la seule qui RÉCOMPENSE : toutes les 10 s pendant 3 s, chaque coup du héros
+  (clics compris, game.goldShellHit) fait jaillir 5 % de l'or du boss, 60 % au plus par combat ; contour or (outlinedFrames), pièces et nombre doré, son.
+  Donnée EN PLUS aux boss des zones 5, 15, 25… (bossMechanics) : l'ajouter à ORDER aurait redistribué les capacités de tous les boss. D'abord avec la
+  moitié des dégâts : balance 12 h −1,5 (les boss 65 et 75, murs habituels, devenaient plus durs ; guerrier 71 → 62) ; sans réduction : −0,3 (bruit).
+  Bestiaire > Capacités des boss en rangée latérale sur 2 rangées sur écran de portable (une 3e rangée : jusqu'à 106 px de défilement, fr 1280).
+  fuzz 1 200 / 0, stall-check 120 / 0, test (minuterie, plafond, clic), page du magasin 21 capacités (10 langues), édition 321, liste de la 0.1.20 : 10.
+  npm test 516, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4311) REVUE GÉNÉRALE (prêtresse, danseuse de lames, cryomancien) : simulations 12 h records 64 / 62 / 65 ; perf bande 19,7 %, panneau 19,0 %,
   mini 5,1 %, icône 0,7 % ; aucune erreur de l'interface ; texte russe propre (noms, touches, repères). Jeu inchangé.
 - 2026-12-05 (it. 4310) README : victoire parfaite (PERFECT_BOSS, quête, succès) et la 32e sorte de quête dans la liste des Quêtes. Jeu inchangé.

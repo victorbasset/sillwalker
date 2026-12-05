@@ -47,7 +47,7 @@ import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestige
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
 import { HERALD_PARADE, EVENT_COMBO, EVENT_PITY, EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, goldenChestIn, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, PERFECT_BOSS, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
-import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
+import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF, GOLDSHELL } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
 /** (it. 1854) Une compétence change la façon de se battre d'un monstre, pas sa force : un coup en plus (bond, piqué…)
@@ -830,6 +830,11 @@ export class Game {
       m.furyT = (m.furyT ?? FURY.every) - dt;
       if (m.furyT <= 0) { m.furyT = FURY.every; m.fury = (m.fury || 0) + 1; m.interval *= FURY.speed; this.emit("bossSkill", { id: "fury", n: m.fury }); }
     }
+    if (mech.includes("goldshell")) { // (it. 4312) Carapace dorée
+      m.goldShellT = (m.goldShellT ?? GOLDSHELL.first) - dt;
+      if (m.goldShellT <= 0 && !(m.goldShell > 0)) { m.goldShell = GOLDSHELL.s; m.goldShellT = GOLDSHELL.every; this.emit("bossSkill", { id: "goldshell" }); }
+      if (m.goldShell > 0) m.goldShell = Math.max(0, m.goldShell - dt);
+    }
     if (mech.includes("mirror")) {
       m.mirrorT = (m.mirrorT ?? 6) - dt;
       if (m.mirrorT <= 0 && !(m.mirror > 0)) { m.mirror = 2; this.emit("bossSkill", { id: "mirror" }); }
@@ -882,6 +887,7 @@ export class Game {
     let dmg = hs.atk * TAP_DMG * (1 + (hs.tapDmg || 0) / 100) * rnd(0.9, 1.1);
     if (m.boss) dmg *= 1 + hs.bossDmg / 100;
     dmg *= this.bulwarkFactor(m);
+    dmg = this.goldShellHit(m, dmg, hs); // (it. 4312) Carapace dorée
     if (m.shell > 0) { const a = Math.min(m.shell, dmg); m.shell -= a; dmg -= a; this.emit("bossShieldHit", { amount: a }); }
     m.hp -= dmg;
     this.S.stats.taps = (this.S.stats.taps || 0) + 1;
@@ -1105,6 +1111,18 @@ export class Game {
     if (prev > 0 && dmg >= prev * HIT_RECORD.factor && this.R.time - (this.R.hitRecordT ?? -1e9) >= HIT_RECORD.gap) { this.R.hitRecordT = this.R.time; this.emit("hitRecord", { dmg: Math.round(dmg) }); }
   }
 
+  /** (it. 4312) Carapace dorée : chaque coup (clics compris) fait jaillir de l’or, GOLDSHELL.cap × l’or du boss au plus par combat (dégâts ×(1 − GOLDSHELL.cut), cut 0). */
+  goldShellHit(m, dmg, hs) {
+    if (!(m && m.goldShell > 0 && dmg > 0)) return dmg;
+    const unitGold = (+m.gold || 0) * (1 + (+hs.gold || 0) / 100), room = unitGold * GOLDSHELL.cap - (+m.goldShellGot || 0);
+    const got = Math.round(Math.min(unitGold * GOLDSHELL.gold, room));
+    if (got > 0 && Number.isFinite(got)) {
+      m.goldShellGot = (+m.goldShellGot || 0) + got; this.S.gold += got; this.S.stats.goldTotal = (this.S.stats.goldTotal || 0) + got;
+      this.emit("goldShellHit", { gold: got });
+    }
+    return dmg * (1 - GOLDSHELL.cut);
+  }
+
   heroStrike(m, hs, first, extra) {
     if (m.mech && m.mech.includes("evasive") && rand() < 0.2) { this.emit("bossDodge"); return; }
     if (this.R.eclipse > 0 && rand() < ECLIPSE.miss) { this.emit("bossDodge"); return; } // (it. 1849) Éclipse du Chevalier
@@ -1124,6 +1142,7 @@ export class Game {
     if (extra) dmg *= 0.6;
     if (hs.combo > 0) { dmg *= 1 + hs.combo / 100 * Math.min(this.R.combo, 10); this.R.combo++; }
     dmg *= this.bulwarkFactor(m);
+    dmg = this.goldShellHit(m, dmg, hs); // (it. 4312) Carapace dorée
     if (m.shell > 0) {
       const a = Math.min(m.shell, dmg);
       m.shell -= a; dmg -= a;

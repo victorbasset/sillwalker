@@ -2914,5 +2914,9 @@ export default {
   4039: "Derrotar {n} chefe sem perder PV|Derrotar {n} chefes sem perder PV",
   4040: "Nova missão após uma ascensão: derrotar chefes sem perder PV (32º tipo de missão).",
   4041: "Conquista Sem um arranhão: 100 chefes derrotados sem perder PV (99 conquistas).",
-  4042: "Nem um arranhão! E um punhado de ouro a mais."
+  4042: "Nem um arranhão! E um punhado de ouro a mais.",
+  4043: "Carapaça dourada",
+  4044: "A cada 10 s, se cobre de ouro por 3 s: cada golpe que ele recebe nesse tempo faz o ouro saltar.",
+  4045: "Carapaça dourada!",
+  4046: "Nova habilidade de chefe, a Carapaça dourada (zonas 5, 15, 25…): a cada 10 s, o chefe se cobre de ouro e cada golpe nele faz moedas saltarem."
 };

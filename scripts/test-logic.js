@@ -1052,6 +1052,33 @@ test("victoire parfaite sur un boss (it. 4302) : aucun PV perdu = or en plus et 
   g.S.stats.perfectBoss = 140; assert.ok(reachedAchievements(g.S).includes("PERFECT_BOSS_100")); assert.deepEqual(ACH_PROGRESS.PERFECT_BOSS_100(g.S), [100, 100]);
 });
 
+test("Carapace dorée (it. 4312) : boss des zones 5, 15, 25… ; or qui jaillit à chaque coup, plafonné par combat", () => {
+  const { bossMechanics, GOLDSHELL } = M_bosses_js;
+  assert.ok(bossMechanics(5).includes("goldshell") && bossMechanics(15).includes("goldshell") && bossMechanics(25).includes("goldshell"));
+  assert.ok(!bossMechanics(4).includes("goldshell") && !bossMechanics(10).includes("goldshell"), "pas ailleurs");
+  for (let z = 1; z <= 30; z++) assert.equal(bossMechanics(z)[0], bossMechanics(z).filter((x) => x !== "goldshell")[0], "la capacité habituelle reste en tête");
+  const g = new Game(freshState()); g.S.zone = 5; g.S.best = 5; g.R.mon = g.makeMonster(true); g.R.mode = "fight";
+  const m = g.R.mon; assert.ok(m.mech.includes("goldshell"));
+  const hs = g.stats(); let got = 0; g.on("goldShellHit", (e) => { got += e.gold; });
+  // hors carapace : dégâts entiers, pas d'or
+  assert.equal(g.goldShellHit(m, 100, hs), 100); assert.equal(got, 0);
+  // minuterie : la carapace se lève après GOLDSHELL.first s
+  for (let t = 0; t < GOLDSHELL.first - 0.3; t += 0.1) g.bossTick(m, hs, 0.1);
+  assert.ok(!(m.goldShell > 0), "pas encore levée");
+  for (let i = 0; i < 5; i++) g.bossTick(m, hs, 0.1);
+  assert.ok(m.goldShell > 0, "levée après " + GOLDSHELL.first + " s");
+  for (let t = 0; t < GOLDSHELL.s + 0.2; t += 0.1) g.bossTick(m, hs, 0.1);
+  assert.ok(!(m.goldShell > 0), "retombée après " + GOLDSHELL.s + " s");
+  m.goldShell = 2;
+  const gold0 = g.S.gold; assert.equal(g.goldShellHit(m, 100, hs), 100 * (1 - GOLDSHELL.cut));
+  assert.ok(got > 0 && g.S.gold - gold0 === got, "or gagné");
+  for (let i = 0; i < 200; i++) g.goldShellHit(m, 100, hs);
+  const unit = m.gold * (1 + (hs.gold || 0) / 100);
+  assert.ok(got <= Math.round(unit * GOLDSHELL.cap) + 1, "plafond par combat : " + got + " / " + unit * GOLDSHELL.cap);
+  // un clic sur la carapace fait aussi jaillir de l'or
+  const m2 = g.makeMonster(true); g.R.mon = m2; m2.goldShell = 2; g.R.lastTap = -9; const before = got; g.tapMonster(); assert.ok(got > before, "clic");
+});
+
 test("succès Raz-de-marée (it. 3493) : obtenu à 25 zones de déferlement, progression affichée avant", () => {
   const S = freshState(); S.stats.bestSurge = 24;
   assert.ok(!reachedAchievements(S).includes("SURGE_25")); assert.deepEqual(ACH_PROGRESS.SURGE_25(S), [24, 25]);

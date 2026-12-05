@@ -512,6 +512,7 @@ export class Sound {
         if (this.throttle("bs-" + extra, 1000)) switch (extra) {
           case "enrage": this.tone(90, 0, 0.35, "sawtooth", 0.3, 0.6); this.noise(0, 0.2, 0.2); break; // grondement
           case "shell": this.tone(1200, 0, 0.08, "square", 0.12); this.tone(900, 0.06, 0.12, "square", 0.1); break; // carapace qui se ferme
+          case "goldshell": [0, 0.07, 0.14].forEach((t, i) => this.tone(NOTES.C6 + i * 260, t, 0.1, "triangle", 0.08)); this.tone(1200, 0.2, 0.12, "square", 0.06); break; // (it. 4312) carapace dorée : tintement qui se ferme
           case "frost": this.tone(2200, 0, 0.1, "triangle", 0.1, 1.3); this.tone(3000, 0.05, 0.12, "triangle", 0.07); break; // cristaux
           case "mirror": this.tone(1600, 0, 0.15, "sine", 0.12); this.tone(1650, 0, 0.15, "sine", 0.1); break; // reflet qui vibre
           case "fury": this.tone(180, 0, 0.12, "sawtooth", 0.18, 1.5); break; // montée
@@ -660,7 +661,8 @@ export class Sound {
     game.on("jackpot", () => this.play("jackpot")); // (it. 3404)
     game.on("perfectItem", () => this.play("legendary")); // (it. 3458) objet parfait
     game.on("hitRecord", () => this.play("level")); // (it. 3409) record de coup
-    game.on("perfectBoss", () => this.coin(4, 7)); // (it. 4302) victoire parfaite sur un boss : une poignée de pièces, plus aiguë
+    game.on("perfectBoss", () => this.coin(4, 7));
+    game.on("goldShellHit", () => { if (this.throttle("gsh", 180)) this.coin(1, 4); }); // (it. 4312) Carapace dorée : une pièce par coup (pas plus de 5 par seconde) // (it. 4302) victoire parfaite sur un boss : une poignée de pièces, plus aiguë
     game.on("critChain", () => this.play("critChain")); // (it. 3814) record de série de critiques ; (it. 3842) son propre
     game.on("killStep", () => this.play("level")); // (it. 3464) victoire ronde
     game.on("streak", ({ n }) => this.play(n >= 100 ? "level" : "champion")); // (it. 3406) palier d'une série de victoires

@@ -2914,5 +2914,9 @@ export default {
   4039: "Pokonaj {n} bossa bez utraty PŻ|Pokonaj {n} bossów bez utraty PŻ|Pokonaj {n} bossów bez utraty PŻ",
   4040: "Nowe zadanie po wniebowstąpieniu: pokonuj bossów bez utraty PŻ (32. rodzaj zadania).",
   4041: "Osiągnięcie Bez zadrapania: 100 bossów pokonanych bez utraty PŻ (99 osiągnięć).",
-  4042: "Ani zadrapania! I garść złota w nagrodę."
+  4042: "Ani zadrapania! I garść złota w nagrodę.",
+  4043: "Złoty pancerz",
+  4044: "Co 10 s pokrywa się złotem na 3 s: każde trafienie w tym czasie wybija z niego złoto.",
+  4045: "Złoty pancerz!",
+  4046: "Nowa umiejętność bossów, Złoty pancerz (strefy 5, 15, 25…): co 10 s boss pokrywa się złotem, a każde trafienie wybija z niego monety."
 };
