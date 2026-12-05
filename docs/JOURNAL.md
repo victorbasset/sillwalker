@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4358) Édition 324 (coffre toutes les 5 victoires parfaites d'affilée ; meilleure série dans les Statistiques), 10 langues ; devlog. npm test 516,
+  autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4357) Série de victoires parfaites : un coffre au trésor toutes les 5 d'affilée (PERFECT_BOSS.chestEvery), bannière « Série parfaite ×5 : un coffre
   au trésor ! » (10 langues) ; test. balance 12 h −0,5 (bruit), npm test 516, autotest 353/353.
 - 2026-12-05 (it. 4356) Élite Rapide à 51 % de défaites chez le guerrier (it. 4354) : pas un écart général. fight-odds 12 h × 3 graines : mage élites 25 % (Colosse 52 %,

@@ -2929,5 +2929,6 @@ export default {
   4054: "Poszukiwacz złota (25 wyczerpanych żył)",
   4055: "100. osiągnięcie, Poszukiwacz złota: wyczerpać 25 żył Złotego pancerza (boss oddał całe złoto).",
   4056: "Najdłuższa seria bezbłędnych zwycięstw: {0} z rzędu",
-  4057: "Bezbłędna seria ×{0}: skrzynia ze skarbem!"
+  4057: "Bezbłędna seria ×{0}: skrzynia ze skarbem!",
+  4058: "Bezbłędne zwycięstwa: skrzynia ze skarbem co 5 z rzędu, a twoja najlepsza seria po najechaniu na „Pokonani bossowie” w Statystykach."
 };

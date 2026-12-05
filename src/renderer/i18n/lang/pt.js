@@ -2929,5 +2929,6 @@ export default {
   4054: "Garimpeiro (25 veios esgotados)",
   4055: "100ª conquista, Garimpeiro: esgotar 25 veios de Carapaça dourada (o chefe deu todo o ouro).",
   4056: "Melhor sequência de vitórias perfeitas: {0} seguidas",
-  4057: "Sequência perfeita ×{0}: um baú do tesouro!"
+  4057: "Sequência perfeita ×{0}: um baú do tesouro!",
+  4058: "Vitórias perfeitas: um baú do tesouro a cada 5 seguidas, e sua melhor sequência ao passar o mouse sobre “Chefes derrotados” em Estatísticas."
 };

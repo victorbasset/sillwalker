@@ -4059,5 +4059,6 @@ export const KEYS = [
   "Orpailleur (25 filons épuisés)",
   "100e succès, Orpailleur : épuiser 25 filons de Carapace dorée (le boss a donné tout son or).",
   "Meilleure série de victoires parfaites : {0} d’affilée",
-  "Série parfaite ×{0} : un coffre au trésor !"
+  "Série parfaite ×{0} : un coffre au trésor !",
+  "Victoires parfaites : un coffre au trésor toutes les 5 d’affilée, et ta meilleure série au survol de « Boss vaincus » dans les Statistiques."
 ];
