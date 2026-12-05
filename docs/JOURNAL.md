@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4340) Répétition de la 0.1.20 avec 10 nouveautés (worktree) : 0 clé nouvelle, npm test 516, lang-overflow 10 langues 1920 / 1280 propre
+  (fenêtre de version comprise). Jeu inchangé.
 - 2026-12-05 (it. 4339) Bestiaire > Capacités des boss : carte de la Carapace dorée en or (bordure et titre ; les autres restent rouge orangé). Capture. npm test 516,
   autotest 353/353.
 - 2026-12-05 (it. 4338) Aventure, capacités du boss de zone : la Carapace dorée en or (.tint ; « .bossmech b » imposait le rouge des menaces : règle
