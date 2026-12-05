@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4408) Construction à blanc avant la sortie (itch-push.sh --dry-run, code du jour sous l'étiquette 0.1.19 de package.json) : Windows 338 Mo, Linux
+  134 Mo, Mac signé 129 Mo ; AppImage lancée 30 s : 2 monstres vaincus ; rien n'est envoyé. Jeu inchangé.
 - 2026-12-05 (it. 4407) Édition 331 (défi de la semaine presque accompli, astuce du bonus des séries ; it. 4404, 4406), 10 langues ; notée dans le devlog 0.1.20.
   npm test 522, autotest 353/353, lang-overflow all propre. Dernière nouveauté avant la sortie de ce soir (gel à 16 h 30).
 - 2026-12-05 (it. 4406) Défi de la semaine à 90 % : « Défi de la semaine presque accompli ! » (bannière, trois notes, moment du mode mini, Journal), une fois par
