@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4314) Défi accompli : 🗓 de la bannière et du moment du mode mini s'affichait en « 1 » dans une case (glyphe de secours, capture du mode
+  mini) ; remplacé par 🎁 (le coffre doré annoncé ; rendu en couleur, vérifié). La Carapace dorée reste hors du mode mini (toutes les 10 s : trop fréquent pour
+  un moment). npm test 516.
 - 2026-12-05 (it. 4313) perf de la Carapace dorée (carapace imposée en permanence au monstre combattu, --stage) : bande 19,35 / 19,28 % contre 19,85 / 19,55 %
   sans, mesures alternées : aucun coût (les pièces s'arrêtent au plafond de 60 % de l'or du boss par combat). Jeu inchangé.
 - 2026-12-05 (it. 4312) 21e capacité de boss, la Carapace dorée (goldshell), la seule qui RÉCOMPENSE : toutes les 10 s pendant 3 s, chaque coup du héros

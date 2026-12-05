@@ -280,7 +280,7 @@ export class Juice {
     // (it. 4302) victoire parfaite sur un boss : bannière aux paliers seulement (le mot sur la bande, strip.js, à chaque fois)
     g.on("perfectBoss", ({ n } = {}) => { if (!PERFECT_BOSS.steps.includes(n)) return; this.banner("✦ " + (n === 1 ? tx("Première victoire parfaite sur un boss : aucun PV perdu !") : txn(n, "{n} victoire parfaite sur un boss !|{n} victoires parfaites sur un boss !", { n: fmt(n) })), "#8fe8ff", this.s.monX() - 20, true); this.sparkles(this.s.monX() + 10, this.ground() - 40, "#8fe8ff", 12); });
     g.on("weeklyDone", ({ streak } = {}) => { if (streak >= 2) setTimeout(() => this.banner("🔥 " + tx("Série de défis : {0} semaines ! Coffre doré en plus.", { 0: streak }), "#ffb35a", this.s.heroX + 70), 1500); });
-    g.on("weeklyDone", () => { this.banner(`🗓 ${tx("Défi de la semaine accompli ! Coffre doré.")}`, "#ffd76a", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#ffd76a", 22); }); // (it. 4220)
+    g.on("weeklyDone", () => { this.banner(`🎁 ${tx("Défi de la semaine accompli ! Coffre doré.")}`, "#ffd76a", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#ffd76a", 22); }); // (it. 4220)
     g.on("forgeMax", ({ name }) => { this.banner(`🔨 ${tx("Forge au maximum : {0} +10 !", { 0: name })}`, "#ffb347", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffb347", 16); });
     g.on("ascend", ({ count, gain } = {}) => { // nouvelle course : moment marquant, mais bref
       this.banner(`✦ ${txn(gain || 0, "Ascension n° {0} ! +{n} éclat d’étoile|Ascension n° {0} ! +{n} éclats d’étoile", { 0: count })}`, "#c9b8ff", this.s.heroX + 40, true);
