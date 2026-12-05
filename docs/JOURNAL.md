@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4374) Collection des capacités de boss (comme les élites) : la première victoire sur une capacité (hors pouvoirs uniques) donne +0,5 % de dégâts
+  contre les boss pour toujours (bosses.js MECH_SEEN_BONUS, mechsSeenEffects dans rules.js), ligne de Journal (catégorie des découvertes) ; Bestiaire : « (N / 16) »
+  dans le titre, le bonus au survol. D'abord +1 % : balance 12 h +1,4 ; une ligne de note faisait défiler la page à 1600 px (fr, es, pt 20 px) → bulle.
+  balance 12 h +1,1 (bruit), npm test 518, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4373) Test : chaque capacité de boss annoncée (emit bossSkill dans game.js) a son son (sound.js) et figure dans le rendu des sons de l'autotest ;
   les passives (régénération, insaisissable, écailles, ignifugé, vampirisme) n'annoncent rien. Échoue si le son de la Carapace dorée manque. npm test 518.
 - 2026-12-05 (it. 4372) Texte chinois (partie d'une semaine, compteurs de la journée remplis : victoires parfaites, série, capacités, filons ; 31 628 lignes) :

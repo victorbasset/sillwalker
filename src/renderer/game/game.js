@@ -47,7 +47,7 @@ import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestige
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
 import { HERALD_PARADE, EVENT_COMBO, EVENT_PITY, EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, goldenChestIn, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, PERFECT_BOSS, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
-import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF, GOLDSHELL } from "./bosses.js";
+import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF, GOLDSHELL, BOSS_MECHANICS, UNIQUE_MECHS, MECH_SEEN_BONUS, mechsBeaten } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
 /** (it. 1854) Une compétence change la façon de se battre d'un monstre, pas sa force : un coup en plus (bond, piqué…)
@@ -1596,7 +1596,20 @@ export class Game {
     if (m.boss) {
       S.stats.bosses++;
       // (it. 4359) boss vaincus par capacité (Bestiaire > Capacités des boss : « ✓ ×N », une collection qui se remplit)
-      if (Array.isArray(m.mech)) { const W = (S.stats.mechWins && typeof S.stats.mechWins === "object" && !Array.isArray(S.stats.mechWins)) ? S.stats.mechWins : (S.stats.mechWins = {}); for (const id of m.mech) if (typeof id === "string") W[id] = (+W[id] || 0) + 1; }
+      if (Array.isArray(m.mech)) {
+        const W = (S.stats.mechWins && typeof S.stats.mechWins === "object" && !Array.isArray(S.stats.mechWins)) ? S.stats.mechWins : (S.stats.mechWins = {});
+        for (const id of m.mech) {
+          if (typeof id !== "string") continue;
+          const first = !(+W[id] > 0); W[id] = (+W[id] || 0) + 1;
+          // (it. 4374) première victoire sur une capacité : un bonus pour toujours (bosses.js MECH_SEEN_BONUS), annoncé comme les élites
+          if (first && BOSS_MECHANICS[id] && !UNIQUE_MECHS.includes(id)) {
+            const won = mechsBeaten(S), all = Object.keys(BOSS_MECHANICS).filter((k) => !UNIQUE_MECHS.includes(k)).length;
+            this.log(tx("Nouvelle capacité de boss vaincue : {0} ({1} / {2}), {3} pour toujours.", { 0: BOSS_MECHANICS[id].name, 1: won, 2: all, 3: describeEffects(MECH_SEEN_BONUS) }));
+            if (!this._offline) this.emit("mechNew", { id });
+            this.invalidateStats();
+          }
+        }
+      }
       const tries = (S.bossDefeats && S.bossDefeats[S.zone]) || 0;
       if (tries) { // boss qui avait mis le héros K.O. : enfin vaincu (un moment à marquer)
         delete S.bossDefeats[S.zone]; // il retrouve toute sa force

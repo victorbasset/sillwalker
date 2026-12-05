@@ -1056,6 +1056,9 @@ test("victoire parfaite sur un boss (it. 4302) : aucun PV perdu = or en plus et 
   assert.equal(g.R.perfectRun, 5); assert.equal(rc, 1, "un coffre à 5"); assert.ok((+g.S.stats.chests || 0) > ch0, "coffre ouvert");
   // (it. 4359) boss vaincus par capacité : la capacité du boss est comptée
   { const b = g.makeMonster(true); b.mech = ["mirror"]; b.skill = null; g.R.mon = b; g.R.mode = "fight"; const w0 = +((g.S.stats.mechWins || {}).mirror) || 0; g.killMonster(); assert.equal(g.S.stats.mechWins.mirror, w0 + 1); }
+  // (it. 4374) collection : la capacité vaincue donne MECH_SEEN_BONUS (dégâts contre les boss) pour toujours ; les pouvoirs uniques ne comptent pas
+  { const MB = M_bosses_js; const n = MB.mechsBeaten(g.S); assert.ok(n >= 1); assert.equal(MB.mechsSeenEffects(g.S).bossDmg, n * MB.MECH_SEEN_BONUS.bossDmg);
+    g.S.stats.mechWins.chains = 3; assert.equal(MB.mechsBeaten(g.S), n, "pouvoir unique ignoré"); g.S.stats.mechWins = "abîmé"; assert.equal(MB.mechsBeaten(g.S), 0); g.S.stats.mechWins = {}; }
   // un monstre ordinaire ne compte pas ; paliers de bannière croissants
   const nBefore = got.length; g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); assert.equal(got.length, nBefore);
   assert.deepEqual([...PB.steps].sort((a, b) => a - b), PB.steps); assert.equal(PB.steps[0], 1);

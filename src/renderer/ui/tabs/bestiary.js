@@ -14,7 +14,7 @@ import { POWERS } from "../../game/powers.js";
 import { SETS, SET_KEYS, setCounts } from "../../game/sets.js";
 import { itemName } from "../../i18n/data.js";
 import { RARITIES, SLOTS, ELITE_AFFIXES, affixWins, AFFIX_SEEN_BONUS, affixesSeenEffects } from "../../game/data.js";
-import { BOSS_MECHANICS, bossMechanics, UNIQUE_MECHS } from "../../game/bosses.js";
+import { BOSS_MECHANICS, bossMechanics, UNIQUE_MECHS, MECH_SEEN_BONUS, mechsBeaten, mechsSeenEffects } from "../../game/bosses.js";
 import { tabOpen } from "../../game/tabs.js";
 import { hasUnlock, recordZone } from "../../game/unlocks.js";
 import { zoneDef, nearestZoneWith, zoneName } from "../../game/rules.js";
@@ -149,7 +149,9 @@ ${names}">◆ ${tx("{n} dans le sac", { n: bagN })}</button>`
         return `<div class="setcard" style="--c:${st.color}"><b class="tint">◆ ${esc(st.name)}</b> <small>${n}/4${bagTxt}${(S.setsDone || {})[id] ? " · ✓ " + tx("complétée") : ""}</small>
           <div class="${n >= 2 ? "on" : ""}">${n >= 2 ? "✓ " : ""}${tx("2 pièces : {0}", { 0: esc(describeEffects(st.two)) })}</div>
           <div class="${n >= 4 ? "on" : ""}">${n >= 4 ? "✓ " : ""}${tx("4 pièces : {0}", { 0: esc(describeEffects(st.four)) })}</div></div>`; }).join("")}</div>` : ""}
-      <h2 class="codexh" id="bj-bosses">${tx("Capacités des boss")} <small>${tx("une par boss, deux à partir de la 2e boucle ; en plus, la compétence de sa famille (au survol de sa carte)")}</small></h2>
+      ${/* (it. 4374) collection : capacités vaincues au moins une fois, bonus pour toujours (comme les élites) */ ""}
+      ${/* le bonus au survol du compte : une ligne de note faisait défiler la page à 1600 px (fr, es, pt : 20 px) */ ""}
+      <h2 class="codexh" id="bj-bosses">${tx("Capacités des boss")} <span class="help" title="${esc(tx("Chaque capacité de boss vaincue donne {0} pour toujours. Bonus actuel : {1}.", { 0: describeEffects(MECH_SEEN_BONUS), 1: describeEffects(mechsSeenEffects(S)) || "—" }))}">(${mechsBeaten(S)} / ${Object.keys(BOSS_MECHANICS).filter((id) => !UNIQUE_MECHS.includes(id)).length})</span> <small>${tx("une par boss, deux à partir de la 2e boucle ; en plus, la compétence de sa famille (au survol de sa carte)")}</small></h2>
       ${/* (it. 1866) capacités tournantes seulement : les pouvoirs uniques des lieutenants et du Briseur (it. 1849) faisaient
          défiler l'onglet en russe et en allemand à 1280 px ; ils restent décrits dans le panneau de zone de leur boss */ ""}
       <div class="setgrid evgrid mechlist hscroll" data-hs="bossmechs">${Object.entries(BOSS_MECHANICS).filter(([id]) => !UNIQUE_MECHS.includes(id)).map(([id, b]) => { // prochaine zone (à partir de la zone actuelle) dont le boss a cette capacité

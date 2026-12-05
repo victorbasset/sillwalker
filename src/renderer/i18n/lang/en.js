@@ -2934,5 +2934,7 @@ export default {
   4059: "Shooting stars",
   4060: "Shooting stars caught while you were away",
   4061: "Star Net: it now also catches shooting stars while you're away (gold and speed, counted in the summary).",
-  4062: "Bestiary > Boss abilities: the number of bosses defeated with each ability (✓ ×N), as for elites."
+  4062: "Bestiary > Boss abilities: the number of bosses defeated with each ability (✓ ×N), as for elites.",
+  4063: "New boss ability defeated: {0} ({1} / {2}), {3} forever.",
+  4064: "Each boss ability defeated gives {0} forever. Current bonus: {1}."
 };

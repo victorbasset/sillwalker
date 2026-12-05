@@ -2934,5 +2934,7 @@ export default {
   4059: "Spadające gwiazdy",
   4060: "Spadające gwiazdy złapane podczas nieobecności",
   4061: "Sieć na gwiazdy: łapie teraz spadające gwiazdy także podczas nieobecności (złoto i szybkość, liczone w podsumowaniu).",
-  4062: "Bestiariusz > Zdolności bossów: liczba pokonanych bossów z każdą umiejętnością (✓ ×N), jak przy elitach."
+  4062: "Bestiariusz > Zdolności bossów: liczba pokonanych bossów z każdą umiejętnością (✓ ×N), jak przy elitach.",
+  4063: "Nowa umiejętność bossa pokonana: {0} ({1} / {2}), na zawsze {3}.",
+  4064: "Każda pokonana umiejętność bossa daje na zawsze {0}. Obecny bonus: {1}."
 };

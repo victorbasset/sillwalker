@@ -95,6 +95,20 @@ export const BOSS_MECHANICS = {
 };
 /** (it. 1849) Pouvoirs uniques : Chaînes (Geôlier), Cendres (Reine), Éclipse (Chevalier), Ciel brisé (Briseur). */
 export const UNIQUE_MECHS = ["chains", "ashes", "eclipse", "shards"];
+/** (it. 4374) Collection : chaque capacité de boss vaincue (hors pouvoirs uniques des lieutenants) donne MECH_SEEN_BONUS pour toujours,
+ *  comme les sortes d'élites (data.js AFFIX_SEEN_BONUS). Lecture tolérante de S.stats.mechWins. */
+// bossDmg 1 : balance 12 h +1,4 zone (16 capacités → +16 %) ; 0,5 : 8 % au plus
+export const MECH_SEEN_BONUS = { bossDmg: 0.5 };
+export function mechsBeaten(S) {
+  const W = S && S.stats && S.stats.mechWins;
+  if (!W || typeof W !== "object" || Array.isArray(W)) return 0;
+  return Object.keys(BOSS_MECHANICS).filter((id) => !UNIQUE_MECHS.includes(id) && +W[id] > 0).length;
+}
+export function mechsSeenEffects(S) {
+  const n = mechsBeaten(S), out = {};
+  if (n) for (const k in MECH_SEEN_BONUS) out[k] = MECH_SEEN_BONUS[k] * n;
+  return out;
+}
 export const CHAINS = { every: 10, first: 4, s: 1.5 };
 export const ASHES = { at: 0.5, heal: 0.2, atk: 1.25 };
 export const ECLIPSE = { every: 12, first: 6, s: 3, miss: 0.5 };

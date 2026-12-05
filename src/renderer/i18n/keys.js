@@ -4064,5 +4064,7 @@ export const KEYS = [
   "Étoiles filantes",
   "Étoiles filantes attrapées en ton absence",
   "Filet à étoiles : il attrape aussi les étoiles filantes pendant ton absence (or et vitesse, comptés dans le résumé).",
-  "Bestiaire > Capacités des boss : le nombre de boss vaincus avec chaque capacité (✓ ×N), comme pour les élites."
+  "Bestiaire > Capacités des boss : le nombre de boss vaincus avec chaque capacité (✓ ×N), comme pour les élites.",
+  "Nouvelle capacité de boss vaincue : {0} ({1} / {2}), {3} pour toujours.",
+  "Chaque capacité de boss vaincue donne {0} pour toujours. Bonus actuel : {1}."
 ];

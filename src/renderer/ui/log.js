@@ -18,7 +18,7 @@ const LOG_KEYS = [
     // (it. 3915) record de série de critiques
     "Série de critiques record : ×{0} !",
     // (it. 1836) événements : bilan de fin, découverte d'un nouvel événement ou d'une nouvelle sorte d'élite
-    "{0} · bilan : {1}", "Événement découvert : {0} pour toujours ({1} / {2}).", "Nouvelle sorte d’élite vaincue : {0} ({1} / {2}), {3} pour toujours."], []],
+    "{0} · bilan : {1}", "Événement découvert : {0} pour toujours ({1} / {2}).", "Nouvelle sorte d’élite vaincue : {0} ({1} / {2}), {3} pour toujours.", "Nouvelle capacité de boss vaincue : {0} ({1} / {2}), {3} pour toujours."], []],
   // (it. 1837) étapes de la partie : reliques, ascensions, héros libérés, déblocages, sorts, bénédictions, panoplies
   ["lg-mile", ["Relique obtenue : {0} ! {1}", "Relique renforcée : {0}, niveau {1} / {2} (effet +{3} %).",
     "Ascension n° {0} : {1} et {2}. Une nouvelle aventure commence{3} !", "Héros libéré : {0} ! Choisis-le dans l’onglet Héros pour ta prochaine ascension.",
