@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4381) REVUE GÉNÉRALE (danseuse de lames, cryomancien, barde) : captures fr, en, ja de l'Aventure, du Héros, des Statistiques et du mode mini
+  propres, aucune erreur d'interface ; perf bande 19,3 %, panneau 19,2 %, mini 5,3 %, icône 0,4 % ; simulate 12 h : 67, 64, 65. Jeu inchangé.
 - 2026-12-05 (it. 4380) Pour Victor : les corrections de la relecture de code. Jeu inchangé.
 - 2026-12-05 (it. 4379) Relecture de code (/code-review medium, v0.1.19..HEAD) : 5 bugs corrigés. 1) applyOffline : wk0 et this._offline posés AU DÉBUT (avant,
   après la progression des élites, champions, gobelins et chatoyants : le « 📅 +N » les oubliait, 4 sortes de défis sur 8, et un défi accompli pendant l'absence
