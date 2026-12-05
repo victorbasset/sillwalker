@@ -2949,5 +2949,6 @@ export default {
   4074: "Obecna seria: {0}",
   4075: "złoto +{0}",
   4076: "Seria {0} zwycięstw z rzędu",
-  4077: "Serie: obecna seria i jej premia złota po najechaniu na „Najlepsza seria zwycięstw”; Dziennik podróży zapisuje twoje serie 100, 250, 500… zwycięstw; tryb mini też zapowiada rekord w zasięgu."
+  4077: "Serie: obecna seria i jej premia złota po najechaniu na „Najlepsza seria zwycięstw”; Dziennik podróży zapisuje twoje serie 100, 250, 500… zwycięstw; tryb mini też zapowiada rekord w zasięgu.",
+  4078: "Zwycięstwa z rzędu: +1 % złota co 10 (do +30 %) i skrzynia ze skarbem przy 50, 100, 250… Seria kończy się przy pierwszej porażce."
 };

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4404) Astuce « winStreak » (une fois, série de 20) : +1 % d'or toutes les 10 victoires d'affilée (30 % au plus), coffre à 50, 100, 250…, fin à la
+  première défaite (chiffres de events.js STREAK). Clé 4078, 10 langues. npm test 521, autotest 353/353, lang-overflow all propre (astuces comprises).
 - 2026-12-05 (it. 4403) Texte russe de la fin de partie (endgame-save, --dump-text, journal vidé) : mots latins = unités Qa / Qi, Sillwalker, Poupouce, DEV, touches,
   noms des langues et le séparateur « --- attributs » de l'extraction elle-même ; rien de non traduit. Jeu inchangé.
 - 2026-12-05 (it. 4402) Prêt pour ce soir : itch-devlog.cjs --check → DEVLOG-SESSION-OK ; butler status : les trois canaux en 0.1.19 (Windows, Linux, Mac).
