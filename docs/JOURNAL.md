@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4402) Prêt pour ce soir : itch-devlog.cjs --check → DEVLOG-SESSION-OK ; butler status : les trois canaux en 0.1.19 (Windows, Linux, Mac).
+  Jeu inchangé.
 - 2026-12-05 (it. 4401) REVUE GÉNÉRALE (rôdeur, mage, paladin) : simulations 12 h records 62 / 71 / 65 ; captures fr, en, ja propres, aucune erreur d'interface ;
   perf bande 21,4 % (panneau 20,6, mini 5,7, icône 0,5) pendant une charge de la machine (≈ 3, node /backend 46 %) : comparé aussitôt à a184b4fb (revue 4391)
   en alternance, 2 mesures chacun : HEAD 19,44 / 19,38, ancien 19,58 / 19,68 ; aucun écart dû au code. Jeu inchangé.
