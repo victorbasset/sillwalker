@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4324) Semaine simulée (168 h, guerrier) avec la victoire parfaite et la Carapace dorée : record 374 (it. 4293 : 361 ; repère 350), 45 courses, aucune
+  erreur ; progression régulière. Jeu inchangé.
 - 2026-12-05 (it. 4323) stall-check STALL_DAYMOD=all avec la Carapace dorée : 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-05 (it. 4322) Statistiques : la bulle de « Boss vaincus » dit « dont N sans perdre un PV (victoires parfaites) » et propose ensuite le succès Sans une
   égratignure (line() prend un 4e argument, ligne de bulle en plus ; l'onglet est plein au pire cas). Vérifié en russe (12 : « безупречных побед »). L'absence
