@@ -10,6 +10,10 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   dans un worktree (npm test 511) ; devlog en brouillon (titre « Sillwalker 0.1.20 – the weekly challenge »), accroches 10 langues, couverture.
 - Victoire parfaite sur un boss (aucun PV perdu : +50 % de son or, « Parfait ! », bannière aux paliers ; édition 319, it. 4302) et succès Sans une égratignure
   (100 victoires parfaites, PERFECT_BOSS_100 : 99 succès, it. 4303) ; Steam, si déjà configuré : créer ce succès et son icône (steam/achievement-icons).
+- Début d'après-midi du 5 (it. 4383-4392) : records personnels datés au survol (Statistiques) et en vert pendant 24 h après avoir été battus ; record de série
+  de victoires : « Record de série en vue : encore 5 victoires ! », puis « Nouveau record de série ! » (bande et mode mini), et « (record !) » quand la série
+  record s'arrête ; série en cours et son bonus d'or dans la bulle de « Meilleure série de victoires ». Éditions 328-329. Répétition de la 0.1.20 refaite sur
+  ce code (it. 4390) : propre. Revues générales 4381 et 4391 propres.
 - Relecture de code de la 0.1.20 (it. 4379, /code-review sur v0.1.19..HEAD) : 5 bugs corrigés avant la sortie. Défi de la semaine : la progression faite pendant
   l'absence manquait au « 📅 +N » du résumé pour 4 sortes sur 8 et un défi accompli hors ligne était fêté au retour ; l'annonce du lundi pouvait être sautée (le
   dessin caché de l'onglet Quêtes réécrivait le défi). Victoire parfaite : plus accordée si le venin ou le miroir du boss ont pris des PV ; série remise à zéro
