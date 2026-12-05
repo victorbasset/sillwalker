@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4410) Rangée d'informations de la bande à 1280 px après les bannières du jour : hud-probe dev-data 0 / 80, avec événements 0 / 111 ; partie d'une
+  semaine 0 / 235 et 0 / 282. Jeu inchangé.
 - 2026-12-05 (it. 4409) Relecture des textes de la sortie : titre et tags du devlog, accroches des 10 langues (intros-0.1.20.json), 12 nouveautés de
   release-0120.json : exacts (aucun ne cite le coffre « toutes les 5 », passé à 10 à l'it. 4377). Jeu inchangé.
 - 2026-12-05 (it. 4408) Construction à blanc avant la sortie (itch-push.sh --dry-run, code du jour sous l'étiquette 0.1.19 de package.json) : Windows 338 Mo, Linux
