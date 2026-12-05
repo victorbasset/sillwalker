@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4403) Texte russe de la fin de partie (endgame-save, --dump-text, journal vidé) : mots latins = unités Qa / Qi, Sillwalker, Poupouce, DEV, touches,
+  noms des langues et le séparateur « --- attributs » de l'extraction elle-même ; rien de non traduit. Jeu inchangé.
 - 2026-12-05 (it. 4402) Prêt pour ce soir : itch-devlog.cjs --check → DEVLOG-SESSION-OK ; butler status : les trois canaux en 0.1.19 (Windows, Linux, Mac).
   Jeu inchangé.
 - 2026-12-05 (it. 4401) REVUE GÉNÉRALE (rôdeur, mage, paladin) : simulations 12 h records 62 / 71 / 65 ; captures fr, en, ja propres, aucune erreur d'interface ;
