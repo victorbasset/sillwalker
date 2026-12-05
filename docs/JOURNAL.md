@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4341) REVUE GÉNÉRALE (paladin, nécromancien, druide) : simulations 12 h records 64 / 65 / 62 ; perf bande 19,8 %, panneau 18,9 %, mini 5,6 %,
+  icône 0,6 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
 - 2026-12-05 (it. 4340) Répétition de la 0.1.20 avec 10 nouveautés (worktree) : 0 clé nouvelle, npm test 516, lang-overflow 10 langues 1920 / 1280 propre
   (fenêtre de version comprise). Jeu inchangé.
 - 2026-12-05 (it. 4339) Bestiaire > Capacités des boss : carte de la Carapace dorée en or (bordure et titre ; les autres restent rouge orangé). Capture. npm test 516,
