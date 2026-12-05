@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4368) Répétition COMPLÈTE de la 0.1.20 (worktree, 12 nouveautés) : lang-overflow all sans aucun NO_* (max, semaine, fin, heure, 6h, neuve,
+  zoom 130 %, absence au pire cas…) : aucun défilement ni mot coupé. Jeu inchangé.
 - 2026-12-05 (it. 4367) Capture du résumé d'absence en russe avec 3 étoiles : « Перья ветра +2 % скорости · ★ 3 » sur une ligne, or gagné +13,00 млрд (10 + 3 des
   étoiles). Jeu inchangé.
 - 2026-12-05 (it. 4366) Pour Victor : fin de matinée (it. 4354-4365). Jeu inchangé.
