@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4321) REVUE GÉNÉRALE (barde, gardien des étoiles, artificier) : simulations 12 h records 65 / 71 / 62 ; perf bande 19,8 %, panneau 18,7 %,
+  mini 5,6 %, icône 0,6 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
 - 2026-12-05 (it. 4320) info-probe à 1280 px sur dev-data (rangée latérale des capacités de boss) : IPROBE 0, aucune ⓘ cachée. Jeu inchangé.
 - 2026-12-05 (it. 4319) --crawl ru, partie d'une semaine, 1280 px (Bestiaire des capacités en rangée latérale) : 931 clics en 35 s, aucune erreur. Jeu inchangé.
 - 2026-12-05 (it. 4318) Pour Victor : la fin de nuit (quête, réplique, Carapace dorée, check-dupkeys, devlog). Jeu inchangé.
