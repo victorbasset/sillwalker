@@ -278,6 +278,7 @@ export class Juice {
     g.on("petMax", ({ pet }) => { this.banner(`🐾 ${tx("{0} atteint le niveau maximum !", { 0: pet.name })}`, "#9fe0a8", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#9fe0a8", 16); });
     g.on("weeklyNew", ({ id }) => { const w = WEEKLY.find((x) => x.id === id); if (w) this.banner("📅 " + tx("Nouveau défi de la semaine : {0}", { 0: tx(w.name, { 0: fmt(w.goal) }) }), "#ffd76a", this.s.heroX + 70); }); // (it. 4257)
     g.on("weeklyHalf", () => this.banner(tx("Défi de la semaine : à mi-chemin !"), "#ffd76a", this.s.heroX + 70)); // (it. 4234)
+    g.on("weeklyNear", () => this.banner(tx("Défi de la semaine presque accompli !"), "#ffc24a", this.s.heroX + 70)); // (it. 4406)
     // (it. 4297) série d'au moins deux semaines : une seconde bannière, après la première
     // (it. 4302) victoire parfaite sur un boss : bannière aux paliers seulement (le mot sur la bande, strip.js, à chaque fois)
     g.on("perfectBoss", ({ n } = {}) => { if (!PERFECT_BOSS.steps.includes(n)) return; this.banner("✦ " + (n === 1 ? tx("Première victoire parfaite sur un boss : aucun PV perdu !") : txn(n, "{n} victoire parfaite sur un boss !|{n} victoires parfaites sur un boss !", { n: fmt(n) })), "#8fe8ff", this.s.monX() - 20, true); this.sparkles(this.s.monX() + 10, this.ground() - 40, "#8fe8ff", 12); });

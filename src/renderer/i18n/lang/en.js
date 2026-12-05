@@ -2950,5 +2950,6 @@ export default {
   4075: "gold +{0}",
   4076: "Streak of {0} wins in a row",
   4077: "Streaks: the current streak and its gold bonus on hover over “Best winning streak”; the Logbook keeps your streaks of 100, 250, 500… wins; mini mode also announces the record in sight.",
-  4078: "Wins in a row: +1% gold every 10 (up to +30%) and a treasure chest at 50, 100, 250… The streak ends at the first defeat."
+  4078: "Wins in a row: +1% gold every 10 (up to +30%) and a treasure chest at 50, 100, 250… The streak ends at the first defeat.",
+  4079: "Weekly challenge almost done!"
 };

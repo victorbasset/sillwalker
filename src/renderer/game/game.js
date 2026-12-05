@@ -3251,6 +3251,11 @@ export class Game {
       this.log(tx("Défi de la semaine : à mi-chemin !"));
       if (!this._offline) this.emit("weeklyHalf", { id: wDef.id });
     }
+    // (it. 4406) à 90 % : « presque accompli », une fois par semaine (pas pendant l'absence ; un bond 50 % → 100 % n'annonce que la fin)
+    else if (w0 >= 0 && w0 < wDef.goal * 0.9 && (+this.S.weekly?.n || 0) >= wDef.goal * 0.9 && !this.S.weekly?.done) {
+      this.log(tx("Défi de la semaine presque accompli !"));
+      if (!this._offline) this.emit("weeklyNear", { id: wDef.id });
+    }
     for (const q of this.S.quests.slots) {
       if (q.kind !== kind || questDone(q)) continue;
       if ((kind === "hunt" || kind === "prey") && q.type !== type) continue;

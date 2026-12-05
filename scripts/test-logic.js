@@ -1152,6 +1152,16 @@ test("date des records personnels (it. 4383) : notée au record battu, sauvegard
   assert.equal(g.S.stats.biggestBoss, 7); assert.ok(g.S.stats.recAt.biggestBoss > 0, "date du boss le plus lointain");
 });
 
+test("défi de la semaine presque accompli (it. 4406) : annoncé une fois à 90 %, jamais avec la fin", () => {
+  const day = localDayOf(Date.now()), def = weeklyFor(day);
+  const g = new Game(freshState()); let near = 0, done = 0; g.on("weeklyNear", () => near++); g.on("weeklyDone", () => done++);
+  g.S.weekly = { key: weekKey(day), n: Math.ceil(def.goal * 0.6), done: false };
+  g.questProgress(def.kind, Math.ceil(def.goal * 0.3) + 1); assert.equal(near, 1, "90 % franchi");
+  g.questProgress(def.kind, 1); assert.equal(near, 1, "une seule fois");
+  const h = new Game(freshState()); let n2 = 0; h.on("weeklyNear", () => n2++);
+  h.S.weekly = { key: weekKey(day), n: Math.ceil(def.goal * 0.6), done: false }; h.questProgress(def.kind, def.goal); assert.equal(n2, 0, "bond jusqu'à la fin : seulement la fin");
+});
+
 test("relecture de code (it. 4379) : défi de l'absence compté et sans fête, affichage du défi en lecture seule, venin, miroir et défaite contre un boss", () => {
   const day = localDayOf(Date.now()), def = weeklyFor(day);
   // affichage : weeklyView ne réécrit pas S.weekly (l'annonce du lundi dépend de la clé)
@@ -1159,7 +1169,7 @@ test("relecture de code (it. 4379) : défi de l'absence compté et sans fête, a
     assert.equal(v.n, 0); assert.equal(S.weekly.key, "2000-01-03", "lecture seule"); }
   // absence : progression du défi de la sorte de cette semaine comptée dans weeklyGain, et aucune fête émise
   { const g = new Game(freshState()); g.S.weekly = { key: weekKey(day), n: 0, done: false }; let fete = 0;
-    for (const e of ["weeklyNew", "weeklyHalf", "weeklyDone"]) g.on(e, () => fete++);
+    for (const e of ["weeklyNew", "weeklyHalf", "weeklyNear", "weeklyDone"]) g.on(e, () => fete++);
     const kind = def.kind; g.S.stats.kills = 50;
     const sum = g.applyOffline(8 * 3600);
     const gained = (+g.S.weekly.n || 0);

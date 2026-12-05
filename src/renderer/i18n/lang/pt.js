@@ -2950,5 +2950,6 @@ export default {
   4075: "ouro +{0}",
   4076: "Sequência de {0} vitórias seguidas",
   4077: "Sequências: a sequência atual e seu bônus de ouro ao passar o mouse sobre “Melhor sequência de vitórias”; o Diário de bordo guarda suas sequências de 100, 250, 500… vitórias; o modo mini também anuncia o recorde à vista.",
-  4078: "Vitórias seguidas: +1 % de ouro a cada 10 (até +30 %) e um baú do tesouro em 50, 100, 250… A sequência termina na primeira derrota."
+  4078: "Vitórias seguidas: +1 % de ouro a cada 10 (até +30 %) e um baú do tesouro em 50, 100, 250… A sequência termina na primeira derrota.",
+  4079: "Desafio semanal quase concluído!"
 };

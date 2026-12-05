@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4406) Défi de la semaine à 90 % : « Défi de la semaine presque accompli ! » (bannière, trois notes, moment du mode mini, Journal), une fois par
+  semaine, jamais avec la fin (un bond 60 → 100 % n'annonce que la fin), rien hors ligne. Clé 4079, 10 langues (ja reprend « 今週の挑戦 »). Test ; weeklyNear ajouté
+  au test « pas de fête au retour ». npm test 522, autotest 353/353, lang-overflow all propre.
 - 2026-12-05 (it. 4405) Pour Victor : fin d'après-midi (it. 4394-4404). Jeu inchangé.
 - 2026-12-05 (it. 4404) Astuce « winStreak » (une fois, série de 20) : +1 % d'or toutes les 10 victoires d'affilée (30 % au plus), coffre à 50, 100, 250…, fin à la
   première défaite (chiffres de events.js STREAK). Clé 4078, 10 langues. npm test 521, autotest 353/353, lang-overflow all propre (astuces comprises).

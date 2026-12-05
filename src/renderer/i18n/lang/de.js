@@ -2950,5 +2950,6 @@ export default {
   4075: "Gold +{0}",
   4076: "Serie von {0} Siegen in Folge",
   4077: "Serien: die laufende Serie und ihr Goldbonus beim Darüberfahren von „Längste Siegesserie“; das Logbuch hält deine Serien von 100, 250, 500 … Siegen fest; der Mini-Modus kündigt auch den Rekord in Sicht an.",
-  4078: "Siege in Folge: +1 % Gold alle 10 (bis zu +30 %) und eine Schatztruhe bei 50, 100, 250 … Die Serie endet bei der ersten Niederlage."
+  4078: "Siege in Folge: +1 % Gold alle 10 (bis zu +30 %) und eine Schatztruhe bei 50, 100, 250 … Die Serie endet bei der ersten Niederlage.",
+  4079: "Wochenherausforderung fast geschafft!"
 };

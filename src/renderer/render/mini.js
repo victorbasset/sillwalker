@@ -105,6 +105,7 @@ export class MiniRenderer {
     game.on("petMax", ({ pet }) => this.showMoment("🐾 " + tx("{0} atteint le niveau maximum !", { 0: pet.name }))); // (it. 4105)
     game.on("weeklyNew", ({ id }) => { const w = WEEKLY.find((x) => x.id === id); if (w) this.showMoment(tx("Nouveau défi de la semaine : {0}", { 0: tx(w.name, { 0: fmt(w.goal) }) })); }); // (it. 4257)
     game.on("weeklyHalf", () => this.showMoment(tx("Défi de la semaine : à mi-chemin !"))); // (it. 4234)
+    game.on("weeklyNear", () => this.showMoment(tx("Défi de la semaine presque accompli !"))); // (it. 4406)
     game.on("weeklyDone", () => this.showMoment("🎁 " + tx("Défi de la semaine accompli ! Coffre doré."))); // (it. 4220 ; 🎁 depuis l’it. 4314 : 🗓 s’affichait en « 1 » dans une case)
     game.on("forgeMax", ({ name }) => this.showMoment("🔨 " + tx("Forge au maximum : {0} +10 !", { 0: name }))); // (it. 3580)
     // (it. 3568) record de déferlement battu : aussi en mode mini
