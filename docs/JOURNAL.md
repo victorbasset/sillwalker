@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4323) stall-check STALL_DAYMOD=all avec la Carapace dorée : 120 parties, 0 figées. Jeu inchangé.
 - 2026-12-05 (it. 4322) Statistiques : la bulle de « Boss vaincus » dit « dont N sans perdre un PV (victoires parfaites) » et propose ensuite le succès Sans une
   égratignure (line() prend un 4e argument, ligne de bulle en plus ; l'onglet est plein au pire cas). Vérifié en russe (12 : « безупречных побед »). L'absence
   ne compte aucune victoire parfaite (applyOffline en bloc, sans killMonster). npm test 516, autotest 353/353.
