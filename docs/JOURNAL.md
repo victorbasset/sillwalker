@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4315) Relevé des 51 emojis du jeu (src hors traductions) : aucun ne manque. Le « 1 dans une case » de l'it. 4314 n'était PAS un glyphe absent :
+  🗓 sans sélecteur FE0F prend la présentation texte (Chrome choisit Noto Sans Symbols2, calendrier monochrome marqué « 1 ») alors que Noto Color Emoji l'a
+  en couleur ; même chose pour 🛡, 🗝, 🏷, ⚔, ⚒, ⚑… (monochromes, cohérents avec le style pixel). Le passage à 🎁 garde son sens (le coffre annoncé),
+  mais le message de l'it. 4314 (« mal affiché ») exagérait. Pour un emoji en couleur : choisir une présentation emoji par défaut, ou ajouter \uFE0F. Jeu inchangé.
 - 2026-12-05 (it. 4314) Défi accompli : 🗓 de la bannière et du moment du mode mini s'affichait en « 1 » dans une case (glyphe de secours, capture du mode
   mini) ; remplacé par 🎁 (le coffre doré annoncé ; rendu en couleur, vérifié). La Carapace dorée reste hors du mode mini (toutes les 10 s : trop fréquent pour
   un moment). npm test 516.
