@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4346) Répétition de la 0.1.20 avec 11 nouveautés (worktree) : npm test 516, lang-overflow 10 langues 1920 / 1366 / 1280 propre (fenêtre de
+  version comprise). Jeu inchangé.
 - 2026-12-05 (it. 4345) Liste de la 0.1.20 : 11e nouveauté, le 100e succès Orpailleur (texte de l'édition 323, déjà traduit). Jeu inchangé.
 - 2026-12-05 (it. 4344) Devlog 0.1.20 : couverture « … | 100 achievements » (elle disait 3) et accroches 10 langues « quatre nouveaux succès : le jeu en compte
   désormais 100 ! ». Jeu inchangé.
