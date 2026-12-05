@@ -2918,5 +2918,6 @@ export default {
   4043: "Caparazón dorado",
   4044: "Cada 10 s, se cubre de oro durante 3 s: cada golpe que recibe entonces hace saltar oro.",
   4045: "¡Caparazón dorado!",
-  4046: "Nueva habilidad de jefe, el Caparazón dorado (zonas 5, 15, 25…): cada 10 s, el jefe se cubre de oro y cada golpe que recibe hace saltar monedas."
+  4046: "Nueva habilidad de jefe, el Caparazón dorado (zonas 5, 15, 25…): cada 10 s, el jefe se cubre de oro y cada golpe que recibe hace saltar monedas.",
+  4047: "de ellos {n} sin perder PV (victoria perfecta)|de ellos {n} sin perder PV (victorias perfectas)"
 };

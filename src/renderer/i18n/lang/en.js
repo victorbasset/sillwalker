@@ -2918,5 +2918,6 @@ export default {
   4043: "Golden Shell",
   4044: "Every 10 s, covers itself in gold for 3 s: every hit it takes then makes gold burst out.",
   4045: "Golden Shell!",
-  4046: "New boss ability, the Golden Shell (zones 5, 15, 25…): every 10 s, the boss covers itself in gold and every hit on it makes coins burst out."
+  4046: "New boss ability, the Golden Shell (zones 5, 15, 25…): every 10 s, the boss covers itself in gold and every hit on it makes coins burst out.",
+  4047: "including {n} without losing any HP (flawless victory)|including {n} without losing any HP (flawless victories)"
 };

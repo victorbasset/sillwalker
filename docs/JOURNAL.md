@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4322) Statistiques : la bulle de « Boss vaincus » dit « dont N sans perdre un PV (victoires parfaites) » et propose ensuite le succès Sans une
+  égratignure (line() prend un 4e argument, ligne de bulle en plus ; l'onglet est plein au pire cas). Vérifié en russe (12 : « безупречных побед »). L'absence
+  ne compte aucune victoire parfaite (applyOffline en bloc, sans killMonster). npm test 516, autotest 353/353.
 - 2026-12-05 (it. 4321) REVUE GÉNÉRALE (barde, gardien des étoiles, artificier) : simulations 12 h records 65 / 71 / 62 ; perf bande 19,8 %, panneau 18,7 %,
   mini 5,6 %, icône 0,6 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
 - 2026-12-05 (it. 4320) info-probe à 1280 px sur dev-data (rangée latérale des capacités de boss) : IPROBE 0, aucune ⓘ cachée. Jeu inchangé.

@@ -4048,5 +4048,6 @@ export const KEYS = [
   "Carapace dorée",
   "Toutes les 10 s, se couvre d’or pendant 3 s : chaque coup qui le frappe alors fait jaillir de l’or.",
   "Carapace dorée !",
-  "Nouvelle capacité de boss, la Carapace dorée (zones 5, 15, 25…) : toutes les 10 s, le boss se couvre d’or et chaque coup qui le frappe fait jaillir des pièces."
+  "Nouvelle capacité de boss, la Carapace dorée (zones 5, 15, 25…) : toutes les 10 s, le boss se couvre d’or et chaque coup qui le frappe fait jaillir des pièces.",
+  "dont {n} sans perdre un PV (victoire parfaite)|dont {n} sans perdre un PV (victoires parfaites)"
 ];
