@@ -1127,6 +1127,8 @@ test("record de série dépassé (it. 4386) : fêté une fois par série, à par
   const kill = () => { g.R.mon = g.makeMonster(false); g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); };
   kill(); assert.equal(ev.length, 0, "30 : égale le record"); kill(); assert.equal(ev.length, 1); assert.equal(ev[0].prev, 30);
   kill(); kill(); assert.equal(ev.filter((e) => e !== "palier").length, 1, "une fois par série");
+  // (it. 4389) la série record s'arrête : « (record !) »
+  { let lost = null; g.on("streakLost", (e) => { lost = e; }); g.heroDown(); assert.ok(lost && lost.record, "série record terminée"); assert.equal(g.R.streakRecSaid, false); }
   // ancien record trop petit : rien
   const h = new Game(freshState()); let n = 0; h.on("streakRecord", () => n++); h.S.stats.bestStreak = 10; h.R.winStreak = 10;
   h.R.mon = h.makeMonster(false); h.R.mon.skill = null; h.R.mode = "fight"; h.killMonster(); assert.equal(n, 0);

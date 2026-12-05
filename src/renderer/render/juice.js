@@ -219,7 +219,7 @@ export class Juice {
       if (record) { this.banner(`🏆 ${txn(n, "Record de déferlement : {n} zone d’affilée !|Record de déferlement : {n} zones d’affilée !", { n: fmt(n) })}`, "#ffd34d", this.s.heroX + 60, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffd34d", 16); }
       else this.banner(txn(n, "Fin du déferlement : {n} zone d’affilée|Fin du déferlement : {n} zones d’affilée", { n: fmt(n) }), "#8fb8d0", this.s.heroX + 60);
     });
-    g.on("streakLost", ({ n }) => this.banner(txn(n, "Série terminée : {n} victoire|Série terminée : {n} victoires", { n: fmt(n) }), "#c9a37a", this.s.heroX + 60));
+    g.on("streakLost", ({ n, record }) => this.banner(txn(n, "Série terminée : {n} victoire|Série terminée : {n} victoires", { n: fmt(n) }) + (record ? " " + tx("(record !)") : ""), record ? "#ff9a3a" : "#c9a37a", this.s.heroX + 60)); // (it. 4389) une série qui a battu le record le rappelle
     // (it. 3404) Jackpot : bannière dorée, gerbe de pièces et éclair
     g.on("jackpot", ({ gold }) => { this.banner(`✦ ${tx("JACKPOT ! +{0} or", { 0: fmt(gold) })}`, "#ffd34d", this.s.monX() - 20, true); this.coins(this.s.monX() + 10, this.ground() - 20, 48, true); this.sparkles(this.s.monX() + 10, this.ground() - 34, "#ffd34d", 14); this.flash("#ffe9a8", 0.25); });
     g.on("bossNemesis", ({ name, fem, gender }) => this.banner(agreeDefeated(tx(fem ? "{0} enfin vaincue !" : "{0} enfin vaincu !", { 0: name }), gender), "#ffb733", this.s.monX() - 40)); // (it. 960, 966)

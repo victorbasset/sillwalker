@@ -2944,5 +2944,6 @@ export default {
   4069: "Statystyki: każdy osobisty rekord zapamiętuje datę (po najechaniu); rekord pobity w ciągu ostatnich 24 h wyróżnia się na zielono.",
   4070: "Nowy rekord serii! (poprzedni: {0})",
   4071: "Rekord serii w zasięgu: jeszcze {n} zwycięstwo!|Rekord serii w zasięgu: jeszcze {n} zwycięstwa!|Rekord serii w zasięgu: jeszcze {n} zwycięstw!",
-  4072: "Seria zwycięstw: „Rekord serii w zasięgu” 5 zwycięstw przed twoim rekordem, a potem „Nowy rekord serii!”, gdy go pobijesz."
+  4072: "Seria zwycięstw: „Rekord serii w zasięgu” 5 zwycięstw przed twoim rekordem, a potem „Nowy rekord serii!”, gdy go pobijesz.",
+  4073: "(rekord!)"
 };

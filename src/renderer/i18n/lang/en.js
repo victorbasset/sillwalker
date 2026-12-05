@@ -2944,5 +2944,6 @@ export default {
   4069: "Statistics: every personal record keeps its date (on hover); a record beaten in the last 24 h stands out in green.",
   4070: "New streak record! (previous: {0})",
   4071: "Streak record in sight: {n} more win!|Streak record in sight: {n} more wins!",
-  4072: "Win streak: “Streak record in sight” 5 wins before your record, then “New streak record!” when you beat it."
+  4072: "Win streak: “Streak record in sight” 5 wins before your record, then “New streak record!” when you beat it.",
+  4073: "(record!)"
 };

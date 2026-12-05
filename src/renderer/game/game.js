@@ -1748,7 +1748,7 @@ export class Game {
     if (S.zone >= S.best - 1) (R.wallDeaths ||= []).push(R.time);
     this.R.pierce = 0; // héros à terre : les dégâts perçants en réserve se perdent
     // (it. 3406) la série de victoires s'arrête (dite si elle était belle)
-    if ((R.winStreak || 0) >= 25) this.emit("streakLost", { n: R.winStreak });
+    if ((R.winStreak || 0) >= 25) this.emit("streakLost", { n: R.winStreak, record: !!R.streakRecSaid && R.winStreak >= (+S.stats.bestStreak || 0) }); // (it. 4389) série record
     R.winStreak = 0; R.streakRecSaid = false;
     this.surgeEnd(); R.surge = 0; R.surgeT = null; // (it. 3490) le déferlement s'arrête aussi
     this.emit("heroDown");

@@ -2944,5 +2944,6 @@ export default {
   4069: "Estatísticas: cada recorde pessoal guarda a data (ao passar o mouse); um recorde batido há menos de 24 h aparece em verde.",
   4070: "Novo recorde de sequência! (anterior: {0})",
   4071: "Recorde de sequência à vista: falta {n} vitória!|Recorde de sequência à vista: faltam {n} vitórias!",
-  4072: "Sequência de vitórias: “Recorde de sequência à vista” a 5 vitórias do seu recorde e, depois, “Novo recorde de sequência!” quando você o supera."
+  4072: "Sequência de vitórias: “Recorde de sequência à vista” a 5 vitórias do seu recorde e, depois, “Novo recorde de sequência!” quando você o supera.",
+  4073: "(recorde!)"
 };

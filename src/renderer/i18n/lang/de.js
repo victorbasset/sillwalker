@@ -2944,5 +2944,6 @@ export default {
   4069: "Statistik: Jeder persönliche Rekord behält sein Datum (beim Darüberfahren); ein Rekord aus den letzten 24 h leuchtet grün.",
   4070: "Neuer Serienrekord! (bisher: {0})",
   4071: "Serienrekord in Sicht: noch {n} Sieg!|Serienrekord in Sicht: noch {n} Siege!",
-  4072: "Siegesserie: „Serienrekord in Sicht“ 5 Siege vor deinem Rekord, dann „Neuer Serienrekord!“, wenn du ihn übertriffst."
+  4072: "Siegesserie: „Serienrekord in Sicht“ 5 Siege vor deinem Rekord, dann „Neuer Serienrekord!“, wenn du ihn übertriffst.",
+  4073: "(Rekord!)"
 };

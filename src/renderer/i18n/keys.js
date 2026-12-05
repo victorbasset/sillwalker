@@ -4074,5 +4074,6 @@ export const KEYS = [
   "Statistiques : chaque record personnel garde sa date (au survol) ; un record battu depuis moins de 24 h ressort en vert.",
   "Nouveau record de série ! (ancien : {0})",
   "Record de série en vue : encore {n} victoire !|Record de série en vue : encore {n} victoires !",
-  "Série de victoires : « Record de série en vue » à 5 victoires de votre record, puis « Nouveau record de série ! » quand vous le dépassez."
+  "Série de victoires : « Record de série en vue » à 5 victoires de votre record, puis « Nouveau record de série ! » quand vous le dépassez.",
+  "(record !)"
 ];
