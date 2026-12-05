@@ -500,6 +500,10 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   `scripts/check-comments.mjs` (lancé par `npm test`) repère les cas typiques (commentaire qui finit par « ; », « , » ou « ); »).
   Depuis l'it. 3427, `npm run selftest:linux` vérifie d'abord la syntaxe (scripts/check-syntax.mjs) : avant, un fichier cassé le laissait
   bloqué 10 min sans message. Ne pas enchaîner npm test et l'autotest dans une même commande à délai court : l'échec de npm test se perd.
+- Capacités de boss : `bossMechanics(z)` prend `ORDER[(z − 1) % ORDER.length]` ; AJOUTER une capacité à ORDER redistribue celles de TOUS les boss
+  (combats, repères de perf liés au boss de dev-data, autotest). La Carapace dorée (it. 4312, la seule qui récompense) est donnée EN PLUS (zones 5, 15, 25…).
+  Elle réduisait d'abord les dégâts de moitié : les boss 65 et 75, murs habituels des records en 12 h, devenaient plus durs (balance −1,5, guerrier 71 → 62) ;
+  `GOLDSHELL.cut` vaut 0. Compteurs sauvegardés : `stats.goldShells` (première carapace : réplique), `stats.goldVeins` (succès Orpailleur), `stats.perfectBoss`.
 - Clé en double dans un objet littéral (it. 4306-4307) : la seconde écrase la première SANS erreur (réplique « perfectFirst » reprise pour la
   victoire parfaite : le premier objet parfait aurait reçu la réplique du boss). `scripts/check-dupkeys.cjs` (lancé par `npm test`, acorn interne de Node
   via --expose-internals) refuse toute clé répétée dans un objet de src ; avant de nommer une nouvelle entrée de SPEECH, EVENTS…, chercher le nom.
