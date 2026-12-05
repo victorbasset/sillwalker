@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4413) Préparation de la piste « début de partie » (idée P2 de l'it. 4412) : early-pace 5 graines : 2 min 1 objet, niveau 3, zone 2 ; 5 min 6 objets,
+  niveau 7, zone 5 ; 10 min 19 objets, 1,6 déblocage ; 60 min niveau 38-43, zone 23-28 (dans le bruit habituel). Avec first-minutes (it. 4383 : premier boss,
+  objet, rare à ≈ 70 s, niveau 3 à ≈ 113 s, élite ≈ 170 s), pas de creux entre 2 et 5 min : la piste 2 passe derrière les deux autres. Jeu inchangé.
 - 2026-12-05 (it. 4412) Pistes de la 0.1.21 notées dans « Idées » (sensation de combat, début de partie, contenu ; varier par rapport à la 0.1.20). Jeu inchangé.
 - 2026-12-05 (it. 4411) REVUE GÉNÉRALE (nécromancien, druide, moine) : simulations 12 h records 62 / 65 / 71 ; perf bande 19,7 %, panneau 19,2 %, mini 5,4 %,
   icône 0,5 % ; captures fr, en, ja propres, aucune erreur d'interface. Jeu inchangé.
