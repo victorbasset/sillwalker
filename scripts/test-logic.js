@@ -1047,6 +1047,9 @@ test("victoire parfaite sur un boss (it. 4302) : aucun PV perdu = or en plus et 
   // un monstre ordinaire ne compte pas ; paliers de bannière croissants
   g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); assert.equal(got.length, 1);
   assert.deepEqual([...PB.steps].sort((a, b) => a - b), PB.steps); assert.equal(PB.steps[0], 1);
+  // (it. 4303) succès Sans une égratignure : 100 victoires parfaites, progression plafonnée
+  assert.ok(!reachedAchievements(g.S).includes("PERFECT_BOSS_100")); assert.deepEqual(ACH_PROGRESS.PERFECT_BOSS_100(g.S), [1, 100]);
+  g.S.stats.perfectBoss = 140; assert.ok(reachedAchievements(g.S).includes("PERFECT_BOSS_100")); assert.deepEqual(ACH_PROGRESS.PERFECT_BOSS_100(g.S), [100, 100]);
 });
 
 test("succès Raz-de-marée (it. 3493) : obtenu à 25 zones de déferlement, progression affichée avant", () => {

@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4303) Succès Sans une égratignure (PERFECT_BOSS_100 : 100 victoires parfaites sur un boss ; 99 succès), 10 langues, progression, icône Steam
+  (seules les deux nouvelles copiées, rendu des autres identique), steam/achievements.md, checklist, README ; test. npm test 513, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4302) Victoire parfaite : boss vaincu sans que le héros perde un PV (marque `touched` posée par monsterAttack ; esquives et boucliers comptent)
   → +50 % de son or (PERFECT_BOSS, events.js), « Parfait ! +N or » sur la bande, poignée de pièces aiguë, bannière et moment du mode mini aux paliers 1, 10, 100,
   1 000, 10 000 (S.stats.perfectBoss). Réservée d'abord aux boss du record : n'arrivait plus passé 20 min (15 / 439 en 12 h) ; tous les boss : ≈ 60 % en

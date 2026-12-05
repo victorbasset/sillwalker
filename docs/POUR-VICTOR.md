@@ -8,6 +8,8 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
 
 - Sortie préparée dans la nuit du 4 au 5 (it. 4277-4279) : scripts/release-wire-0120.py et docs/release-0120.json (6 nouveautés : le défi de la semaine), répétés
   dans un worktree (npm test 511) ; devlog en brouillon (titre « Sillwalker 0.1.20 – the weekly challenge »), accroches 10 langues, couverture.
+- Victoire parfaite sur un boss (aucun PV perdu : +50 % de son or, « Parfait ! », bannière aux paliers ; édition 319, it. 4302) et succès Sans une égratignure
+  (100 victoires parfaites, PERFECT_BOSS_100 : 99 succès, it. 4303) ; Steam, si déjà configuré : créer ce succès et son icône (steam/achievement-icons).
 - Nuit du 4 au 5 (it. 4282-4299) : 37e pouvoir légendaire, la Clé du trésorier (coffres +30 %, or +10 % ; balance 12 h : bruit), édition 318 et liste de la 0.1.20
   (7 nouveautés) ; bannière « Série de défis : N semaines ! » ; page du magasin : « un défi chaque semaine » (10 langues) ; vérifications (hero-table 20 héros dans
   ±5, semaine simulée record 361, stall-check avec bénédictions, save-fuzz, crawl, mémoire, early-pace) toutes propres.

@@ -2909,5 +2909,6 @@ export default {
   4034: "Bezbłędnie! +{0} złota",
   4035: "Pierwsze bezbłędne zwycięstwo nad bossem: zero straconych PŻ!",
   4036: "{n} bezbłędne zwycięstwo nad bossem!|{n} bezbłędne zwycięstwa nad bossami!|{n} bezbłędnych zwycięstw nad bossami!",
-  4037: "Bezbłędne zwycięstwo: boss pokonany bez utraty PŻ przez bohatera daje 50 % więcej złota („Bezbłędnie!” na pasku, baner przy 1., 10., 100.…)."
+  4037: "Bezbłędne zwycięstwo: boss pokonany bez utraty PŻ przez bohatera daje 50 % więcej złota („Bezbłędnie!” na pasku, baner przy 1., 10., 100.…).",
+  4038: "Bez zadrapania (100 bossów pokonanych bez utraty PŻ)"
 };

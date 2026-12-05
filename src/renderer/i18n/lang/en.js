@@ -2909,5 +2909,6 @@ export default {
   4034: "Flawless! +{0} gold",
   4035: "First flawless win against a boss: no HP lost!",
   4036: "{n} flawless win against a boss!|{n} flawless wins against bosses!",
-  4037: "Flawless victory: a boss defeated without the hero losing any HP gives 50% more gold (“Flawless!” on the strip, a banner on the 1st, 10th, 100th…)."
+  4037: "Flawless victory: a boss defeated without the hero losing any HP gives 50% more gold (“Flawless!” on the strip, a banner on the 1st, 10th, 100th…).",
+  4038: "Not a Scratch (100 bosses defeated without losing any HP)"
 };

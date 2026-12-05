@@ -2909,5 +2909,6 @@ export default {
   4034: "Makellos! +{0} Gold",
   4035: "Erster makelloser Sieg gegen einen Boss: kein LP verloren!",
   4036: "{n} makelloser Sieg gegen einen Boss!|{n} makellose Siege gegen Bosse!",
-  4037: "Makelloser Sieg: Ein Boss, der besiegt wird, ohne dass der Held LP verliert, bringt 50 % mehr Gold („Makellos!“ auf der Leiste, ein Banner beim 1., 10., 100. …)."
+  4037: "Makelloser Sieg: Ein Boss, der besiegt wird, ohne dass der Held LP verliert, bringt 50 % mehr Gold („Makellos!“ auf der Leiste, ein Banner beim 1., 10., 100. …).",
+  4038: "Ohne einen Kratzer (100 Bosse besiegt, ohne LP zu verlieren)"
 };

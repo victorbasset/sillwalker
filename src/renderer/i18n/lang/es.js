@@ -2909,5 +2909,6 @@ export default {
   4034: "¡Perfecto! +{0} de oro",
   4035: "¡Primera victoria perfecta contra un jefe: ningún PV perdido!",
   4036: "¡{n} victoria perfecta contra un jefe!|¡{n} victorias perfectas contra jefes!",
-  4037: "Victoria perfecta: un jefe derrotado sin que el héroe pierda PV da un 50 % más de oro («¡Perfecto!» en la franja, un estandarte en la 1.ª, la 10.ª, la 100.ª…)."
+  4037: "Victoria perfecta: un jefe derrotado sin que el héroe pierda PV da un 50 % más de oro («¡Perfecto!» en la franja, un estandarte en la 1.ª, la 10.ª, la 100.ª…).",
+  4038: "Sin un rasguño (100 jefes derrotados sin perder PV)"
 };

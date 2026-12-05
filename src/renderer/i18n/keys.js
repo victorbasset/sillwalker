@@ -4039,5 +4039,6 @@ export const KEYS = [
   "Parfait ! +{0} or",
   "Première victoire parfaite sur un boss : aucun PV perdu !",
   "{n} victoire parfaite sur un boss !|{n} victoires parfaites sur un boss !",
-  "Victoire parfaite : un boss vaincu sans que le héros perde un PV rapporte 50 % d’or en plus (« Parfait ! » sur la bande, bannière à la 1re, 10e, 100e…)."
+  "Victoire parfaite : un boss vaincu sans que le héros perde un PV rapporte 50 % d’or en plus (« Parfait ! » sur la bande, bannière à la 1re, 10e, 100e…).",
+  "Sans une égratignure (100 boss vaincus sans perdre un PV)"
 ];
