@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4390) Nouvelle répétition de la 0.1.20 (git worktree sur HEAD, après les it. 4377-4389 : éditions 327-329, relecture de code, records) :
+  release-wire-0120.py (12 nouveautés, toutes déjà traduites), npm test 521, lang-overflow all propre (fenêtre de version comprise). Jeu inchangé.
 - 2026-12-05 (it. 4389) Série record qui s'arrête : « Série terminée : N victoires (record !) » en orange (streakLost porte record quand la série a dépassé
   l'ancien record, R.streakRecSaid). Clé 4073, 10 langues ; test. npm test 521, autotest 353/353.
 - 2026-12-05 (it. 4388) Édition 329 (record de série en vue et nouveau record de série, it. 4386-4387), 10 langues ; notée dans le devlog 0.1.20.
