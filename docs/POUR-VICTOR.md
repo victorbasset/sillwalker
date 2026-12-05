@@ -10,6 +10,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   dans un worktree (npm test 511) ; devlog en brouillon (titre « Sillwalker 0.1.20 – the weekly challenge »), accroches 10 langues, couverture.
 - Victoire parfaite sur un boss (aucun PV perdu : +50 % de son or, « Parfait ! », bannière aux paliers ; édition 319, it. 4302) et succès Sans une égratignure
   (100 victoires parfaites, PERFECT_BOSS_100 : 99 succès, it. 4303) ; Steam, si déjà configuré : créer ce succès et son icône (steam/achievement-icons).
+- Petit matin du 5 (it. 4319-4334) : victoires parfaites d'affilée (« Parfait ×3 ! ») et leur nombre au survol de « Boss vaincus » ; Carapace dorée :
+  « Filon épuisé ! » avec le total du combat, contour or en mode mini, réplique du héros la toute première fois ; édition 322. Vérifications : semaine
+  simulée record 374, crawl, ⓘ, mémoire du Bestiaire, perf bande et mode mini avec la carapace (aucun coût), texte japonais, stall-check avec bénédictions.
 - Fin de nuit du 5 (it. 4304-4317) : quête « Vaincre N boss sans perdre un PV » (32e sorte, après une ascension) ; réplique du héros à la première victoire
   parfaite ; 21e capacité de boss, la Carapace dorée (zones 5, 15, 25… : chaque coup pendant la carapace fait jaillir de l'or ; d'abord avec la moitié des
   dégâts, retirée : les boss 65 et 75 devenaient des murs) ; Bestiaire des capacités en rangée latérale sur écran de portable ; npm test refuse désormais
