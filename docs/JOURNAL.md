@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4301) REVUE GÉNÉRALE (assassin, chaman, lancier) : simulations 12 h records 67 / 74 / 69 ; perf bande 20,0 %, panneau 19,1 %, mini 5,5 %, icône 0,5 % ;
+  aucune erreur de l'interface ; texte russe propre (« attributs » = repères de l'extraction). Jeu inchangé.
 - 2026-12-05 (it. 4300) Pour Victor, section 0.1.20 : la nuit (Clé du trésorier, bannière de série, page du magasin, vérifications). Jeu inchangé.
 - 2026-12-05 (it. 4299) save-fuzz après la série de défis (stats.weeklyStreak / weeklyLast) : semaine ok (1 295), 0.1.2 ok (1 190). Jeu inchangé.
 - 2026-12-05 (it. 4298) --crawl sur dev-data : en 560 clics, pl 530 clics, aucune erreur. Jeu inchangé.
