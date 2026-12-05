@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4349) Défi de la semaine des filons étudié puis reporté (objectif impossible à étalonner le jour de la sortie) : idée P3 notée. Jeu inchangé.
 - 2026-12-05 (it. 4348) save-fuzz après les compteurs de la nuit (perfectBoss, goldShells, goldVeins) : fin ok (1 246), 6h ok (1 232). Jeu inchangé.
 - 2026-12-05 (it. 4347) CLAUDE.md : pièges des capacités de boss (ORDER redistribue tout ; Carapace dorée en plus, cut 0 et pourquoi ; compteurs). first-minutes
   revu : première récompense 53-79 s, puis niveaux et récompenses toutes les 30-60 s. Jeu inchangé.
@@ -12505,6 +12506,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 4349, après la sortie) Défi de la semaine « Épuiser N filons de Carapace dorée » (questProgress au goldShellMax ; AJOUTER en fin de WEEKLY : vérifier
+  que les semaines du 30/11 et du 7/12, figées par un test, ne changent pas). Pas fait le jour de la sortie : impossible d'étalonner l'objectif. simulate 12 h donne
+  15-22 filons, mais un joueur bloqué au mur d'une zone en 5 combat ce boss en boucle et en épuise bien plus ; et le joueur simulé ne ramasse aucune pépite
+  (aucune comparaison possible avec le défi des pépites). Mesurer d'abord sur dev-data et sur une partie bloquée à un mur (zone 65).
 - P2 (it. 4209, pour la 0.1.20 : la 0.1.19 a surtout donné des événements, des familiers et des maximums ; varier) Trois sortes de nouveautés à peser demain matin :
   1) DÉFI DE LA SEMAINE (anticipation, objectif long) : un objectif tiré le lundi (ex. « 3 Double prodiges », « 50 élites », « record +5 zones »), barre dans
   les Quêtes, gros coffre le dimanche ; calendrier déterministe comme daymods.js (tirage par numéro de semaine, rien à sauvegarder sauf la progression).
