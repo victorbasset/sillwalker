@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4366) Pour Victor : fin de matinée (it. 4354-4365). Jeu inchangé.
 - 2026-12-05 (it. 4365) Répétition de la 0.1.20 avec 12 nouveautés (le maximum ; worktree) : npm test 517, lang-overflow 10 langues 1920 / 1366 / 1280 propre
   (fenêtre de version comprise). Jeu inchangé.
 - 2026-12-05 (it. 4364) Liste de la 0.1.20 : 12e (dernière) nouveauté, les étoiles du Filet pendant l'absence (texte de l'édition 325, traductions corrigées). Jeu inchangé.
