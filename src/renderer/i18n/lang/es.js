@@ -2939,5 +2939,6 @@ export default {
   4064: "Cada habilidad de jefe vencida da {0} para siempre. Bonificación actual: {1}.",
   4065: "Habilidad vencida: {0} ({1} / {2})",
   4066: "Colección de habilidades de jefe: cada habilidad vencida por primera vez da +0,25 % de daño contra jefes para siempre (Bestiario, «Habilidades de los jefes»).",
-  4067: "Equilibrio: el cofre de las victorias perfectas cae cada 10 seguidas (ya no 5); la colección de habilidades de jefe da +0,25 % por habilidad."
+  4067: "Equilibrio: el cofre de las victorias perfectas cae cada 10 seguidas (ya no 5); la colección de habilidades de jefe da +0,25 % por habilidad.",
+  4068: "Récord establecido el {0}"
 };

@@ -2939,5 +2939,6 @@ export default {
   4064: "Jede besiegte Bossfähigkeit gibt {0} für immer. Aktueller Bonus: {1}.",
   4065: "Fähigkeit besiegt: {0} ({1} / {2})",
   4066: "Sammlung der Bossfähigkeiten: Jede zum ersten Mal besiegte Fähigkeit gibt für immer +0,25 % Schaden gegen Bosse (Bestiarium, „Bossfähigkeiten“).",
-  4067: "Balance: Die Truhe der makellosen Siege gibt es jetzt alle 10 in Folge (nicht mehr 5); die Sammlung der Bossfähigkeiten gibt +0,25 % pro Fähigkeit."
+  4067: "Balance: Die Truhe der makellosen Siege gibt es jetzt alle 10 in Folge (nicht mehr 5); die Sammlung der Bossfähigkeiten gibt +0,25 % pro Fähigkeit.",
+  4068: "Rekord aufgestellt am {0}"
 };

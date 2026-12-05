@@ -2939,5 +2939,6 @@ export default {
   4064: "Cada habilidade de chefe derrotada dá {0} para sempre. Bônus atual: {1}.",
   4065: "Habilidade derrotada: {0} ({1} / {2})",
   4066: "Coleção de habilidades de chefe: cada habilidade derrotada pela primeira vez dá +0,25 % de dano contra chefes para sempre (Bestiário, “Habilidades dos chefes”).",
-  4067: "Equilíbrio: o baú das vitórias perfeitas cai a cada 10 seguidas (não mais 5); a coleção de habilidades de chefe dá +0,25 % por habilidade."
+  4067: "Equilíbrio: o baú das vitórias perfeitas cai a cada 10 seguidas (não mais 5); a coleção de habilidades de chefe dá +0,25 % por habilidade.",
+  4068: "Recorde estabelecido em {0}"
 };

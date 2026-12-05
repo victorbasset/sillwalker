@@ -2939,5 +2939,6 @@ export default {
   4064: "Each boss ability defeated gives {0} forever. Current bonus: {1}.",
   4065: "Ability defeated: {0} ({1} / {2})",
   4066: "Boss ability collection: each ability defeated for the first time gives +0.25% damage against bosses forever (Bestiary, “Boss abilities”).",
-  4067: "Balance: the flawless victory chest now drops every 10 in a row (no longer 5); the boss ability collection gives +0.25% per ability."
+  4067: "Balance: the flawless victory chest now drops every 10 in a row (no longer 5); the boss ability collection gives +0.25% per ability.",
+  4068: "Record set on {0}"
 };

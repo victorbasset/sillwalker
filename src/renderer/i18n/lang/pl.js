@@ -2939,5 +2939,6 @@ export default {
   4064: "Każda pokonana umiejętność bossa daje na zawsze {0}. Obecny bonus: {1}.",
   4065: "Umiejętność pokonana: {0} ({1} / {2})",
   4066: "Kolekcja umiejętności bossów: każda umiejętność pokonana po raz pierwszy daje na zawsze +0,25 % obrażeń przeciw bossom (Bestiariusz, „Zdolności bossów”).",
-  4067: "Balans: skrzynia za bezbłędne zwycięstwa wypada co 10 z rzędu (już nie co 5); kolekcja umiejętności bossów daje +0,25 % za umiejętność."
+  4067: "Balans: skrzynia za bezbłędne zwycięstwa wypada co 10 z rzędu (już nie co 5); kolekcja umiejętności bossów daje +0,25 % za umiejętność.",
+  4068: "Rekord ustanowiony {0}"
 };

@@ -949,7 +949,7 @@ export class Game {
       }
       if (sp.leech && total > 0) R.hp = Math.min(hs.hp, R.hp + total * sp.leech / 100); // vol de vie
       // Record du plus gros sort (Statistiques)
-      if (total > (+S.stats.bestSpell || 0)) S.stats.bestSpell = total;
+      if (total > (+S.stats.bestSpell || 0)) { S.stats.bestSpell = total; this.recAt("bestSpell"); }
       // Transperce (demande R) : les monstres suivants de la file sont frappés tout de suite.
       if (sp.pierce) this.pierceAhead(sp, r, total * sp.pierce);
       this.emit("spell", { id: sp.id, tpl: sp.tpl, dmg: total, mon: m, pierce: !!sp.pierce, partner, crit, echo: casts > 1 });
@@ -1110,10 +1110,16 @@ export class Game {
 
   /** (it. 3409) Plus gros coup : record gardé ; battu d'au moins 25 %, il est célébré (une fois par minute au plus, les records
    *  tombent vite au début de partie). */
+  /** (it. 4383) date de chaque record personnel (Statistiques > Records : « Record établi le … » au survol) ; lecture tolérante */
+  recAt(k) {
+    const st = this.S.stats;
+    if (!st.recAt || typeof st.recAt !== "object" || Array.isArray(st.recAt)) st.recAt = {};
+    st.recAt[k] = Date.now();
+  }
   noteHit(dmg) {
     const prev = this.S.stats.maxHit || 0;
     if (!(dmg > prev)) return;
-    this.S.stats.maxHit = Math.round(dmg);
+    this.S.stats.maxHit = Math.round(dmg); this.recAt("maxHit");
     if (prev > 0 && dmg >= prev * HIT_RECORD.factor && this.R.time - (this.R.hitRecordT ?? -1e9) >= HIT_RECORD.gap) { this.R.hitRecordT = this.R.time; this.emit("hitRecord", { dmg: Math.round(dmg) }); }
   }
 
@@ -1200,7 +1206,7 @@ export class Game {
     // (it. 3817) valeur sauvegardée illisible ou infinie (sauvegarde abîmée) : comptée 0, sinon le record restait bloqué à jamais
     if (!(Number.isFinite(+st.critChain) && +st.critChain >= 0)) st.critChain = 0;
     if (R.critChain > +st.critChain) {
-      st.critChain = R.critChain; R.critChainNew = true;
+      st.critChain = R.critChain; R.critChainNew = true; this.recAt("critChain");
       if (CRIT_CHAIN_STEPS.includes(R.critChain) && R.time - (R.critChainT ?? -1e9) >= 15) this.critChainRecord(R.critChain);
     }
   }
@@ -1452,7 +1458,7 @@ export class Game {
     const jackpot = !m.boss && !m.poupouce && rand() < 1 / JACKPOT.oneIn;
     // (it. 3406) Série de victoires : une de plus ; bonus d'or selon la série ; paliers célébrés (bande, journal au-delà de 100)
     R.winStreak = (R.winStreak || 0) + 1;
-    if (R.winStreak > (+S.stats.bestStreak || 0)) S.stats.bestStreak = R.winStreak;
+    if (R.winStreak > (+S.stats.bestStreak || 0)) { S.stats.bestStreak = R.winStreak; this.recAt("bestStreak"); }
     if (STREAK.steps.includes(R.winStreak)) {
       this.emit("streak", { n: R.winStreak });
       if (R.winStreak >= 100) this.log(txn(R.winStreak, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(R.winStreak) }));
@@ -1482,7 +1488,7 @@ export class Game {
     (R.pace ||= []).push([R.time, gold]); if (R.pace.length > 60) R.pace.shift();
     // Pluie d'éclats : un éclat d'étoile de temps en temps (compte aussi dans la lueur stellaire).
     if ((R.events.shardfall || 0) > 0 && rand() < SHARDFALL_CHANCE) { S.prestige.shards++; S.prestige.total++; this.emit("shardDrop"); this.autoConstellations(); }
-    if (m.boss) S.stats.biggestBoss = Math.max(S.stats.biggestBoss || 0, S.zone);
+    if (m.boss && S.zone > (S.stats.biggestBoss || 0)) { S.stats.biggestBoss = S.zone; this.recAt("biggestBoss"); }
     if (m.boss) this.charmRestore(); // Porte-talisman : l'objet d'avant revient
     // Boss à Malédiction vaincu sous la protection du Talisman de pureté (succès « Cœur pur »)
     if (m.boss && m.mech && m.mech.includes("curse") && hs.purity >= 100) S.stats.pureBoss = (S.stats.pureBoss || 0) + 1;
@@ -1546,7 +1552,7 @@ export class Game {
     if (smash) { S.stats.smashes = (+S.stats.smashes || 0) + 1; if (smash === 2) S.stats.annihilations = (+S.stats.annihilations || 0) + 1; }
     // (it. 3657) plus gros dépassement : record fêté quand un anéantissement le bat (pas le tout premier ; mesure 48 h : 7 à 13 records, max ×1 862 à ×4 179)
     if (smash && over > (+S.stats.bestOverkill || 0)) {
-      const before = +S.stats.bestOverkill || 0; S.stats.bestOverkill = Math.round(over);
+      const before = +S.stats.bestOverkill || 0; S.stats.bestOverkill = Math.round(over); this.recAt("bestOverkill");
       if (smash === 2 && before >= OVERKILL.annihilate) this.emit("overkillRecord", { x: Math.round(over) });
     }
     R.smash = smash;
@@ -1715,7 +1721,7 @@ export class Game {
     // (it. 3567) record d'avant la série : le battre (si on en avait un) sera fêté à la fin
     if (R.surge === 1) { R.surgeRec = false; R.surgeBest0 = +S.stats.bestSurge || 0; }
     if (R.surge > (+R.surgeBest0 || 0) && (+R.surgeBest0 || 0) >= 2) R.surgeRec = true;
-    if (R.surge > (+S.stats.bestSurge || 0)) S.stats.bestSurge = R.surge;
+    if (R.surge > (+S.stats.bestSurge || 0)) { S.stats.bestSurge = R.surge; this.recAt("bestSurge"); }
     this.questProgress("surge", R.surge); // (it. 3557)
     if (!SURGE.steps.includes(R.surge)) return;
     const gold = Math.round(Math.max(0, +bossGold || 0) * SURGE.goldMul * R.surge / 5 * (activeDayMod(S)?.surgeGold || 1)); // (it. 3587) Jour du torrent

@@ -1115,6 +1115,14 @@ test("absence et Filet à étoiles (it. 4362) : étoiles filantes attrapées hor
   assert.ok(b.starGold > 0); assert.equal(h.S.stats.stars, b.stars); assert.ok(h.S.speed >= sp0, "vitesse");
 });
 
+test("date des records personnels (it. 4383) : notée au record battu, sauvegarde abîmée tolérée", () => {
+  const g = new Game(freshState()); g.S.stats.maxHit = 10; g.S.stats.recAt = [1, 2];
+  g.noteHit(5); assert.ok(Array.isArray(g.S.stats.recAt), "pas de record : rien ne change");
+  g.noteHit(50); assert.ok(g.S.stats.recAt && !Array.isArray(g.S.stats.recAt) && g.S.stats.recAt.maxHit > 0, "date du plus gros coup");
+  g.S.stats.recAt = "x"; g.S.stats.biggestBoss = 3; g.S.zone = 7; g.R.mon = g.makeMonster(true); g.R.mon.mech = []; g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster();
+  assert.equal(g.S.stats.biggestBoss, 7); assert.ok(g.S.stats.recAt.biggestBoss > 0, "date du boss le plus lointain");
+});
+
 test("relecture de code (it. 4379) : défi de l'absence compté et sans fête, affichage du défi en lecture seule, venin, miroir et défaite contre un boss", () => {
   const day = localDayOf(Date.now()), def = weeklyFor(day);
   // affichage : weeklyView ne réécrit pas S.weekly (l'annonce du lundi dépend de la clé)

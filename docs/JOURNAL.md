@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4383) Records datés (forme légère de la « vitrine des trophées », idée P2 de l'it. 4209) : game.js recAt(k) note S.stats.recAt[k] quand un
+  record personnel tombe (plus gros coup, série de victoires, coup démesuré, déferlement, boss le plus lointain, série de critiques, meilleur sort) ; Statistiques
+  > Records : « Record établi le 4 déc., 12:32 » dans la bulle de la ligne (aucune ligne de plus : l'onglet plein défile en pl et ru, it. 4274). Lecture
+  tolérante (tableau ou texte remplacé). Clé 4068, 10 langues ; texte vérifié en ja et ru (--dump-text). npm test 520, autotest 353/353, save-fuzz ok.
 - 2026-12-05 (it. 4382) Dernier point de la relecture (it. 4379, détail) : 📅 de la bannière « Nouveau défi de la semaine » et du résumé d'absence. Capture
   (--stage qui émet weeklyNew, dev-data, en, 1920) : 📅 rendu en emoji couleur (U+1F4C5, présentation emoji par défaut ; 🗓 U+1F5D3, présentation texte par
   défaut, était le seul à tomber sur le glyphe de secours, it. 4314). Jeu inchangé.
