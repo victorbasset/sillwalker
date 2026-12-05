@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4329) Édition 322 (filon épuisé ; victoires parfaites d'affilée et leur nombre dans les Statistiques), 10 langues (japonais : « Boss vaincus » cité
+  comme 「撃破したボス」, i18n-quotes) ; devlog à jour. npm test 516, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4328) Victoires parfaites d'affilée (R.perfectRun, remis à zéro par un boss qui touche le héros) : « Parfait ×N ! +or » sur la bande dès deux
   (10 langues) ; test (un boss Tenace se relève au premier coup fatal : capacités retirées dans le test). npm test 516, autotest 353/353.
 - 2026-12-05 (it. 4327) Texte japonais (partie d'une semaine, 12 victoires parfaites, 31 575 lignes) : mots latins seulement HP, pt, Lv, suffixes des grands nombres,

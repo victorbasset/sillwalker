@@ -4051,5 +4051,7 @@ export const KEYS = [
   "Nouvelle capacité de boss, la Carapace dorée (zones 5, 15, 25…) : toutes les 10 s, le boss se couvre d’or et chaque coup qui le frappe fait jaillir des pièces.",
   "dont {n} sans perdre un PV (victoire parfaite)|dont {n} sans perdre un PV (victoires parfaites)",
   "Filon épuisé ! +{0} or",
-  "Parfait ×{1} ! +{0} or"
+  "Parfait ×{1} ! +{0} or",
+  "Carapace dorée : quand le boss a donné tout son or, « Filon épuisé ! » fait jaillir une gerbe de pièces avec le total du combat.",
+  "Victoires parfaites d’affilée : « Parfait ×3 ! » sur la bande, et leur nombre au survol de « Boss vaincus » dans les Statistiques."
 ];

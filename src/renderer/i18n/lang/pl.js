@@ -2921,5 +2921,7 @@ export default {
   4046: "Nowa umiejętność bossów, Złoty pancerz (strefy 5, 15, 25…): co 10 s boss pokrywa się złotem, a każde trafienie wybija z niego monety.",
   4047: "w tym {n} bez utraty PŻ (bezbłędne zwycięstwo)|w tym {n} bez utraty PŻ (bezbłędne zwycięstwa)|w tym {n} bez utraty PŻ (bezbłędnych zwycięstw)",
   4048: "Żyła wyczerpana! +{0} złota",
-  4049: "Bezbłędnie ×{1}! +{0} złota"
+  4049: "Bezbłędnie ×{1}! +{0} złota",
+  4050: "Złoty pancerz: gdy boss odda całe złoto, „Żyła wyczerpana!” wyrzuca deszcz monet z sumą z walki.",
+  4051: "Bezbłędne zwycięstwa z rzędu: „Bezbłędnie ×3!” na pasku, a ich liczba po najechaniu na „Pokonani bossowie” w Statystykach."
 };

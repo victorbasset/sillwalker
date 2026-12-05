@@ -2921,5 +2921,7 @@ export default {
   4046: "New boss ability, the Golden Shell (zones 5, 15, 25…): every 10 s, the boss covers itself in gold and every hit on it makes coins burst out.",
   4047: "including {n} without losing any HP (flawless victory)|including {n} without losing any HP (flawless victories)",
   4048: "Vein exhausted! +{0} gold",
-  4049: "Flawless ×{1}! +{0} gold"
+  4049: "Flawless ×{1}! +{0} gold",
+  4050: "Golden Shell: once the boss has given all its gold, “Vein exhausted!” bursts out a shower of coins with the fight's total.",
+  4051: "Flawless victories in a row: “Flawless ×3!” on the strip, and their count when hovering “Bosses defeated” in Statistics."
 };

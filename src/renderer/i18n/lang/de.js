@@ -2921,5 +2921,7 @@ export default {
   4046: "Neue Bossfähigkeit, der Goldpanzer (Zonen 5, 15, 25 …): Alle 10 s bedeckt sich der Boss mit Gold, und jeder Treffer lässt Münzen hervorsprudeln.",
   4047: "davon {n} ohne LP-Verlust (makelloser Sieg)|davon {n} ohne LP-Verlust (makellose Siege)",
   4048: "Ader erschöpft! +{0} Gold",
-  4049: "Makellos ×{1}! +{0} Gold"
+  4049: "Makellos ×{1}! +{0} Gold",
+  4050: "Goldpanzer: Hat der Boss sein ganzes Gold abgegeben, lässt „Ader erschöpft!“ einen Münzregen mit der Summe des Kampfes sprudeln.",
+  4051: "Makellose Siege in Folge: „Makellos ×3!“ auf der Leiste, und ihre Zahl beim Überfahren von „Besiegte Bosse“ in der Statistik."
 };

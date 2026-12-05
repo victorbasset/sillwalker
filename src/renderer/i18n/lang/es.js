@@ -2921,5 +2921,7 @@ export default {
   4046: "Nueva habilidad de jefe, el Caparazón dorado (zonas 5, 15, 25…): cada 10 s, el jefe se cubre de oro y cada golpe que recibe hace saltar monedas.",
   4047: "de ellos {n} sin perder PV (victoria perfecta)|de ellos {n} sin perder PV (victorias perfectas)",
   4048: "¡Filón agotado! +{0} de oro",
-  4049: "¡Perfecto ×{1}! +{0} de oro"
+  4049: "¡Perfecto ×{1}! +{0} de oro",
+  4050: "Caparazón dorado: cuando el jefe ha dado todo su oro, «¡Filón agotado!» hace saltar una lluvia de monedas con el total del combate.",
+  4051: "Victorias perfectas seguidas: «¡Perfecto ×3!» en la franja, y su número al pasar sobre «Jefes derrotados» en Estadísticas."
 };

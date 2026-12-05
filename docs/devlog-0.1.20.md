@@ -28,4 +28,5 @@ et relire titre et tags le jour même. Répétition le matin dans un git worktre
 - 319·0 victoire parfaite sur un boss (aucun PV perdu : +50 % de son or, « Parfait ! », bannière aux paliers 1, 10, 100…).
 - 320·0 quête « Vaincre N boss sans perdre un PV » (32e sorte, après une ascension) ; 320·1 succès Sans une égratignure (99 succès).
 - 321·0 capacité de boss Carapace dorée (21e, zones 5, 15, 25… : or qui jaillit à chaque coup).
+- 322·0 filon épuisé de la Carapace dorée ; 322·1 victoires parfaites d'affilée et leur nombre dans les Statistiques.
 Hors édition : premier défi au Carnet de route, sons de la mi-chemin et du nouveau défi, objectifs plus bas pour ce qui n'avance qu'en jeu.

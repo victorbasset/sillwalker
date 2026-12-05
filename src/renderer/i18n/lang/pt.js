@@ -2921,5 +2921,7 @@ export default {
   4046: "Nova habilidade de chefe, a Carapaça dourada (zonas 5, 15, 25…): a cada 10 s, o chefe se cobre de ouro e cada golpe nele faz moedas saltarem.",
   4047: "sendo {n} sem perder PV (vitória perfeita)|sendo {n} sem perder PV (vitórias perfeitas)",
   4048: "Veio esgotado! +{0} de ouro",
-  4049: "Perfeito ×{1}! +{0} de ouro"
+  4049: "Perfeito ×{1}! +{0} de ouro",
+  4050: "Carapaça dourada: quando o chefe já deu todo o ouro, “Veio esgotado!” faz saltar uma chuva de moedas com o total do combate.",
+  4051: "Vitórias perfeitas seguidas: “Perfeito ×3!” na faixa, e o número delas ao passar o mouse sobre “Chefes derrotados” em Estatísticas."
 };
