@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4327) Texte japonais (partie d'une semaine, 12 victoires parfaites, 31 575 lignes) : mots latins seulement HP, pt, Lv, suffixes des grands nombres,
+  noms propres, touches, noms des langues, BGM ; les textes de la nuit sont traduits. Jeu inchangé.
 - 2026-12-05 (it. 4326) Carapace dorée : filon épuisé (plafond d'or du combat atteint) → grosse gerbe de pièces, « Filon épuisé ! +N or » (total du combat, 10 langues),
   une poignée de pièces au son ; annoncé une fois par combat (test). hud-probe ru 1280 avec la carapace imposée : 0 / 104. npm test 516, autotest 353/353.
 - 2026-12-05 (it. 4325) quest-pace 12 h × 3 graines (partie neuve) : 147 accomplies ; seules « zone » (mur du joueur simulé, 369 min) et « spend » (il n'achète
