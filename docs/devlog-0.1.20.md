@@ -7,7 +7,7 @@ et relire titre et tags le jour même. Répétition le matin dans un git worktre
 
 ## Publication sur itch.io
 
-- **Titre :** Sillwalker 0.1.20 – the weekly challenge
+- **Titre :** Sillwalker 0.1.20 – the weekly challenge and flawless victories
 - **Image de couverture :** steam/itch/cover-0.1.20.png (1920 × 1080 ; `ONLY=update-0.1.20 electron scripts/steam-capsules/make.js <dossier>`)
 - **Tags :** Sillwalker, idle game, idle RPG, incremental game, pixel art, indie game, desktop game, taskbar game,
   cozy game, gamedev
