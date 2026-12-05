@@ -105,7 +105,9 @@ export const streakGold = (n) => Math.min(STREAK.cap, Math.floor((n || 0) / 10) 
 /** (it. 3404) Jackpot : une victoire sur `oneIn` (hors boss) rapporte `mul` fois son or (≈ +8 % d'or en moyenne). */
 export const JACKPOT = { oneIn: 250, mul: 20 };
 // (it. 4302) victoire parfaite sur un boss (aucun PV perdu) : or du boss ×(1 + gold) ; bannière aux paliers
-export const PERFECT_BOSS = { gold: 0.5, steps: [1, 10, 100, 1000, 10000], chestEvery: 5 }; // (it. 4357) coffre toutes les 5 d'affilée
+// (it. 4357) coffre toutes les chestEvery victoires parfaites d'affilée ; (it. 4377) 5 → 10 : à 5, hero-table 20 héros moyenne 66,4 → 67,8, écart 7,3 → 9,7
+// (gardien des étoiles +6,2) ; les héros forts enchaînent les victoires parfaites en remontant
+export const PERFECT_BOSS = { gold: 0.5, steps: [1, 10, 100, 1000, 10000], chestEvery: 10 };
 // (it. 4023) Double prodige : un événement rare qui commence pendant un autre prolonge chacun des événements en cours (1 à 2 fois par heure en début de
 // partie, bien plus rare ensuite : scripts/ev-overlap.mjs)
 export const EVENT_COMBO = { extra: 10 };

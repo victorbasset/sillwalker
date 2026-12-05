@@ -4068,5 +4068,6 @@ export const KEYS = [
   "Nouvelle capacité de boss vaincue : {0} ({1} / {2}), {3} pour toujours.",
   "Chaque capacité de boss vaincue donne {0} pour toujours. Bonus actuel : {1}.",
   "Capacité vaincue : {0} ({1} / {2})",
-  "Collection des capacités de boss : chaque capacité vaincue pour la première fois donne +0,25 % de dégâts contre les boss pour toujours (Bestiaire, « Capacités des boss »)."
+  "Collection des capacités de boss : chaque capacité vaincue pour la première fois donne +0,25 % de dégâts contre les boss pour toujours (Bestiaire, « Capacités des boss »).",
+  "Équilibre : le coffre des victoires parfaites tombe toutes les 10 d’affilée (et non plus 5) ; la collection des capacités de boss donne +0,25 % par capacité."
 ];

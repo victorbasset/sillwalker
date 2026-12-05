@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4377) Cause de la dérive de l'it. 4376 trouvée : le coffre toutes les 5 victoires parfaites d'affilée (it. 4357). hero-table 20 héros juste avant
+  (c07c793d) : 66,4, écart 7,3 (comme ce matin) ; avec : 67,8, écart 9,7, gardien des étoiles +6,2 (balance.mjs, 10 héros, ne l'avait pas vu). Coffre toutes
+  les 10 d'affilée : 67,5, écart 8,7, gardien +4,5 (tous dans ±5). Édition 327 (l'édition 324 publiée disait 5 ; corrigé par une nouvelle). Test du palier
+  rendu indépendant de chestEvery. npm test 518, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4376) Collection des capacités ramenée à +0,25 % par capacité (4 % au plus) : à +0,5 %, hero-table 20 héros moyenne 68,1, écart 10,7 (les forts
   passaient le mur 74) ; à +0,25 % : 66,7, écart 9,0. Mesure de référence juste avant la collection (0f5ad6eb) : 67,8, écart 9,7, gardien des étoiles +6,2 :
   l'écart plus grand que ce matin (7,3, it. 4317) vient d'avant (idée P3 notée). Édition 326 (collection, +0,25 %), 10 langues ; devlog. npm test 518, autotest
@@ -12561,7 +12565,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
-- P3 (it. 4376, après la sortie) hero-table 20 héros : écart 7,3 à l'it. 4317, 9,7 à l'it. 4373 (avant la collection des capacités) ; gardien des étoiles +6,2,
+- FAIT (it. 4377 : coffre des séries parfaites, 5 → 10) P3 (it. 4376, après la sortie) hero-table 20 héros : écart 7,3 à l'it. 4317, 9,7 à l'it. 4373 (avant la collection des capacités) ; gardien des étoiles +6,2,
   guerrier et gladiateur +4,2. Chercher le commit (coffre des séries parfaites it. 4357 ? étoiles de l'absence non, simulation sans absence) par dichotomie
   sur 3 graines, puis 7 graines sur les héros concernés avant tout réglage (paliers 62 / 65 / 69 / 74).
 - P3 (it. 4349, après la sortie) Défi de la semaine « Épuiser N filons de Carapace dorée » (questProgress au goldShellMax ; AJOUTER en fin de WEEKLY : vérifier

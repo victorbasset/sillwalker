@@ -1052,8 +1052,12 @@ test("victoire parfaite sur un boss (it. 4302) : aucun PV perdu = or en plus et 
   assert.equal(g.S.stats.bestPerfectRun, 2, "meilleure série gardée (it. 4352)");
   // (it. 4357) coffre à la 5e victoire parfaite d'affilée
   let rc = 0; g.on("perfectRunChest", () => rc++); const ch0 = +g.S.stats.chests || 0;
-  for (let i = 0; i < 3; i++) { g.R.mon = g.makeMonster(true); g.R.mon.mech = []; g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); }
-  assert.equal(g.R.perfectRun, 5); assert.equal(rc, 1, "un coffre à 5"); assert.ok((+g.S.stats.chests || 0) > ch0, "coffre ouvert");
+  // (it. 4377) le palier vient de PERFECT_BOSS.chestEvery (10 depuis l'it. 4377) ; la série en est à 2
+  const CE = PB.chestEvery;
+  for (let i = 0; i < CE - 3; i++) { g.R.mon = g.makeMonster(true); g.R.mon.mech = []; g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); }
+  assert.equal(g.R.perfectRun, CE - 1); assert.equal(rc, 0, "pas encore de coffre");
+  g.R.mon = g.makeMonster(true); g.R.mon.mech = []; g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster();
+  assert.equal(g.R.perfectRun, CE); assert.equal(rc, 1, "un coffre au palier"); assert.ok((+g.S.stats.chests || 0) > ch0, "coffre ouvert");
   // (it. 4359) boss vaincus par capacité : la capacité du boss est comptée
   { const b = g.makeMonster(true); b.mech = ["mirror"]; b.skill = null; g.R.mon = b; g.R.mode = "fight"; const w0 = +((g.S.stats.mechWins || {}).mirror) || 0; g.killMonster(); assert.equal(g.S.stats.mechWins.mirror, w0 + 1); }
   // (it. 4374) collection : la capacité vaincue donne MECH_SEEN_BONUS (dégâts contre les boss) pour toujours ; les pouvoirs uniques ne comptent pas
