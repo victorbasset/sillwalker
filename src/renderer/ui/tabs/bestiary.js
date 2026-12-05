@@ -154,7 +154,9 @@ ${names}">◆ ${tx("{n} dans le sac", { n: bagN })}</button>`
          défiler l'onglet en russe et en allemand à 1280 px ; ils restent décrits dans le panneau de zone de leur boss */ ""}
       <div class="setgrid evgrid mechlist hscroll" data-hs="bossmechs">${Object.entries(BOSS_MECHANICS).filter(([id]) => !UNIQUE_MECHS.includes(id)).map(([id, b]) => { // prochaine zone (à partir de la zone actuelle) dont le boss a cette capacité
         let nz = 0; for (let z = S.zone; z < S.zone + 60; z++) if (bossMechanics(z).includes(id)) { nz = z; break; }
-        return `<div class="setcard${nz === S.zone ? " here" : ""}" style="--c:#ff9a7a"><b>${esc(b.name)}</b>${nz ? ` <small>${nz === S.zone ? tx("boss de ta zone") : tx("prochain boss : zone {0}", { 0: nz })}</small>` : ""}<div>${esc(b.desc)}</div></div>`; }).join("")}</div>
+        // (it. 4339) Carapace dorée, la seule qui récompense : carte et titre en or
+        const gold = id === "goldshell";
+        return `<div class="setcard${nz === S.zone ? " here" : ""}" style="--c:${gold ? "#ffd34d" : "#ff9a7a"}"><b${gold ? ' class="tint"' : ""}>${esc(b.name)}</b>${nz ? ` <small>${nz === S.zone ? tx("boss de ta zone") : tx("prochain boss : zone {0}", { 0: nz })}</small>` : ""}<div>${esc(b.desc)}</div></div>`; }).join("")}</div>
       ${show.elites ? (() => { const won = (S.stats && S.stats.affixesSeen) || {}, ae = Object.entries(ELITE_AFFIXES); // (it. 943) sortes vaincues : ✓
         // (it. 1388) collection incomplète : l'astuce de l'Encens de chasse au survol du titre (rien de plus à l'écran)
         const lureTip = ae.some(([id]) => !won[id]) && tabOpen(S, "shop") ? ` title="${esc(tx("Astuce : l’Encens de chasse de la Boutique attire deux fois plus d’élites."))}"` : "";
