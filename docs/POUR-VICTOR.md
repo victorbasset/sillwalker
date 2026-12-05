@@ -10,6 +10,10 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   dans un worktree (npm test 511) ; devlog en brouillon (titre « Sillwalker 0.1.20 – the weekly challenge »), accroches 10 langues, couverture.
 - Victoire parfaite sur un boss (aucun PV perdu : +50 % de son or, « Parfait ! », bannière aux paliers ; édition 319, it. 4302) et succès Sans une égratignure
   (100 victoires parfaites, PERFECT_BOSS_100 : 99 succès, it. 4303) ; Steam, si déjà configuré : créer ce succès et son icône (steam/achievement-icons).
+- Matin du 5 (it. 4337-4352) : astuce de la Carapace dorée (les clics comptent aussi) ; la Carapace en or parmi les capacités du boss (Aventure) et dans
+  le Bestiaire ; meilleure série de victoires parfaites au survol de « Boss vaincus » ; devlog : couverture « 100 achievements » ; liste de la 0.1.20 : 11
+  nouveautés, répétée dans un worktree (npm test, lang-overflow 10 langues à 1920 / 1366 / 1280 : propre). Défi de la semaine des filons étudié et reporté
+  (0,5 à 5 filons par heure selon l'endroit : objectif impossible à régler ; idée P3 du Journal).
 - 100e succès, Orpailleur (25 filons de Carapace dorée épuisés, GOLD_VEINS_25, it. 4343) ; Steam, si déjà configuré : créer ce succès et son icône.
 - Petit matin du 5 (it. 4319-4334) : victoires parfaites d'affilée (« Parfait ×3 ! ») et leur nombre au survol de « Boss vaincus » ; Carapace dorée :
   « Filon épuisé ! » avec le total du combat, contour or en mode mini, réplique du héros la toute première fois ; édition 322. Vérifications : semaine

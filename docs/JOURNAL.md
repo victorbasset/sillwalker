@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4353) Pour Victor : le matin (it. 4337-4352). Jeu inchangé.
 - 2026-12-05 (it. 4352) Meilleure série de victoires parfaites gardée (S.stats.bestPerfectRun) et ajoutée à la bulle de « Boss vaincus » dès 2 (10 langues ;
   vérifié en allemand) ; test. npm test 516, autotest 353/353.
 - 2026-12-05 (it. 4351) REVUE GÉNÉRALE (moine, samouraï, berserker) : simulations 12 h records 62 / 74 / 71 ; perf bande 19,4 %, panneau 18,6 %, mini 5,2 %,
