@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4307) Contrôle scripts/check-dupkeys.cjs dans npm test : toute clé en double dans un objet littéral de src (106 fichiers, 4 066 objets,
+  acorn interne de Node) ; aucun doublon aujourd'hui (scripts non plus) ; refuse le doublon d'hier remis exprès. CLAUDE.md. npm test 515. Jeu inchangé.
 - 2026-12-05 (it. 4306) Réplique du héros à la première victoire parfaite (« Pas une égratignure ! Et une poignée d’or en plus. », 10 langues, 2,5 s après la
   bannière). Clé d'abord nommée perfectFirst, déjà prise par l'objet parfait : la seconde écrasait la première sans erreur (le héros aurait parlé du boss
   au premier objet parfait) ; renommée perfectBossFirst, et test « aucune clé en double dans SPEECH » (échoue sur le doublon). npm test 515, autotest 353/353.

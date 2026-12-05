@@ -500,6 +500,9 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   `scripts/check-comments.mjs` (lancé par `npm test`) repère les cas typiques (commentaire qui finit par « ; », « , » ou « ); »).
   Depuis l'it. 3427, `npm run selftest:linux` vérifie d'abord la syntaxe (scripts/check-syntax.mjs) : avant, un fichier cassé le laissait
   bloqué 10 min sans message. Ne pas enchaîner npm test et l'autotest dans une même commande à délai court : l'échec de npm test se perd.
+- Clé en double dans un objet littéral (it. 4306-4307) : la seconde écrase la première SANS erreur (réplique « perfectFirst » reprise pour la
+  victoire parfaite : le premier objet parfait aurait reçu la réplique du boss). `scripts/check-dupkeys.cjs` (lancé par `npm test`, acorn interne de Node
+  via --expose-internals) refuse toute clé répétée dans un objet de src ; avant de nommer une nouvelle entrée de SPEECH, EVENTS…, chercher le nom.
 - Remplacement de texte par script (Python `replace(a, b, 1)`) : un même gabarit HTML peut exister deux fois (carte
   verrouillée et carte normale des héros, it. 505) : compter les occurrences avant de remplacer la première.
 - `sed` sur des chaînes JavaScript : attention aux `\u…` et aux `\n`, vérifier le résultat.
