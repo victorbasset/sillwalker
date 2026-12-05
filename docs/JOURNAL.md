@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4394) Robustesse avant la sortie (après les it. 4377-4392) : stall-check STALL_DAYMOD=all 120 parties, 0 figées ; save-fuzz FUZZ_BASE=semaine
+  ok (1 295 corruptions), FUZZ_BASE=fin ok (1 246). Jeu inchangé.
 - 2026-12-05 (it. 4393) Pour Victor : début d'après-midi (records datés, record de série, série en cours). Jeu inchangé.
 - 2026-12-05 (it. 4392) Série de victoires EN COURS (affichée nulle part de façon permanente, bonus d'or jusqu'à +30 %) : dans la bulle de « Meilleure série de
   victoires » (Statistiques), « Série en cours : 42 · or +4 % » (aucune ligne de plus). Clés 4074-4075, 10 langues ; vérifié en russe (--dump-text). npm test 521,
