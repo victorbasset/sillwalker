@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4401) REVUE GÉNÉRALE (rôdeur, mage, paladin) : simulations 12 h records 62 / 71 / 65 ; captures fr, en, ja propres, aucune erreur d'interface ;
+  perf bande 21,4 % (panneau 20,6, mini 5,7, icône 0,5) pendant une charge de la machine (≈ 3, node /backend 46 %) : comparé aussitôt à a184b4fb (revue 4391)
+  en alternance, 2 mesures chacun : HEAD 19,44 / 19,38, ancien 19,58 / 19,68 ; aucun écart dû au code. Jeu inchangé.
 - 2026-12-05 (it. 4400) Édition 330 (série en cours au survol, grandes séries au Carnet de route, record en vue en mode mini ; it. 4392, 4397, 4399), 10 langues.
   i18n-quotes a repris « Meilleure série de victoires » en de, zh, ja ; le nom « Carnet de route » cité SANS guillemets (non vérifié par les scripts) était faux
   en en, es, pt, de, ru (« Journey log » au lieu de « Logbook ») : corrigé à la main. npm test 521, autotest 353/353, lang-overflow all propre.
