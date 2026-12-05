@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4365) Répétition de la 0.1.20 avec 12 nouveautés (le maximum ; worktree) : npm test 517, lang-overflow 10 langues 1920 / 1366 / 1280 propre
+  (fenêtre de version comprise). Jeu inchangé.
 - 2026-12-05 (it. 4364) Liste de la 0.1.20 : 12e (dernière) nouveauté, les étoiles du Filet pendant l'absence (texte de l'édition 325, traductions corrigées). Jeu inchangé.
 - 2026-12-05 (it. 4363) Édition 325 (étoiles du Filet pendant l'absence ; Bestiaire : boss vaincus par capacité), 10 langues (chemins et nom du Filet alignés sur
   les libellés du jeu en pl, zh, ja, ko, ru : i18n-paths) ; devlog. npm test 517, autotest 353/353, lang-overflow propre.
