@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4296) mem-watch de la bande 10 min avec les nouveautés de la nuit : réel 609-621 Mo, plat (hier 592-596 : écart dans la mesure bimodale connue,
+  ≈ 570 / 625 Mo selon l'exécution). Jeu inchangé.
 - 2026-12-05 (it. 4295) Clé du trésorier : aucun code ne vise un pouvoir par son id hors powers.js (icônes communes) ; rien à ajouter pour l'affichage. Jeu inchangé.
 - 2026-12-05 (it. 4294) early-pace après les nouveautés de la nuit : 60 min → niveau 40-44, zone 23-26, 142 objets, 6,3 déblocages (3 graines) : rythme habituel. Jeu inchangé.
 - 2026-12-05 (it. 4293) Semaine simulée (168 h, guerrier) avec le défi de la semaine et la Clé du trésorier : record 361 en fin de semaine (repère 350), 45 courses,
