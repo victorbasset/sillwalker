@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4313) perf de la Carapace dorée (carapace imposée en permanence au monstre combattu, --stage) : bande 19,35 / 19,28 % contre 19,85 / 19,55 %
+  sans, mesures alternées : aucun coût (les pièces s'arrêtent au plafond de 60 % de l'or du boss par combat). Jeu inchangé.
 - 2026-12-05 (it. 4312) 21e capacité de boss, la Carapace dorée (goldshell), la seule qui RÉCOMPENSE : toutes les 10 s pendant 3 s, chaque coup du héros
   (clics compris, game.goldShellHit) fait jaillir 5 % de l'or du boss, 60 % au plus par combat ; contour or (outlinedFrames), pièces et nombre doré, son.
   Donnée EN PLUS aux boss des zones 5, 15, 25… (bossMechanics) : l'ajouter à ORDER aurait redistribué les capacités de tous les boss. D'abord avec la
