@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4360) Capture du Bestiaire > Capacités des boss au pire cas (max-save, fr, 1280 px) : « ✓ ×100 k » sur chaque carte, retour à la ligne propre,
+  rien de coupé. Jeu inchangé.
 - 2026-12-05 (it. 4359) Bestiaire > Capacités des boss : « ✓ ×N » boss vaincus avec chaque capacité (S.stats.mechWins, lecture tolérante), comme les élites ;
   max-save au pire cas (99 999 partout) ; test. npm test 516, autotest 353/353, lang-overflow propre (max compris), save-fuzz ok (1 288).
 - 2026-12-05 (it. 4358) Édition 324 (coffre toutes les 5 victoires parfaites d'affilée ; meilleure série dans les Statistiques), 10 langues ; devlog. npm test 516,
