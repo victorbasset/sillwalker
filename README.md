@@ -80,7 +80,7 @@ Trois affichages (bouton sur la bande / l'encart, panneau, ou menu de l'icône d
   ne la cassent pas ; compte « ⚡N » sur les nombres dès 5, records fêtés aux paliers 3, 5, 10, 20, 50…, et entre deux paliers quand la série se brise
   (it. 3912) ; chaque record inscrit au Journal (it. 3915) ; halo doré au-delà de 10 ; meilleure série dans les Statistiques ;
   quête, succès Déluge critique (20) et Tempête critique (50), pouvoir Lame en cascade, it. 3814-3915).
-- **Quêtes** : 3 contrats à la fois (chasse (dès la Carte du voyageur, it. 2873), élites, proie (une sorte d’élite précise), boss, or, forge, butin rare, événements rares, coffres au trésor, expéditions, transmutation, zone, coups au clic, critiques, sorts lancés, champions, niveaux, gobelins dorés, étoiles filantes, expérience du familier (it. 3333), or dépensé (it. 3387), pépites d’or (it. 3450), objet parfait (it. 3475), paliers du Bestiaire (it. 3514), déferlement (it. 3557), objet forgé à +10 (it. 3599), pulvériser (it. 3658), vaincre un monstre chatoyant (it. 3709), série de critiques d'affilée (objectif selon le taux de critiques, it. 3823)), récompenses variées ;
+- **Quêtes** : 3 contrats à la fois (chasse (dès la Carte du voyageur, it. 2873), élites, proie (une sorte d’élite précise), boss, or, forge, butin rare, événements rares, coffres au trésor, expéditions, transmutation, zone, coups au clic, critiques, sorts lancés, champions, niveaux, gobelins dorés, étoiles filantes, expérience du familier (it. 3333), or dépensé (it. 3387), pépites d’or (it. 3450), objet parfait (it. 3475), paliers du Bestiaire (it. 3514), déferlement (it. 3557), boss vaincus sans perdre un PV (it. 4304), objet forgé à +10 (it. 3599), pulvériser (it. 3658), vaincre un monstre chatoyant (it. 3709), série de critiques d'affilée (objectif selon le taux de critiques, it. 3823)), récompenses variées ;
   jamais de quête impossible (forge, transmutation, expéditions ou élites seulement quand c'est faisable)
   (or, coffres, élixirs, potions, œufs, éclats d'étoile).
   Une quête à coffre réclamée (clic, « Tout réclamer », touche R) ouvre son coffre sous les yeux.
@@ -104,6 +104,9 @@ Trois affichages (bouton sur la bande / l'encart, panneau, ou menu de l'icône d
   (attaque, PV, or, expérience, points de talent, zone de départ, temps hors ligne...).
   Déferlement (it. 3490, `SURGE` d'events.js) : zones franchies d'affilée en moins de 40 s chacune (après une ascension surtout) ;
   paliers 5, 10, 25, 50… fêtés (bannière, pièces, son) avec de l'or, meilleur déferlement dans les Records.
+  Victoire parfaite (it. 4302, `PERFECT_BOSS` d'events.js) : boss vaincu sans que le héros perde un PV (esquives et boucliers comptent) :
+  +50 % de son or, « Parfait ! » sur la bande, bannière aux paliers 1, 10, 100… (`S.stats.perfectBoss`) ; surtout en remontant après
+  une ascension, d'où la quête « Vaincre N boss sans perdre un PV » (it. 4304) et le succès Sans une égratignure (100, it. 4303).
 - **Son** (render/sound.js, render/music.js) : effets variés, ambiance de chaque zone (bulles, braises, oiseaux…),
   bande originale de 5 morceaux composés pour le jeu (zones 1-50, 51-100, 101-150, 151-199, puis les mêmes ; la zone 200, le
   combat final, a le sien : « La Dernière Étoile »), autour

@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4310) README : victoire parfaite (PERFECT_BOSS, quête, succès) et la 32e sorte de quête dans la liste des Quêtes. Jeu inchangé.
 - 2026-12-05 (it. 4309) Devlog 0.1.20 à jour de la victoire parfaite : titre « Sillwalker 0.1.20 – the weekly challenge and flawless victories » (à relire ce soir),
   accroches 10 langues (victoire parfaite, quête après l'ascension, trois succès au lieu de « deux »), couverture « Weekly challenge | Flawless victories | Golden
   chests | 3 achievements » (elle disait 2). Jeu inchangé.
