@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4371) REVUE GÉNÉRALE (assassin, lancier, prêtresse) : simulations 12 h records 67 / 65 / 64 ; perf bande 19,9 %, panneau 21,1 % (remesuré : 19,2 %,
+  bande 19,5 % ; node /backend à 46 % d'un cœur pendant la revue), mini 5,8 %, icône 0,6 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
 - 2026-12-05 (it. 4370) Capture Héros > Libérés à 1280 px (idée P3 it. 2213) : « Jouer à l'ascension » / « Prendre en duo » sur deux lignes mais alignés et
   lisibles ; laissé tel quel (cosmétique, jour de sortie). Jeu inchangé.
 - 2026-12-05 (it. 4369) Avant la sortie du soir : session web d'itch.io valable (itch-devlog.cjs --check : DEVLOG-SESSION-OK), butler connecté. Jeu inchangé.
