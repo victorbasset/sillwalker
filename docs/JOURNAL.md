@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4372) Texte chinois (partie d'une semaine, compteurs de la journée remplis : victoires parfaites, série, capacités, filons ; 31 628 lignes) :
+  mots latins seulement noms propres, suffixes des grands nombres, touches, noms des langues. Jeu inchangé.
 - 2026-12-05 (it. 4371) REVUE GÉNÉRALE (assassin, lancier, prêtresse) : simulations 12 h records 67 / 65 / 64 ; perf bande 19,9 %, panneau 21,1 % (remesuré : 19,2 %,
   bande 19,5 % ; node /backend à 46 % d'un cœur pendant la revue), mini 5,8 %, icône 0,6 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
 - 2026-12-05 (it. 4370) Capture Héros > Libérés à 1280 px (idée P3 it. 2213) : « Jouer à l'ascension » / « Prendre en duo » sur deux lignes mais alignés et
