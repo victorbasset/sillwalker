@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4354) fight-odds 12 h × 3 graines (guerrier) : défaites normaux 0 %, élites 28 %, champions 38 %, boss 58 % (repère it. 2874 : 0 / 31 / 46 / 57) ;
+  élite la plus dure Rapide 51 %, la plus douce Maléfique 13 %. Jeu inchangé.
 - 2026-12-05 (it. 4353) Pour Victor : le matin (it. 4337-4352). Jeu inchangé.
 - 2026-12-05 (it. 4352) Meilleure série de victoires parfaites gardée (S.stats.bestPerfectRun) et ajoutée à la bulle de « Boss vaincus » dès 2 (10 langues ;
   vérifié en allemand) ; test. npm test 516, autotest 353/353.
