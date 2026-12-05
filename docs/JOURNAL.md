@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4397) Mode mini : moment « 🔥 Record de série en vue : encore 5 victoires ! » (comme la bande ; le mode mini n'avait que le nouveau record).
+  Captures de et ja (de sur deux lignes, comme les autres moments longs). npm test 521, autotest 353/353.
 - 2026-12-05 (it. 4396) --crawl avant la sortie : dev-data 554 clics en 19 s, partie d'une semaine 971 clics en 35 s, aucune erreur. Jeu inchangé.
 - 2026-12-05 (it. 4395) Relecture de code (/code-review low, 133a6a98..HEAD : records datés, record de série, série en cours) : aucun défaut ; relu à la main le
   drapeau R.streakRecSaid (remis à zéro avec la série, seulement à la défaite comme la série elle-même ; R recréé au lancement). Jeu inchangé.
