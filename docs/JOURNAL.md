@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4331) REVUE GÉNÉRALE (guerrier, rôdeur, mage) : simulations 12 h records 74 / 71 / 62 ; perf bande 20,0 %, panneau 18,9 %, mini 5,4 %,
+  icône 0,5 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
 - 2026-12-05 (it. 4330) mem-watch panneau ouvert sur le Bestiaire, 10 min : réel 650 → 672 Mo en 2 min (mise en route) puis 671-679 Mo, plat. Jeu inchangé.
 - 2026-12-05 (it. 4329) Édition 322 (filon épuisé ; victoires parfaites d'affilée et leur nombre dans les Statistiques), 10 langues (japonais : « Boss vaincus » cité
   comme 「撃破したボス」, i18n-quotes) ; devlog à jour. npm test 516, autotest 353/353, lang-overflow propre.
