@@ -1595,6 +1595,8 @@ export class Game {
     else if (m.elite) this.logSale("elite", tx("Élites vaincues"), gold); // cumul : une ligne au lieu d'une par élite
     if (m.boss) {
       S.stats.bosses++;
+      // (it. 4359) boss vaincus par capacité (Bestiaire > Capacités des boss : « ✓ ×N », une collection qui se remplit)
+      if (Array.isArray(m.mech)) { const W = (S.stats.mechWins && typeof S.stats.mechWins === "object" && !Array.isArray(S.stats.mechWins)) ? S.stats.mechWins : (S.stats.mechWins = {}); for (const id of m.mech) if (typeof id === "string") W[id] = (+W[id] || 0) + 1; }
       const tries = (S.bossDefeats && S.bossDefeats[S.zone]) || 0;
       if (tries) { // boss qui avait mis le héros K.O. : enfin vaincu (un moment à marquer)
         delete S.bossDefeats[S.zone]; // il retrouve toute sa force

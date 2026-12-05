@@ -1054,6 +1054,8 @@ test("victoire parfaite sur un boss (it. 4302) : aucun PV perdu = or en plus et 
   let rc = 0; g.on("perfectRunChest", () => rc++); const ch0 = +g.S.stats.chests || 0;
   for (let i = 0; i < 3; i++) { g.R.mon = g.makeMonster(true); g.R.mon.mech = []; g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); }
   assert.equal(g.R.perfectRun, 5); assert.equal(rc, 1, "un coffre à 5"); assert.ok((+g.S.stats.chests || 0) > ch0, "coffre ouvert");
+  // (it. 4359) boss vaincus par capacité : la capacité du boss est comptée
+  { const b = g.makeMonster(true); b.mech = ["mirror"]; b.skill = null; g.R.mon = b; g.R.mode = "fight"; const w0 = +((g.S.stats.mechWins || {}).mirror) || 0; g.killMonster(); assert.equal(g.S.stats.mechWins.mirror, w0 + 1); }
   // un monstre ordinaire ne compte pas ; paliers de bannière croissants
   const nBefore = got.length; g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); assert.equal(got.length, nBefore);
   assert.deepEqual([...PB.steps].sort((a, b) => a - b), PB.steps); assert.equal(PB.steps[0], 1);

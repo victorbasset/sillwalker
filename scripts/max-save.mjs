@@ -9,6 +9,7 @@ const { CODEX_ENTRIES } = await import(R + "codex.js");
 const { POWERS } = await import(R + "powers.js");
 const { SET_KEYS } = await import(R + "sets.js");
 const { ACHIEVEMENTS } = await import(R + "achievements.js");
+const { BOSS_MECHANICS } = await import(R + "bosses.js"); // (it. 4359)
 const { CLASSES } = await import(R + "classes.js");
 const { RELIC_IDS } = await import(R + "relics.js");
 const s = JSON.parse(fs.readFileSync(new URL("./fixtures/endgame-save.json", import.meta.url), "utf8"));
@@ -40,6 +41,8 @@ const { EVENTS } = await import(R + "events.js");
 const { DAY_MOD_KEYS } = await import(R + "daymods.js");
 s.pets.owned = Object.fromEntries(PETS.map((p) => [p.id, { lvl: 10, xp: 0 }]));
 s.stats.affixesSeen = Object.fromEntries(Object.keys(ELITE_AFFIXES).map((k) => [k, 9999]));
+// (it. 4359) boss vaincus par capacité (Bestiaire > Capacités des boss : « ✓ ×N »), au pire cas
+s.stats.mechWins = Object.fromEntries(Object.keys(BOSS_MECHANICS).map((k) => [k, 99999]));
 s.stats.events = 999999; s.stats.eventCombos = 99999; // (it. 4027) bulle des événements // (it. 3305) total vécu, pire cas du titre
 s.stats.eventsSeen = Object.fromEntries(Object.keys(EVENTS).map((k) => [k, 9999])); // (it. 3296) comptes (×9 999 : le pire cas affiché)
 s.daily.seen = Object.fromEntries(DAY_MOD_KEYS.map((k) => [k, 9999])); // (it. 3297) comptes de jours (pire cas)
