@@ -279,6 +279,8 @@ export class Juice {
     // (it. 4297) série d'au moins deux semaines : une seconde bannière, après la première
     // (it. 4302) victoire parfaite sur un boss : bannière aux paliers seulement (le mot sur la bande, strip.js, à chaque fois)
     g.on("perfectBoss", ({ n } = {}) => { if (!PERFECT_BOSS.steps.includes(n)) return; this.banner("✦ " + (n === 1 ? tx("Première victoire parfaite sur un boss : aucun PV perdu !") : txn(n, "{n} victoire parfaite sur un boss !|{n} victoires parfaites sur un boss !", { n: fmt(n) })), "#8fe8ff", this.s.monX() - 20, true); this.sparkles(this.s.monX() + 10, this.ground() - 40, "#8fe8ff", 12); });
+    // (it. 4357) série de victoires parfaites : un coffre toutes les 5 (la bannière précède celle du coffre)
+    g.on("perfectRunChest", ({ n } = {}) => this.banner("✦ " + tx("Série parfaite ×{0} : un coffre au trésor !", { 0: n }), "#8fe8ff", this.s.monX() - 20, true));
     g.on("weeklyDone", ({ streak } = {}) => { if (streak >= 2) setTimeout(() => this.banner("🔥 " + tx("Série de défis : {0} semaines ! Coffre doré en plus.", { 0: streak }), "#ffb35a", this.s.heroX + 70), 1500); });
     g.on("weeklyDone", () => { this.banner(`🎁 ${tx("Défi de la semaine accompli ! Coffre doré.")}`, "#ffd76a", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#ffd76a", 22); }); // (it. 4220)
     g.on("forgeMax", ({ name }) => { this.banner(`🔨 ${tx("Forge au maximum : {0} +10 !", { 0: name })}`, "#ffb347", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffb347", 16); });

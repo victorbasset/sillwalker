@@ -2928,5 +2928,6 @@ export default {
   4053: "Os chefes das zonas 5, 15, 25… se cobrem de ouro: enquanto a carapaça brilha, cada golpe, e cada clique, faz moedas saltarem.",
   4054: "Garimpeiro (25 veios esgotados)",
   4055: "100ª conquista, Garimpeiro: esgotar 25 veios de Carapaça dourada (o chefe deu todo o ouro).",
-  4056: "Melhor sequência de vitórias perfeitas: {0} seguidas"
+  4056: "Melhor sequência de vitórias perfeitas: {0} seguidas",
+  4057: "Sequência perfeita ×{0}: um baú do tesouro!"
 };

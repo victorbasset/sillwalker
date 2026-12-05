@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4357) Série de victoires parfaites : un coffre au trésor toutes les 5 d'affilée (PERFECT_BOSS.chestEvery), bannière « Série parfaite ×5 : un coffre
+  au trésor ! » (10 langues) ; test. balance 12 h −0,5 (bruit), npm test 516, autotest 353/353.
 - 2026-12-05 (it. 4356) Élite Rapide à 51 % de défaites chez le guerrier (it. 4354) : pas un écart général. fight-odds 12 h × 3 graines : mage élites 25 % (Colosse 52 %,
   Rapide 38 %), rôdeur 20 % (Colosse 38 %, Rapide 25 %) ; l'élite la plus dure dépend du héros. Rien à régler. Jeu inchangé.
 - 2026-12-05 (it. 4355) --crawl ko, dev-data, 1280 px (après les retouches d'Aventure, Bestiaire et Statistiques) : 529 clics en 19 s, aucune erreur. Jeu inchangé.

@@ -1472,6 +1472,8 @@ export class Game {
       S.stats.perfectBoss = (+S.stats.perfectBoss || 0) + 1;
       this.questProgress("flawless", 1); // (it. 4304)
       if (!this._offline) this.emit("perfectBoss", { gold: bonus, n: S.stats.perfectBoss, run: R.perfectRun });
+      // (it. 4357) toutes les PERFECT_BOSS.chestEvery victoires parfaites d'affilée : un coffre au trésor (bannière, juice.js)
+      if (R.perfectRun > 0 && R.perfectRun % PERFECT_BOSS.chestEvery === 0) { this.emit("perfectRunChest", { n: R.perfectRun }); this.openChest(); }
     }
     if (m.stolen > 0) { S.gold += m.stolen; this.emit("goldBack", { amount: m.stolen }); } // (it. 1865) le bandit rend ce qu'il a volé
     // (it. 926) rythme récent (60 dernières victoires) : estimation du temps restant des quêtes (questEta)

@@ -2928,5 +2928,6 @@ export default {
   4053: "Die Bosse der Zonen 5, 15, 25 … bedecken sich mit Gold: Solange der Panzer glänzt, lässt jeder Treffer, und jeder Klick, Münzen hervorsprudeln.",
   4054: "Goldwäscher (25 Adern erschöpft)",
   4055: "100. Erfolg, Goldwäscher: 25 Goldpanzer-Adern erschöpfen (der Boss hat sein ganzes Gold abgegeben).",
-  4056: "Längste Serie makelloser Siege: {0} in Folge"
+  4056: "Längste Serie makelloser Siege: {0} in Folge",
+  4057: "Makellose Serie ×{0}: eine Schatztruhe!"
 };

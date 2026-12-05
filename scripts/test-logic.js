@@ -1050,6 +1050,10 @@ test("victoire parfaite sur un boss (it. 4302) : aucun PV perdu = or en plus et 
   for (let i = 0; i < 2; i++) { g.R.mon = g.makeMonster(true); g.R.mon.mech = []; g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); }
   assert.equal(g.R.perfectRun, 2); assert.equal(got[got.length - 1].run, 2);
   assert.equal(g.S.stats.bestPerfectRun, 2, "meilleure série gardée (it. 4352)");
+  // (it. 4357) coffre à la 5e victoire parfaite d'affilée
+  let rc = 0; g.on("perfectRunChest", () => rc++); const ch0 = +g.S.stats.chests || 0;
+  for (let i = 0; i < 3; i++) { g.R.mon = g.makeMonster(true); g.R.mon.mech = []; g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); }
+  assert.equal(g.R.perfectRun, 5); assert.equal(rc, 1, "un coffre à 5"); assert.ok((+g.S.stats.chests || 0) > ch0, "coffre ouvert");
   // un monstre ordinaire ne compte pas ; paliers de bannière croissants
   const nBefore = got.length; g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); assert.equal(got.length, nBefore);
   assert.deepEqual([...PB.steps].sort((a, b) => a - b), PB.steps); assert.equal(PB.steps[0], 1);

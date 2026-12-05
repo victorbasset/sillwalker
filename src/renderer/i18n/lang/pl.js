@@ -2928,5 +2928,6 @@ export default {
   4053: "Bossowie stref 5, 15, 25… pokrywają się złotem: póki pancerz lśni, każde trafienie, i każde kliknięcie, wybija monety.",
   4054: "Poszukiwacz złota (25 wyczerpanych żył)",
   4055: "100. osiągnięcie, Poszukiwacz złota: wyczerpać 25 żył Złotego pancerza (boss oddał całe złoto).",
-  4056: "Najdłuższa seria bezbłędnych zwycięstw: {0} z rzędu"
+  4056: "Najdłuższa seria bezbłędnych zwycięstw: {0} z rzędu",
+  4057: "Bezbłędna seria ×{0}: skrzynia ze skarbem!"
 };
