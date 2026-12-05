@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4320) info-probe à 1280 px sur dev-data (rangée latérale des capacités de boss) : IPROBE 0, aucune ⓘ cachée. Jeu inchangé.
 - 2026-12-05 (it. 4319) --crawl ru, partie d'une semaine, 1280 px (Bestiaire des capacités en rangée latérale) : 931 clics en 35 s, aucune erreur. Jeu inchangé.
 - 2026-12-05 (it. 4318) Pour Victor : la fin de nuit (quête, réplique, Carapace dorée, check-dupkeys, devlog). Jeu inchangé.
 - 2026-12-05 (it. 4317) hero-table 20 héros (12 h, graines 7/3/11) après la victoire parfaite et la Carapace dorée : moyenne 66,4 (hier 66,9), écart 7,3 (7,0) ;
