@@ -2948,5 +2948,6 @@ export default {
   4073: "(Rekord!)",
   4074: "Aktuelle Serie: {0}",
   4075: "Gold +{0}",
-  4076: "Serie von {0} Siegen in Folge"
+  4076: "Serie von {0} Siegen in Folge",
+  4077: "Serien: die laufende Serie und ihr Goldbonus beim Darüberfahren von „Längste Siegesserie“; das Logbuch hält deine Serien von 100, 250, 500 … Siegen fest; der Mini-Modus kündigt auch den Rekord in Sicht an."
 };

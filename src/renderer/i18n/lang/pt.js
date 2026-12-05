@@ -2948,5 +2948,6 @@ export default {
   4073: "(recorde!)",
   4074: "Sequência atual: {0}",
   4075: "ouro +{0}",
-  4076: "Sequência de {0} vitórias seguidas"
+  4076: "Sequência de {0} vitórias seguidas",
+  4077: "Sequências: a sequência atual e seu bônus de ouro ao passar o mouse sobre “Melhor sequência de vitórias”; o Diário de bordo guarda suas sequências de 100, 250, 500… vitórias; o modo mini também anuncia o recorde à vista."
 };

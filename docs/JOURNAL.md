@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4400) Édition 330 (série en cours au survol, grandes séries au Carnet de route, record en vue en mode mini ; it. 4392, 4397, 4399), 10 langues.
+  i18n-quotes a repris « Meilleure série de victoires » en de, zh, ja ; le nom « Carnet de route » cité SANS guillemets (non vérifié par les scripts) était faux
+  en en, es, pt, de, ru (« Journey log » au lieu de « Logbook ») : corrigé à la main. npm test 521, autotest 353/353, lang-overflow all propre.
 - 2026-12-05 (it. 4399) Carnet de route : « Série de N victoires d'affilée » (k "streak") quand une série atteint pour la première fois 100, 250, 500… (paliers
   STREAK.steps ≥ 100 au-dessus de l'ancien record), une fois par palier. Clé 4076, 10 langues ; test. npm test 521, autotest 353/353.
 - 2026-12-05 (it. 4398) mem-watch 10 min avant la sortie : réel 594-602 Mo de 360 à 570 s, plat (entre les deux niveaux habituels 570 / 625). Jeu inchangé.

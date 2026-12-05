@@ -2948,5 +2948,6 @@ export default {
   4073: "(record!)",
   4074: "Current streak: {0}",
   4075: "gold +{0}",
-  4076: "Streak of {0} wins in a row"
+  4076: "Streak of {0} wins in a row",
+  4077: "Streaks: the current streak and its gold bonus on hover over “Best winning streak”; the Logbook keeps your streaks of 100, 250, 500… wins; mini mode also announces the record in sight."
 };

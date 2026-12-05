@@ -2948,5 +2948,6 @@ export default {
   4073: "(¡récord!)",
   4074: "Racha actual: {0}",
   4075: "oro +{0}",
-  4076: "Racha de {0} victorias seguidas"
+  4076: "Racha de {0} victorias seguidas",
+  4077: "Rachas: la racha actual y su bonificación de oro al pasar el ratón por «Mejor racha de victorias»; el Cuaderno de ruta guarda tus rachas de 100, 250, 500… victorias; el modo mini también anuncia el récord a la vista."
 };

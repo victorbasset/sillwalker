@@ -2948,5 +2948,6 @@ export default {
   4073: "(rekord!)",
   4074: "Obecna seria: {0}",
   4075: "złoto +{0}",
-  4076: "Seria {0} zwycięstw z rzędu"
+  4076: "Seria {0} zwycięstw z rzędu",
+  4077: "Serie: obecna seria i jej premia złota po najechaniu na „Najlepsza seria zwycięstw”; Dziennik podróży zapisuje twoje serie 100, 250, 500… zwycięstw; tryb mini też zapowiada rekord w zasięgu."
 };
