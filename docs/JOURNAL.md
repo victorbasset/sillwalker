@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4338) Aventure, capacités du boss de zone : la Carapace dorée en or (.tint ; « .bossmech b » imposait le rouge des menaces : règle
+  .bossmech b.tint) ; capture zone 55, thèmes sombre et clair. npm test 516, autotest 353/353.
 - 2026-12-05 (it. 4337) Astuce de la Carapace dorée (zones 5, 15, 25… ; chaque coup et chaque clic fait jaillir des pièces), une fois après la 2e carapace
   (hints.js, 10 langues) ; aucune astuce coupée dans les 10 langues. npm test 516, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4336) fuzz FUZZ_DAYMOD=all (bénédictions du jour) avec la Carapace dorée : 1 200 parties, 0 bloquées. Jeu inchangé.

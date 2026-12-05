@@ -546,6 +546,8 @@ button.primary { background: var(--accent); color: var(--panel); border-color: v
 .actor.enraged { background: radial-gradient(farthest-side, color-mix(in srgb, #ff2a2a 50%, transparent) 55%, transparent); }
 
 .bossmech b { color: var(--bad); cursor: help; }
+/* (it. 4338) Carapace dorée (la seule capacité qui récompense) : en or, comme .tint */
+.bossmech b.tint { color: color-mix(in oklab, var(--c) var(--tintk), var(--ink)); }
 /* Statistiques */
 .statgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; align-items: stretch; }
 .statgrid .achievements { grid-column: 1 / -1; }

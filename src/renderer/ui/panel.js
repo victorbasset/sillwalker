@@ -1216,7 +1216,9 @@ export class Panel {
       <p class="note tight bossmech">${tx("Boss :")}${wsp()}<b class="bname">${esc(bossName(S.zone))}</b>${cend()}${wsp()}${tx("Capacités du boss :")}${wsp()}${bossMechanics(S.zone).map((id) => {
           // Malédiction, venin : la parade, si le joueur a déjà vu le Talisman de pureté
           const parry = PURE_PARRIES.includes(id) && (S.powersSeen || {}).p_pure ? "\n" + tx("Parade : {0}", { 0: tx("Talisman de pureté") }) : "";
-          return `<b title="${esc(BOSS_MECHANICS[id].desc + parry)}">${esc(BOSS_MECHANICS[id].name)}</b>`; }).concat(bossSkillHTML(S)).join(csep())}${cend()}</p>
+          // (it. 4338) Carapace dorée, la seule qui récompense : en or (.tint, assombrie en thème clair)
+          const gold = id === "goldshell" ? ` class="tint" style="--c:#ffd34d"` : "";
+          return `<b${gold} title="${esc(BOSS_MECHANICS[id].desc + parry)}">${esc(BOSS_MECHANICS[id].name)}</b>`; }).concat(bossSkillHTML(S)).join(csep())}${cend()}</p>
       ${this.relicAheadHTML(S)}
       ${this.game.stuckInfo() ? `<p class="note tight stucktips" title="${esc(stuckTipsText(this.game, 3).join(" · "))}">⚠ ${esc(tx("Pistes :"))}${wsp()}${esc(stuckTipsText(this.game, majorBoss(S.zone) || isFinalZone(S.zone) ? (bossMechanics(S.zone).length >= 4 ? 1 : 2) : 3).join(" · ")) /* (it. 2063) zone d'un lieutenant ou du Briseur : la carte porte déjà la relique gardée ; deux pistes (russe, 1280 px : 16 px de défilement en zone 200) ; (it. 2070) une seule face à quatre capacités ou plus (Briseur, échos : 7 px selon l'or et l'usure du boss) */}</p>` : "" /* (it. 1464) héros bloqué : les pistes restent visibles ici après la bulle */}
       <div class="kv"><span>${tx("Avant le boss")}</span><span id="killtxt"></span></div><div class="bar"><i id="killbar"></i></div>
