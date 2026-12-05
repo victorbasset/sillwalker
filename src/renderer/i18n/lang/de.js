@@ -2936,5 +2936,6 @@ export default {
   4061: "Sternennetz: Es fängt jetzt auch während deiner Abwesenheit Sternschnuppen (Gold und Tempo, in der Zusammenfassung gezählt).",
   4062: "Bestiarium > Bossfähigkeiten: die Zahl der besiegten Bosse mit jeder Fähigkeit (✓ ×N), wie bei den Elitegegnern.",
   4063: "Neue Bossfähigkeit besiegt: {0} ({1} / {2}), {3} für immer.",
-  4064: "Jede besiegte Bossfähigkeit gibt {0} für immer. Aktueller Bonus: {1}."
+  4064: "Jede besiegte Bossfähigkeit gibt {0} für immer. Aktueller Bonus: {1}.",
+  4065: "Fähigkeit besiegt: {0} ({1} / {2})"
 };

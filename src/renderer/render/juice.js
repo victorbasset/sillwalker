@@ -14,7 +14,7 @@ import { t as tx, txn, fsp, colon } from "../i18n/index.js";
 import { CLASSES, duoSynergy } from "../game/classes.js";
 import { RARITIES, LEGENDARY, POUPOUCE } from "../game/data.js";
 import { EVENTS, PERFECT_BOSS } from "../game/events.js";
-import { BOSS_MECHANICS, agreeDefeated } from "../game/bosses.js";
+import { BOSS_MECHANICS, agreeDefeated, UNIQUE_MECHS, mechsBeaten } from "../game/bosses.js";
 import { UNLOCK_INDEX } from "../game/unlocks.js";
 import { fmt, fmtFull, durText, fmtRound, unit, uS } from "../game/format.js";
 import { WEEKLY } from "../game/weekly.js"; // (it. 4257) annonce du défi de la semaine
@@ -280,6 +280,9 @@ export class Juice {
     // (it. 4302) victoire parfaite sur un boss : bannière aux paliers seulement (le mot sur la bande, strip.js, à chaque fois)
     g.on("perfectBoss", ({ n } = {}) => { if (!PERFECT_BOSS.steps.includes(n)) return; this.banner("✦ " + (n === 1 ? tx("Première victoire parfaite sur un boss : aucun PV perdu !") : txn(n, "{n} victoire parfaite sur un boss !|{n} victoires parfaites sur un boss !", { n: fmt(n) })), "#8fe8ff", this.s.monX() - 20, true); this.sparkles(this.s.monX() + 10, this.ground() - 40, "#8fe8ff", 12); });
     // (it. 4357) série de victoires parfaites : un coffre toutes les 5 (la bannière précède celle du coffre)
+    // (it. 4375) collection des capacités de boss : la nouvelle capacité vaincue, après les annonces de la victoire
+    g.on("mechNew", ({ id } = {}) => { const b = BOSS_MECHANICS[id]; if (!b) return; const all = Object.keys(BOSS_MECHANICS).filter((k) => !UNIQUE_MECHS.includes(k)).length;
+      setTimeout(() => this.banner("✦ " + tx("Capacité vaincue : {0} ({1} / {2})", { 0: b.name, 1: mechsBeaten(g.S), 2: all }), "#ff9a7a", this.s.monX() - 20), 1200); });
     g.on("perfectRunChest", ({ n } = {}) => this.banner("✦ " + tx("Série parfaite ×{0} : un coffre au trésor !", { 0: n }), "#8fe8ff", this.s.monX() - 20, true));
     g.on("weeklyDone", ({ streak } = {}) => { if (streak >= 2) setTimeout(() => this.banner("🔥 " + tx("Série de défis : {0} semaines ! Coffre doré en plus.", { 0: streak }), "#ffb35a", this.s.heroX + 70), 1500); });
     g.on("weeklyDone", () => { this.banner(`🎁 ${tx("Défi de la semaine accompli ! Coffre doré.")}`, "#ffd76a", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#ffd76a", 22); }); // (it. 4220)

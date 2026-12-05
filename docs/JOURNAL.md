@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4375) Bannière « ✦ Capacité vaincue : Miroir (5 / 16) » à la première victoire sur une capacité de boss, 1,2 s après la victoire (10 langues) ;
+  hud-probe ru 1280 0 / 82. npm test 518, autotest 353/353.
 - 2026-12-05 (it. 4374) Collection des capacités de boss (comme les élites) : la première victoire sur une capacité (hors pouvoirs uniques) donne +0,5 % de dégâts
   contre les boss pour toujours (bosses.js MECH_SEEN_BONUS, mechsSeenEffects dans rules.js), ligne de Journal (catégorie des découvertes) ; Bestiaire : « (N / 16) »
   dans le titre, le bonus au survol. D'abord +1 % : balance 12 h +1,4 ; une ligne de note faisait défiler la page à 1600 px (fr, es, pt 20 px) → bulle.

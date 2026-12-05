@@ -2936,5 +2936,6 @@ export default {
   4061: "Rede de estrelas: agora também captura estrelas cadentes enquanto você está fora (ouro e velocidade, contados no resumo).",
   4062: "Bestiário > Habilidades dos chefes: o número de chefes derrotados com cada habilidade (✓ ×N), como nas elites.",
   4063: "Nova habilidade de chefe derrotada: {0} ({1} / {2}), {3} para sempre.",
-  4064: "Cada habilidade de chefe derrotada dá {0} para sempre. Bônus atual: {1}."
+  4064: "Cada habilidade de chefe derrotada dá {0} para sempre. Bônus atual: {1}.",
+  4065: "Habilidade derrotada: {0} ({1} / {2})"
 };
