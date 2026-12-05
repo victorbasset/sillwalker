@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4293) Semaine simulée (168 h, guerrier) avec le défi de la semaine et la Clé du trésorier : record 361 en fin de semaine (repère 350), 45 courses,
+  aucune erreur. Jeu inchangé.
 - 2026-12-05 (it. 4292) Texte russe de la partie d'une semaine (défi de la semaine, Clé du trésorier) : seuls suffixes des nombres, noms propres, DEV, touches. Jeu inchangé.
 - 2026-12-05 (it. 4291) REVUE GÉNÉRALE : 12 h (graine 7) moine 69, arbalétrier 65, gladiateur 65 ; perf bande 19,8 %, panneau 19,3 %, mini 5,4 %, icône 0,6 % ;
   captures sans erreur ; texte russe propre. Rien à corriger.
