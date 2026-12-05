@@ -2942,5 +2942,6 @@ export default {
   4067: "Balance: Die Truhe der makellosen Siege gibt es jetzt alle 10 in Folge (nicht mehr 5); die Sammlung der Bossfähigkeiten gibt +0,25 % pro Fähigkeit.",
   4068: "Rekord aufgestellt am {0}",
   4069: "Statistik: Jeder persönliche Rekord behält sein Datum (beim Darüberfahren); ein Rekord aus den letzten 24 h leuchtet grün.",
-  4070: "Neuer Serienrekord! (bisher: {0})"
+  4070: "Neuer Serienrekord! (bisher: {0})",
+  4071: "Serienrekord in Sicht: noch {n} Sieg!|Serienrekord in Sicht: noch {n} Siege!"
 };

@@ -2942,5 +2942,6 @@ export default {
   4067: "Balance: the flawless victory chest now drops every 10 in a row (no longer 5); the boss ability collection gives +0.25% per ability.",
   4068: "Record set on {0}",
   4069: "Statistics: every personal record keeps its date (on hover); a record beaten in the last 24 h stands out in green.",
-  4070: "New streak record! (previous: {0})"
+  4070: "New streak record! (previous: {0})",
+  4071: "Streak record in sight: {n} more win!|Streak record in sight: {n} more wins!"
 };

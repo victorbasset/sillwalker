@@ -1461,6 +1461,8 @@ export class Game {
     const prevBestStreak = +S.stats.bestStreak || 0;
     if (R.winStreak > prevBestStreak) { S.stats.bestStreak = R.winStreak; this.recAt("bestStreak"); }
     // (it. 4386) record de série dépassé : fêté une fois par série (au premier dépassement), à partir d'un ancien record de 25 ; un palier le même coup l'emporte
+    // (it. 4387) anticipation : à 5 victoires du record (au moins 25), une fois (valeur exacte), sauf un palier le même coup
+    if (prevBestStreak >= 25 && R.winStreak === prevBestStreak - 5 && !STREAK.steps.includes(R.winStreak) && !this._offline) this.emit("streakNear", { left: 5, best: prevBestStreak });
     if (prevBestStreak >= 25 && R.winStreak === prevBestStreak + 1 && !R.streakRecSaid) {
       R.streakRecSaid = true;
       if (!STREAK.steps.includes(R.winStreak) && !this._offline) this.emit("streakRecord", { n: R.winStreak, prev: prevBestStreak });

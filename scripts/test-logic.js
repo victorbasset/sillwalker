@@ -1118,7 +1118,12 @@ test("absence et Filet à étoiles (it. 4362) : étoiles filantes attrapées hor
 test("record de série dépassé (it. 4386) : fêté une fois par série, à partir d'un ancien record de 25, jamais le même coup qu'un palier", () => {
   const g = new Game(freshState()); let ev = [];
   g.on("streakRecord", (e) => ev.push(e)); g.on("streak", () => ev.push("palier"));
-  g.S.stats.bestStreak = 30; g.R.winStreak = 29;
+  let near = []; g.on("streakNear", (e) => near.push(e));
+  g.S.stats.bestStreak = 30; g.R.winStreak = 24;
+  const kill0 = () => { g.R.mon = g.makeMonster(false); g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); };
+  kill0(); assert.equal(near.length, 0, "25 : palier, pas d'annonce"); g.S.stats.bestStreak = 31; g.R.winStreak = 25; kill0();
+  assert.equal(near.length, 1, "26 = 31 − 5 : record en vue"); assert.equal(near[0].left, 5);
+  g.S.stats.bestStreak = 30; g.R.winStreak = 29; ev = [];
   const kill = () => { g.R.mon = g.makeMonster(false); g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); };
   kill(); assert.equal(ev.length, 0, "30 : égale le record"); kill(); assert.equal(ev.length, 1); assert.equal(ev[0].prev, 30);
   kill(); kill(); assert.equal(ev.filter((e) => e !== "palier").length, 1, "une fois par série");

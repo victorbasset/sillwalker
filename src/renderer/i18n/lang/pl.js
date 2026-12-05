@@ -2942,5 +2942,6 @@ export default {
   4067: "Balans: skrzynia za bezbłędne zwycięstwa wypada co 10 z rzędu (już nie co 5); kolekcja umiejętności bossów daje +0,25 % za umiejętność.",
   4068: "Rekord ustanowiony {0}",
   4069: "Statystyki: każdy osobisty rekord zapamiętuje datę (po najechaniu); rekord pobity w ciągu ostatnich 24 h wyróżnia się na zielono.",
-  4070: "Nowy rekord serii! (poprzedni: {0})"
+  4070: "Nowy rekord serii! (poprzedni: {0})",
+  4071: "Rekord serii w zasięgu: jeszcze {n} zwycięstwo!|Rekord serii w zasięgu: jeszcze {n} zwycięstwa!|Rekord serii w zasięgu: jeszcze {n} zwycięstw!"
 };

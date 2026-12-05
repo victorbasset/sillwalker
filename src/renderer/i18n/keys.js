@@ -4072,5 +4072,6 @@ export const KEYS = [
   "Équilibre : le coffre des victoires parfaites tombe toutes les 10 d’affilée (et non plus 5) ; la collection des capacités de boss donne +0,25 % par capacité.",
   "Record établi le {0}",
   "Statistiques : chaque record personnel garde sa date (au survol) ; un record battu depuis moins de 24 h ressort en vert.",
-  "Nouveau record de série ! (ancien : {0})"
+  "Nouveau record de série ! (ancien : {0})",
+  "Record de série en vue : encore {n} victoire !|Record de série en vue : encore {n} victoires !"
 ];

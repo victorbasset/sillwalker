@@ -195,6 +195,7 @@ export class Juice {
     // (it. 3406) Série de victoires : bannière à chaque palier (plus grande à partir de 100), étincelles ; série perdue : dite sobrement
     // (it. 3464) victoire ronde : grande bannière et pluie de pièces
     g.on("killStep", ({ n }) => { this.banner(`🏆 ${txn(n, "{n} victoire !|{n} victoires !", { n: fmtFull(n) })}`, "#ffd34d", this.s.heroX + 60, true); this.sparkles(this.s.heroX + 20, this.ground() - 40, "#ffd34d", 16); });
+    g.on("streakNear", ({ left }) => this.banner(`🔥 ${txn(left, "Record de série en vue : encore {n} victoire !|Record de série en vue : encore {n} victoires !", { n: left })}`, "#ffc76b", this.s.heroX + 60)); // (it. 4387)
     g.on("streakRecord", ({ prev }) => { this.banner(`🔥 ${tx("Nouveau record de série ! (ancien : {0})", { 0: fmt(prev) })}`, "#ff9a3a", this.s.heroX + 60, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ff9a3a", 12); }); // (it. 4386)
     g.on("streak", ({ n }) => { this.banner(`🔥 ${txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })}`, n >= 100 ? "#ff9a3a" : "#ffc76b", this.s.heroX + 60, n >= 100); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ff9a3a", n >= 100 ? 14 : 8); });
     // (it. 3490) Déferlement : zones franchies d'affilée à toute allure (après une ascension surtout)
