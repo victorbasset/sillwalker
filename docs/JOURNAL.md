@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4345) Liste de la 0.1.20 : 11e nouveauté, le 100e succès Orpailleur (texte de l'édition 323, déjà traduit). Jeu inchangé.
 - 2026-12-05 (it. 4344) Devlog 0.1.20 : couverture « … | 100 achievements » (elle disait 3) et accroches 10 langues « quatre nouveaux succès : le jeu en compte
   désormais 100 ! ». Jeu inchangé.
 - 2026-12-05 (it. 4343) 100e succès, Orpailleur (GOLD_VEINS_25 : 25 filons de Carapace dorée épuisés, S.stats.goldVeins) ; simulate 12 h : 15-22 filons
