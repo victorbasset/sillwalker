@@ -2913,5 +2913,6 @@ export default {
   4038: "Ohne einen Kratzer (100 Bosse besiegt, ohne LP zu verlieren)",
   4039: "{n} Boss besiegen, ohne LP zu verlieren|{n} Bosse besiegen, ohne LP zu verlieren",
   4040: "Neue Quest nach einem Aufstieg: Bosse besiegen, ohne LP zu verlieren (32. Questart).",
-  4041: "Erfolg Ohne einen Kratzer: 100 Bosse besiegt, ohne LP zu verlieren (99 Erfolge)."
+  4041: "Erfolg Ohne einen Kratzer: 100 Bosse besiegt, ohne LP zu verlieren (99 Erfolge).",
+  4042: "Kein Kratzer! Und eine Handvoll Gold extra."
 };

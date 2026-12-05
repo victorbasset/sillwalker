@@ -2913,5 +2913,6 @@ export default {
   4038: "Sin un rasguño (100 jefes derrotados sin perder PV)",
   4039: "Derrotar {n} jefe sin perder PV|Derrotar {n} jefes sin perder PV",
   4040: "Nueva misión tras una ascensión: derrotar jefes sin perder PV (32.º tipo de misión).",
-  4041: "Logro Sin un rasguño: 100 jefes derrotados sin perder PV (99 logros)."
+  4041: "Logro Sin un rasguño: 100 jefes derrotados sin perder PV (99 logros).",
+  4042: "¡Ni un rasguño! Y un puñado de oro extra."
 };

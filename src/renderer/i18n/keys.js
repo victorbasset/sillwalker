@@ -4043,5 +4043,6 @@ export const KEYS = [
   "Sans une égratignure (100 boss vaincus sans perdre un PV)",
   "Vaincre {n} boss sans perdre un PV|Vaincre {n} boss sans perdre un PV",
   "Nouvelle quête après une ascension : vaincre des boss sans perdre un PV (32e sorte de quête).",
-  "Succès Sans une égratignure : 100 boss vaincus sans perdre un PV (99 succès)."
+  "Succès Sans une égratignure : 100 boss vaincus sans perdre un PV (99 succès).",
+  "Pas une égratignure ! Et une poignée d’or en plus."
 ];

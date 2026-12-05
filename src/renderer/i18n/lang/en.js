@@ -2913,5 +2913,6 @@ export default {
   4038: "Not a Scratch (100 bosses defeated without losing any HP)",
   4039: "Defeat {n} boss without losing any HP|Defeat {n} bosses without losing any HP",
   4040: "New quest after an ascension: defeat bosses without losing any HP (32nd kind of quest).",
-  4041: "Not a Scratch achievement: 100 bosses defeated without losing any HP (99 achievements)."
+  4041: "Not a Scratch achievement: 100 bosses defeated without losing any HP (99 achievements).",
+  4042: "Not a scratch! And an extra handful of gold."
 };

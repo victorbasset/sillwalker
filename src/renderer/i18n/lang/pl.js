@@ -2913,5 +2913,6 @@ export default {
   4038: "Bez zadrapania (100 bossów pokonanych bez utraty PŻ)",
   4039: "Pokonaj {n} bossa bez utraty PŻ|Pokonaj {n} bossów bez utraty PŻ|Pokonaj {n} bossów bez utraty PŻ",
   4040: "Nowe zadanie po wniebowstąpieniu: pokonuj bossów bez utraty PŻ (32. rodzaj zadania).",
-  4041: "Osiągnięcie Bez zadrapania: 100 bossów pokonanych bez utraty PŻ (99 osiągnięć)."
+  4041: "Osiągnięcie Bez zadrapania: 100 bossów pokonanych bez utraty PŻ (99 osiągnięć).",
+  4042: "Ani zadrapania! I garść złota w nagrodę."
 };

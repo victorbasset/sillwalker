@@ -2727,6 +2727,14 @@ test("familiers : chaque familier a un dessin, les rares sont plus rares", () =>
     const src = fs.readFileSync(new URL("../src/renderer/render/sound.js", import.meta.url), "utf8");
     for (const k of Object.keys(EVENTS_T)) assert.ok(src.includes(`case "${k}":`), "son manquant : " + k);
   });
+  test("répliques du héros (strip.js SPEECH) : aucune clé en double (it. 4306 : la seconde écrasait la première sans erreur)", () => {
+    const src = fs.readFileSync(new URL("../src/renderer/render/strip.js", import.meta.url), "utf8");
+    const i = src.indexOf("const SPEECH = {"); assert.ok(i >= 0);
+    const block = src.slice(i, src.indexOf("\n};", i));
+    const keys = [...block.matchAll(/^ {2}([A-Za-z_]\w*): \[/gm)].map((m) => m[1]);
+    assert.ok(keys.length > 30, "clés trouvées : " + keys.length);
+    const dup = keys.filter((k, j) => keys.indexOf(k) !== j); assert.deepEqual(dup, [], "en double : " + dup.join(", "));
+  });
   test("chaque sorte de quête a sa propre icône et un poids de tirage (it. 1300)", () => {
     const ui = fs.readFileSync(new URL("../src/renderer/ui/tabs/quests.js", import.meta.url), "utf8");
     const icons = ui.slice(ui.indexOf("const KIND_ICON"), ui.indexOf("};", ui.indexOf("const KIND_ICON")));

@@ -106,6 +106,7 @@ const SPEECH = {
   relentless: [tx("Plus je le frappe, plus il s’énerve… Finissons-en vite !")], // (it. 3200) premier Acharné
   hexer: [tx("Une aura maléfique… Gare à ses malédictions !")], // (it. 3343) premier Maléfique
   firstKill: [tx("Et d’un ! L’or et le butin tombent tout seuls.")], // (it. 3548) toute première victoire
+  perfectBossFirst: [tx("Pas une égratignure ! Et une poignée d’or en plus.")], // (it. 4306) première victoire parfaite sur un boss
   lavish: [tx("Un Prodigue ! Celui-là va bien payer."), tx("Oh, un Prodigue… Ça sent le beau butin !")], // (it. 3524) élite généreuse
   herald: [tx("Un Héraut ! Qu’annonce-t-il ?"), tx("Un Héraut… Il porte une surprise !")], // (it. 4034) il annonce un événement rare
   fugitiveLost: [tx("Reviens ici, lâche !"), tx("Il m’a filé entre les doigts…"), tx("La prochaine fois, je frappe plus vite.")], // (it. 3620) Fugitif échappé
@@ -348,7 +349,10 @@ export class StripRenderer {
     // (it. 1865) bandit : l'or volé file du héros vers lui (et revient quand il tombe)
     g.on("goldStolen", ({ amount }) => this.float(this.heroX + 10, 44, tx("{0} or", { 0: "−" + fmt(amount) }), "#ffd34d"));
     // (it. 4302) victoire parfaite sur un boss : un mot au-dessus du vaincu, plus haut que « Pulvérisé ! »
-    g.on("perfectBoss", ({ gold }) => this.float(this.monX() + 4, 24, tx("Parfait ! +{0} or", { 0: fmt(gold) }), "#8fe8ff", true));
+    g.on("perfectBoss", ({ gold, n }) => {
+      this.float(this.monX() + 4, 24, tx("Parfait ! +{0} or", { 0: fmt(gold) }), "#8fe8ff", true);
+      if (n === 1) setTimeout(() => this.say(SPEECH.perfectBossFirst, true), 2500); // (it. 4306) après la bannière
+    });
     g.on("goldBack", ({ amount }) => this.float(this.heroX + 10, 44, tx("{0} or", { 0: "+" + fmt(amount) }), "#ffe27a"));
     g.on("monSkill", ({ id, el, phase }) => {
       // (it. 1860) garde : la pose dure toute la garde (carapace 2 s, parade 1,2 s)

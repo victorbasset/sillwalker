@@ -2913,5 +2913,6 @@ export default {
   4038: "Sem um arranhão (100 chefes derrotados sem perder PV)",
   4039: "Derrotar {n} chefe sem perder PV|Derrotar {n} chefes sem perder PV",
   4040: "Nova missão após uma ascensão: derrotar chefes sem perder PV (32º tipo de missão).",
-  4041: "Conquista Sem um arranhão: 100 chefes derrotados sem perder PV (99 conquistas)."
+  4041: "Conquista Sem um arranhão: 100 chefes derrotados sem perder PV (99 conquistas).",
+  4042: "Nem um arranhão! E um punhado de ouro a mais."
 };

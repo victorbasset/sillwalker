@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4306) Réplique du héros à la première victoire parfaite (« Pas une égratignure ! Et une poignée d’or en plus. », 10 langues, 2,5 s après la
+  bannière). Clé d'abord nommée perfectFirst, déjà prise par l'objet parfait : la seconde écrasait la première sans erreur (le héros aurait parlé du boss
+  au premier objet parfait) ; renommée perfectBossFirst, et test « aucune clé en double dans SPEECH » (échoue sur le doublon). npm test 515, autotest 353/353.
 - 2026-12-05 (it. 4305) Après la victoire parfaite et sa quête : save-fuzz dev ok (1 288 corruptions), fuzz 1 200 parties, 0 bloquée. Jeu inchangé.
 - 2026-12-05 (it. 4304) 32e sorte de quête « Vaincre N boss sans perdre un PV » (flawless : après une ascension et une première victoire parfaite, au moins 25 zones
   de remontée comme le déferlement ; objectif 2-4, icône du cœur) ; sonde (quête forcée après l'ascension, 6 h et fin de partie, 3 graines) : finie en 1-7 min pour
