@@ -2932,5 +2932,7 @@ export default {
   4057: "Flawless streak ×{0}: a treasure chest!",
   4058: "Flawless victories: a treasure chest every 5 in a row, and your best streak when hovering “Bosses defeated” in Statistics.",
   4059: "Shooting stars",
-  4060: "Shooting stars caught while you were away"
+  4060: "Shooting stars caught while you were away",
+  4061: "Star Net: it now also catches shooting stars while you're away (gold and speed, counted in the summary).",
+  4062: "Bestiary > Boss abilities: the number of bosses defeated with each ability (✓ ×N), as for elites."
 };

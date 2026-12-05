@@ -2932,5 +2932,7 @@ export default {
   4057: "Sequência perfeita ×{0}: um baú do tesouro!",
   4058: "Vitórias perfeitas: um baú do tesouro a cada 5 seguidas, e sua melhor sequência ao passar o mouse sobre “Chefes derrotados” em Estatísticas.",
   4059: "Estrelas cadentes",
-  4060: "Estrelas cadentes capturadas enquanto você esteve fora"
+  4060: "Estrelas cadentes capturadas enquanto você esteve fora",
+  4061: "Rede de estrelas: agora também captura estrelas cadentes enquanto você está fora (ouro e velocidade, contados no resumo).",
+  4062: "Bestiário > Habilidades dos chefes: o número de chefes derrotados com cada habilidade (✓ ×N), como nas elites."
 };

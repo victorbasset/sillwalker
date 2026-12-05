@@ -2932,5 +2932,7 @@ export default {
   4057: "Makellose Serie ×{0}: eine Schatztruhe!",
   4058: "Makellose Siege: alle 5 in Folge eine Schatztruhe, und deine längste Serie beim Überfahren von „Besiegte Bosse“ in der Statistik.",
   4059: "Sternschnuppen",
-  4060: "Während deiner Abwesenheit gefangene Sternschnuppen"
+  4060: "Während deiner Abwesenheit gefangene Sternschnuppen",
+  4061: "Sternennetz: Es fängt jetzt auch während deiner Abwesenheit Sternschnuppen (Gold und Tempo, in der Zusammenfassung gezählt).",
+  4062: "Bestiarium > Bossfähigkeiten: die Zahl der besiegten Bosse mit jeder Fähigkeit (✓ ×N), wie bei den Elitegegnern."
 };

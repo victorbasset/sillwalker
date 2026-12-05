@@ -4062,5 +4062,7 @@ export const KEYS = [
   "Série parfaite ×{0} : un coffre au trésor !",
   "Victoires parfaites : un coffre au trésor toutes les 5 d’affilée, et ta meilleure série au survol de « Boss vaincus » dans les Statistiques.",
   "Étoiles filantes",
-  "Étoiles filantes attrapées en ton absence"
+  "Étoiles filantes attrapées en ton absence",
+  "Filet à étoiles : il attrape aussi les étoiles filantes pendant ton absence (or et vitesse, comptés dans le résumé).",
+  "Bestiaire > Capacités des boss : le nombre de boss vaincus avec chaque capacité (✓ ×N), comme pour les élites."
 ];

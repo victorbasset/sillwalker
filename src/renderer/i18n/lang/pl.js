@@ -2932,5 +2932,7 @@ export default {
   4057: "Bezbłędna seria ×{0}: skrzynia ze skarbem!",
   4058: "Bezbłędne zwycięstwa: skrzynia ze skarbem co 5 z rzędu, a twoja najlepsza seria po najechaniu na „Pokonani bossowie” w Statystykach.",
   4059: "Spadające gwiazdy",
-  4060: "Spadające gwiazdy złapane podczas nieobecności"
+  4060: "Spadające gwiazdy złapane podczas nieobecności",
+  4061: "Sieć na gwiazdy: łapie teraz spadające gwiazdy także podczas nieobecności (złoto i szybkość, liczone w podsumowaniu).",
+  4062: "Bestiariusz > Zdolności bossów: liczba pokonanych bossów z każdą umiejętnością (✓ ×N), jak przy elitach."
 };

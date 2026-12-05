@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4363) Édition 325 (étoiles du Filet pendant l'absence ; Bestiaire : boss vaincus par capacité), 10 langues (chemins et nom du Filet alignés sur
+  les libellés du jeu en pl, zh, ja, ko, ru : i18n-paths) ; devlog. npm test 517, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4362, idée P3 de l'it. 3226) Filet à étoiles pendant l'absence : étoiles filantes à moitié moins fréquentes qu'en jeu (≈ 1 toutes les 130 min,
   10 au plus), même récompense (or, +2 % de vitesse, quête « Attraper N étoiles ») ; résumé : or compté dans « Or gagné » (starGold), « ★ N » sur la ligne des
   plumes (le résumé est au plus juste en russe ; sa propre ligne seulement sans plumes) ; pire cas de l'autotest et de lang-overflow avec 10 étoiles ; test

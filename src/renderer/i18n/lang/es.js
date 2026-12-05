@@ -2932,5 +2932,7 @@ export default {
   4057: "¡Racha perfecta ×{0}: un cofre del tesoro!",
   4058: "Victorias perfectas: un cofre del tesoro cada 5 seguidas, y tu mejor racha al pasar sobre «Jefes derrotados» en Estadísticas.",
   4059: "Estrellas fugaces",
-  4060: "Estrellas fugaces atrapadas durante tu ausencia"
+  4060: "Estrellas fugaces atrapadas durante tu ausencia",
+  4061: "Red de estrellas: ahora también atrapa estrellas fugaces durante tu ausencia (oro y velocidad, contados en el resumen).",
+  4062: "Bestiario > Habilidades de los jefes: el número de jefes derrotados con cada habilidad (✓ ×N), como con las élites."
 };

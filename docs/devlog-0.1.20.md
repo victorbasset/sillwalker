@@ -31,4 +31,5 @@ et relire titre et tags le jour même. Répétition le matin dans un git worktre
 - 322·0 filon épuisé de la Carapace dorée ; 322·1 victoires parfaites d'affilée et leur nombre dans les Statistiques.
 - 323·0 100e succès, Orpailleur (25 filons de Carapace dorée).
 - 324·0 coffre toutes les 5 victoires parfaites d'affilée, meilleure série dans les Statistiques.
+- 325·0 étoiles filantes du Filet pendant l'absence ; 325·1 Bestiaire : boss vaincus par capacité (✓ ×N).
 Hors édition : premier défi au Carnet de route, sons de la mi-chemin et du nouveau défi, objectifs plus bas pour ce qui n'avance qu'en jeu.
