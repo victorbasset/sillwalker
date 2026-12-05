@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4291) REVUE GÉNÉRALE : 12 h (graine 7) moine 69, arbalétrier 65, gladiateur 65 ; perf bande 19,8 %, panneau 19,3 %, mini 5,4 %, icône 0,6 % ;
+  captures sans erreur ; texte russe propre. Rien à corriger.
 - 2026-12-05 (it. 4290) Texte du devlog 0.1.20 répété (worktree, après branchement) : 7 nouveautés × 10 langues, 70 lignes, aucun gabarit ni « undefined » ;
   titre lu par le script : 40 caractères. Jeu inchangé.
 - 2026-12-05 (it. 4289) Devlog 0.1.20 : édition 318 dans la liste du brouillon, accroches 10 langues complétées par la Clé du trésorier. Jeu inchangé.
