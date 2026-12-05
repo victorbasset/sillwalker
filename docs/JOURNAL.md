@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4351) REVUE GÉNÉRALE (moine, samouraï, berserker) : simulations 12 h records 62 / 74 / 71 ; perf bande 19,4 %, panneau 18,6 %, mini 5,2 %,
+  icône 0,8 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
 - 2026-12-05 (it. 4350) Filons et carapaces mesurés sur dev-data et la partie de 6 h (2 h, 2 graines) : 0,5 à 5 filons par heure selon l'endroit ; idée du défi
   des filons complétée (plutôt sur les carapaces). Jeu inchangé.
 - 2026-12-05 (it. 4349) Défi de la semaine des filons étudié puis reporté (objectif impossible à étalonner le jour de la sortie) : idée P3 notée. Jeu inchangé.
