@@ -2940,5 +2940,6 @@ export default {
   4065: "Fähigkeit besiegt: {0} ({1} / {2})",
   4066: "Sammlung der Bossfähigkeiten: Jede zum ersten Mal besiegte Fähigkeit gibt für immer +0,25 % Schaden gegen Bosse (Bestiarium, „Bossfähigkeiten“).",
   4067: "Balance: Die Truhe der makellosen Siege gibt es jetzt alle 10 in Folge (nicht mehr 5); die Sammlung der Bossfähigkeiten gibt +0,25 % pro Fähigkeit.",
-  4068: "Rekord aufgestellt am {0}"
+  4068: "Rekord aufgestellt am {0}",
+  4069: "Statistik: Jeder persönliche Rekord behält sein Datum (beim Darüberfahren); ein Rekord aus den letzten 24 h leuchtet grün."
 };

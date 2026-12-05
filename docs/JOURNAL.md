@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4385) Édition 328 (records datés au survol, record de moins de 24 h en vert ; it. 4383-4384), 10 langues ; notée dans le devlog 0.1.20
+  (hors liste de version, pleine à 12). npm test, autotest 353/353, lang-overflow all propre.
 - 2026-12-05 (it. 4384) Statistiques : record battu depuis moins de 24 h en vert (.statfresh, --good ; couleur seule, aucune largeur de plus ; « presque
   obtenu » garde la priorité) : plus gros coup, série, coup démesuré, déferlement, boss le plus lointain, série de critiques, meilleur sort. Captures sombre et
   clair. Piège trouvé : `node --check` n'a pas vu une parenthèse en trop dans le gabarit (page cassée), check-syntax.mjs oui : noté dans CLAUDE.md.

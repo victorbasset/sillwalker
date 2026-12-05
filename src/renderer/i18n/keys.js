@@ -4070,5 +4070,6 @@ export const KEYS = [
   "Capacité vaincue : {0} ({1} / {2})",
   "Collection des capacités de boss : chaque capacité vaincue pour la première fois donne +0,25 % de dégâts contre les boss pour toujours (Bestiaire, « Capacités des boss »).",
   "Équilibre : le coffre des victoires parfaites tombe toutes les 10 d’affilée (et non plus 5) ; la collection des capacités de boss donne +0,25 % par capacité.",
-  "Record établi le {0}"
+  "Record établi le {0}",
+  "Statistiques : chaque record personnel garde sa date (au survol) ; un record battu depuis moins de 24 h ressort en vert."
 ];

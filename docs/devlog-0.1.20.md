@@ -34,4 +34,5 @@ et relire titre et tags le jour même. Répétition le matin dans un git worktre
 - 325·0 étoiles filantes du Filet pendant l'absence ; 325·1 Bestiaire : boss vaincus par capacité (✓ ×N).
 - 326·0 collection des capacités de boss (+0,25 % de dégâts contre les boss par capacité vaincue).
 - 327·0 équilibre : coffre des victoires parfaites toutes les 10 d'affilée (5 rendait les héros forts trop forts : hero-table).
+- 328·0 records personnels datés au survol, record de moins de 24 h en vert (Statistiques).
 Hors édition : premier défi au Carnet de route, sons de la mi-chemin et du nouveau défi, objectifs plus bas pour ce qui n'avance qu'en jeu.
