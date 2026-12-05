@@ -2945,5 +2945,7 @@ export default {
   4070: "Nowy rekord serii! (poprzedni: {0})",
   4071: "Rekord serii w zasięgu: jeszcze {n} zwycięstwo!|Rekord serii w zasięgu: jeszcze {n} zwycięstwa!|Rekord serii w zasięgu: jeszcze {n} zwycięstw!",
   4072: "Seria zwycięstw: „Rekord serii w zasięgu” 5 zwycięstw przed twoim rekordem, a potem „Nowy rekord serii!”, gdy go pobijesz.",
-  4073: "(rekord!)"
+  4073: "(rekord!)",
+  4074: "Obecna seria: {0}",
+  4075: "złoto +{0}"
 };

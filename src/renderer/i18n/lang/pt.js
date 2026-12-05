@@ -2945,5 +2945,7 @@ export default {
   4070: "Novo recorde de sequência! (anterior: {0})",
   4071: "Recorde de sequência à vista: falta {n} vitória!|Recorde de sequência à vista: faltam {n} vitórias!",
   4072: "Sequência de vitórias: “Recorde de sequência à vista” a 5 vitórias do seu recorde e, depois, “Novo recorde de sequência!” quando você o supera.",
-  4073: "(recorde!)"
+  4073: "(recorde!)",
+  4074: "Sequência atual: {0}",
+  4075: "ouro +{0}"
 };

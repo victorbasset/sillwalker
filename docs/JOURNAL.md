@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4392) Série de victoires EN COURS (affichée nulle part de façon permanente, bonus d'or jusqu'à +30 %) : dans la bulle de « Meilleure série de
+  victoires » (Statistiques), « Série en cours : 42 · or +4 % » (aucune ligne de plus). Clés 4074-4075, 10 langues ; vérifié en russe (--dump-text). npm test 521,
+  autotest 353/353.
 - 2026-12-05 (it. 4391) REVUE GÉNÉRALE (gardien des étoiles, artificier, guerrier) : simulations 12 h records 74 / 69 / 64 ; perf bande 19,6 %, panneau 19,1 %,
   mini 5,4 %, icône 0,5 % ; captures fr, en, ja propres, aucune erreur d'interface. Jeu inchangé.
 - 2026-12-05 (it. 4390) Nouvelle répétition de la 0.1.20 (git worktree sur HEAD, après les it. 4377-4389 : éditions 327-329, relecture de code, records) :

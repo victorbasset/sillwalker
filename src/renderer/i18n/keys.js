@@ -4075,5 +4075,7 @@ export const KEYS = [
   "Nouveau record de série ! (ancien : {0})",
   "Record de série en vue : encore {n} victoire !|Record de série en vue : encore {n} victoires !",
   "Série de victoires : « Record de série en vue » à 5 victoires de votre record, puis « Nouveau record de série ! » quand vous le dépassez.",
-  "(record !)"
+  "(record !)",
+  "Série en cours : {0}",
+  "or +{0}"
 ];

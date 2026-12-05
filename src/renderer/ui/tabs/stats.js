@@ -10,7 +10,7 @@ import { ACHIEVEMENTS, earnedAchievements, ACH_PROGRESS, nearAchievements } from
 import { CLASSES } from "../../game/classes.js";
 import { codexCounts } from "../../game/codex.js";
 import { SET_KEYS, SETS } from "../../game/sets.js";
-import { EVENTS, FEATHER, STAR, CHEST, KILL_STEPS, goldenChestIn, SHIMMER } from "../../game/events.js";
+import { EVENTS, FEATHER, STAR, CHEST, KILL_STEPS, goldenChestIn, SHIMMER, streakGold } from "../../game/events.js";
 import { GOBLIN, ELITE, CHAMPION, POUPOUCE, affixWins } from "../../game/data.js";
 import { EGG_CHANCE, PET_INDEX } from "../../game/pets.js";
 import { activeDayMod, DAY_MODS, blessingsSeenEffects } from "../../game/daymods.js";
@@ -140,7 +140,8 @@ export class StatsTab {
     el.innerHTML = `<div class="subrow">${tabs}${npcHTML("stats", true, !full)}</div>` + `<div class="statgrid sec-${this.sec}">
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("trophy", 3)}" alt="">${tx("Records")}</span></h2><ul class="lines">
         ${fresh("maxHit", line(tx("Plus gros coup"), fmt(st.maxHit || 0), ["BIG_HIT"], when("maxHit")))}
-        ${fresh("bestStreak", line(tx("Meilleure série de victoires"), fmt(+st.bestStreak || 0), ["STREAK_100"], when("bestStreak")))}
+        ${fresh("bestStreak", line(tx("Meilleure série de victoires"), fmt(+st.bestStreak || 0), ["STREAK_100"], [when("bestStreak"), (() => { const cur = Math.floor(+this.game.R.winStreak) || 0; /* (it. 4392) série en cours et son bonus d'or, au survol */
+          return cur > 0 ? tx("Série en cours : {0}", { 0: fmt(cur) }) + (streakGold(cur) > 0 ? " · " + tx("or +{0}", { 0: streakGold(cur) + unit("%") }) : "") : ""; })()].filter(Boolean).join("\n")))}
         ${+st.bestOverkill >= 10 ? fresh("bestOverkill", line(tx("Plus gros coup démesuré"), "×" + fmt(+st.bestOverkill), null, when("bestOverkill"))) : "" /* (it. 3657) record du dépassement des PV */}
         ${+st.bestSurge >= 2 ? fresh("bestSurge", line(tx("Meilleur déferlement"), txn(+st.bestSurge, "{n} zone|{n} zones", { n: fmt(+st.bestSurge) }), null, when("bestSurge"))) : "" /* (it. 3490) */}
         ${killsHTML(+st.kills || 0) ? line(tx("Prochaine victoire ronde"), killsHTML(+st.kills || 0)) : "" /* (it. 3467) colonne Records : l'Aventure, pleine, défilait en russe (max, 1920 px) */}
