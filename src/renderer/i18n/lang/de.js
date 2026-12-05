@@ -2937,5 +2937,6 @@ export default {
   4062: "Bestiarium > Bossfähigkeiten: die Zahl der besiegten Bosse mit jeder Fähigkeit (✓ ×N), wie bei den Elitegegnern.",
   4063: "Neue Bossfähigkeit besiegt: {0} ({1} / {2}), {3} für immer.",
   4064: "Jede besiegte Bossfähigkeit gibt {0} für immer. Aktueller Bonus: {1}.",
-  4065: "Fähigkeit besiegt: {0} ({1} / {2})"
+  4065: "Fähigkeit besiegt: {0} ({1} / {2})",
+  4066: "Sammlung der Bossfähigkeiten: Jede zum ersten Mal besiegte Fähigkeit gibt für immer +0,25 % Schaden gegen Bosse (Bestiarium, „Bossfähigkeiten“)."
 };

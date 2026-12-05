@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4376) Collection des capacités ramenée à +0,25 % par capacité (4 % au plus) : à +0,5 %, hero-table 20 héros moyenne 68,1, écart 10,7 (les forts
+  passaient le mur 74) ; à +0,25 % : 66,7, écart 9,0. Mesure de référence juste avant la collection (0f5ad6eb) : 67,8, écart 9,7, gardien des étoiles +6,2 :
+  l'écart plus grand que ce matin (7,3, it. 4317) vient d'avant (idée P3 notée). Édition 326 (collection, +0,25 %), 10 langues ; devlog. npm test 518, autotest
+  353/353, lang-overflow propre.
 - 2026-12-05 (it. 4375) Bannière « ✦ Capacité vaincue : Miroir (5 / 16) » à la première victoire sur une capacité de boss, 1,2 s après la victoire (10 langues) ;
   hud-probe ru 1280 0 / 82. npm test 518, autotest 353/353.
 - 2026-12-05 (it. 4374) Collection des capacités de boss (comme les élites) : la première victoire sur une capacité (hors pouvoirs uniques) donne +0,5 % de dégâts
@@ -12557,6 +12561,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P3 (it. 4376, après la sortie) hero-table 20 héros : écart 7,3 à l'it. 4317, 9,7 à l'it. 4373 (avant la collection des capacités) ; gardien des étoiles +6,2,
+  guerrier et gladiateur +4,2. Chercher le commit (coffre des séries parfaites it. 4357 ? étoiles de l'absence non, simulation sans absence) par dichotomie
+  sur 3 graines, puis 7 graines sur les héros concernés avant tout réglage (paliers 62 / 65 / 69 / 74).
 - P3 (it. 4349, après la sortie) Défi de la semaine « Épuiser N filons de Carapace dorée » (questProgress au goldShellMax ; AJOUTER en fin de WEEKLY : vérifier
   que les semaines du 30/11 et du 7/12, figées par un test, ne changent pas). Pas fait le jour de la sortie : impossible d'étalonner l'objectif. simulate 12 h donne
   15-22 filons, mais un joueur bloqué au mur d'une zone en 5 combat ce boss en boucle et en épuise bien plus ; et le joueur simulé ne ramasse aucune pépite

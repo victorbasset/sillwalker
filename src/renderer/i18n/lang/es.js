@@ -2937,5 +2937,6 @@ export default {
   4062: "Bestiario > Habilidades de los jefes: el número de jefes derrotados con cada habilidad (✓ ×N), como con las élites.",
   4063: "Nueva habilidad de jefe vencida: {0} ({1} / {2}), {3} para siempre.",
   4064: "Cada habilidad de jefe vencida da {0} para siempre. Bonificación actual: {1}.",
-  4065: "Habilidad vencida: {0} ({1} / {2})"
+  4065: "Habilidad vencida: {0} ({1} / {2})",
+  4066: "Colección de habilidades de jefe: cada habilidad vencida por primera vez da +0,25 % de daño contra jefes para siempre (Bestiario, «Habilidades de los jefes»)."
 };

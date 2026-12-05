@@ -4067,5 +4067,6 @@ export const KEYS = [
   "Bestiaire > Capacités des boss : le nombre de boss vaincus avec chaque capacité (✓ ×N), comme pour les élites.",
   "Nouvelle capacité de boss vaincue : {0} ({1} / {2}), {3} pour toujours.",
   "Chaque capacité de boss vaincue donne {0} pour toujours. Bonus actuel : {1}.",
-  "Capacité vaincue : {0} ({1} / {2})"
+  "Capacité vaincue : {0} ({1} / {2})",
+  "Collection des capacités de boss : chaque capacité vaincue pour la première fois donne +0,25 % de dégâts contre les boss pour toujours (Bestiaire, « Capacités des boss »)."
 ];

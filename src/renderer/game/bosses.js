@@ -97,8 +97,9 @@ export const BOSS_MECHANICS = {
 export const UNIQUE_MECHS = ["chains", "ashes", "eclipse", "shards"];
 /** (it. 4374) Collection : chaque capacité de boss vaincue (hors pouvoirs uniques des lieutenants) donne MECH_SEEN_BONUS pour toujours,
  *  comme les sortes d'élites (data.js AFFIX_SEEN_BONUS). Lecture tolérante de S.stats.mechWins. */
-// bossDmg 1 : balance 12 h +1,4 zone (16 capacités → +16 %) ; 0,5 : 8 % au plus
-export const MECH_SEEN_BONUS = { bossDmg: 0.5 };
+// bossDmg 1 : balance 12 h +1,4 zone (16 capacités → +16 %) ; 0,5 : hero-table 20 héros moyenne 68,1, écart 10,7 (les forts passaient le mur 74 :
+// gardien des étoiles +5,9) ; 0,25 : 4 % au plus (it. 4376)
+export const MECH_SEEN_BONUS = { bossDmg: 0.25 };
 export function mechsBeaten(S) {
   const W = S && S.stats && S.stats.mechWins;
   if (!W || typeof W !== "object" || Array.isArray(W)) return 0;
