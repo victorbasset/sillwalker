@@ -11,11 +11,11 @@ import { describeEffects } from "../../game/talents.js";
 import { fmt, esc, durText } from "../../game/format.js";
 import { shopIconURL, spellIconURL } from "../../render/shopart.js";
 import { itemIconURL } from "../../render/sprites.js";
-import { weeklyFor, weeklyState, localDayOf, weeklyNextIn, weekKey } from "../../game/weekly.js";
+import { weeklyFor, weeklyView, localDayOf, weeklyNextIn, weekKey } from "../../game/weekly.js";
 
 /** (it. 4218) Défi de la semaine : une ligne et une barre fine dans le panneau de la Guilde (pas de hauteur en plus pour l'onglet). */
 function weeklyHTML(S) {
-  const day = localDayOf(Date.now()), def = weeklyFor(day), w = def && weeklyState(S, day);
+  const day = localDayOf(Date.now()), def = weeklyFor(day), w = def && weeklyView(S, day); // (it. 4379) lecture seule
   if (!def || !w) return "";
   // (it. 4240) la bulle explique le défi (avant : la ligne du Journal « accompli ! », trompeuse tant qu'il ne l'est pas)
   const tip = tx("Un nouveau défi chaque lundi ; accompli, il donne un coffre doré.");

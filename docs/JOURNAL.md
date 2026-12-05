@@ -5,6 +5,12 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4379) Relecture de code (/code-review medium, v0.1.19..HEAD) : 5 bugs corrigés. 1) applyOffline : wk0 et this._offline posés AU DÉBUT (avant,
+  après la progression des élites, champions, gobelins et chatoyants : le « 📅 +N » les oubliait, 4 sortes de défis sur 8, et un défi accompli pendant l'absence
+  était fêté au retour). 2) Quêtes : weeklyView en lecture seule (weeklyState réécrivait S.weekly au dessin de l'onglet, préparé caché au lancement : l'annonce du
+  lundi était sautée). 3) Victoire parfaite : le venin du boss et le renvoi du Miroir marquent aussi le boss (m.touched). 4) Série de victoires parfaites remise à
+  zéro par une défaite contre un boss. 5) catchStar compte l'or dans goldTotal (comme hors ligne). Détail : Carapace dorée, au moins 1 pièce par coup. Test
+  (échoue sur l'ancien game.js). npm test 519, autotest 353/353, fuzz 1 200 / 0, stall-check 120 / 0, save-fuzz ok.
 - 2026-12-05 (it. 4378) CLAUDE.md : une récompense nouvelle se vérifie aussi avec hero-table sur les 20 héros (balance.mjs n'avait pas vu le coffre de l'it. 4357) ;
   Pour Victor : collection des capacités et correction du coffre. Jeu inchangé.
 - 2026-12-05 (it. 4377) Cause de la dérive de l'it. 4376 trouvée : le coffre toutes les 5 victoires parfaites d'affilée (it. 4357). hero-table 20 héros juste avant

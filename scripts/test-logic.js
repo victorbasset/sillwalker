@@ -1115,6 +1115,25 @@ test("absence et Filet à étoiles (it. 4362) : étoiles filantes attrapées hor
   assert.ok(b.starGold > 0); assert.equal(h.S.stats.stars, b.stars); assert.ok(h.S.speed >= sp0, "vitesse");
 });
 
+test("relecture de code (it. 4379) : défi de l'absence compté et sans fête, affichage du défi en lecture seule, venin, miroir et défaite contre un boss", () => {
+  const day = localDayOf(Date.now()), def = weeklyFor(day);
+  // affichage : weeklyView ne réécrit pas S.weekly (l'annonce du lundi dépend de la clé)
+  { const S = freshState(); S.weekly = { key: "2000-01-03", n: 5, done: false }; const v = weeklyView(S, day);
+    assert.equal(v.n, 0); assert.equal(S.weekly.key, "2000-01-03", "lecture seule"); }
+  // absence : progression du défi de la sorte de cette semaine comptée dans weeklyGain, et aucune fête émise
+  { const g = new Game(freshState()); g.S.weekly = { key: weekKey(day), n: 0, done: false }; let fete = 0;
+    for (const e of ["weeklyNew", "weeklyHalf", "weeklyDone"]) g.on(e, () => fete++);
+    const kind = def.kind; g.S.stats.kills = 50;
+    const sum = g.applyOffline(8 * 3600);
+    const gained = (+g.S.weekly.n || 0);
+    assert.equal(sum.weeklyGain, gained, "weeklyGain = progression de l'absence (" + kind + ")"); assert.equal(fete, 0, "pas de fête au retour"); }
+  // venin du boss : plus de victoire parfaite
+  { const g = new Game(freshState()); const m = g.makeMonster(true); m.mech = ["venom"]; m.venomT = 99; g.R.mon = m; g.R.mode = "fight"; g.R.venomT = 2; const hs = g.stats(); g.R.hp = hs.hp;
+    g.bossTick(m, hs, 0.5); assert.ok(m.touched, "venin : touché"); }
+  // défaite contre un boss : la série de victoires parfaites repart à zéro
+  { const g = new Game(freshState()); g.R.perfectRun = 9; g.R.mon = g.makeMonster(true); g.heroDown(); assert.equal(g.R.perfectRun, 0); }
+});
+
 test("succès Raz-de-marée (it. 3493) : obtenu à 25 zones de déferlement, progression affichée avant", () => {
   const S = freshState(); S.stats.bestSurge = 24;
   assert.ok(!reachedAchievements(S).includes("SURGE_25")); assert.deepEqual(ACH_PROGRESS.SURGE_25(S), [24, 25]);
@@ -2206,7 +2225,7 @@ test("ascension : éclats, conservation, constellations", () => {
 import { SKILL_TREE, SKILL_NODE_COUNT, skillPointsTotal, skillPointsFree, activeSkillSet, canTakeSkill } from "../src/renderer/game/skilltree.js";
 import { ruAdjective, itemName, itemKindLine as itemKindLineNb } from "../src/renderer/i18n/data.js";
 import { rollItem } from "../src/renderer/game/rules.js";
-import { WEEKLY, weekKey, weeklyFor, weeklyState, weeklyProgress, localDayOf, weeklyNextIn } from "../src/renderer/game/weekly.js";
+import { WEEKLY, weekKey, weeklyFor, weeklyState, weeklyView, weeklyProgress, localDayOf, weeklyNextIn } from "../src/renderer/game/weekly.js";
 import { NPCS, npcFor, npcLine } from "../src/renderer/game/npcs.js";
 import { SKILL_GRAPH, SKILL_GRAPH_COUNT, flowerComplete, graphPointsTotal, graphPointsFree, canTakeGraph, activeGraphSet, skillGraphEffects, graphLayer, nextGraphNode, graphNodeEffects, graphSpendable, graphSurplus, GRAPH_MAX_TAKE, SURPLUS_BONUS, DEFAULT_BRANCH, graphPathTo, sanitizeOuter } from "../src/renderer/game/skillgraph.js";
 

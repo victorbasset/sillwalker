@@ -812,7 +812,8 @@ export class Game {
       }
       if (this.R.venomT > 0) {
         this.R.venomT -= dt;
-        if (this.R.hp > 1) this.R.hp = Math.max(1, this.R.hp - hs.hp * VENOM.pct * dt);
+        // (it. 4379, relecture de code) des PV perdus au venin du boss : plus de victoire parfaite
+        if (this.R.hp > 1) { this.R.hp = Math.max(1, this.R.hp - hs.hp * VENOM.pct * dt); m.touched = true; }
         if (this.R.hp < hs.hp * POTION_THRESHOLD) this.drinkPotion(hs);
       }
     }
@@ -1120,7 +1121,8 @@ export class Game {
   goldShellHit(m, dmg, hs) {
     if (!(m && m.goldShell > 0 && dmg > 0)) return dmg;
     const unitGold = (+m.gold || 0) * (1 + (+hs.gold || 0) / 100), room = unitGold * GOLDSHELL.cap - (+m.goldShellGot || 0);
-    const got = Math.round(Math.min(unitGold * GOLDSHELL.gold, room));
+    // (it. 4379) au moins une pièce par coup tant qu'il reste de l'or à donner (boss pauvres du début : 5 % arrondissait à 0)
+    const got = Math.round(Math.min(Math.max(1, unitGold * GOLDSHELL.gold), room));
     if (got > 0 && Number.isFinite(got)) {
       m.goldShellGot = (+m.goldShellGot || 0) + got; this.S.gold += got; this.S.stats.goldTotal = (this.S.stats.goldTotal || 0) + got;
       this.emit("goldShellHit", { gold: got });
@@ -1164,7 +1166,7 @@ export class Game {
     }
     if (m.mirror > 0 && dmg > 0) { // miroir du boss : renvoie une partie des dégâts, sans achever le héros
       const back = Math.min(dmg * 0.4, Math.max(0, this.R.hp - 1));
-      if (back > 0) { this.R.hp -= back; this.emit("mirrorHit", { dmg: back }); }
+      if (back > 0) { this.R.hp -= back; m.touched = true; this.emit("mirrorHit", { dmg: back }); } // (it. 4379) le miroir aussi
     }
     this.noteHit(dmg);
     if (hs.poison > 0) { m.poisonStacks = Math.min(5, (m.poisonStacks || 0) + 1); m.poisonT = 4; }
@@ -1725,6 +1727,7 @@ export class Game {
   heroDown() {
     const S = this.S, R = this.R;
     if (R.mon && R.mon.boss) (S.bossDefeats ||= {})[S.zone] = (S.bossDefeats[S.zone] || 0) + 1; // usure du boss
+    if (R.mon && R.mon.boss) R.perfectRun = 0; // (it. 4379, relecture de code) une défaite contre un boss rompt la série de victoires parfaites
     R.mode = "dead"; R.deadT = 2.5; R.mon = null;
     S.stats.deaths++; R.deaths++;
     // Défaites près du record : sert à suggérer une ascension quand le héros bloque.
@@ -1777,6 +1780,10 @@ export class Game {
     sec = Math.min(sec, this.offlineCapS());
     if (sec < 30) return null;
     const S = this.S;
+    // (it. 4379, relecture de code) AVANT toute progression : le défi de la semaine de départ (sinon les élites, champions, gobelins et chatoyants de
+    // l'absence, comptés plus haut, manquaient au « 📅 +N » du résumé) et le mode hors ligne (sinon un défi accompli pendant l'absence était fêté au retour)
+    const wk0 = S.weekly && typeof S.weekly === "object" ? { key: S.weekly.key, n: +S.weekly.n || 0 } : null;
+    this._offline = true;
     // Statistiques sans élixirs : leur effet est compté au prorata de leur durée restante.
     const hs = heroStats(S, S.equip, { buffs: false }), b = monsterBase(S.zone, false);
     // (it. 839) Herboriste perpétuel : il rachète les élixirs pendant l'absence comme en jeu (avant, leur effet
@@ -1864,7 +1871,6 @@ export class Game {
     if (crits) { S.stats.crits = (+S.stats.crits || 0) + crits; this.questProgress("crit", crits); }
     // (it. 4114) familiers arrivés au niveau maximum pendant l'absence (combats et expéditions récupérées) : dans le résumé
     // (it. 4243) défi de la semaine avant l'absence (même semaine seulement), pour « 🗓 +N » dans le résumé
-    const wk0 = S.weekly && typeof S.weekly === "object" ? { key: S.weekly.key, n: +S.weekly.n || 0 } : null;
     const petMax0 = new Set(Object.keys(S.pets.owned).filter((id) => S.pets.owned[id] && S.pets.owned[id].lvl >= PET_MAX_LVL));
     this._offline = true; // (it. 4116) dès ici : un familier arrivé au maximum pendant l'absence est dans le résumé, sans bannière au retour (comme les objets parfaits)
     this.petGainXp(Math.floor(kills / 2));
@@ -3030,6 +3036,7 @@ export class Game {
     this.R.star = null;
     const gold = Math.round(3 * Math.pow(1.25, this.S.best - 1) * 150);
     this.S.gold += gold;
+    if (Number.isFinite(gold)) this.S.stats.goldTotal = (this.S.stats.goldTotal || 0) + gold; // (it. 4379) compté dans l'or gagné, comme hors ligne
     this.S.stats.stars = (this.S.stats.stars || 0) + 1;
     this.questProgress("star", 1); // (it. 3223) quête « Attraper N étoiles filantes »
     this.emit("starCaught", { gold });

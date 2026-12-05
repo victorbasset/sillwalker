@@ -56,6 +56,15 @@ export function weeklyFor(day) {
 }
 
 /** État lu avec tolérance : remis à zéro si absent, illisible ou d'une autre semaine. */
+/** (it. 4379, relecture de code) Lecture seule pour l'affichage : weeklyState réécrit S.weekly au changement de semaine, et l'onglet Quêtes
+ *  (préparé caché 4 s après le lancement) le faisait avant la première progression : l'annonce « Nouveau défi de la semaine » était sautée. */
+export function weeklyView(S, day) {
+  const key = weekKey(day), def = weeklyFor(day), w = S && S.weekly;
+  if (!key || !def) return null;
+  if (!w || typeof w !== "object" || w.key !== key) return { key, n: 0, done: false };
+  const n = Math.min(Math.max(0, Math.floor(+w.n) || 0), def.goal);
+  return { key, n, done: w.done === true || n >= def.goal };
+}
 export function weeklyState(S, day) {
   const key = weekKey(day);
   const w = S.weekly;
