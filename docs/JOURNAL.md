@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4318) Pour Victor : la fin de nuit (quête, réplique, Carapace dorée, check-dupkeys, devlog). Jeu inchangé.
 - 2026-12-05 (it. 4317) hero-table 20 héros (12 h, graines 7/3/11) après la victoire parfaite et la Carapace dorée : moyenne 66,4 (hier 66,9), écart 7,3 (7,0) ;
   mage 63,0 le plus bas, gardien des étoiles 70,3 le plus haut, tous à ±5 ; murs habituels 62 / 65 / 74. Jeu inchangé.
 - 2026-12-05 (it. 4316) Début de partie après la Carapace dorée (dès le boss de la zone 5) : early-pace identique à l'it. 4294 (60 min → niveau 40-44, zone 23-26,

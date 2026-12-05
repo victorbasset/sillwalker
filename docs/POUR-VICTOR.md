@@ -10,6 +10,11 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   dans un worktree (npm test 511) ; devlog en brouillon (titre « Sillwalker 0.1.20 – the weekly challenge »), accroches 10 langues, couverture.
 - Victoire parfaite sur un boss (aucun PV perdu : +50 % de son or, « Parfait ! », bannière aux paliers ; édition 319, it. 4302) et succès Sans une égratignure
   (100 victoires parfaites, PERFECT_BOSS_100 : 99 succès, it. 4303) ; Steam, si déjà configuré : créer ce succès et son icône (steam/achievement-icons).
+- Fin de nuit du 5 (it. 4304-4317) : quête « Vaincre N boss sans perdre un PV » (32e sorte, après une ascension) ; réplique du héros à la première victoire
+  parfaite ; 21e capacité de boss, la Carapace dorée (zones 5, 15, 25… : chaque coup pendant la carapace fait jaillir de l'or ; d'abord avec la moitié des
+  dégâts, retirée : les boss 65 et 75 devenaient des murs) ; Bestiaire des capacités en rangée latérale sur écran de portable ; npm test refuse désormais
+  une clé en double dans un objet (scripts/check-dupkeys.cjs, après une réplique écrasée sans erreur) ; devlog : titre « … the weekly challenge and flawless
+  victories » (à relire), couverture « 3 achievements ». Liste de la 0.1.20 : 10 nouveautés ; 20 héros 66,4 de moyenne, écart 7,3.
 - Nuit du 4 au 5 (it. 4282-4299) : 37e pouvoir légendaire, la Clé du trésorier (coffres +30 %, or +10 % ; balance 12 h : bruit), édition 318 et liste de la 0.1.20
   (7 nouveautés) ; bannière « Série de défis : N semaines ! » ; page du magasin : « un défi chaque semaine » (10 langues) ; vérifications (hero-table 20 héros dans
   ±5, semaine simulée record 361, stall-check avec bénédictions, save-fuzz, crawl, mémoire, early-pace) toutes propres.
