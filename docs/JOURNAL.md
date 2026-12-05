@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4333) perf du mode mini avec la Carapace dorée imposée en permanence : 5,36 / 5,89 / 5,43 % contre 5,26 / 5,40 / 5,50 % sans (mesures alternées) :
+  bruit (le 5,89 isolé ne se reproduit pas). Jeu inchangé.
 - 2026-12-05 (it. 4332) Mode mini : contour or du boss pendant la Carapace dorée (mini.js, images en cache, reframe ; capture vérifiée). npm test 516, autotest 353/353.
 - 2026-12-05 (it. 4331) REVUE GÉNÉRALE (guerrier, rôdeur, mage) : simulations 12 h records 74 / 71 / 62 ; perf bande 20,0 %, panneau 18,9 %, mini 5,4 %,
   icône 0,5 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
