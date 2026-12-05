@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4411) REVUE GÉNÉRALE (nécromancien, druide, moine) : simulations 12 h records 62 / 65 / 71 ; perf bande 19,7 %, panneau 19,2 %, mini 5,4 %,
+  icône 0,5 % ; captures fr, en, ja propres, aucune erreur d'interface. Jeu inchangé.
 - 2026-12-05 (it. 4410) Rangée d'informations de la bande à 1280 px après les bannières du jour : hud-probe dev-data 0 / 80, avec événements 0 / 111 ; partie d'une
   semaine 0 / 235 et 0 / 282. Jeu inchangé.
 - 2026-12-05 (it. 4409) Relecture des textes de la sortie : titre et tags du devlog, accroches des 10 langues (intros-0.1.20.json), 12 nouveautés de
