@@ -56,6 +56,7 @@ export function journeyText(e) {
   if (e.k === "golden") return tx("Premier coffre doré"); // (it. 4178)
   if (e.k === "combo") return tx("Premier Double prodige"); // (it. 4179)
   if (e.k === "weekly") return tx("Premier défi de la semaine accompli"); // (it. 4236)
+  if (e.k === "streak" && +e.v >= 100) return tx("Série de {0} victoires d’affilée", { 0: fmt(+e.v) }); // (it. 4399)
   if (e.k === "petmax") return tx("Premier familier au niveau maximum : {0}", { 0: (PET_INDEX[e.v] || {}).name || "?" }); // (it. 4140)
   // (it. 4097) grand palier de victoires (game.js JOURNEY_KILLS)
   if (e.k === "kills" && Number.isFinite(+e.v) && +e.v > 0) return txn(+e.v, "{n} victoire au total|{n} victoires au total", { n: fmtFull(+e.v) });

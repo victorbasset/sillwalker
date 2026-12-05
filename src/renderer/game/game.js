@@ -1468,6 +1468,8 @@ export class Game {
       if (!STREAK.steps.includes(R.winStreak) && !this._offline) this.emit("streakRecord", { n: R.winStreak, prev: prevBestStreak });
     }
     if (STREAK.steps.includes(R.winStreak)) {
+      // (it. 4399) Carnet de route : une série de 100, 250, 500… victoires atteinte pour la PREMIÈRE fois
+      if (R.winStreak >= 100 && prevBestStreak < R.winStreak && !(S.journey || []).some((e) => e && e.k === "streak" && e.v === R.winStreak)) this.milestone("streak", R.winStreak);
       this.emit("streak", { n: R.winStreak });
       if (R.winStreak >= 100) this.log(txn(R.winStreak, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(R.winStreak) }));
       // (it. 3419) à partir de 50 victoires d'affilée, chaque palier ouvre un coffre au trésor (une récompense qu'on voit tomber)

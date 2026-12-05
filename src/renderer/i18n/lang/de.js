@@ -2947,5 +2947,6 @@ export default {
   4072: "Siegesserie: „Serienrekord in Sicht“ 5 Siege vor deinem Rekord, dann „Neuer Serienrekord!“, wenn du ihn übertriffst.",
   4073: "(Rekord!)",
   4074: "Aktuelle Serie: {0}",
-  4075: "Gold +{0}"
+  4075: "Gold +{0}",
+  4076: "Serie von {0} Siegen in Folge"
 };

@@ -1129,6 +1129,12 @@ test("record de série dépassé (it. 4386) : fêté une fois par série, à par
   kill(); kill(); assert.equal(ev.filter((e) => e !== "palier").length, 1, "une fois par série");
   // (it. 4389) la série record s'arrête : « (record !) »
   { let lost = null; g.on("streakLost", (e) => { lost = e; }); g.heroDown(); assert.ok(lost && lost.record, "série record terminée"); assert.equal(g.R.streakRecSaid, false); }
+  // (it. 4399) Carnet de route : 100 victoires d'affilée pour la première fois, une seule fois
+  { const c = new Game(freshState()); c.S.stats.bestStreak = 60; c.R.winStreak = 99; const J0 = (c.S.journey || []).length;
+    c.R.mon = c.makeMonster(false); c.R.mon.skill = null; c.R.mode = "fight"; c.killMonster();
+    assert.equal(c.S.journey.filter((e) => e.k === "streak" && e.v === 100).length, 1, "étape au carnet");
+    c.R.winStreak = 99; c.R.mon = c.makeMonster(false); c.R.mon.skill = null; c.R.mode = "fight"; c.killMonster();
+    assert.equal(c.S.journey.filter((e) => e.k === "streak").length, 1, "pas deux fois"); assert.ok(c.S.journey.length >= J0 + 1); }
   // ancien record trop petit : rien
   const h = new Game(freshState()); let n = 0; h.on("streakRecord", () => n++); h.S.stats.bestStreak = 10; h.R.winStreak = 10;
   h.R.mon = h.makeMonster(false); h.R.mon.skill = null; h.R.mode = "fight"; h.killMonster(); assert.equal(n, 0);

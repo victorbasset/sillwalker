@@ -2947,5 +2947,6 @@ export default {
   4072: "Racha de victorias: «¡Récord de racha a la vista!» a 5 victorias de tu récord y luego «¡Nuevo récord de racha!» cuando lo superas.",
   4073: "(¡récord!)",
   4074: "Racha actual: {0}",
-  4075: "oro +{0}"
+  4075: "oro +{0}",
+  4076: "Racha de {0} victorias seguidas"
 };

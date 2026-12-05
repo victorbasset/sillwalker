@@ -2947,5 +2947,6 @@ export default {
   4072: "Win streak: “Streak record in sight” 5 wins before your record, then “New streak record!” when you beat it.",
   4073: "(record!)",
   4074: "Current streak: {0}",
-  4075: "gold +{0}"
+  4075: "gold +{0}",
+  4076: "Streak of {0} wins in a row"
 };

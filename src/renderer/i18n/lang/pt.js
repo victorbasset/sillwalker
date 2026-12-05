@@ -2947,5 +2947,6 @@ export default {
   4072: "Sequência de vitórias: “Recorde de sequência à vista” a 5 vitórias do seu recorde e, depois, “Novo recorde de sequência!” quando você o supera.",
   4073: "(recorde!)",
   4074: "Sequência atual: {0}",
-  4075: "ouro +{0}"
+  4075: "ouro +{0}",
+  4076: "Sequência de {0} vitórias seguidas"
 };

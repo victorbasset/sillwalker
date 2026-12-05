@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4399) Carnet de route : « Série de N victoires d'affilée » (k "streak") quand une série atteint pour la première fois 100, 250, 500… (paliers
+  STREAK.steps ≥ 100 au-dessus de l'ancien record), une fois par palier. Clé 4076, 10 langues ; test. npm test 521, autotest 353/353.
 - 2026-12-05 (it. 4398) mem-watch 10 min avant la sortie : réel 594-602 Mo de 360 à 570 s, plat (entre les deux niveaux habituels 570 / 625). Jeu inchangé.
 - 2026-12-05 (it. 4397) Mode mini : moment « 🔥 Record de série en vue : encore 5 victoires ! » (comme la bande ; le mode mini n'avait que le nouveau record).
   Captures de et ja (de sur deux lignes, comme les autres moments longs). npm test 521, autotest 353/353.
