@@ -1097,6 +1097,17 @@ test("Carapace dorée (it. 4312) : boss des zones 5, 15, 25… ; or qui jaillit 
   const m2 = g.makeMonster(true); g.R.mon = m2; m2.goldShell = 2; g.R.lastTap = -9; const before = got; g.tapMonster(); assert.ok(got > before, "clic");
 });
 
+test("absence et Filet à étoiles (it. 4362) : étoiles filantes attrapées hors ligne (or, vitesse, quête), aucune sans le Filet", () => {
+  const g = new Game(freshState()); delete g.S.unlocks.starNet; assert.ok(!hasUnlock(g.S, "starNet"));
+  const s0 = +g.S.stats.stars || 0;
+  const a = g.applyOffline(10 * 3600);
+  assert.equal(a.stars, 0, "sans le Filet : aucune"); assert.equal(+g.S.stats.stars || 0, s0);
+  const h = new Game(freshState()); assert.ok(hasUnlock(h.S, "starNet"), "freshState de test : Filet acheté");
+  const sp0 = h.S.speed, b = h.applyOffline(10 * 3600);
+  assert.ok(b.stars >= 2 && b.stars <= 10, "10 h : " + b.stars + " étoiles");
+  assert.ok(b.starGold > 0); assert.equal(h.S.stats.stars, b.stars); assert.ok(h.S.speed >= sp0, "vitesse");
+});
+
 test("succès Raz-de-marée (it. 3493) : obtenu à 25 zones de déferlement, progression affichée avant", () => {
   const S = freshState(); S.stats.bestSurge = 24;
   assert.ok(!reachedAchievements(S).includes("SURGE_25")); assert.deepEqual(ACH_PROGRESS.SURGE_25(S), [24, 25]);
@@ -3431,7 +3442,8 @@ test("hors ligne : plumes et coffres possibles, plafonnés", () => {
     const sum = g.applyOffline(8 * 3600);
     assert.ok(sum && sum.feathers <= 5 && sum.chests <= 3);
     feathers += sum.feathers; chests += sum.chests;
-    assert.equal(g.S.speed, sum.feathers);
+    // (it. 4362) plus la vitesse des étoiles filantes du Filet (acheté dans le freshState des tests)
+    assert.equal(g.S.speed, sum.feathers + (sum.stars || 0) * M_events_js.STAR.speedGain);
   }
   assert.ok(feathers > 0 && chests > 0, `plumes ${feathers}, coffres ${chests}`);
 });

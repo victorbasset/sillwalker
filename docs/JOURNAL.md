@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4362, idée P3 de l'it. 3226) Filet à étoiles pendant l'absence : étoiles filantes à moitié moins fréquentes qu'en jeu (≈ 1 toutes les 130 min,
+  10 au plus), même récompense (or, +2 % de vitesse, quête « Attraper N étoiles ») ; résumé : or compté dans « Or gagné » (starGold), « ★ N » sur la ligne des
+  plumes (le résumé est au plus juste en russe ; sa propre ligne seulement sans plumes) ; pire cas de l'autotest et de lang-overflow avec 10 étoiles ; test
+  (test des plumes hors ligne adapté : la vitesse compte aussi les étoiles). npm test 517, autotest 353/353, lang-overflow propre, save-fuzz ok.
 - 2026-12-05 (it. 4361) REVUE GÉNÉRALE (arbalétrier, gladiateur, chaman) : simulations 12 h records 65 / 71 / 65 ; perf bande 19,4 %, panneau 19,3 %, mini 5,1 %,
   icône 0,8 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
 - 2026-12-05 (it. 4360) Capture du Bestiaire > Capacités des boss au pire cas (max-save, fr, 1280 px) : « ✓ ×100 k » sur chaque carte, retour à la ligne propre,
@@ -12616,7 +12620,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
   7 graines et contre un ancien commit (worktree) avant tout réglage (paliers des murs, CLAUDE.md).
 - CLOS (it. 3275 : hero-table, nécromancien 63,7, comme avant) P3 (it. 3271) Nécromancien après le Défi des champions (it. 3270) : 7 graines, 63,1 → 61,3 ; moyenne des 10 héros −0,9 (bruit). Revoir
   avec hero-table 7 graines à la prochaine revue ; si le recul se confirme pour un seul héros, chercher pourquoi (champions et serviteur ?).
-- P3 (it. 3226) Étoiles filantes pendant l'absence avec le Filet à étoiles (zone 130) : aujourd'hui aucune étoile hors ligne. Les compter
+- FAIT (it. 4362) P3 (it. 3226) Étoiles filantes pendant l'absence avec le Filet à étoiles (zone 130) : aujourd'hui aucune étoile hors ligne. Les compter
   donnerait or, quête et +2 % de vitesse permanente par étoile (≈ 11 en 12 h d'absence) : à proposer à Victor (équilibre des joueurs absents).
 - FAIT (it. 3208 : étiquette d'élite du monstre en combat, cause trouvée ; it. 3212 : nom de sort, parade sur la cause probable) P3 (it. 3166) Bande à 1280 px, hud-probe sur 40 parties de 12 h (pl, ja) après les it. 3164-3165 : 5 éléments passagers sur la rangée
   du haut (un par passage de 15 s au plus) : bulle de parole posée à 2 px au milieu (là où les barres de vie apparaissent en cours de

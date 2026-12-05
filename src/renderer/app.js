@@ -334,7 +334,7 @@ async function boot() {
   /** Étape du carnet franchie pendant l'absence (la dernière, la plus marquante) : une ligne en plus dans la bulle. */
   const stepText = (sum) => (sum.steps || []).map(journeyText).filter(Boolean).pop() || "";
   const stepLine = (sum) => { const t = stepText(sum); return t ? `<br>✦ <b>${esc(t)}</b>` : ""; };
-  const awayHint = (sum) => `${tx("Pendant ton absence ({0}) :", { 0: sum.duration })} ${txn(sum.kills, "{n} monstre|{n} monstres", { n: fmt(sum.kills) })}, +${tx("{0} or", { 0: fmt(sum.gold + (sum.petGold || 0)) })}${stepText(sum) ? " · ✦ " + stepText(sum) : ""}`;
+  const awayHint = (sum) => `${tx("Pendant ton absence ({0}) :", { 0: sum.duration })} ${txn(sum.kills, "{n} monstre|{n} monstres", { n: fmt(sum.kills) })}, +${tx("{0} or", { 0: fmt(sum.gold + (sum.petGold || 0) + (sum.starGold || 0)) })}${stepText(sum) ? " · ✦ " + stepText(sum) : ""}`;
   function showOffline(sum) {
     // Absence très courte (mise en veille d'une minute…) : le journal suffit, pas de bulle qui dérange.
     if (sum.seconds < OFFLINE_TOAST_MIN_S) return;
@@ -357,7 +357,7 @@ async function boot() {
       toastQueue.unshift([toast.innerHTML, toastAction, Math.max(4000, toastUntil - Date.now())]);
       clearTimeout(toastTimer); toast.hidden = true; toastAction = null; toastUntil = 0;
     }
-    showToast(`${tx("Pendant ton absence ({0}) :", { 0: esc(sum.duration) })} ${txn(sum.kills, "{n} monstre|{n} monstres", { n: `<b>${fmt(sum.kills)}</b>` })}, <b>+${fmt(sum.gold + (sum.petGold || 0))}</b> ${tx("or{0}{1}{2}. Cliquer pour le détail.", { 0: sum.newLevel ? tx(", niveau ") + sum.newLevel : "", 1: sum.feathers ? `, <b>${txn(sum.feathers, "{n} plume du vent|{n} plumes du vent")}</b>` : "", 2: (sum.chests ? csep() + txn(sum.chests, "{n} coffre|{n} coffres", { n: `<b>${sum.chests}</b>` }) : "") + (sum.questsDone ? csep() + txn(sum.questsDone, "{n} quête accomplie|{n} quêtes accomplies", { n: `<b>${sum.questsDone}</b>` }) : "") })}${stepLine(sum)}`,
+    showToast(`${tx("Pendant ton absence ({0}) :", { 0: esc(sum.duration) })} ${txn(sum.kills, "{n} monstre|{n} monstres", { n: `<b>${fmt(sum.kills)}</b>` })}, <b>+${fmt(sum.gold + (sum.petGold || 0) + (sum.starGold || 0))}</b> ${tx("or{0}{1}{2}. Cliquer pour le détail.", { 0: sum.newLevel ? tx(", niveau ") + sum.newLevel : "", 1: sum.feathers ? `, <b>${txn(sum.feathers, "{n} plume du vent|{n} plumes du vent")}</b>` : "", 2: (sum.chests ? csep() + txn(sum.chests, "{n} coffre|{n} coffres", { n: `<b>${sum.chests}</b>` }) : "") + (sum.questsDone ? csep() + txn(sum.questsDone, "{n} quête accomplie|{n} quêtes accomplies", { n: `<b>${sum.questsDone}</b>` }) : "") })}${stepLine(sum)}`,
       Object.assign(() => { openPanel(); panel.showOfflineSummary(sum); }, { offline: sum }), 15000, false);
   }
   toast.addEventListener("click", () => {

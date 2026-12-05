@@ -2930,5 +2930,7 @@ export default {
   4055: "100. Erfolg, Goldwäscher: 25 Goldpanzer-Adern erschöpfen (der Boss hat sein ganzes Gold abgegeben).",
   4056: "Längste Serie makelloser Siege: {0} in Folge",
   4057: "Makellose Serie ×{0}: eine Schatztruhe!",
-  4058: "Makellose Siege: alle 5 in Folge eine Schatztruhe, und deine längste Serie beim Überfahren von „Besiegte Bosse“ in der Statistik."
+  4058: "Makellose Siege: alle 5 in Folge eine Schatztruhe, und deine längste Serie beim Überfahren von „Besiegte Bosse“ in der Statistik.",
+  4059: "Sternschnuppen",
+  4060: "Während deiner Abwesenheit gefangene Sternschnuppen"
 };

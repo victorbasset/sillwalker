@@ -2930,5 +2930,7 @@ export default {
   4055: "100th achievement, Gold Panner: exhaust 25 Golden Shell veins (the boss has given all its gold).",
   4056: "Best flawless victory streak: {0} in a row",
   4057: "Flawless streak ×{0}: a treasure chest!",
-  4058: "Flawless victories: a treasure chest every 5 in a row, and your best streak when hovering “Bosses defeated” in Statistics."
+  4058: "Flawless victories: a treasure chest every 5 in a row, and your best streak when hovering “Bosses defeated” in Statistics.",
+  4059: "Shooting stars",
+  4060: "Shooting stars caught while you were away"
 };

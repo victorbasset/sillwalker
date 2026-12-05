@@ -1884,6 +1884,14 @@ export class Game {
     const roll = (p, cap) => { const x = kills * p * 0.5; return Math.min(Math.ceil(cap), Math.floor(x) + (rand() < x % 1 ? 1 : 0)); };
     const dmc = (activeDayMod(S)?.chest || 1) * (1 + (hs.chests || 0) / 100), feathers = roll(FEATHER.normal, 5), chests = roll(CHEST.normal * dmc, 3 * dmc);
     if (feathers) { S.stats.feathers = (S.stats.feathers || 0) + feathers; this.gainSpeed(feathers * FEATHER.gain, tx("Plumes du vent trouvées en ton absence")); }
+    // (it. 4362) Filet à étoiles : les étoiles filantes de l'absence, à moitié moins fréquentes qu'en jeu comme les plumes (10 au plus) ; même récompense
+    let stars = 0, starGold = 0;
+    if (hasUnlock(S, "starNet")) {
+      const x = sec / ((STAR.minS + STAR.maxS) / 2) * 0.5;
+      stars = Math.max(0, Math.min(10, Math.floor(x) + (rand() < x % 1 ? 1 : 0)));
+      for (let i = 0; i < stars; i++) { const g1 = Math.round(3 * Math.pow(1.25, S.best - 1) * 150); if (Number.isFinite(g1)) { starGold += g1; S.gold += g1; } this.questProgress("star", 1); }
+      if (stars) { S.stats.stars = (+S.stats.stars || 0) + stars; S.stats.goldTotal = (S.stats.goldTotal || 0) + starGold; this.gainSpeed(stars * STAR.speedGain, tx("Étoiles filantes attrapées en ton absence")); }
+    }
     // (it. 2943) les objets garantis d'abord (légendaires de Poupouce, épiques des champions) : rangés après le butin ordinaire, ils restaient
     // au sol dès que le sac se remplissait (fin de partie, sac de 24 : 1 épique rangé sur 7 champions)
     // (it. 2944) puis les coffres (au moins un objet rare : rare, épique ou légendaire), avant le butin ordinaire : ouverts après, leur objet
@@ -1951,6 +1959,7 @@ export class Game {
       seconds: sec, duration: durText(sec), zone: zoneName(S.zone),
       // (it. 3257) l'absence a traversé minuit : le résumé annonce la bénédiction du nouveau jour
       newDay: new Date(Date.now() - sec * 1000).toDateString() !== new Date().toDateString(),
+      stars, starGold, // (it. 4362)
       weeklyGain: S.weekly && wk0 && S.weekly.key === wk0.key ? Math.max(0, (+S.weekly.n || 0) - wk0.n) : 0, // (it. 4243)
       kills, gold, petGold, questsDone: Math.max(0, S.quests.slots.filter(questDone).length - qDone0), xp, newLevel: S.lvl > lvl0 ? S.lvl : 0, kept: S.bag.filter((i) => !bagBefore.has(i.id)).length, best, feathers, chests, goldenChests: Math.max(0, (+S.stats.goldenChests || 0) - golden0),
       steps: (S.journey || []).slice(journey0),

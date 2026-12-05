@@ -2930,5 +2930,7 @@ export default {
   4055: "Logro n.º 100, Buscador de oro: agotar 25 filones de Caparazón dorado (el jefe ha dado todo su oro).",
   4056: "Mejor racha de victorias perfectas: {0} seguidas",
   4057: "¡Racha perfecta ×{0}: un cofre del tesoro!",
-  4058: "Victorias perfectas: un cofre del tesoro cada 5 seguidas, y tu mejor racha al pasar sobre «Jefes derrotados» en Estadísticas."
+  4058: "Victorias perfectas: un cofre del tesoro cada 5 seguidas, y tu mejor racha al pasar sobre «Jefes derrotados» en Estadísticas.",
+  4059: "Estrellas fugaces",
+  4060: "Estrellas fugaces atrapadas durante tu ausencia"
 };
