@@ -13,7 +13,7 @@ import { itemName } from "../i18n/data.js";
 import { t as tx, txn, fsp, colon } from "../i18n/index.js";
 import { CLASSES, duoSynergy } from "../game/classes.js";
 import { RARITIES, LEGENDARY, POUPOUCE } from "../game/data.js";
-import { EVENTS } from "../game/events.js";
+import { EVENTS, PERFECT_BOSS } from "../game/events.js";
 import { BOSS_MECHANICS, agreeDefeated } from "../game/bosses.js";
 import { UNLOCK_INDEX } from "../game/unlocks.js";
 import { fmt, fmtFull, durText, fmtRound, unit, uS } from "../game/format.js";
@@ -277,6 +277,8 @@ export class Juice {
     g.on("weeklyNew", ({ id }) => { const w = WEEKLY.find((x) => x.id === id); if (w) this.banner("📅 " + tx("Nouveau défi de la semaine : {0}", { 0: tx(w.name, { 0: fmt(w.goal) }) }), "#ffd76a", this.s.heroX + 70); }); // (it. 4257)
     g.on("weeklyHalf", () => this.banner(tx("Défi de la semaine : à mi-chemin !"), "#ffd76a", this.s.heroX + 70)); // (it. 4234)
     // (it. 4297) série d'au moins deux semaines : une seconde bannière, après la première
+    // (it. 4302) victoire parfaite sur un boss : bannière aux paliers seulement (le mot sur la bande, strip.js, à chaque fois)
+    g.on("perfectBoss", ({ n } = {}) => { if (!PERFECT_BOSS.steps.includes(n)) return; this.banner("✦ " + (n === 1 ? tx("Première victoire parfaite sur un boss : aucun PV perdu !") : txn(n, "{n} victoire parfaite sur un boss !|{n} victoires parfaites sur un boss !", { n: fmt(n) })), "#8fe8ff", this.s.monX() - 20, true); this.sparkles(this.s.monX() + 10, this.ground() - 40, "#8fe8ff", 12); });
     g.on("weeklyDone", ({ streak } = {}) => { if (streak >= 2) setTimeout(() => this.banner("🔥 " + tx("Série de défis : {0} semaines ! Coffre doré en plus.", { 0: streak }), "#ffb35a", this.s.heroX + 70), 1500); });
     g.on("weeklyDone", () => { this.banner(`🗓 ${tx("Défi de la semaine accompli ! Coffre doré.")}`, "#ffd76a", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#ffd76a", 22); }); // (it. 4220)
     g.on("forgeMax", ({ name }) => { this.banner(`🔨 ${tx("Forge au maximum : {0} +10 !", { 0: name })}`, "#ffb347", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffb347", 16); });

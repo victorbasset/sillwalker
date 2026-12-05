@@ -660,6 +660,7 @@ export class Sound {
     game.on("jackpot", () => this.play("jackpot")); // (it. 3404)
     game.on("perfectItem", () => this.play("legendary")); // (it. 3458) objet parfait
     game.on("hitRecord", () => this.play("level")); // (it. 3409) record de coup
+    game.on("perfectBoss", () => this.coin(4, 7)); // (it. 4302) victoire parfaite sur un boss : une poignée de pièces, plus aiguë
     game.on("critChain", () => this.play("critChain")); // (it. 3814) record de série de critiques ; (it. 3842) son propre
     game.on("killStep", () => this.play("level")); // (it. 3464) victoire ronde
     game.on("streak", ({ n }) => this.play(n >= 100 ? "level" : "champion")); // (it. 3406) palier d'une série de victoires

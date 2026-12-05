@@ -2905,5 +2905,9 @@ export default {
   4030: "Streak: {n} week in a row|Streak: {n} weeks in a row",
   4031: "Challenge streak: completing the weekly challenge several weeks in a row gives an extra golden chest per week of streak (up to three).",
   4032: "Treasurer's Key",
-  4033: "New legendary power, the Treasurer's Key: treasure chests 30% more frequent (the guaranteed golden chest comes sooner) and +10% gold."
+  4033: "New legendary power, the Treasurer's Key: treasure chests 30% more frequent (the guaranteed golden chest comes sooner) and +10% gold.",
+  4034: "Flawless! +{0} gold",
+  4035: "First flawless win against a boss: no HP lost!",
+  4036: "{n} flawless win against a boss!|{n} flawless wins against bosses!",
+  4037: "Flawless victory: a boss defeated without the hero losing any HP gives 50% more gold (“Flawless!” on the strip, a banner on the 1st, 10th, 100th…)."
 };

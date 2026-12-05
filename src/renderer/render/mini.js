@@ -7,7 +7,7 @@ import { t as tx, txn, fsp, colon, csep, wsp, tr } from "../i18n/index.js";
 import { itemName } from "../i18n/data.js";
 import { todoLabel } from "../ui/todo.js";
 import { SETS } from "../game/sets.js";
-import { EVENTS, surgeHud, surgeGap, goldenChestIn } from "../game/events.js";
+import { EVENTS, PERFECT_BOSS, surgeHud, surgeGap, goldenChestIn } from "../game/events.js";
 import { PIXEL as P } from "./art.js";
 import { majorBoss, ECHO_OUTLINE, RELICS, RELIC_MAX_LV } from "../game/relics.js";
 import { buildSpriteSet, buildHeroSprites, outlinedFrames, glowFrames, isDarkSprite } from "./sprites.js";
@@ -93,6 +93,8 @@ export class MiniRenderer {
     game.on("chronicle", ({ ids }) => { const c = CHRONICLES.find((x) => x.id === ids[0]); if (c) this.showMoment("📜 " + tx(c.title)); });
     // Onglet débloqué : la bulle de la bande n'est pas visible en mode mini, l'annonce passe par la scène.
     // (it. 3410) récompenses de la bande, aussi en mode mini : jackpot, palier de série (dès 25), record de coup
+    // (it. 4302) victoire parfaite sur un boss : un moment aux paliers seulement
+    game.on("perfectBoss", ({ n } = {}) => { if (PERFECT_BOSS.steps.includes(n)) this.showMoment("✦ " + txn(n, "{n} victoire parfaite sur un boss !|{n} victoires parfaites sur un boss !", { n: fmt(n) })); });
     game.on("jackpot", ({ gold }) => this.showMoment("✦ " + tx("JACKPOT ! +{0} or", { 0: fmt(gold) })));
     game.on("killStep", ({ n }) => this.showMoment("🏆 " + txn(n, "{n} victoire !|{n} victoires !", { n: fmtFull(n) }))); // (it. 3464)
     game.on("streak", ({ n }) => { if (n >= 25) this.showMoment("🔥 " + txn(n, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(n) })); });

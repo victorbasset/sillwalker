@@ -2905,5 +2905,9 @@ export default {
   4030: "Racha: {n} semana seguida|Racha: {n} semanas seguidas",
   4031: "Racha de desafíos: completar el desafío semanal varias semanas seguidas da un cofre dorado extra por semana de racha (hasta tres).",
   4032: "Llave del tesorero",
-  4033: "Nuevo poder legendario, la Llave del tesorero: cofres del tesoro un 30 % más frecuentes (el cofre dorado garantizado llega antes) y +10 % de oro."
+  4033: "Nuevo poder legendario, la Llave del tesorero: cofres del tesoro un 30 % más frecuentes (el cofre dorado garantizado llega antes) y +10 % de oro.",
+  4034: "¡Perfecto! +{0} de oro",
+  4035: "¡Primera victoria perfecta contra un jefe: ningún PV perdido!",
+  4036: "¡{n} victoria perfecta contra un jefe!|¡{n} victorias perfectas contra jefes!",
+  4037: "Victoria perfecta: un jefe derrotado sin que el héroe pierda PV da un 50 % más de oro («¡Perfecto!» en la franja, un estandarte en la 1.ª, la 10.ª, la 100.ª…)."
 };

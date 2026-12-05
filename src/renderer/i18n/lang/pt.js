@@ -2905,5 +2905,9 @@ export default {
   4030: "Sequência: {n} semana seguida|Sequência: {n} semanas seguidas",
   4031: "Sequência de desafios: concluir o desafio semanal várias semanas seguidas dá um baú dourado extra por semana de sequência (até três).",
   4032: "Chave do tesoureiro",
-  4033: "Novo poder lendário, a Chave do tesoureiro: baús do tesouro 30 % mais frequentes (o baú dourado garantido chega antes) e +10 % de ouro."
+  4033: "Novo poder lendário, a Chave do tesoureiro: baús do tesouro 30 % mais frequentes (o baú dourado garantido chega antes) e +10 % de ouro.",
+  4034: "Perfeito! +{0} de ouro",
+  4035: "Primeira vitória perfeita contra um chefe: nenhum PV perdido!",
+  4036: "{n} vitória perfeita contra um chefe!|{n} vitórias perfeitas contra chefes!",
+  4037: "Vitória perfeita: um chefe derrotado sem que o herói perca PV dá 50 % mais ouro (“Perfeito!” na faixa, um estandarte na 1ª, 10ª, 100ª…)."
 };

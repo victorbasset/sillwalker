@@ -347,6 +347,8 @@ export class StripRenderer {
     // mouvement est appliqué dans la boucle des monstres (monSkillPose), le mot s'affiche quand il agit
     // (it. 1865) bandit : l'or volé file du héros vers lui (et revient quand il tombe)
     g.on("goldStolen", ({ amount }) => this.float(this.heroX + 10, 44, tx("{0} or", { 0: "−" + fmt(amount) }), "#ffd34d"));
+    // (it. 4302) victoire parfaite sur un boss : un mot au-dessus du vaincu, plus haut que « Pulvérisé ! »
+    g.on("perfectBoss", ({ gold }) => this.float(this.monX() + 4, 24, tx("Parfait ! +{0} or", { 0: fmt(gold) }), "#8fe8ff", true));
     g.on("goldBack", ({ amount }) => this.float(this.heroX + 10, 44, tx("{0} or", { 0: "+" + fmt(amount) }), "#ffe27a"));
     g.on("monSkill", ({ id, el, phase }) => {
       // (it. 1860) garde : la pose dure toute la garde (carapace 2 s, parade 1,2 s)

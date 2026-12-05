@@ -2905,5 +2905,9 @@ export default {
   4030: "Seria: {n} tydzień z rzędu|Seria: {n} tygodnie z rzędu|Seria: {n} tygodni z rzędu",
   4031: "Seria wyzwań: ukończenie wyzwania tygodnia kilka tygodni z rzędu daje dodatkową złotą skrzynię za każdy tydzień serii (najwyżej trzy).",
   4032: "Klucz skarbnika",
-  4033: "Nowa legendarna moc, Klucz skarbnika: skrzynie ze skarbem o 30 % częściej (gwarantowana złota skrzynia pojawia się szybciej) i +10 % złota."
+  4033: "Nowa legendarna moc, Klucz skarbnika: skrzynie ze skarbem o 30 % częściej (gwarantowana złota skrzynia pojawia się szybciej) i +10 % złota.",
+  4034: "Bezbłędnie! +{0} złota",
+  4035: "Pierwsze bezbłędne zwycięstwo nad bossem: zero straconych PŻ!",
+  4036: "{n} bezbłędne zwycięstwo nad bossem!|{n} bezbłędne zwycięstwa nad bossami!|{n} bezbłędnych zwycięstw nad bossami!",
+  4037: "Bezbłędne zwycięstwo: boss pokonany bez utraty PŻ przez bohatera daje 50 % więcej złota („Bezbłędnie!” na pasku, baner przy 1., 10., 100.…)."
 };

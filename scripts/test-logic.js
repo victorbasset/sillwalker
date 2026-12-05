@@ -1035,6 +1035,20 @@ test("déferlement (it. 3490) : zones franchies vite d'affilée, paliers fêtés
   assert.equal(g2.R.surge, 5); assert.equal(n, 1);
 });
 
+test("victoire parfaite sur un boss (it. 4302) : aucun PV perdu = or en plus et compteur ; touché = rien", () => {
+  const PB = M_events_js.PERFECT_BOSS;
+  const g = new Game(freshState()); g.S.zone = 10; g.S.best = 10; const got = []; g.on("perfectBoss", (e) => got.push(e));
+  g.R.mon = g.makeMonster(true); g.R.mode = "fight"; g.killMonster();
+  assert.equal(got.length, 1); assert.equal(got[0].n, 1); assert.equal(g.S.stats.perfectBoss, 1); assert.ok(got[0].gold > 0, "or en plus");
+  // un boss qui a touché le héros
+  g.R.mon = g.makeMonster(true); g.R.mode = "fight"; g.R.mon.atk = 50; g.R.shield = 0;
+  const hs = g.stats(); hs.dodge = 0; g.monsterAttack(g.R.mon, hs, 1); assert.ok(g.R.mon.touched, "touché");
+  g.killMonster(); assert.equal(got.length, 1, "pas de victoire parfaite"); assert.equal(g.S.stats.perfectBoss, 1);
+  // un monstre ordinaire ne compte pas ; paliers de bannière croissants
+  g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); assert.equal(got.length, 1);
+  assert.deepEqual([...PB.steps].sort((a, b) => a - b), PB.steps); assert.equal(PB.steps[0], 1);
+});
+
 test("succès Raz-de-marée (it. 3493) : obtenu à 25 zones de déferlement, progression affichée avant", () => {
   const S = freshState(); S.stats.bestSurge = 24;
   assert.ok(!reachedAchievements(S).includes("SURGE_25")); assert.deepEqual(ACH_PROGRESS.SURGE_25(S), [24, 25]);

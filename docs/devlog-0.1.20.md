@@ -25,4 +25,5 @@ et relire titre et tags le jour même. Répétition le matin dans un git worktre
 - 316·0 deux sortes de plus (pulvériser, pépites) et annonce du lundi ; 316·1 compte à rebours, mode mini, résumé d'absence.
 - 317·0 série de semaines d'affilée (un coffre doré de plus par semaine, trois au plus).
 - 318·0 pouvoir légendaire Clé du trésorier (37e : coffres au trésor +30 %, or +10 %).
+- 319·0 victoire parfaite sur un boss (aucun PV perdu : +50 % de son or, « Parfait ! », bannière aux paliers 1, 10, 100…).
 Hors édition : premier défi au Carnet de route, sons de la mi-chemin et du nouveau défi, objectifs plus bas pour ce qui n'avance qu'en jeu.

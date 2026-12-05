@@ -5,6 +5,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4302) Victoire parfaite : boss vaincu sans que le héros perde un PV (marque `touched` posée par monsterAttack ; esquives et boucliers comptent)
+  → +50 % de son or (PERFECT_BOSS, events.js), « Parfait ! +N or » sur la bande, poignée de pièces aiguë, bannière et moment du mode mini aux paliers 1, 10, 100,
+  1 000, 10 000 (S.stats.perfectBoss). Réservée d'abord aux boss du record : n'arrivait plus passé 20 min (15 / 439 en 12 h) ; tous les boss : ≈ 60 % en
+  remontant après une ascension (la puissance gagnée se sent). balance 12 h : +0,1 (bruit) ; test logique ; autotest 353/353 ; hud-probe ru 1280 0 / 81 ;
+  lang-overflow propre. Édition 319, liste de la 0.1.20 : 8 nouveautés.
 - 2026-12-05 (it. 4301) REVUE GÉNÉRALE (assassin, chaman, lancier) : simulations 12 h records 67 / 74 / 69 ; perf bande 20,0 %, panneau 19,1 %, mini 5,5 %, icône 0,5 % ;
   aucune erreur de l'interface ; texte russe propre (« attributs » = repères de l'extraction). Jeu inchangé.
 - 2026-12-05 (it. 4300) Pour Victor, section 0.1.20 : la nuit (Clé du trésorier, bannière de série, page du magasin, vérifications). Jeu inchangé.

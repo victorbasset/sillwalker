@@ -4035,5 +4035,9 @@ export const KEYS = [
   "Série : {n} semaine d’affilée|Série : {n} semaines d’affilée",
   "Série de défis : un défi de la semaine accompli plusieurs semaines d’affilée donne un coffre doré de plus par semaine de série (trois au plus).",
   "Clé du trésorier",
-  "Nouveau pouvoir légendaire, la Clé du trésorier : coffres au trésor 30 % plus fréquents (le coffre doré garanti arrive plus vite) et +10 % d’or."
+  "Nouveau pouvoir légendaire, la Clé du trésorier : coffres au trésor 30 % plus fréquents (le coffre doré garanti arrive plus vite) et +10 % d’or.",
+  "Parfait ! +{0} or",
+  "Première victoire parfaite sur un boss : aucun PV perdu !",
+  "{n} victoire parfaite sur un boss !|{n} victoires parfaites sur un boss !",
+  "Victoire parfaite : un boss vaincu sans que le héros perde un PV rapporte 50 % d’or en plus (« Parfait ! » sur la bande, bannière à la 1re, 10e, 100e…)."
 ];

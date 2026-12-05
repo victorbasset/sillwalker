@@ -46,7 +46,7 @@ import { PET_INDEX, PET_MAX_LVL, PET_MAX_BONUS, EGG_CHANCE, DUPLICATE_XP, petXpN
 import { ASCEND_MIN_ZONE, CONSTELLATIONS, shardsFor, constellationCost, prestigeEffects } from "./prestige.js";
 import { goblinCatchable, QUEST_SLOTS, QUEST_TEMPLATES, makeQuest, questDone, questGold, questRerollPrice , guildRank, guildRankName } from "./quests.js";
 import { SKILL_TREE, canTakeSkill, ascensionSkillPoints, skillPointsFree, skillSpendable, activeSkillSet, skillPathTo } from "./skilltree.js";
-import { HERALD_PARADE, EVENT_COMBO, EVENT_PITY, EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, goldenChestIn, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
+import { HERALD_PARADE, EVENT_COMBO, EVENT_PITY, EVENTS, FEATHER, STAR, SPEED_CAP, CHEST, GOLDEN_CHEST, goldenChestIn, SHIMMER, SHARDFALL_CHANCE, NEST_CHANCE, HOARD_CHANCE, STARFALL_GAP, EVENT_SEEN_BONUS, GOBLIN_RUSH, PALE_MOON, SPRING, REGAL_MIN, PET_FEST, SKYFORGE_PLUS, GREAT_HUNT, JACKPOT, PERFECT_BOSS, STREAK, streakGold, HIT_RECORD, NUGGET, KILL_STEPS, SURGE, surgeGap } from "./events.js";
 import { bossMechanics, bossName, bossGender, agreeDefeated, SCALES, FURY, CURSE, bossWear, BULWARK, TENACIOUS, VENOM, PURE_PARRIES, CHAINS, ASHES, ECLIPSE, SHARDS, FIREPROOF } from "./bosses.js";
 import { rand, rnd, pick, shuffled } from "./util.js";
 import { monSkillOf } from "./monskills.js";
@@ -547,6 +547,8 @@ export class Game {
       this.emit("absorb", { amount: absorbed });
     }
     R.hp -= dmg;
+    // (it. 4302) un boss qui touche le héros ne donne plus de victoire parfaite
+    if (dmg > 0) m.touched = true;
     if (dmg > 0) this.emit(mult > 1 ? "smash" : "heroHurt", { dmg });
     if (m.affix === "vampiric" && dmg > 0) m.hp = Math.min(m.max, m.hp + dmg * ELITE_AFFIXES.vampiric.lifesteal);
     // (it. 1309) élite venimeuse : le venin des boss (même durée, réduit par la pureté)
@@ -1433,6 +1435,14 @@ export class Game {
     S.gold += gold;
     if (jackpot) { S.stats.jackpots = (+S.stats.jackpots || 0) + 1; this.log(tx("Jackpot ! {0} or d’un coup.", { 0: fmt(gold) })); this.emit("jackpot", { gold }); }
     S.stats.goldTotal = (S.stats.goldTotal || 0) + gold;
+    // (it. 4302) victoire parfaite : boss vaincu sans que le héros perde un PV (esquives et boucliers comptent) : or en plus, un mot
+    // sur la bande, une bannière aux paliers (PERFECT_BOSS.steps). Fréquente en remontant après une ascension (≈ 60 % des boss,
+    // simulate 12 h : la puissance gagnée se sent), rare au record (≈ 0 passé les 20 premières minutes)
+    if (m.boss && !m.touched) {
+      const bonus = Math.round(gold * PERFECT_BOSS.gold); S.gold += bonus; S.stats.goldTotal = (S.stats.goldTotal || 0) + bonus;
+      S.stats.perfectBoss = (+S.stats.perfectBoss || 0) + 1;
+      if (!this._offline) this.emit("perfectBoss", { gold: bonus, n: S.stats.perfectBoss });
+    }
     if (m.stolen > 0) { S.gold += m.stolen; this.emit("goldBack", { amount: m.stolen }); } // (it. 1865) le bandit rend ce qu'il a volé
     // (it. 926) rythme récent (60 dernières victoires) : estimation du temps restant des quêtes (questEta)
     (R.pace ||= []).push([R.time, gold]); if (R.pace.length > 60) R.pace.shift();

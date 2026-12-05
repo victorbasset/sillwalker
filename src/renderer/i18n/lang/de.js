@@ -2905,5 +2905,9 @@ export default {
   4030: "Serie: {n} Woche am Stück|Serie: {n} Wochen am Stück",
   4031: "Herausforderungs-Serie: Wer die Wochenherausforderung mehrere Wochen am Stück schafft, erhält pro Serienwoche eine goldene Truhe extra (bis zu drei).",
   4032: "Schlüssel des Schatzmeisters",
-  4033: "Neue legendäre Kraft, der Schlüssel des Schatzmeisters: Schatztruhen 30 % häufiger (die garantierte goldene Truhe kommt früher) und +10 % Gold."
+  4033: "Neue legendäre Kraft, der Schlüssel des Schatzmeisters: Schatztruhen 30 % häufiger (die garantierte goldene Truhe kommt früher) und +10 % Gold.",
+  4034: "Makellos! +{0} Gold",
+  4035: "Erster makelloser Sieg gegen einen Boss: kein LP verloren!",
+  4036: "{n} makelloser Sieg gegen einen Boss!|{n} makellose Siege gegen Bosse!",
+  4037: "Makelloser Sieg: Ein Boss, der besiegt wird, ohne dass der Held LP verliert, bringt 50 % mehr Gold („Makellos!“ auf der Leiste, ein Banner beim 1., 10., 100. …)."
 };
