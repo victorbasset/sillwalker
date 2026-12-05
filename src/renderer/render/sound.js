@@ -661,6 +661,7 @@ export class Sound {
     game.on("jackpot", () => this.play("jackpot")); // (it. 3404)
     game.on("perfectItem", () => this.play("legendary")); // (it. 3458) objet parfait
     game.on("hitRecord", () => this.play("level")); // (it. 3409) record de coup
+    game.on("streakRecord", () => this.play("level")); // (it. 4386) record de série
     game.on("perfectBoss", () => this.coin(4, 7));
     game.on("goldShellMax", () => this.coin(6, 5)); // (it. 4326) filon épuisé : une poignée de pièces
     game.on("goldShellHit", () => { if (this.throttle("gsh", 180)) this.coin(1, 4); }); // (it. 4312) Carapace dorée : une pièce par coup (pas plus de 5 par seconde) // (it. 4302) victoire parfaite sur un boss : une poignée de pièces, plus aiguë

@@ -1458,7 +1458,13 @@ export class Game {
     const jackpot = !m.boss && !m.poupouce && rand() < 1 / JACKPOT.oneIn;
     // (it. 3406) Série de victoires : une de plus ; bonus d'or selon la série ; paliers célébrés (bande, journal au-delà de 100)
     R.winStreak = (R.winStreak || 0) + 1;
-    if (R.winStreak > (+S.stats.bestStreak || 0)) { S.stats.bestStreak = R.winStreak; this.recAt("bestStreak"); }
+    const prevBestStreak = +S.stats.bestStreak || 0;
+    if (R.winStreak > prevBestStreak) { S.stats.bestStreak = R.winStreak; this.recAt("bestStreak"); }
+    // (it. 4386) record de série dépassé : fêté une fois par série (au premier dépassement), à partir d'un ancien record de 25 ; un palier le même coup l'emporte
+    if (prevBestStreak >= 25 && R.winStreak === prevBestStreak + 1 && !R.streakRecSaid) {
+      R.streakRecSaid = true;
+      if (!STREAK.steps.includes(R.winStreak) && !this._offline) this.emit("streakRecord", { n: R.winStreak, prev: prevBestStreak });
+    }
     if (STREAK.steps.includes(R.winStreak)) {
       this.emit("streak", { n: R.winStreak });
       if (R.winStreak >= 100) this.log(txn(R.winStreak, "{n} victoire d’affilée !|{n} victoires d’affilée !", { n: fmt(R.winStreak) }));
@@ -1741,7 +1747,7 @@ export class Game {
     this.R.pierce = 0; // héros à terre : les dégâts perçants en réserve se perdent
     // (it. 3406) la série de victoires s'arrête (dite si elle était belle)
     if ((R.winStreak || 0) >= 25) this.emit("streakLost", { n: R.winStreak });
-    R.winStreak = 0;
+    R.winStreak = 0; R.streakRecSaid = false;
     this.surgeEnd(); R.surge = 0; R.surgeT = null; // (it. 3490) le déferlement s'arrête aussi
     this.emit("heroDown");
     // Bloqué depuis peu : prévenir une fois par record (l'interface affiche aussi un repère tant que ça dure).

@@ -2941,5 +2941,6 @@ export default {
   4066: "Colección de habilidades de jefe: cada habilidad vencida por primera vez da +0,25 % de daño contra jefes para siempre (Bestiario, «Habilidades de los jefes»).",
   4067: "Equilibrio: el cofre de las victorias perfectas cae cada 10 seguidas (ya no 5); la colección de habilidades de jefe da +0,25 % por habilidad.",
   4068: "Récord establecido el {0}",
-  4069: "Estadísticas: cada récord personal guarda su fecha (al pasar el ratón); un récord batido hace menos de 24 h resalta en verde."
+  4069: "Estadísticas: cada récord personal guarda su fecha (al pasar el ratón); un récord batido hace menos de 24 h resalta en verde.",
+  4070: "¡Nuevo récord de racha! (anterior: {0})"
 };

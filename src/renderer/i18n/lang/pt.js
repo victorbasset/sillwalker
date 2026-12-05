@@ -2941,5 +2941,6 @@ export default {
   4066: "Coleção de habilidades de chefe: cada habilidade derrotada pela primeira vez dá +0,25 % de dano contra chefes para sempre (Bestiário, “Habilidades dos chefes”).",
   4067: "Equilíbrio: o baú das vitórias perfeitas cai a cada 10 seguidas (não mais 5); a coleção de habilidades de chefe dá +0,25 % por habilidade.",
   4068: "Recorde estabelecido em {0}",
-  4069: "Estatísticas: cada recorde pessoal guarda a data (ao passar o mouse); um recorde batido há menos de 24 h aparece em verde."
+  4069: "Estatísticas: cada recorde pessoal guarda a data (ao passar o mouse); um recorde batido há menos de 24 h aparece em verde.",
+  4070: "Novo recorde de sequência! (anterior: {0})"
 };

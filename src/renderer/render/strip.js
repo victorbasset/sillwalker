@@ -322,7 +322,7 @@ export class StripRenderer {
     g.on("ascend", () => setTimeout(() => this.say(SPEECH.ascend, true), 1500)); // (it. 1038) après le bandeau
     // (it. 3597) le familier se réjouit des grands moments, rares (pas les niveaux : très fréquents en partie avancée) : trois petits bonds
     // (it. 3737) aussi un monstre chatoyant vaincu et un record de coup démesuré
-    for (const ev of ["jackpot", "chest", "nuggetCaught", "killStep", "hitRecord", "bestiaryTier", "forgeMax", "petLevel", "powerNew", "guildRank", "codexSlot", "surge", "shimmer", "overkillRecord", "critChain"])
+    for (const ev of ["jackpot", "chest", "nuggetCaught", "killStep", "hitRecord", "bestiaryTier", "forgeMax", "petLevel", "powerNew", "guildRank", "codexSlot", "surge", "shimmer", "overkillRecord", "critChain", "streakRecord"])
       g.on(ev, () => { this.petJoy = g.R.time; });
     g.on("classUnlock", () => this.say(SPEECH.freed, true));
     g.on("egg", () => this.say(SPEECH.egg));

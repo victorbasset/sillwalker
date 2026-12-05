@@ -130,6 +130,7 @@ export class MiniRenderer {
     game.on("spellLearned", ({ id, rank }) => { const sp = SPELL_INDEX[id]; if (sp && rank >= SPELL_MAX) this.showMoment("✦ " + tx("{0} : rang maximum !", { 0: tr(sp.name) })); }); // (it. 4108)
     game.on("overkillRecord", ({ x }) => this.showMoment("💥 " + tx("Record d’anéantissement : ×{0} !", { 0: fmt(x) }))); // (it. 3814)
     game.on("hitRecord", ({ dmg }) => this.showMoment("💥 " + tx("Nouveau record : coup de {0} !", { 0: fmt(dmg) })));
+    game.on("streakRecord", ({ prev }) => this.showMoment("🔥 " + tx("Nouveau record de série ! (ancien : {0})", { 0: fmt(prev) }))); // (it. 4386)
     game.on("levelUp", ({ lvl }) => { if (lvl % 50 === 0) this.showMoment("✦ " + tx("Niveau {0} !", { 0: lvl })); }); // (it. 3430) niveaux ronds
     game.on("graphOpen", () => this.showMoment("✦ " + tx("Le grand graphe s’ouvre !"))); // (it. 1106)
     game.on("graphFull", () => this.showMoment("✦ " + tx("Grand graphe complet !"))); // (it. 1117)

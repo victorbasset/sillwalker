@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4386) Record de série de victoires dépassé fêté : « 🔥 Nouveau record de série ! (ancien : N) » (bannière, étincelles, son « level », joie du
+  familier, moment du mode mini) au premier dépassement d'un record d'au moins 25, une fois par série (R.streakRecSaid, remis à zéro avec la série) ; un palier
+  le même coup l'emporte, sans bannière en retard au suivant ; rien pendant l'absence. Le test a trouvé une bannière à chaque victoire après le record
+  (corrigé). Clé 4070, 10 langues ; capture en allemand. npm test 521, autotest 353/353, fuzz 1 200 / 0.
 - 2026-12-05 (it. 4385) Édition 328 (records datés au survol, record de moins de 24 h en vert ; it. 4383-4384), 10 langues ; notée dans le devlog 0.1.20
   (hors liste de version, pleine à 12). npm test, autotest 353/353, lang-overflow all propre.
 - 2026-12-05 (it. 4384) Statistiques : record battu depuis moins de 24 h en vert (.statfresh, --good ; couleur seule, aucune largeur de plus ; « presque

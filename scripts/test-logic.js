@@ -1115,6 +1115,22 @@ test("absence et Filet à étoiles (it. 4362) : étoiles filantes attrapées hor
   assert.ok(b.starGold > 0); assert.equal(h.S.stats.stars, b.stars); assert.ok(h.S.speed >= sp0, "vitesse");
 });
 
+test("record de série dépassé (it. 4386) : fêté une fois par série, à partir d'un ancien record de 25, jamais le même coup qu'un palier", () => {
+  const g = new Game(freshState()); let ev = [];
+  g.on("streakRecord", (e) => ev.push(e)); g.on("streak", () => ev.push("palier"));
+  g.S.stats.bestStreak = 30; g.R.winStreak = 29;
+  const kill = () => { g.R.mon = g.makeMonster(false); g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); };
+  kill(); assert.equal(ev.length, 0, "30 : égale le record"); kill(); assert.equal(ev.length, 1); assert.equal(ev[0].prev, 30);
+  kill(); kill(); assert.equal(ev.filter((e) => e !== "palier").length, 1, "une fois par série");
+  // ancien record trop petit : rien
+  const h = new Game(freshState()); let n = 0; h.on("streakRecord", () => n++); h.S.stats.bestStreak = 10; h.R.winStreak = 10;
+  h.R.mon = h.makeMonster(false); h.R.mon.skill = null; h.R.mode = "fight"; h.killMonster(); assert.equal(n, 0);
+  // palier le même coup (49 → 50) : seulement le palier
+  const k = new Game(freshState()); let m = 0; k.on("streakRecord", () => m++); k.S.stats.bestStreak = 49; k.R.winStreak = 49;
+  k.R.mon = k.makeMonster(false); k.R.mon.skill = null; k.R.mode = "fight"; k.killMonster(); assert.equal(m, 0);
+  k.R.mon = k.makeMonster(false); k.R.mon.skill = null; k.R.mode = "fight"; k.killMonster(); assert.equal(m, 0, "51 : pas de bannière en retard");
+});
+
 test("date des records personnels (it. 4383) : notée au record battu, sauvegarde abîmée tolérée", () => {
   const g = new Game(freshState()); g.S.stats.maxHit = 10; g.S.stats.recAt = [1, 2];
   g.noteHit(5); assert.ok(Array.isArray(g.S.stats.recAt), "pas de record : rien ne change");
