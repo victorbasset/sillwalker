@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4361) REVUE GÉNÉRALE (arbalétrier, gladiateur, chaman) : simulations 12 h records 65 / 71 / 65 ; perf bande 19,4 %, panneau 19,3 %, mini 5,1 %,
+  icône 0,8 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.
 - 2026-12-05 (it. 4360) Capture du Bestiaire > Capacités des boss au pire cas (max-save, fr, 1280 px) : « ✓ ×100 k » sur chaque carte, retour à la ligne propre,
   rien de coupé. Jeu inchangé.
 - 2026-12-05 (it. 4359) Bestiaire > Capacités des boss : « ✓ ×N » boss vaincus avec chaque capacité (S.stats.mechWins, lecture tolérante), comme les élites ;
