@@ -151,7 +151,8 @@ export class StatsTab {
         ${line(tx("Temps de jeu"), dur(st.playTime), ["PLAY_10H"])}
         ${line(tx("Temps hors ligne compté"), dur(st.offlineTime))}
         ${line(tx("Monstres vaincus"), fmt(st.kills), ["KILLS_1000"])}
-        ${line(tx("Boss vaincus"), fmt(st.bosses), ["BOSSES_100", "PERFECT_BOSS_100"], +st.perfectBoss > 0 ? txn(+st.perfectBoss, "dont {n} sans perdre un PV (victoire parfaite)|dont {n} sans perdre un PV (victoires parfaites)", { n: fmt(+st.perfectBoss) }) : "")}
+        ${line(tx("Boss vaincus"), fmt(st.bosses), ["BOSSES_100", "PERFECT_BOSS_100"], +st.perfectBoss > 0 ? txn(+st.perfectBoss, "dont {n} sans perdre un PV (victoire parfaite)|dont {n} sans perdre un PV (victoires parfaites)", { n: fmt(+st.perfectBoss) })
+          + (+st.bestPerfectRun >= 2 ? "\n" + tx("Meilleure série de victoires parfaites : {0} d’affilée", { 0: fmt(+st.bestPerfectRun) }) : "") : "")}
         ${st.majors ? line(tx("Boss majeurs et échos vaincus"), fmt(st.majors)) : ""}
         ${line(tx("Élites vaincus"), fmt(st.elites || 0), ["ELITE_HUNTER"])}
         ${line(tx("Champions vaincus"), fmt(st.champions || 0), ["CHAMPIONS_25"])}

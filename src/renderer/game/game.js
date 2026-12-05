@@ -1466,6 +1466,7 @@ export class Game {
     // simulate 12 h : la puissance gagnée se sent), rare au record (≈ 0 passé les 20 premières minutes)
     // (it. 4328) série de victoires parfaites d'affilée (remise à zéro par un boss qui touche le héros) : le mot de la bande la montre
     if (m.boss) R.perfectRun = m.touched ? 0 : (R.perfectRun || 0) + 1;
+    if (R.perfectRun > (+S.stats.bestPerfectRun || 0)) S.stats.bestPerfectRun = R.perfectRun; // (it. 4352) meilleure série, dans la bulle des boss vaincus
     if (m.boss && !m.touched) {
       const bonus = Math.round(gold * PERFECT_BOSS.gold); S.gold += bonus; S.stats.goldTotal = (S.stats.goldTotal || 0) + bonus;
       S.stats.perfectBoss = (+S.stats.perfectBoss || 0) + 1;

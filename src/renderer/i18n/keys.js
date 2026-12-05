@@ -4057,5 +4057,6 @@ export const KEYS = [
   "De l’or sur sa carapace ! Chaque coup en fait jaillir : frappe vite !",
   "Les boss des zones 5, 15, 25… se couvrent d’or : pendant que la carapace brille, chaque coup, et chaque clic, fait jaillir des pièces.",
   "Orpailleur (25 filons épuisés)",
-  "100e succès, Orpailleur : épuiser 25 filons de Carapace dorée (le boss a donné tout son or)."
+  "100e succès, Orpailleur : épuiser 25 filons de Carapace dorée (le boss a donné tout son or).",
+  "Meilleure série de victoires parfaites : {0} d’affilée"
 ];

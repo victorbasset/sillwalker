@@ -1049,6 +1049,7 @@ test("victoire parfaite sur un boss (it. 4302) : aucun PV perdu = or en plus et 
   // capacités retirées : un boss Tenace se relève au premier coup fatal (killMonster ne le tue pas)
   for (let i = 0; i < 2; i++) { g.R.mon = g.makeMonster(true); g.R.mon.mech = []; g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); }
   assert.equal(g.R.perfectRun, 2); assert.equal(got[got.length - 1].run, 2);
+  assert.equal(g.S.stats.bestPerfectRun, 2, "meilleure série gardée (it. 4352)");
   // un monstre ordinaire ne compte pas ; paliers de bannière croissants
   const nBefore = got.length; g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); assert.equal(got.length, nBefore);
   assert.deepEqual([...PB.steps].sort((a, b) => a - b), PB.steps); assert.equal(PB.steps[0], 1);

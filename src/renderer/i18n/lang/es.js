@@ -2927,5 +2927,6 @@ export default {
   4052: "¡Oro en su caparazón! Cada golpe hace saltar un poco: ¡golpea rápido!",
   4053: "Los jefes de las zonas 5, 15, 25… se cubren de oro: mientras el caparazón brilla, cada golpe, y cada clic, hace saltar monedas.",
   4054: "Buscador de oro (25 filones agotados)",
-  4055: "Logro n.º 100, Buscador de oro: agotar 25 filones de Caparazón dorado (el jefe ha dado todo su oro)."
+  4055: "Logro n.º 100, Buscador de oro: agotar 25 filones de Caparazón dorado (el jefe ha dado todo su oro).",
+  4056: "Mejor racha de victorias perfectas: {0} seguidas"
 };
