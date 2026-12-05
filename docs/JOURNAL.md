@@ -5,6 +5,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4384) Statistiques : record battu depuis moins de 24 h en vert (.statfresh, --good ; couleur seule, aucune largeur de plus ; « presque
+  obtenu » garde la priorité) : plus gros coup, série, coup démesuré, déferlement, boss le plus lointain, série de critiques, meilleur sort. Captures sombre et
+  clair. Piège trouvé : `node --check` n'a pas vu une parenthèse en trop dans le gabarit (page cassée), check-syntax.mjs oui : noté dans CLAUDE.md.
+  npm test 520, autotest 353/353.
 - 2026-12-05 (it. 4383) Records datés (forme légère de la « vitrine des trophées », idée P2 de l'it. 4209) : game.js recAt(k) note S.stats.recAt[k] quand un
   record personnel tombe (plus gros coup, série de victoires, coup démesuré, déferlement, boss le plus lointain, série de critiques, meilleur sort) ; Statistiques
   > Records : « Record établi le 4 déc., 12:32 » dans la bulle de la ligne (aucune ligne de plus : l'onglet plein défile en pl et ru, it. 4274). Lecture

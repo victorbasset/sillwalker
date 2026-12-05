@@ -495,6 +495,8 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   contrôle qui lit `el.title` trouve une chaîne vide ; lire `el.title || el.dataset.title`.
 - Les scripts Python écrits dans un heredoc abîment les `\n` et les accents : écrire le script dans
   un fichier, ou utiliser l'outil d'édition.
+- `node --check <fichier>` ne voit PAS toutes les erreurs de syntaxe des modules de l'interface (it. 4384 : parenthèse en trop dans un gabarit de stats.js,
+  « 0 » rendu, page cassée) : vérifier avec `node scripts/check-syntax.mjs` (celui de npm test et de l'autotest).
 - Un commentaire `//` ajouté au milieu d'une ligne (objet littéral, liste d'arguments) avale la fin du code de la
   ligne sans erreur de syntaxe (arrivé trois fois) : mettre le commentaire sur sa propre ligne, au-dessus.
   `scripts/check-comments.mjs` (lancé par `npm test`) repère les cas typiques (commentaire qui finit par « ; », « , » ou « ); »).

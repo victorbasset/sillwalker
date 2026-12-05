@@ -113,6 +113,8 @@ export class StatsTab {
     // (it. 4383) date de chaque record personnel, au survol (aucune ligne de plus : l'onglet plein défile en pl et ru, it. 4274)
     const recAt = S.stats && S.stats.recAt && typeof S.stats.recAt === "object" ? S.stats.recAt : {};
     let recFmt = null; try { recFmt = new Intl.DateTimeFormat(LOCALES[getLang()] || undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); } catch { /* Intl indisponible */ }
+    // (it. 4384) record battu depuis moins de 24 h : la valeur ressort (couleur seule, aucune largeur de plus) ; « presque obtenu » garde la priorité
+    const fresh = (k, html) => { const t = +recAt[k]; return Number.isFinite(t) && Date.now() - t < 86400000 && Date.now() >= t && !html.includes('class="statnear"') ? html.replace("<li", '<li class="statfresh"') : html; };
     const when = (k) => { const t = +recAt[k]; return recFmt && Number.isFinite(t) && t > 0 ? tx("Record établi le {0}", { 0: recFmt.format(new Date(t)) }) : ""; };
     const line = (label, value, ach, extra) => { nearLine = false; const tip = [nextAch(ach), extra].filter(Boolean).join("\n");
       return `<li${tip ? ` title="${esc(tip)}"` : ""}${nearLine ? NEAR_ATTRS : ""}><span>${esc(label)}</span><b>${typeof value === "string" && value.includes(" · ") && !value.includes("<") ? segs(value) : value}</b></li>`; };
@@ -137,17 +139,17 @@ export class StatsTab {
     const tabs = subtabsHTML(full ? [["numbers", tx("Chiffres")], ["ach", tx("Succès"), `${reached.size} / ${ACHIEVEMENTS.length}`], ["journey", tx("Carnet de route")], ["log", tx("Journal")]] : [["log", tx("Journal")], ...[["numbers", tx("Chiffres")], ["ach", tx("Succès")], ["journey", tx("Carnet de route")]].map(([k, n]) => [k, n, null, tx("zone {0}", { 0: STATS_FULL_ZONE })])], this.sec, "st-sec");
     el.innerHTML = `<div class="subrow">${tabs}${npcHTML("stats", true, !full)}</div>` + `<div class="statgrid sec-${this.sec}">
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("trophy", 3)}" alt="">${tx("Records")}</span></h2><ul class="lines">
-        ${line(tx("Plus gros coup"), fmt(st.maxHit || 0), ["BIG_HIT"], when("maxHit"))}
-        ${line(tx("Meilleure série de victoires"), fmt(+st.bestStreak || 0), ["STREAK_100"], when("bestStreak"))}
-        ${+st.bestOverkill >= 10 ? line(tx("Plus gros coup démesuré"), "×" + fmt(+st.bestOverkill), null, when("bestOverkill")) : "" /* (it. 3657) record du dépassement des PV */}
-        ${+st.bestSurge >= 2 ? line(tx("Meilleur déferlement"), txn(+st.bestSurge, "{n} zone|{n} zones", { n: fmt(+st.bestSurge) }), null, when("bestSurge")) : "" /* (it. 3490) */}
+        ${fresh("maxHit", line(tx("Plus gros coup"), fmt(st.maxHit || 0), ["BIG_HIT"], when("maxHit")))}
+        ${fresh("bestStreak", line(tx("Meilleure série de victoires"), fmt(+st.bestStreak || 0), ["STREAK_100"], when("bestStreak")))}
+        ${+st.bestOverkill >= 10 ? fresh("bestOverkill", line(tx("Plus gros coup démesuré"), "×" + fmt(+st.bestOverkill), null, when("bestOverkill"))) : "" /* (it. 3657) record du dépassement des PV */}
+        ${+st.bestSurge >= 2 ? fresh("bestSurge", line(tx("Meilleur déferlement"), txn(+st.bestSurge, "{n} zone|{n} zones", { n: fmt(+st.bestSurge) }), null, when("bestSurge"))) : "" /* (it. 3490) */}
         ${killsHTML(+st.kills || 0) ? line(tx("Prochaine victoire ronde"), killsHTML(+st.kills || 0)) : "" /* (it. 3467) colonne Records : l'Aventure, pleine, défilait en russe (max, 1920 px) */}
         ${line(tx("Objets parfaits trouvés"), fmt(+st.perfects || 0), ["PERFECT_10"])}
         ${/* (it. 3804) prime de record (it. 3802) : la prochaine zone qui offre un coffre, sur la ligne du record (une ligne de plus débordait au maximum) */ ""}
         ${(() => { const rec = Math.max(S.best, P.bestRun || 0), nxt = (Math.floor(rec / 10) + 1) * 10;
           return `<li title="${esc(tx("Prochaine prime de record") + colon() + tx("zone {0}", { 0: nxt }))}"><span>${esc(tx("Meilleure zone (toutes courses)"))}</span><b>${rec} · ${nxt % 50 === 0 ? "🎁✨" /* (it. 3846) coffre doré des grands paliers */ : "🎁"} ${nxt}</b></li>`; })()}
         ${P.lastRun && +P.lastRun.best > 1 ? (+P.lastRun.time > 0 ? line(tx("Course précédente jusqu’à la zone {0}", { 0: P.lastRun.best }), durText(P.lastRun.time)) : line(tx("Course précédente"), tx("zone {0}", { 0: P.lastRun.best }))) : "" /* (it. 3499) l'objectif à rattraper (it. 3498) */}
-        ${line(tx("Boss le plus lointain vaincu"), st.biggestBoss ? tx("zone {0}", { 0: st.biggestBoss }) : "—", null, when("biggestBoss"))}
+        ${fresh("biggestBoss", line(tx("Boss le plus lointain vaincu"), st.biggestBoss ? tx("zone {0}", { 0: st.biggestBoss }) : "—", null, when("biggestBoss")))}
         ${line(tx("Vitesse permanente"), "+" + (S.speed || 0) + unit("%"))}
         ${line(tx("Ascensions"), P.count, ["ASCENSION_5"])}
       </ul></article>
@@ -170,8 +172,8 @@ export class StatsTab {
           const ctip = tx("Meilleure série de critiques d’affilée") + colon() + fmt(cc) + (nx ? "\n" + tx("Prochain succès : {0}", { 0: nx.name }) : "") + (when("critChain") ? "\n" + when("critChain") : "");
           // (it. 3960) succès de série à 90 % : la valeur ressort, comme les autres lignes (it. 3959)
           const cnear = nx && cc >= (nx.id === "CRIT_CHAIN_20" ? 18 : 45);
-          return cc >= 3 ? `<li title="${esc(ctip)}"${cnear ? NEAR_ATTRS : ""}><span>${esc(tx("Coups critiques"))}</span><b>${fmt(+st.crits || 0)} · ⚡×${fmt(cc)}</b></li>` : line(tx("Coups critiques"), fmt(+st.crits || 0), ["CRITS_10000"]); })()}
-        ${line(tx("Sorts lancés"), segs(fmt(+st.spells || 0) + (+st.bestSpell > 0 ? ` · ${tx("record {0}", { 0: fmtShort(+st.bestSpell) })}` : "")), ["SPELLS_1000"], when("bestSpell"))}
+          return fresh("critChain", cc >= 3 ? `<li title="${esc(ctip)}"${cnear ? NEAR_ATTRS : ""}><span>${esc(tx("Coups critiques"))}</span><b>${fmt(+st.crits || 0)} · ⚡×${fmt(cc)}</b></li>` : line(tx("Coups critiques"), fmt(+st.crits || 0), ["CRITS_10000"])); })()}
+        ${fresh("bestSpell", line(tx("Sorts lancés"), segs(fmt(+st.spells || 0) + (+st.bestSpell > 0 ? ` · ${tx("record {0}", { 0: fmtShort(+st.bestSpell) })}` : "")), ["SPELLS_1000"], when("bestSpell")))}
       </ul></article>
       <article class="panel"><h2><span class="hicon"><img src="${shopIconURL("ws_gold", 3)}" alt="">${tx("Richesse et butin")}</span></h2><ul class="lines">
         ${line(tx("Or gagné au total"), fmt(st.goldTotal || 0), ["GOLD_MILLION"])}
