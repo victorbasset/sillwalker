@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4412) Pistes de la 0.1.21 notées dans « Idées » (sensation de combat, début de partie, contenu ; varier par rapport à la 0.1.20). Jeu inchangé.
 - 2026-12-05 (it. 4411) REVUE GÉNÉRALE (nécromancien, druide, moine) : simulations 12 h records 62 / 65 / 71 ; perf bande 19,7 %, panneau 19,2 %, mini 5,4 %,
   icône 0,5 % ; captures fr, en, ja propres, aucune erreur d'interface. Jeu inchangé.
 - 2026-12-05 (it. 4410) Rangée d'informations de la bande à 1280 px après les bannières du jour : hud-probe dev-data 0 / 80, avec événements 0 / 111 ; partie d'une
@@ -12643,6 +12644,11 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Idées
 
+- P2 (it. 4412, pour la 0.1.21 du 6/12 : la 0.1.20 a donné défi de la semaine, victoires parfaites, Carapace dorée, records et séries ; varier) Pistes d'autres sortes :
+  1) SENSATION DE COMBAT : le coup qui achève un boss au ralenti (≈ 0,3 s, nombre géant, secousse sobre), jamais pendant une rafale, coupé par « réduire les
+  animations » ; mesurer perf (bande, fin de partie) et hud-probe. 2) DÉBUT DE PARTIE : relire first-minutes (aucune récompense entre 2 et 5 min ?) et
+  early-pace, puis une surprise dans les 3 premières minutes si un creux apparaît. 3) CONTENU : un 21e héros ou une 13e panoplie d'une autre famille que
+  critiques et séries ; chiffrer hero-table (20 héros) avant de garder. Après la sortie : défi « Épuiser N filons » (idée P3 de l'it. 4349).
 - FAIT (it. 4377 : coffre des séries parfaites, 5 → 10) P3 (it. 4376, après la sortie) hero-table 20 héros : écart 7,3 à l'it. 4317, 9,7 à l'it. 4373 (avant la collection des capacités) ; gardien des étoiles +6,2,
   guerrier et gladiateur +4,2. Chercher le commit (coffre des séries parfaites it. 4357 ? étoiles de l'absence non, simulation sans absence) par dichotomie
   sur 3 graines, puis 7 graines sur les héros concernés avant tout réglage (paliers 62 / 65 / 69 / 74).
