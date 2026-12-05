@@ -1119,6 +1119,8 @@ export class Game {
     if (got > 0 && Number.isFinite(got)) {
       m.goldShellGot = (+m.goldShellGot || 0) + got; this.S.gold += got; this.S.stats.goldTotal = (this.S.stats.goldTotal || 0) + got;
       this.emit("goldShellHit", { gold: got });
+      // (it. 4326) plafond atteint : le filon est épuisé, une gerbe et le total du combat
+      if (room - got < 1) this.emit("goldShellMax", { total: m.goldShellGot });
     }
     return dmg * (1 - GOLDSHELL.cut);
   }

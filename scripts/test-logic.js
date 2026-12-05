@@ -1072,7 +1072,9 @@ test("Carapace dorée (it. 4312) : boss des zones 5, 15, 25… ; or qui jaillit 
   m.goldShell = 2;
   const gold0 = g.S.gold; assert.equal(g.goldShellHit(m, 100, hs), 100 * (1 - GOLDSHELL.cut));
   assert.ok(got > 0 && g.S.gold - gold0 === got, "or gagné");
+  let maxN = 0, maxTotal = 0; g.on("goldShellMax", (e) => { maxN++; maxTotal = e.total; });
   for (let i = 0; i < 200; i++) g.goldShellHit(m, 100, hs);
+  assert.equal(maxN, 1, "filon épuisé annoncé une seule fois (it. 4326)"); assert.equal(maxTotal, m.goldShellGot);
   const unit = m.gold * (1 + (hs.gold || 0) / 100);
   assert.ok(got <= Math.round(unit * GOLDSHELL.cap) + 1, "plafond par combat : " + got + " / " + unit * GOLDSHELL.cap);
   // un clic sur la carapace fait aussi jaillir de l'or

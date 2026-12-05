@@ -495,6 +495,8 @@ export class StripRenderer {
     g.on("smash", ({ dmg }) => { this.shake(0.3); this.flash = 0.25; this.float(this.heroX + 16, 36, "-" + fmt(Math.round(dmg)) + fsp() + "!", "#ff4a4a", true); });
     g.on("bossShieldHit", () => { this.monHit = 0.06; });
     // (it. 4312) Carapace dorée : chaque coup fait jaillir de l'or (pièces de juice.js ; nombre doré au-dessus du boss un coup sur deux)
+    // (it. 4326) filon épuisé (plafond d'or du combat) : grosse gerbe et total, au-dessus des nombres de la carapace
+    g.on("goldShellMax", ({ total }) => { if (this.active && this.juice.full) this.juice.coins(this.monX() + 10, this.ground - 30, 14, true); this.float(this.monX() + 4, 18, tx("Filon épuisé ! +{0} or", { 0: fmt(total) }), "#ffd34d", true); });
     g.on("goldShellHit", ({ gold }) => { this.monHit = 0.06; if (this.active && this.juice.full) this.juice.coins(this.monX() + 10, this.ground - 30, 3); if ((this.goldShellN = (this.goldShellN || 0) + 1) % 2) this.float(this.monX() + 8, 34, "+" + fmt(gold), "#ffd34d"); });
     g.on("mirrorHit", ({ dmg }) => { this.flash = Math.max(this.flash, 0.08); this.float(this.heroX + 16, 44, "-" + fmt(Math.round(dmg)), "#e0d8ff", false, true); });
     g.on("kill", ({ mon }) => { if (mon && mon.affix === "fugitive") this.float(this.monX() + 14, 40, tx("Attrapé !"), "#7fe0ff", true); }); // (it. 3608) Fugitif vaincu à temps

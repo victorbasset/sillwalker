@@ -2919,5 +2919,6 @@ export default {
   4044: "A cada 10 s, se cobre de ouro por 3 s: cada golpe que ele recebe nesse tempo faz o ouro saltar.",
   4045: "Carapaça dourada!",
   4046: "Nova habilidade de chefe, a Carapaça dourada (zonas 5, 15, 25…): a cada 10 s, o chefe se cobre de ouro e cada golpe nele faz moedas saltarem.",
-  4047: "sendo {n} sem perder PV (vitória perfeita)|sendo {n} sem perder PV (vitórias perfeitas)"
+  4047: "sendo {n} sem perder PV (vitória perfeita)|sendo {n} sem perder PV (vitórias perfeitas)",
+  4048: "Veio esgotado! +{0} de ouro"
 };
