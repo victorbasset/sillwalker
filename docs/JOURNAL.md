@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4367) Capture du résumé d'absence en russe avec 3 étoiles : « Перья ветра +2 % скорости · ★ 3 » sur une ligne, or gagné +13,00 млрд (10 + 3 des
+  étoiles). Jeu inchangé.
 - 2026-12-05 (it. 4366) Pour Victor : fin de matinée (it. 4354-4365). Jeu inchangé.
 - 2026-12-05 (it. 4365) Répétition de la 0.1.20 avec 12 nouveautés (le maximum ; worktree) : npm test 517, lang-overflow 10 langues 1920 / 1366 / 1280 propre
   (fenêtre de version comprise). Jeu inchangé.
