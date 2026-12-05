@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4316) Début de partie après la Carapace dorée (dès le boss de la zone 5) : early-pace identique à l'it. 4294 (60 min → niveau 40-44, zone 23-26,
+  6,3 déblocages), first-minutes : premier boss à 68-86 s, premiers objets inchangés. Jeu inchangé.
 - 2026-12-05 (it. 4315) Relevé des 51 emojis du jeu (src hors traductions) : aucun ne manque. Le « 1 dans une case » de l'it. 4314 n'était PAS un glyphe absent :
   🗓 sans sélecteur FE0F prend la présentation texte (Chrome choisit Noto Sans Symbols2, calendrier monochrome marqué « 1 ») alors que Noto Color Emoji l'a
   en couleur ; même chose pour 🛡, 🗝, 🏷, ⚔, ⚒, ⚑… (monochromes, cohérents avec le style pixel). Le passage à 🎁 garde son sens (le coffre annoncé),
