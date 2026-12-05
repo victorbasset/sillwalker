@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4370) Capture Héros > Libérés à 1280 px (idée P3 it. 2213) : « Jouer à l'ascension » / « Prendre en duo » sur deux lignes mais alignés et
+  lisibles ; laissé tel quel (cosmétique, jour de sortie). Jeu inchangé.
 - 2026-12-05 (it. 4369) Avant la sortie du soir : session web d'itch.io valable (itch-devlog.cjs --check : DEVLOG-SESSION-OK), butler connecté. Jeu inchangé.
 - 2026-12-05 (it. 4368) Répétition COMPLÈTE de la 0.1.20 (worktree, 12 nouveautés) : lang-overflow all sans aucun NO_* (max, semaine, fin, heure, 6h, neuve,
   zoom 130 %, absence au pire cas…) : aucun défilement ni mot coupé. Jeu inchangé.
@@ -12692,7 +12694,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
   « тыс. », « млн », « трлн »… mesurés avec lang-overflow (plus longs) ; à juger avec Victor.
 - CLOS (it. 2688 : lang-overflow complet, aucun) P1 (it. 2685) Défauts révélés par la mesure corrigée : FAITS (it. 2686 : ru 1280 Ascension ; it. 2687 : titres japonais). Relancer aussi lang-overflow à 1920, 1600, 1366
   et sur la fin de partie (autres défauts possibles, cachés depuis longtemps).
-- P3 (it. 2213) Héros à 1280 px : boutons « Jouer à l'ascension » / « Prendre en duo » sur deux lignes, sous-titre du Mage sur deux
+- REVU (it. 4370 : toujours sur deux lignes, alignés et lisibles ; rien de caché, laissé tel quel) P3 (it. 2213) Héros à 1280 px : boutons « Jouer à l'ascension » / « Prendre en duo » sur deux lignes, sous-titre du Mage sur deux
   lignes (en-têtes de cartes inégaux, comme les familiers avant l'it. 2207). À reprendre si Victor le signale.
   ESSAI it. 2215, annulé : sorts déplacés dans l'en-tête (à droite du nom) : les boutons restaient sur deux lignes (« Jouer à /
   l'ascension », « Beim Aufstieg / spielen ») et les sous-titres se coupaient davantage. Piste restante : libellés plus courts.
