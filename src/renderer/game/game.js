@@ -1125,7 +1125,7 @@ export class Game {
       m.goldShellGot = (+m.goldShellGot || 0) + got; this.S.gold += got; this.S.stats.goldTotal = (this.S.stats.goldTotal || 0) + got;
       this.emit("goldShellHit", { gold: got });
       // (it. 4326) plafond atteint : le filon est épuisé, une gerbe et le total du combat
-      if (room - got < 1) this.emit("goldShellMax", { total: m.goldShellGot });
+      if (room - got < 1) { this.S.stats.goldVeins = (+this.S.stats.goldVeins || 0) + 1; this.emit("goldShellMax", { total: m.goldShellGot }); } // (it. 4343) succès Orpailleur
     }
     return dmg * (1 - GOLDSHELL.cut);
   }

@@ -4055,5 +4055,7 @@ export const KEYS = [
   "Carapace dorée : quand le boss a donné tout son or, « Filon épuisé ! » fait jaillir une gerbe de pièces avec le total du combat.",
   "Victoires parfaites d’affilée : « Parfait ×3 ! » sur la bande, et leur nombre au survol de « Boss vaincus » dans les Statistiques.",
   "De l’or sur sa carapace ! Chaque coup en fait jaillir : frappe vite !",
-  "Les boss des zones 5, 15, 25… se couvrent d’or : pendant que la carapace brille, chaque coup, et chaque clic, fait jaillir des pièces."
+  "Les boss des zones 5, 15, 25… se couvrent d’or : pendant que la carapace brille, chaque coup, et chaque clic, fait jaillir des pièces.",
+  "Orpailleur (25 filons épuisés)",
+  "100e succès, Orpailleur : épuiser 25 filons de Carapace dorée (le boss a donné tout son or)."
 ];

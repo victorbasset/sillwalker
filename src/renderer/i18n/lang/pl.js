@@ -2925,5 +2925,7 @@ export default {
   4050: "Złoty pancerz: gdy boss odda całe złoto, „Żyła wyczerpana!” wyrzuca deszcz monet z sumą z walki.",
   4051: "Bezbłędne zwycięstwa z rzędu: „Bezbłędnie ×3!” na pasku, a ich liczba po najechaniu na „Pokonani bossowie” w Statystykach.",
   4052: "Złoto na jego pancerzu! Każde trafienie coś wybija: bij szybko!",
-  4053: "Bossowie stref 5, 15, 25… pokrywają się złotem: póki pancerz lśni, każde trafienie, i każde kliknięcie, wybija monety."
+  4053: "Bossowie stref 5, 15, 25… pokrywają się złotem: póki pancerz lśni, każde trafienie, i każde kliknięcie, wybija monety.",
+  4054: "Poszukiwacz złota (25 wyczerpanych żył)",
+  4055: "100. osiągnięcie, Poszukiwacz złota: wyczerpać 25 żył Złotego pancerza (boss oddał całe złoto)."
 };

@@ -1,6 +1,6 @@
 # Succès Steam : noms dans les 10 langues
 
-Généré par `scripts/steam-achievements.mjs` (99 succès). À recopier dans Steamworks → Stats & Achievements.
+Généré par `scripts/steam-achievements.mjs` (100 succès). À recopier dans Steamworks → Stats & Achievements.
 
 | Identifiant | fr | en | es | pt | de | pl | ru | zh | ja | ko |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -50,6 +50,7 @@ Généré par `scripts/steam-achievements.mjs` (99 succès). À recopier dans St
 | `KILLS_1000` | Mille victoires | A thousand victories | Mil victorias | Mil vitórias | Tausend Siege | Tysiąc zwycięstw | Тысяча побед | 一千场胜利 | 千勝 | 천 번의 승리 |
 | `KILLS_10000` | Dix mille victoires | Ten thousand victories | Diez mil victorias | Dez mil vitórias | Zehntausend Siege | Dziesięć tysięcy zwycięstw | Десять тысяч побед | 一万场胜利 | 一万勝 | 만 번의 승리 |
 | `BOSSES_100` | Tueur de boss (100) | Boss Slayer (100) | Matajefes (100) | Matador de chefes (100) | Bosstöter (100) | Pogromca bossów (100) | Убийца боссов (100) | 首领杀手（100） | ボス殺し（100） | 보스 사냥꾼 (100) |
+| `GOLD_VEINS_25` | Orpailleur (25 filons épuisés) | Gold Panner (25 veins exhausted) | Buscador de oro (25 filones agotados) | Garimpeiro (25 veios esgotados) | Goldwäscher (25 Adern erschöpft) | Poszukiwacz złota (25 wyczerpanych żył) | Старатель (25 иссякших жил) | 淘金者（耗尽 25 条矿脉） | 砂金掘り（鉱脈を25本掘り尽くす） | 사금 채취꾼 (광맥 25개 고갈) |
 | `PERFECT_BOSS_100` | Sans une égratignure (100 boss vaincus sans perdre un PV) | Not a Scratch (100 bosses defeated without losing any HP) | Sin un rasguño (100 jefes derrotados sin perder PV) | Sem um arranhão (100 chefes derrotados sem perder PV) | Ohne einen Kratzer (100 Bosse besiegt, ohne LP zu verlieren) | Bez zadrapania (100 bossów pokonanych bez utraty PŻ) | Ни царапины (100 боссов побеждено без потери ОЗ) | 毫发无伤（100 次未损失生命值击败首领） | かすり傷ひとつなく（HPを失わずにボスを100体撃破） | 상처 하나 없이 (HP를 잃지 않고 보스 100마리 처치) |
 | `GOLD_MILLION` | Millionnaire (1 M d’or gagnés) | Millionaire (1 M gold earned) | Millonario (1 M de oro ganado) | Milionário (1 M de ouro ganho) | Millionär (1 Mio. Gold verdient) | Milioner (1 mln złota) | Миллионер (1 млн золота) | 百万富翁（100 万金币） | 百万長者（100 万ゴールド） | 백만장자 (100만 골드) |
 | `NUGGETS_25` | Chercheur d’or (25 pépites) | Gold Digger (25 nuggets) | Buscador de oro (25 pepitas) | Garimpeiro (25 pepitas) | Goldsucher (25 Nuggets) | Poszukiwacz złota (25 samorodków) | Золотоискатель (25 самородков) | 淘金者（25 块金块） | 金鉱掘り（金塊 25 個） | 금 찾는 사람 (금덩이 25개) |

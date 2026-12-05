@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4343) 100e succès, Orpailleur (GOLD_VEINS_25 : 25 filons de Carapace dorée épuisés, S.stats.goldVeins) ; simulate 12 h : 15-22 filons
+  (≈ 15 h pour l'obtenir) ; 10 langues, icône Steam (pépite, seules les deux nouvelles copiées), achievements.md, checklist, README ; test ; édition 323.
+  npm test 516, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4342) hud-probe-events (deux événements forcés, pastille élargie) avec la Carapace dorée imposée, ru 1280 : 0 / 155 deux fois. Jeu inchangé.
 - 2026-12-05 (it. 4341) REVUE GÉNÉRALE (paladin, nécromancien, druide) : simulations 12 h records 64 / 65 / 62 ; perf bande 19,8 %, panneau 18,9 %, mini 5,6 %,
   icône 0,6 % ; aucune erreur de l'interface ; texte russe propre. Jeu inchangé.

@@ -91,6 +91,7 @@ export const ACHIEVEMENTS = [
   { id: "KILLS_1000",      name: "Mille victoires",    test: (S) => (S.stats.kills || 0) >= 1000 },
   { id: "KILLS_10000",     name: "Dix mille victoires", test: (S) => (S.stats.kills || 0) >= 10000 },
   { id: "BOSSES_100",      name: "Tueur de boss (100)", test: (S) => (S.stats.bosses || 0) >= 100 },
+  { id: "GOLD_VEINS_25",   name: "Orpailleur (25 filons épuisés)", test: (S) => (+S.stats.goldVeins || 0) >= 25 }, // (it. 4343) Carapace dorée
   { id: "PERFECT_BOSS_100", name: "Sans une égratignure (100 boss vaincus sans perdre un PV)", test: (S) => (+S.stats.perfectBoss || 0) >= 100 }, // (it. 4303)
   { id: "GOLD_MILLION",    name: "Millionnaire (1 M d’or gagnés)", test: (S) => (S.stats.goldTotal || 0) >= 1e6 },
   { id: "NUGGETS_25",      name: "Chercheur d’or (25 pépites)", test: (S) => (+S.stats.nuggets || 0) >= 25 }, // (it. 3442)
@@ -212,6 +213,7 @@ export const ACH_PROGRESS = {
   ALL_CLASSES: (S) => [(S.stats.classes || []).length, 3],
   KILLS_1000: (S) => [S.stats.kills || 0, 1000], KILLS_10000: (S) => [S.stats.kills || 0, 10000],
   BOSSES_100: (S) => [S.stats.bosses || 0, 100],
+  GOLD_VEINS_25: (S) => [Math.min(25, Math.floor(+S.stats.goldVeins || 0)), 25], // (it. 4343)
   PERFECT_BOSS_100: (S) => [Math.min(100, Math.floor(+S.stats.perfectBoss || 0)), 100], // (it. 4303)
   GOLD_MILLION: (S) => [Math.floor(S.stats.goldTotal || 0), 1e6],
   NUGGETS_25: (S) => [Math.min(25, +S.stats.nuggets || 0), 25],

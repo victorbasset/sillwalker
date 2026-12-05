@@ -1081,6 +1081,9 @@ test("Carapace dorée (it. 4312) : boss des zones 5, 15, 25… ; or qui jaillit 
   let maxN = 0, maxTotal = 0; g.on("goldShellMax", (e) => { maxN++; maxTotal = e.total; });
   for (let i = 0; i < 200; i++) g.goldShellHit(m, 100, hs);
   assert.equal(maxN, 1, "filon épuisé annoncé une seule fois (it. 4326)"); assert.equal(maxTotal, m.goldShellGot);
+  // (it. 4343) succès Orpailleur : filons épuisés comptés
+  assert.equal(g.S.stats.goldVeins, 1); assert.deepEqual(ACH_PROGRESS.GOLD_VEINS_25(g.S), [1, 25]);
+  g.S.stats.goldVeins = 25; assert.ok(reachedAchievements(g.S).includes("GOLD_VEINS_25"));
   const unit = m.gold * (1 + (hs.gold || 0) / 100);
   assert.ok(got <= Math.round(unit * GOLDSHELL.cap) + 1, "plafond par combat : " + got + " / " + unit * GOLDSHELL.cap);
   // un clic sur la carapace fait aussi jaillir de l'or

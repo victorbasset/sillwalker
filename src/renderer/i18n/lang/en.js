@@ -2925,5 +2925,7 @@ export default {
   4050: "Golden Shell: once the boss has given all its gold, “Vein exhausted!” bursts out a shower of coins with the fight's total.",
   4051: "Flawless victories in a row: “Flawless ×3!” on the strip, and their count when hovering “Bosses defeated” in Statistics.",
   4052: "Gold on its shell! Every hit knocks some loose: strike fast!",
-  4053: "Bosses of zones 5, 15, 25… cover themselves in gold: while the shell shines, every hit, and every click, makes coins burst out."
+  4053: "Bosses of zones 5, 15, 25… cover themselves in gold: while the shell shines, every hit, and every click, makes coins burst out.",
+  4054: "Gold Panner (25 veins exhausted)",
+  4055: "100th achievement, Gold Panner: exhaust 25 Golden Shell veins (the boss has given all its gold)."
 };
