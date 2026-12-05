@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4336) fuzz FUZZ_DAYMOD=all (bénédictions du jour) avec la Carapace dorée : 1 200 parties, 0 bloquées. Jeu inchangé.
 - 2026-12-05 (it. 4335) Pour Victor : le petit matin (it. 4319-4334). Jeu inchangé.
 - 2026-12-05 (it. 4334) Réplique du héros à la toute première Carapace dorée (« De l’or sur sa carapace ! Chaque coup en fait jaillir : frappe vite ! », 10 langues ;
   S.stats.goldShells compte les carapaces) ; vérifiée en polonais. save-fuzz dev ok, npm test 516, autotest 353/353.
