@@ -2920,5 +2920,6 @@ export default {
   4045: "Złoty pancerz!",
   4046: "Nowa umiejętność bossów, Złoty pancerz (strefy 5, 15, 25…): co 10 s boss pokrywa się złotem, a każde trafienie wybija z niego monety.",
   4047: "w tym {n} bez utraty PŻ (bezbłędne zwycięstwo)|w tym {n} bez utraty PŻ (bezbłędne zwycięstwa)|w tym {n} bez utraty PŻ (bezbłędnych zwycięstw)",
-  4048: "Żyła wyczerpana! +{0} złota"
+  4048: "Żyła wyczerpana! +{0} złota",
+  4049: "Bezbłędnie ×{1}! +{0} złota"
 };

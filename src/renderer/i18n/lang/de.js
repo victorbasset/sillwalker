@@ -2920,5 +2920,6 @@ export default {
   4045: "Goldpanzer!",
   4046: "Neue Bossfähigkeit, der Goldpanzer (Zonen 5, 15, 25 …): Alle 10 s bedeckt sich der Boss mit Gold, und jeder Treffer lässt Münzen hervorsprudeln.",
   4047: "davon {n} ohne LP-Verlust (makelloser Sieg)|davon {n} ohne LP-Verlust (makellose Siege)",
-  4048: "Ader erschöpft! +{0} Gold"
+  4048: "Ader erschöpft! +{0} Gold",
+  4049: "Makellos ×{1}! +{0} Gold"
 };

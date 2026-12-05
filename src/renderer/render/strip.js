@@ -350,8 +350,9 @@ export class StripRenderer {
     // (it. 1865) bandit : l'or volé file du héros vers lui (et revient quand il tombe)
     g.on("goldStolen", ({ amount }) => this.float(this.heroX + 10, 44, tx("{0} or", { 0: "−" + fmt(amount) }), "#ffd34d"));
     // (it. 4302) victoire parfaite sur un boss : un mot au-dessus du vaincu, plus haut que « Pulvérisé ! »
-    g.on("perfectBoss", ({ gold, n }) => {
-      this.float(this.monX() + 4, 24, tx("Parfait ! +{0} or", { 0: fmt(gold) }), "#8fe8ff", true);
+    g.on("perfectBoss", ({ gold, n, run }) => {
+      // (it. 4328) dès deux d'affilée, la série : « Parfait ×3 ! »
+      this.float(this.monX() + 4, 24, run >= 2 ? tx("Parfait ×{1} ! +{0} or", { 0: fmt(gold), 1: run }) : tx("Parfait ! +{0} or", { 0: fmt(gold) }), "#8fe8ff", true);
       if (n === 1) setTimeout(() => this.say(SPEECH.perfectBossFirst, true), 2500); // (it. 4306) après la bannière
     });
     g.on("goldBack", ({ amount }) => this.float(this.heroX + 10, 44, tx("{0} or", { 0: "+" + fmt(amount) }), "#ffe27a"));

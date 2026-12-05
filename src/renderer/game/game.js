@@ -1459,11 +1459,13 @@ export class Game {
     // (it. 4302) victoire parfaite : boss vaincu sans que le héros perde un PV (esquives et boucliers comptent) : or en plus, un mot
     // sur la bande, une bannière aux paliers (PERFECT_BOSS.steps). Fréquente en remontant après une ascension (≈ 60 % des boss,
     // simulate 12 h : la puissance gagnée se sent), rare au record (≈ 0 passé les 20 premières minutes)
+    // (it. 4328) série de victoires parfaites d'affilée (remise à zéro par un boss qui touche le héros) : le mot de la bande la montre
+    if (m.boss) R.perfectRun = m.touched ? 0 : (R.perfectRun || 0) + 1;
     if (m.boss && !m.touched) {
       const bonus = Math.round(gold * PERFECT_BOSS.gold); S.gold += bonus; S.stats.goldTotal = (S.stats.goldTotal || 0) + bonus;
       S.stats.perfectBoss = (+S.stats.perfectBoss || 0) + 1;
       this.questProgress("flawless", 1); // (it. 4304)
-      if (!this._offline) this.emit("perfectBoss", { gold: bonus, n: S.stats.perfectBoss });
+      if (!this._offline) this.emit("perfectBoss", { gold: bonus, n: S.stats.perfectBoss, run: R.perfectRun });
     }
     if (m.stolen > 0) { S.gold += m.stolen; this.emit("goldBack", { amount: m.stolen }); } // (it. 1865) le bandit rend ce qu'il a volé
     // (it. 926) rythme récent (60 dernières victoires) : estimation du temps restant des quêtes (questEta)

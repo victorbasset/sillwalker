@@ -2920,5 +2920,6 @@ export default {
   4045: "¡Caparazón dorado!",
   4046: "Nueva habilidad de jefe, el Caparazón dorado (zonas 5, 15, 25…): cada 10 s, el jefe se cubre de oro y cada golpe que recibe hace saltar monedas.",
   4047: "de ellos {n} sin perder PV (victoria perfecta)|de ellos {n} sin perder PV (victorias perfectas)",
-  4048: "¡Filón agotado! +{0} de oro"
+  4048: "¡Filón agotado! +{0} de oro",
+  4049: "¡Perfecto ×{1}! +{0} de oro"
 };

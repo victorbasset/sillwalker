@@ -1044,11 +1044,16 @@ test("victoire parfaite sur un boss (it. 4302) : aucun PV perdu = or en plus et 
   g.R.mon = g.makeMonster(true); g.R.mode = "fight"; g.R.mon.atk = 50; g.R.shield = 0;
   const hs = g.stats(); hs.dodge = 0; g.monsterAttack(g.R.mon, hs, 1); assert.ok(g.R.mon.touched, "touché");
   g.killMonster(); assert.equal(got.length, 1, "pas de victoire parfaite"); assert.equal(g.S.stats.perfectBoss, 1);
+  // (it. 4328) série d'affilée : remise à zéro par le boss touché, puis 1, 2
+  assert.equal(g.R.perfectRun, 0, "série rompue par le boss qui a touché");
+  // capacités retirées : un boss Tenace se relève au premier coup fatal (killMonster ne le tue pas)
+  for (let i = 0; i < 2; i++) { g.R.mon = g.makeMonster(true); g.R.mon.mech = []; g.R.mon.skill = null; g.R.mode = "fight"; g.killMonster(); }
+  assert.equal(g.R.perfectRun, 2); assert.equal(got[got.length - 1].run, 2);
   // un monstre ordinaire ne compte pas ; paliers de bannière croissants
-  g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); assert.equal(got.length, 1);
+  const nBefore = got.length; g.R.mon = g.makeMonster(false); g.R.mon.boss = false; g.R.mode = "fight"; g.killMonster(); assert.equal(got.length, nBefore);
   assert.deepEqual([...PB.steps].sort((a, b) => a - b), PB.steps); assert.equal(PB.steps[0], 1);
   // (it. 4303) succès Sans une égratignure : 100 victoires parfaites, progression plafonnée
-  assert.ok(!reachedAchievements(g.S).includes("PERFECT_BOSS_100")); assert.deepEqual(ACH_PROGRESS.PERFECT_BOSS_100(g.S), [1, 100]);
+  assert.ok(!reachedAchievements(g.S).includes("PERFECT_BOSS_100")); assert.deepEqual(ACH_PROGRESS.PERFECT_BOSS_100(g.S), [g.S.stats.perfectBoss, 100]);
   g.S.stats.perfectBoss = 140; assert.ok(reachedAchievements(g.S).includes("PERFECT_BOSS_100")); assert.deepEqual(ACH_PROGRESS.PERFECT_BOSS_100(g.S), [100, 100]);
 });
 
