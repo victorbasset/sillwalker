@@ -31,7 +31,7 @@ Sillwalker vit dans une fine bande au bord de l'écran, juste au-dessus de la ba
 [*]Plus de 30 régions et 80 monstres (et de rares chatoyants à collectionner), élites dorés, gobelins fuyards et boss qui gardent des reliques
 [*]Une histoire racontée en petites cinématiques, jusqu'au Briseur d'Étoiles… et au-delà
 [*]Des ascensions pour repartir plus fort, et 28 automatismes à débloquer au fil du jeu
-[*]Jamais deux heures pareilles : 25 événements rares, 20 capacités de boss, 16 sortes d'élites, une bénédiction différente chaque jour, un défi chaque semaine et 31 sortes de quêtes
+[*]Jamais deux heures pareilles : 25 événements rares, 20 capacités de boss, 16 sortes d'élites, une bénédiction différente chaque jour, un défi chaque semaine et 32 sortes de quêtes
 [*]Des récompenses qui tombent souvent : primes de record, coffres dorés, séries de coups critiques fêtées
 [/list]
 
@@ -63,7 +63,7 @@ Sillwalker lives in a thin strip at the edge of your screen, right above the tas
 [*]Over 30 regions and 80 monsters (plus rare shimmering ones to collect), golden elites, fleeing goblins and bosses guarding relics
 [*]A story told through tiny cutscenes, all the way to the Starbreaker… and beyond
 [*]Ascensions to start over stronger, and 28 automations to unlock along the way
-[*]No two hours alike: 25 rare events, 20 boss abilities, 16 kinds of elites, a different blessing every day, a challenge every week and 31 kinds of quests
+[*]No two hours alike: 25 rare events, 20 boss abilities, 16 kinds of elites, a different blessing every day, a challenge every week and 32 kinds of quests
 [*]Rewards that keep coming: record bonuses, golden chests, celebrated critical streaks
 [/list]
 
@@ -95,7 +95,7 @@ Sillwalker vive en una franja fina en el borde de la pantalla, justo encima de l
 [*]Más de 30 regiones y 80 monstruos (y raros tornasolados para coleccionar), élites dorados, goblins huidizos y jefes que guardan reliquias
 [*]Una historia contada en pequeñas cinemáticas, hasta el Rompeestrellas… y más allá
 [*]Ascensiones para volver a empezar más fuerte, y 28 automatismos que desbloquear
-[*]Nunca dos horas iguales: 25 eventos raros, 20 habilidades de jefe, 16 tipos de élites, una bendición distinta cada día, un desafío cada semana y 31 tipos de misiones
+[*]Nunca dos horas iguales: 25 eventos raros, 20 habilidades de jefe, 16 tipos de élites, una bendición distinta cada día, un desafío cada semana y 32 tipos de misiones
 [*]Recompensas constantes: primas de récord, cofres dorados, rachas de golpes críticos celebradas
 [/list]
 
@@ -127,7 +127,7 @@ Sillwalker vive em uma faixa fina na borda da tela, logo acima da barra de taref
 [*]Mais de 30 regiões e 80 monstros (e raros cintilantes para colecionar), elites dourados, goblins fujões e chefes que guardam relíquias
 [*]Uma história contada em pequenas cenas, até o Quebra-Estrelas… e além
 [*]Ascensões para recomeçar mais forte, e 28 automatismos para desbloquear
-[*]Nunca duas horas iguais: 25 eventos raros, 20 habilidades de chefe, 16 tipos de elites, uma bênção diferente a cada dia, um desafio a cada semana e 31 tipos de missões
+[*]Nunca duas horas iguais: 25 eventos raros, 20 habilidades de chefe, 16 tipos de elites, uma bênção diferente a cada dia, um desafio a cada semana e 32 tipos de missões
 [*]Recompensas constantes: prêmios de recorde, baús dourados, sequências de golpes críticos comemoradas
 [/list]
 
@@ -159,7 +159,7 @@ Sillwalker lebt in einem schmalen Streifen am Bildschirmrand, direkt über der T
 [*]Über 30 Regionen und 80 Monster (dazu seltene schimmernde zum Sammeln), goldene Eliten, flüchtende Kobolde und Bosse, die Relikte bewachen
 [*]Eine Geschichte in kleinen Zwischensequenzen, bis zum Sternenbrecher… und darüber hinaus
 [*]Aufstiege, um stärker neu zu beginnen, und 28 Automatiken zum Freischalten
-[*]Keine Stunde wie die andere: 25 seltene Ereignisse, 20 Bossfähigkeiten, 16 Elitearten, jeden Tag ein anderer Segen, jede Woche eine Herausforderung und 31 Questarten
+[*]Keine Stunde wie die andere: 25 seltene Ereignisse, 20 Bossfähigkeiten, 16 Elitearten, jeden Tag ein anderer Segen, jede Woche eine Herausforderung und 32 Questarten
 [*]Belohnungen am laufenden Band: Rekordprämien, goldene Truhen, gefeierte Kritserien
 [/list]
 
@@ -191,7 +191,7 @@ Sillwalker żyje w wąskim pasku na krawędzi ekranu, tuż nad paskiem zadań. K
 [*]Ponad 30 krain i 80 potworów (i rzadkie lśniące do kolekcji), złote elity, uciekające gobliny i bossowie strzegący reliktów
 [*]Historia opowiedziana w krótkich przerywnikach, aż do Łamacza Gwiazd… i dalej
 [*]Wniebowstąpienia, by zacząć od nowa silniejszym, i 28 automatyzacji do odblokowania
-[*]Żadne dwie godziny nie są takie same: 25 rzadkich wydarzeń, 20 umiejętności bossów, 16 rodzajów elit, codziennie inne błogosławieństwo, co tydzień wyzwanie i 31 rodzajów zadań
+[*]Żadne dwie godziny nie są takie same: 25 rzadkich wydarzeń, 20 umiejętności bossów, 16 rodzajów elit, codziennie inne błogosławieństwo, co tydzień wyzwanie i 32 rodzaje zadań
 [*]Nagrody bez przerwy: premie za rekord, złote skrzynie, świętowane serie trafień krytycznych
 [/list]
 
@@ -223,7 +223,7 @@ Sillwalker живёт в узкой полосе у края экрана, пр�
 [*]Более 30 регионов и 80 монстров (и редкие мерцающие для коллекции), золотые элиты, убегающие гоблины и боссы, охраняющие реликвии
 [*]История в коротких роликах — вплоть до Сокрушителя Звёзд… и дальше
 [*]Вознесения, чтобы начать заново сильнее, и 28 автоматизаций, которые можно открыть
-[*]Ни один час не похож на другой: 25 редких событий, 20 способностей боссов, 16 видов элит, каждый день новое благословение, каждую неделю испытание и 31 вид заданий
+[*]Ни один час не похож на другой: 25 редких событий, 20 способностей боссов, 16 видов элит, каждый день новое благословение, каждую неделю испытание и 32 вида заданий
 [*]Награды одна за другой: премии за рекорд, золотые сундуки, отмеченные серии критов
 [/list]
 
@@ -255,7 +255,7 @@ Sillwalker 住在屏幕边缘、任务栏正上方的一条细长条中。鼠标
 [*]30 多个地区与 80 种怪物（还有可收集的稀有闪光怪物），金色精英、逃跑的哥布林以及守护圣物的首领
 [*]用小段过场动画讲述的故事，直到碎星者……乃至更远
 [*]飞升后变得更强重新出发，还有 28 项自动化功能等你解锁
-[*]每个小时都不一样：25 种稀有事件、20 种首领技能、16 种精英、每天不同的祝福、每周挑战，以及 31 种任务
+[*]每个小时都不一样：25 种稀有事件、20 种首领技能、16 种精英、每天不同的祝福、每周挑战，以及 32 种任务
 [*]奖励源源不断：纪录奖励、金色宝箱、值得庆祝的暴击连击
 [/list]
 
@@ -287,7 +287,7 @@ Sillwalker は画面の端、タスクバーのすぐ上にある細い帯の中
 [*]30以上の地域と80種のモンスター（集めたい珍しいきらめく個体も）、金色のエリート、逃げるゴブリン、聖遺物を守るボス
 [*]小さなカットシーンで語られる物語。星砕きまで……そしてその先へ
 [*]昇天でより強くなって再出発、解放できる28の自動化
-[*]同じ一時間は二度とない：25 種のレアイベント、20 種のボス能力、16 種のエリート、日替わりの祝福、週替わりの挑戦、31 種のクエスト
+[*]同じ一時間は二度とない：25 種のレアイベント、20 種のボス能力、16 種のエリート、日替わりの祝福、週替わりの挑戦、32 種のクエスト
 [*]ご褒美が次々と：記録ボーナス、黄金の宝箱、祝われるクリティカル連続
 [/list]
 
@@ -319,7 +319,7 @@ Sillwalker는 화면 가장자리, 작업 표시줄 바로 위의 얇은 띠에 
 [*]30곳이 넘는 지역과 80종의 몬스터(수집할 희귀한 반짝이는 몬스터도), 황금 정예, 도망치는 고블린, 유물을 지키는 보스
 [*]짧은 컷신으로 펼쳐지는 이야기, 별파괴자까지… 그리고 그 너머로
 [*]승천으로 더 강해져 다시 출발, 해금할 수 있는 자동화 28가지
-[*]같은 한 시간은 없습니다: 희귀 이벤트 25종, 보스 능력 20종, 정예 16종, 매일 바뀌는 축복, 매주 도전, 퀘스트 31종
+[*]같은 한 시간은 없습니다: 희귀 이벤트 25종, 보스 능력 20종, 정예 16종, 매일 바뀌는 축복, 매주 도전, 퀘스트 32종
 [*]끊임없는 보상: 기록 보상, 황금 상자, 축하받는 치명타 연속
 [/list]
 

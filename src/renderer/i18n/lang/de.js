@@ -2910,5 +2910,8 @@ export default {
   4035: "Erster makelloser Sieg gegen einen Boss: kein LP verloren!",
   4036: "{n} makelloser Sieg gegen einen Boss!|{n} makellose Siege gegen Bosse!",
   4037: "Makelloser Sieg: Ein Boss, der besiegt wird, ohne dass der Held LP verliert, bringt 50 % mehr Gold („Makellos!“ auf der Leiste, ein Banner beim 1., 10., 100. …).",
-  4038: "Ohne einen Kratzer (100 Bosse besiegt, ohne LP zu verlieren)"
+  4038: "Ohne einen Kratzer (100 Bosse besiegt, ohne LP zu verlieren)",
+  4039: "{n} Boss besiegen, ohne LP zu verlieren|{n} Bosse besiegen, ohne LP zu verlieren",
+  4040: "Neue Quest nach einem Aufstieg: Bosse besiegen, ohne LP zu verlieren (32. Questart).",
+  4041: "Erfolg Ohne einen Kratzer: 100 Bosse besiegt, ohne LP zu verlieren (99 Erfolge)."
 };

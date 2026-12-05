@@ -170,6 +170,13 @@ export const QUEST_TEMPLATES = {
     text: (q) => tx("Enchaîner un déferlement de {0} zones", { 0: q.goal }),
     make: (S) => ({ goal: randInt(5, 8), reward: { chest: 2, gold: Math.round(goldScale(S) * 120) } }),
   },
+  // (it. 4304) boss vaincus sans perdre un PV (victoire parfaite, it. 4302) : ≈ 60 % des boss pendant la remontée après une ascension,
+  // presque jamais au record ; même condition que le déferlement (au moins 25 zones de remontée), après une première victoire parfaite
+  flawless: {
+    ok: (S) => (+(S.stats && S.stats.perfectBoss) || 0) > 0 && (S.prestige && S.prestige.count) > 0 && S.best <= (+S.prestige.bestRun || 0) - 25,
+    text: (q) => txn(q.goal, "Vaincre {n} boss sans perdre un PV|Vaincre {n} boss sans perdre un PV"),
+    make: (S) => ({ goal: randInt(2, 4), reward: { chest: 2, gold: Math.round(goldScale(S) * 120) } }),
+  },
   // (it. 3599) forger un objet jusqu'à +10 (fêté depuis l'it. 3579) : seulement après un premier objet à +10 (sinon trop lointaine)
   forgemax: {
     ok: (S) => (+S.stats.forgeMax || 0) > 0,
@@ -255,7 +262,7 @@ export function critChainGoal(critPct) {
   const p = Math.min(0.95, Math.max(0.25, (+critPct || 0) / 100));
   return Math.max(3, Math.min(60, Math.floor(Math.log(1 / (600 * (1 - p))) / Math.log(p))));
 }
-const WEIGHTS = { critchain: 1, kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1, beast: 1, surge: 1, forgemax: 1, smash: 1, shimmer: 1, combo: 1 };
+const WEIGHTS = { critchain: 1, kill: 3, hunt: 3, elite: 2, boss: 2, gold: 2, forge: 1, zone: 1, expedition: 1, transmute: 1, loot: 2, event: 1, tap: 1, crit: 1, spell: 1, chest: 1, prey: 1, champion: 1, level: 1, goblin: 1, star: 1, petxp: 1, spend: 1, nugget: 1, perfect: 1, beast: 1, surge: 1, flawless: 1, forgemax: 1, smash: 1, shimmer: 1, combo: 1 };
 
 /**
  * Difficulté : 1 à 3 étoiles. Objectif et récompenses multipliés ; les quêtes

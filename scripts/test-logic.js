@@ -1236,6 +1236,19 @@ test("quête « déferlement » (it. 3557) : après une ascension seulement, la 
   for (let i = 0; i < 4; i++) zone(1); assert.equal(g.S.quests.slots[0].progress, 5);
 });
 
+test("quête Vaincre N boss sans perdre un PV (it. 4304) : pendant la remontée, après une première victoire parfaite ; avancée par une victoire parfaite", () => {
+  const QT = M_quests_js.QUEST_TEMPLATES;
+  const g = new Game(freshState()); g.S.prestige.count = 1; g.S.prestige.bestRun = 80; g.S.best = 30; g.S.zone = 30;
+  assert.ok(!QT.flawless.ok(g.S), "aucune victoire parfaite encore");
+  g.S.stats.perfectBoss = 1; assert.ok(QT.flawless.ok(g.S));
+  g.S.best = 60; assert.ok(!QT.flawless.ok(g.S), "près du record : pas proposée"); g.S.best = 30;
+  g.S.prestige.count = 0; assert.ok(!QT.flawless.ok(g.S), "sans ascension"); g.S.prestige.count = 1;
+  g.S.quests.slots = [{ uid: 7, kind: "flawless", goal: 2, progress: 0, reward: { gold: 1 } }];
+  g.R.mon = g.makeMonster(true); g.R.mode = "fight"; g.killMonster(); assert.equal(g.S.quests.slots[0].progress, 1);
+  g.R.mon = g.makeMonster(true); g.R.mode = "fight"; g.R.mon.touched = true; g.killMonster(); assert.equal(g.S.quests.slots[0].progress, 1, "touché : rien");
+  assert.ok(QT.flawless.text({ goal: 3 }).includes("3"));
+});
+
 test("fin d'un déferlement échu (it. 3559) : annoncée dès que le délai est dépassé, sans attendre la zone suivante", () => {
   const { SURGE } = M_events_js;
   const g = new Game(freshState()); const got = []; g.on("surgeEnd", (e) => got.push(e.n));

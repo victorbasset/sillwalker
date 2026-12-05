@@ -4040,5 +4040,8 @@ export const KEYS = [
   "Première victoire parfaite sur un boss : aucun PV perdu !",
   "{n} victoire parfaite sur un boss !|{n} victoires parfaites sur un boss !",
   "Victoire parfaite : un boss vaincu sans que le héros perde un PV rapporte 50 % d’or en plus (« Parfait ! » sur la bande, bannière à la 1re, 10e, 100e…).",
-  "Sans une égratignure (100 boss vaincus sans perdre un PV)"
+  "Sans une égratignure (100 boss vaincus sans perdre un PV)",
+  "Vaincre {n} boss sans perdre un PV|Vaincre {n} boss sans perdre un PV",
+  "Nouvelle quête après une ascension : vaincre des boss sans perdre un PV (32e sorte de quête).",
+  "Succès Sans une égratignure : 100 boss vaincus sans perdre un PV (99 succès)."
 ];

@@ -2910,5 +2910,8 @@ export default {
   4035: "First flawless win against a boss: no HP lost!",
   4036: "{n} flawless win against a boss!|{n} flawless wins against bosses!",
   4037: "Flawless victory: a boss defeated without the hero losing any HP gives 50% more gold (“Flawless!” on the strip, a banner on the 1st, 10th, 100th…).",
-  4038: "Not a Scratch (100 bosses defeated without losing any HP)"
+  4038: "Not a Scratch (100 bosses defeated without losing any HP)",
+  4039: "Defeat {n} boss without losing any HP|Defeat {n} bosses without losing any HP",
+  4040: "New quest after an ascension: defeat bosses without losing any HP (32nd kind of quest).",
+  4041: "Not a Scratch achievement: 100 bosses defeated without losing any HP (99 achievements)."
 };

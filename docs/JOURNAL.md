@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4304) 32e sorte de quête « Vaincre N boss sans perdre un PV » (flawless : après une ascension et une première victoire parfaite, au moins 25 zones
+  de remontée comme le déferlement ; objectif 2-4, icône du cœur) ; sonde (quête forcée après l'ascension, 6 h et fin de partie, 3 graines) : finie en 1-7 min pour
+  4 ou 12 ; page du magasin 32 sortes (10 langues) ; édition 320 (quête + succès), liste de la 0.1.20 : 9. npm test 514, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4303) Succès Sans une égratignure (PERFECT_BOSS_100 : 100 victoires parfaites sur un boss ; 99 succès), 10 langues, progression, icône Steam
   (seules les deux nouvelles copiées, rendu des autres identique), steam/achievements.md, checklist, README ; test. npm test 513, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4302) Victoire parfaite : boss vaincu sans que le héros perde un PV (marque `touched` posée par monsterAttack ; esquives et boucliers comptent)

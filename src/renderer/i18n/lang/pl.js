@@ -2910,5 +2910,8 @@ export default {
   4035: "Pierwsze bezbłędne zwycięstwo nad bossem: zero straconych PŻ!",
   4036: "{n} bezbłędne zwycięstwo nad bossem!|{n} bezbłędne zwycięstwa nad bossami!|{n} bezbłędnych zwycięstw nad bossami!",
   4037: "Bezbłędne zwycięstwo: boss pokonany bez utraty PŻ przez bohatera daje 50 % więcej złota („Bezbłędnie!” na pasku, baner przy 1., 10., 100.…).",
-  4038: "Bez zadrapania (100 bossów pokonanych bez utraty PŻ)"
+  4038: "Bez zadrapania (100 bossów pokonanych bez utraty PŻ)",
+  4039: "Pokonaj {n} bossa bez utraty PŻ|Pokonaj {n} bossów bez utraty PŻ|Pokonaj {n} bossów bez utraty PŻ",
+  4040: "Nowe zadanie po wniebowstąpieniu: pokonuj bossów bez utraty PŻ (32. rodzaj zadania).",
+  4041: "Osiągnięcie Bez zadrapania: 100 bossów pokonanych bez utraty PŻ (99 osiągnięć)."
 };

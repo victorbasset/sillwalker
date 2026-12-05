@@ -1441,6 +1441,7 @@ export class Game {
     if (m.boss && !m.touched) {
       const bonus = Math.round(gold * PERFECT_BOSS.gold); S.gold += bonus; S.stats.goldTotal = (S.stats.goldTotal || 0) + bonus;
       S.stats.perfectBoss = (+S.stats.perfectBoss || 0) + 1;
+      this.questProgress("flawless", 1); // (it. 4304)
       if (!this._offline) this.emit("perfectBoss", { gold: bonus, n: S.stats.perfectBoss });
     }
     if (m.stolen > 0) { S.gold += m.stolen; this.emit("goldBack", { amount: m.stolen }); } // (it. 1865) le bandit rend ce qu'il a volé

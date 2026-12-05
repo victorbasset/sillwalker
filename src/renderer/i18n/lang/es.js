@@ -2910,5 +2910,8 @@ export default {
   4035: "¡Primera victoria perfecta contra un jefe: ningún PV perdido!",
   4036: "¡{n} victoria perfecta contra un jefe!|¡{n} victorias perfectas contra jefes!",
   4037: "Victoria perfecta: un jefe derrotado sin que el héroe pierda PV da un 50 % más de oro («¡Perfecto!» en la franja, un estandarte en la 1.ª, la 10.ª, la 100.ª…).",
-  4038: "Sin un rasguño (100 jefes derrotados sin perder PV)"
+  4038: "Sin un rasguño (100 jefes derrotados sin perder PV)",
+  4039: "Derrotar {n} jefe sin perder PV|Derrotar {n} jefes sin perder PV",
+  4040: "Nueva misión tras una ascensión: derrotar jefes sin perder PV (32.º tipo de misión).",
+  4041: "Logro Sin un rasguño: 100 jefes derrotados sin perder PV (99 logros)."
 };
