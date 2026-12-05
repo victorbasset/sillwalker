@@ -5,6 +5,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4382) Dernier point de la relecture (it. 4379, détail) : 📅 de la bannière « Nouveau défi de la semaine » et du résumé d'absence. Capture
+  (--stage qui émet weeklyNew, dev-data, en, 1920) : 📅 rendu en emoji couleur (U+1F4C5, présentation emoji par défaut ; 🗓 U+1F5D3, présentation texte par
+  défaut, était le seul à tomber sur le glyphe de secours, it. 4314). Jeu inchangé.
 - 2026-12-05 (it. 4381) REVUE GÉNÉRALE (danseuse de lames, cryomancien, barde) : captures fr, en, ja de l'Aventure, du Héros, des Statistiques et du mode mini
   propres, aucune erreur d'interface ; perf bande 19,3 %, panneau 19,2 %, mini 5,3 %, icône 0,4 % ; simulate 12 h : 67, 64, 65. Jeu inchangé.
 - 2026-12-05 (it. 4380) Pour Victor : les corrections de la relecture de code. Jeu inchangé.
