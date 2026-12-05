@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4334) Réplique du héros à la toute première Carapace dorée (« De l’or sur sa carapace ! Chaque coup en fait jaillir : frappe vite ! », 10 langues ;
+  S.stats.goldShells compte les carapaces) ; vérifiée en polonais. save-fuzz dev ok, npm test 516, autotest 353/353.
 - 2026-12-05 (it. 4333) perf du mode mini avec la Carapace dorée imposée en permanence : 5,36 / 5,89 / 5,43 % contre 5,26 / 5,40 / 5,50 % sans (mesures alternées) :
   bruit (le 5,89 isolé ne se reproduit pas). Jeu inchangé.
 - 2026-12-05 (it. 4332) Mode mini : contour or du boss pendant la Carapace dorée (mini.js, images en cache, reframe ; capture vérifiée). npm test 516, autotest 353/353.

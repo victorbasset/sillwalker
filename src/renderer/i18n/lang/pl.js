@@ -2923,5 +2923,6 @@ export default {
   4048: "Żyła wyczerpana! +{0} złota",
   4049: "Bezbłędnie ×{1}! +{0} złota",
   4050: "Złoty pancerz: gdy boss odda całe złoto, „Żyła wyczerpana!” wyrzuca deszcz monet z sumą z walki.",
-  4051: "Bezbłędne zwycięstwa z rzędu: „Bezbłędnie ×3!” na pasku, a ich liczba po najechaniu na „Pokonani bossowie” w Statystykach."
+  4051: "Bezbłędne zwycięstwa z rzędu: „Bezbłędnie ×3!” na pasku, a ich liczba po najechaniu na „Pokonani bossowie” w Statystykach.",
+  4052: "Złoto na jego pancerzu! Każde trafienie coś wybija: bij szybko!"
 };

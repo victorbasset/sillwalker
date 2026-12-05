@@ -106,6 +106,7 @@ const SPEECH = {
   relentless: [tx("Plus je le frappe, plus il s’énerve… Finissons-en vite !")], // (it. 3200) premier Acharné
   hexer: [tx("Une aura maléfique… Gare à ses malédictions !")], // (it. 3343) premier Maléfique
   firstKill: [tx("Et d’un ! L’or et le butin tombent tout seuls.")], // (it. 3548) toute première victoire
+  goldshellFirst: [tx("De l’or sur sa carapace ! Chaque coup en fait jaillir : frappe vite !")], // (it. 4334) première Carapace dorée
   perfectBossFirst: [tx("Pas une égratignure ! Et une poignée d’or en plus.")], // (it. 4306) première victoire parfaite sur un boss
   lavish: [tx("Un Prodigue ! Celui-là va bien payer."), tx("Oh, un Prodigue… Ça sent le beau butin !")], // (it. 3524) élite généreuse
   herald: [tx("Un Héraut ! Qu’annonce-t-il ?"), tx("Un Héraut… Il porte une surprise !")], // (it. 4034) il annonce un événement rare
@@ -404,6 +405,7 @@ export class StripRenderer {
         if (id === "spores") { this.juice.sparkles(this.monX() + 14, this.ground - 18, col, 12); this.juice.sparkles(this.heroX + 10, this.ground - 34, col, 10); }
       }
     });
+    g.on("bossSkill", ({ id, first }) => { if (id === "goldshell" && first) setTimeout(() => this.say(SPEECH.goldshellFirst, true), 700); }); // (it. 4334)
     g.on("bossSkill", ({ id }) => {
       const label = { enrage: [tx("ENRAGÉ !"), "#ff4a4a"], shell: [tx("Carapace !"), "#9fd8ff"], mirror: [tx("Miroir !"), "#e0d8ff"], goldshell: [tx("Carapace dorée !"), "#ffd34d"], frost: [tx("Gelé !"), "#bfe8ff"], smash: ["", ""], fury: [tx("Fureur !"), "#ff9a4a"], bulwark: [tx("Peau de pierre brisée !"), "#c9ced6"], curse: [tx("Maudit !"), "#b07cff"], curseBlocked: [tx("Malédiction repoussée !"), "#bfefff"], venomBlocked: [tx("Venin repoussé !"), "#bfefff"], tenacious: [tx("Il se relève !"), "#ff9a4a"] }[id];
       if (id === "tenacious") { this.shake(0.25); if (this.active && this.juice.full) this.juice.sparkles(this.monX() + 20, this.ground - 30, "#ff9a4a", 10); }

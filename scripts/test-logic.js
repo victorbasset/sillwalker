@@ -1072,6 +1072,7 @@ test("Carapace dorée (it. 4312) : boss des zones 5, 15, 25… ; or qui jaillit 
   assert.ok(!(m.goldShell > 0), "pas encore levée");
   for (let i = 0; i < 5; i++) g.bossTick(m, hs, 0.1);
   assert.ok(m.goldShell > 0, "levée après " + GOLDSHELL.first + " s");
+  assert.equal(g.S.stats.goldShells, 1, "première carapace comptée (it. 4334)");
   for (let t = 0; t < GOLDSHELL.s + 0.2; t += 0.1) g.bossTick(m, hs, 0.1);
   assert.ok(!(m.goldShell > 0), "retombée après " + GOLDSHELL.s + " s");
   m.goldShell = 2;

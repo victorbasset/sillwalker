@@ -4053,5 +4053,6 @@ export const KEYS = [
   "Filon épuisé ! +{0} or",
   "Parfait ×{1} ! +{0} or",
   "Carapace dorée : quand le boss a donné tout son or, « Filon épuisé ! » fait jaillir une gerbe de pièces avec le total du combat.",
-  "Victoires parfaites d’affilée : « Parfait ×3 ! » sur la bande, et leur nombre au survol de « Boss vaincus » dans les Statistiques."
+  "Victoires parfaites d’affilée : « Parfait ×3 ! » sur la bande, et leur nombre au survol de « Boss vaincus » dans les Statistiques.",
+  "De l’or sur sa carapace ! Chaque coup en fait jaillir : frappe vite !"
 ];

@@ -832,7 +832,12 @@ export class Game {
     }
     if (mech.includes("goldshell")) { // (it. 4312) Carapace dorée
       m.goldShellT = (m.goldShellT ?? GOLDSHELL.first) - dt;
-      if (m.goldShellT <= 0 && !(m.goldShell > 0)) { m.goldShell = GOLDSHELL.s; m.goldShellT = GOLDSHELL.every; this.emit("bossSkill", { id: "goldshell" }); }
+      if (m.goldShellT <= 0 && !(m.goldShell > 0)) {
+        m.goldShell = GOLDSHELL.s; m.goldShellT = GOLDSHELL.every;
+        // (it. 4334) la toute première carapace de la partie : le héros explique (strip.js, SPEECH.goldshellFirst)
+        const n = this.S.stats.goldShells = (+this.S.stats.goldShells || 0) + 1;
+        this.emit("bossSkill", { id: "goldshell", first: n === 1 });
+      }
       if (m.goldShell > 0) m.goldShell = Math.max(0, m.goldShell - dt);
     }
     if (mech.includes("mirror")) {

@@ -2923,5 +2923,6 @@ export default {
   4048: "Veio esgotado! +{0} de ouro",
   4049: "Perfeito ×{1}! +{0} de ouro",
   4050: "Carapaça dourada: quando o chefe já deu todo o ouro, “Veio esgotado!” faz saltar uma chuva de moedas com o total do combate.",
-  4051: "Vitórias perfeitas seguidas: “Perfeito ×3!” na faixa, e o número delas ao passar o mouse sobre “Chefes derrotados” em Estatísticas."
+  4051: "Vitórias perfeitas seguidas: “Perfeito ×3!” na faixa, e o número delas ao passar o mouse sobre “Chefes derrotados” em Estatísticas.",
+  4052: "Ouro na carapaça dele! Cada golpe faz saltar um pouco: bata rápido!"
 };
