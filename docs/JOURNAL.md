@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4350) Filons et carapaces mesurés sur dev-data et la partie de 6 h (2 h, 2 graines) : 0,5 à 5 filons par heure selon l'endroit ; idée du défi
+  des filons complétée (plutôt sur les carapaces). Jeu inchangé.
 - 2026-12-05 (it. 4349) Défi de la semaine des filons étudié puis reporté (objectif impossible à étalonner le jour de la sortie) : idée P3 notée. Jeu inchangé.
 - 2026-12-05 (it. 4348) save-fuzz après les compteurs de la nuit (perfectBoss, goldShells, goldVeins) : fin ok (1 246), 6h ok (1 232). Jeu inchangé.
 - 2026-12-05 (it. 4347) CLAUDE.md : pièges des capacités de boss (ORDER redistribue tout ; Carapace dorée en plus, cut 0 et pourquoi ; compteurs). first-minutes
@@ -12510,6 +12512,9 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
   que les semaines du 30/11 et du 7/12, figées par un test, ne changent pas). Pas fait le jour de la sortie : impossible d'étalonner l'objectif. simulate 12 h donne
   15-22 filons, mais un joueur bloqué au mur d'une zone en 5 combat ce boss en boucle et en épuise bien plus ; et le joueur simulé ne ramasse aucune pépite
   (aucune comparaison possible avec le défi des pépites). Mesurer d'abord sur dev-data et sur une partie bloquée à un mur (zone 65).
+  (it. 4350) Mesuré, 2 h depuis dev-data (record 59) : 11-22 carapaces, 1-2 filons ; depuis la partie de 6 h (record 56, boss 55 à carapace) : 57-67 carapaces,
+  10-11 filons. De 0,5 à 5 filons par heure selon l'endroit : un objectif fixe serait soit trivial soit hors de portée ; préférer un défi sur les CARAPACES
+  (plus régulier) ou un objectif qui dépend du record.
 - P2 (it. 4209, pour la 0.1.20 : la 0.1.19 a surtout donné des événements, des familiers et des maximums ; varier) Trois sortes de nouveautés à peser demain matin :
   1) DÉFI DE LA SEMAINE (anticipation, objectif long) : un objectif tiré le lundi (ex. « 3 Double prodiges », « 50 élites », « record +5 zones »), barre dans
   les Quêtes, gros coffre le dimanche ; calendrier déterministe comme daymods.js (tirage par numéro de semaine, rien à sauvegarder sauf la progression).
