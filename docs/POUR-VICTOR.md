@@ -10,6 +10,9 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   dans un worktree (npm test 511) ; devlog en brouillon (titre « Sillwalker 0.1.20 – the weekly challenge »), accroches 10 langues, couverture.
 - Victoire parfaite sur un boss (aucun PV perdu : +50 % de son or, « Parfait ! », bannière aux paliers ; édition 319, it. 4302) et succès Sans une égratignure
   (100 victoires parfaites, PERFECT_BOSS_100 : 99 succès, it. 4303) ; Steam, si déjà configuré : créer ce succès et son icône (steam/achievement-icons).
+- Fin de matinée, suite (it. 4374-4377) : collection des capacités de boss (+0,25 % de dégâts contre les boss par capacité vaincue, bannière, « (N / 16) » dans
+  le Bestiaire) ; ÉQUILIBRE : le coffre des victoires parfaites passe de 5 à 10 d'affilée (à 5, les 20 héros s'écartaient : gardien des étoiles au-delà de +5) ;
+  éditions 326-327.
 - Fin de matinée du 5 (it. 4354-4365) : un coffre toutes les 5 victoires parfaites d'affilée ; Bestiaire : boss vaincus par capacité (✓ ×N) ; le Filet à étoiles
   attrape aussi pendant l'absence (≈ 1 étoile / 130 min, 10 au plus : or et vitesse, « ★ N » sur la ligne des plumes du résumé) ; éditions 324-325. Liste de la
   0.1.20 au maximum (12 nouveautés), répétée dans un worktree : npm test 517, lang-overflow 10 langues propre. Vérifications : fight-odds (élites, champions,

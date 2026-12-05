@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4378) CLAUDE.md : une récompense nouvelle se vérifie aussi avec hero-table sur les 20 héros (balance.mjs n'avait pas vu le coffre de l'it. 4357) ;
+  Pour Victor : collection des capacités et correction du coffre. Jeu inchangé.
 - 2026-12-05 (it. 4377) Cause de la dérive de l'it. 4376 trouvée : le coffre toutes les 5 victoires parfaites d'affilée (it. 4357). hero-table 20 héros juste avant
   (c07c793d) : 66,4, écart 7,3 (comme ce matin) ; avec : 67,8, écart 9,7, gardien des étoiles +6,2 (balance.mjs, 10 héros, ne l'avait pas vu). Coffre toutes
   les 10 d'affilée : 67,5, écart 8,7, gardien +4,5 (tous dans ±5). Édition 327 (l'édition 324 publiée disait 5 ; corrigé par une nouvelle). Test du palier

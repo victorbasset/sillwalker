@@ -500,6 +500,9 @@ semble « sans fin » peut n'être qu'une lenteur répétée sur 1 200 cas (it. 
   `scripts/check-comments.mjs` (lancé par `npm test`) repère les cas typiques (commentaire qui finit par « ; », « , » ou « ); »).
   Depuis l'it. 3427, `npm run selftest:linux` vérifie d'abord la syntaxe (scripts/check-syntax.mjs) : avant, un fichier cassé le laissait
   bloqué 10 min sans message. Ne pas enchaîner npm test et l'autotest dans une même commande à délai court : l'échec de npm test se perd.
+- Récompense nouvelle (coffre, or, bonus permanent) : `balance.mjs` (10 héros, ±1,5 de bruit) ne suffit pas ; lancer aussi `HEROES=all hero-table.mjs 12 7,3,11`
+  (it. 4377 : le coffre toutes les 5 victoires parfaites d'affilée passait balance à −0,5 mais portait l'écart des 20 héros de 7,3 à 9,7, gardien des étoiles
+  +6,2 : les héros forts enchaînent ces récompenses en remontant). Dichotomie par commit avec hero-table en git worktree (≈ 7 min par mesure).
 - Capacités de boss : `bossMechanics(z)` prend `ORDER[(z − 1) % ORDER.length]` ; AJOUTER une capacité à ORDER redistribue celles de TOUS les boss
   (combats, repères de perf liés au boss de dev-data, autotest). La Carapace dorée (it. 4312, la seule qui récompense) est donnée EN PLUS (zones 5, 15, 25…).
   Elle réduisait d'abord les dégâts de moitié : les boss 65 et 75, murs habituels des records en 12 h, devenaient plus durs (balance −1,5, guerrier 71 → 62) ;
