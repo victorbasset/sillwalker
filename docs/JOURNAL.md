@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4414) Relevé pour la piste « ralenti du coup qui achève un boss » (0.1.21) : effets existants et point d'accroche (app.js simulate), noté dans
+  « Idées ». Jeu inchangé.
 - 2026-12-05 (it. 4413) Préparation de la piste « début de partie » (idée P2 de l'it. 4412) : early-pace 5 graines : 2 min 1 objet, niveau 3, zone 2 ; 5 min 6 objets,
   niveau 7, zone 5 ; 10 min 19 objets, 1,6 déblocage ; 60 min niveau 38-43, zone 23-28 (dans le bruit habituel). Avec first-minutes (it. 4383 : premier boss,
   objet, rare à ≈ 70 s, niveau 3 à ≈ 113 s, élite ≈ 170 s), pas de creux entre 2 et 5 min : la piste 2 passe derrière les deux autres. Jeu inchangé.
@@ -12648,6 +12650,10 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 ## Idées
 
 - P2 (it. 4412, pour la 0.1.21 du 6/12 : la 0.1.20 a donné défi de la semaine, victoires parfaites, Carapace dorée, records et séries ; varier) Pistes d'autres sortes :
+  (it. 4414, relevé pour le 1) : à la mort d'un boss, déjà : secousse 0,35 (strip.js kill), éclair 0,3 et 28 pièces (juice.js kill), corps projeté si démesuré.
+  Le ralenti passerait par app.js simulate() (game.advance(dt × speed), l. 493) : facteur 0,25 pendant 0,3 s réelles posé par un événement « bossKill » ; la
+  simulation hors ligne et les scripts n'en dépendent pas (advance direct). Garde-fous : rien en mode mini ni « réduire les animations », jamais deux
+  ralentis à moins de 10 s (déferlement : boss en chaîne), et vérifier que l'autotest (window.__pause, vitesse ×10) n'en est pas gêné.
   1) SENSATION DE COMBAT : le coup qui achève un boss au ralenti (≈ 0,3 s, nombre géant, secousse sobre), jamais pendant une rafale, coupé par « réduire les
   animations » ; mesurer perf (bande, fin de partie) et hud-probe. 2) DÉBUT DE PARTIE : relire first-minutes (aucune récompense entre 2 et 5 min ?) et
   early-pace, puis une surprise dans les 3 premières minutes si un creux apparaît. 3) CONTENU : un 21e héros ou une 13e panoplie d'une autre famille que
