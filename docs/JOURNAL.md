@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4373) Test : chaque capacité de boss annoncée (emit bossSkill dans game.js) a son son (sound.js) et figure dans le rendu des sons de l'autotest ;
+  les passives (régénération, insaisissable, écailles, ignifugé, vampirisme) n'annoncent rien. Échoue si le son de la Carapace dorée manque. npm test 518.
 - 2026-12-05 (it. 4372) Texte chinois (partie d'une semaine, compteurs de la journée remplis : victoires parfaites, série, capacités, filons ; 31 628 lignes) :
   mots latins seulement noms propres, suffixes des grands nombres, touches, noms des langues. Jeu inchangé.
 - 2026-12-05 (it. 4371) REVUE GÉNÉRALE (assassin, lancier, prêtresse) : simulations 12 h records 67 / 65 / 64 ; perf bande 19,9 %, panneau 21,1 % (remesuré : 19,2 %,

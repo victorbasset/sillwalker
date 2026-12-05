@@ -2783,6 +2783,18 @@ test("familiers : chaque familier a un dessin, les rares sont plus rares", () =>
     const src = fs.readFileSync(new URL("../src/renderer/render/sound.js", import.meta.url), "utf8");
     for (const k of Object.keys(EVENTS_T)) assert.ok(src.includes(`case "${k}":`), "son manquant : " + k);
   });
+  test("capacités de boss annoncées (emit bossSkill) : chacune a son son et figure dans le rendu des sons de l'autotest (it. 4373)", () => {
+    const game = fs.readFileSync(new URL("../src/renderer/game/game.js", import.meta.url), "utf8");
+    const snd = fs.readFileSync(new URL("../src/renderer/render/sound.js", import.meta.url), "utf8");
+    const st = fs.readFileSync(new URL("../src/main/selftest.js", import.meta.url), "utf8");
+    const ids = [...new Set([...game.matchAll(/emit\("bossSkill", \{ id: "(\w+)"/g)].map((m) => m[1]))];
+    assert.ok(ids.length >= 15 && ids.includes("goldshell"), "annonces trouvées : " + ids.length);
+    for (const id of ids) {
+      if (id === "smash") continue; // son à part (coup dévastateur, sound.js « smash »)
+      assert.ok(snd.includes(`case "${id}":`), "son manquant : " + id);
+      assert.ok(st.includes(`"${id}"`), "absent du rendu des sons de l'autotest : " + id);
+    }
+  });
   test("répliques du héros (strip.js SPEECH) : aucune clé en double (it. 4306 : la seconde écrasait la première sans erreur)", () => {
     const src = fs.readFileSync(new URL("../src/renderer/render/strip.js", import.meta.url), "utf8");
     const i = src.indexOf("const SPEECH = {"); assert.ok(i >= 0);
