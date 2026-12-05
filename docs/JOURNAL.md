@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4388) Édition 329 (record de série en vue et nouveau record de série, it. 4386-4387), 10 langues ; notée dans le devlog 0.1.20.
+  npm test, autotest 353/353, lang-overflow all propre.
 - 2026-12-05 (it. 4387) Anticipation du record de série : « 🔥 Record de série en vue : encore 5 victoires ! » (bannière seule) à 5 victoires d'un record d'au
   moins 25, une fois (valeur exacte), sauf palier le même coup, rien hors ligne. Clé 4071 (pluriels, 10 langues) ; capture en russe. npm test 521, autotest 353/353.
 - 2026-12-05 (it. 4386) Record de série de victoires dépassé fêté : « 🔥 Nouveau record de série ! (ancien : N) » (bannière, étincelles, son « level », joie du
