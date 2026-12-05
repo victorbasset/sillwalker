@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4396) --crawl avant la sortie : dev-data 554 clics en 19 s, partie d'une semaine 971 clics en 35 s, aucune erreur. Jeu inchangé.
 - 2026-12-05 (it. 4395) Relecture de code (/code-review low, 133a6a98..HEAD : records datés, record de série, série en cours) : aucun défaut ; relu à la main le
   drapeau R.streakRecSaid (remis à zéro avec la série, seulement à la défaite comme la série elle-même ; R recréé au lancement). Jeu inchangé.
 - 2026-12-05 (it. 4394) Robustesse avant la sortie (après les it. 4377-4392) : stall-check STALL_DAYMOD=all 120 parties, 0 figées ; save-fuzz FUZZ_BASE=semaine
