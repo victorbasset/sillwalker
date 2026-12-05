@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4380) Pour Victor : les corrections de la relecture de code. Jeu inchangé.
 - 2026-12-05 (it. 4379) Relecture de code (/code-review medium, v0.1.19..HEAD) : 5 bugs corrigés. 1) applyOffline : wk0 et this._offline posés AU DÉBUT (avant,
   après la progression des élites, champions, gobelins et chatoyants : le « 📅 +N » les oubliait, 4 sortes de défis sur 8, et un défi accompli pendant l'absence
   était fêté au retour). 2) Quêtes : weeklyView en lecture seule (weeklyState réécrivait S.weekly au dessin de l'onglet, préparé caché au lancement : l'annonce du

@@ -10,6 +10,10 @@ détail est dans `docs/JOURNAL.md` et `steam/checklist.md`.
   dans un worktree (npm test 511) ; devlog en brouillon (titre « Sillwalker 0.1.20 – the weekly challenge »), accroches 10 langues, couverture.
 - Victoire parfaite sur un boss (aucun PV perdu : +50 % de son or, « Parfait ! », bannière aux paliers ; édition 319, it. 4302) et succès Sans une égratignure
   (100 victoires parfaites, PERFECT_BOSS_100 : 99 succès, it. 4303) ; Steam, si déjà configuré : créer ce succès et son icône (steam/achievement-icons).
+- Relecture de code de la 0.1.20 (it. 4379, /code-review sur v0.1.19..HEAD) : 5 bugs corrigés avant la sortie. Défi de la semaine : la progression faite pendant
+  l'absence manquait au « 📅 +N » du résumé pour 4 sortes sur 8 et un défi accompli hors ligne était fêté au retour ; l'annonce du lundi pouvait être sautée (le
+  dessin caché de l'onglet Quêtes réécrivait le défi). Victoire parfaite : plus accordée si le venin ou le miroir du boss ont pris des PV ; série remise à zéro
+  par une défaite contre un boss. Or des étoiles attrapées en jeu compté dans l'or gagné. Test ; autotest, fuzz, stall-check, save-fuzz propres.
 - Fin de matinée, suite (it. 4374-4377) : collection des capacités de boss (+0,25 % de dégâts contre les boss par capacité vaincue, bannière, « (N / 16) » dans
   le Bestiaire) ; ÉQUILIBRE : le coffre des victoires parfaites passe de 5 à 10 d'affilée (à 5, les 20 héros s'écartaient : gardien des étoiles au-delà de +5) ;
   éditions 326-327.
