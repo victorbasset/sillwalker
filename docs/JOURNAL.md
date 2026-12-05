@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4299) save-fuzz après la série de défis (stats.weeklyStreak / weeklyLast) : semaine ok (1 295), 0.1.2 ok (1 190). Jeu inchangé.
 - 2026-12-05 (it. 4298) --crawl sur dev-data : en 560 clics, pl 530 clics, aucune erreur. Jeu inchangé.
 - 2026-12-05 (it. 4297) Défi accompli en série (≥ 2 semaines) : seconde bannière « 🔥 Série de défis : N semaines ! » 1,5 s après la première (weeklyDone transmet la série) ;
   hud-probe ru 1280 avec l'événement : 0 / 81 ; npm test 512.
