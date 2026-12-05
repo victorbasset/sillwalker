@@ -276,6 +276,8 @@ export class Juice {
     g.on("petMax", ({ pet }) => { this.banner(`🐾 ${tx("{0} atteint le niveau maximum !", { 0: pet.name })}`, "#9fe0a8", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#9fe0a8", 16); });
     g.on("weeklyNew", ({ id }) => { const w = WEEKLY.find((x) => x.id === id); if (w) this.banner("📅 " + tx("Nouveau défi de la semaine : {0}", { 0: tx(w.name, { 0: fmt(w.goal) }) }), "#ffd76a", this.s.heroX + 70); }); // (it. 4257)
     g.on("weeklyHalf", () => this.banner(tx("Défi de la semaine : à mi-chemin !"), "#ffd76a", this.s.heroX + 70)); // (it. 4234)
+    // (it. 4297) série d'au moins deux semaines : une seconde bannière, après la première
+    g.on("weeklyDone", ({ streak } = {}) => { if (streak >= 2) setTimeout(() => this.banner("🔥 " + tx("Série de défis : {0} semaines ! Coffre doré en plus.", { 0: streak }), "#ffb35a", this.s.heroX + 70), 1500); });
     g.on("weeklyDone", () => { this.banner(`🗓 ${tx("Défi de la semaine accompli ! Coffre doré.")}`, "#ffd76a", this.s.heroX + 70, true); this.sparkles(this.s.heroX - 10, this.ground() - 30, "#ffd76a", 22); }); // (it. 4220)
     g.on("forgeMax", ({ name }) => { this.banner(`🔨 ${tx("Forge au maximum : {0} +10 !", { 0: name })}`, "#ffb347", this.s.heroX + 70, true); this.sparkles(this.s.heroX + 18, this.ground() - 40, "#ffb347", 16); });
     g.on("ascend", ({ count, gain } = {}) => { // nouvelle course : moment marquant, mais bref

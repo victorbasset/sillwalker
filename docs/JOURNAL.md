@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4297) Défi accompli en série (≥ 2 semaines) : seconde bannière « 🔥 Série de défis : N semaines ! » 1,5 s après la première (weeklyDone transmet la série) ;
+  hud-probe ru 1280 avec l'événement : 0 / 81 ; npm test 512.
 - 2026-12-05 (it. 4296) mem-watch de la bande 10 min avec les nouveautés de la nuit : réel 609-621 Mo, plat (hier 592-596 : écart dans la mesure bimodale connue,
   ≈ 570 / 625 Mo selon l'exécution). Jeu inchangé.
 - 2026-12-05 (it. 4295) Clé du trésorier : aucun code ne vise un pouvoir par son id hors powers.js (icônes communes) ; rien à ajouter pour l'affichage. Jeu inchangé.

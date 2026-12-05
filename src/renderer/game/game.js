@@ -2994,7 +2994,7 @@ export class Game {
     const extra = Math.min(3, st.weeklyStreak - 1);
     if (extra > 0) this.log(tx("Série de défis : {0} semaines ! Coffre doré en plus.", { 0: st.weeklyStreak }));
     // (it. 4229) accompli pendant l'absence : coffre et Journal, sans la fête (pas de rafale de bannières au retour, comme petMax)
-    if (!this._offline) this.emit("weeklyDone", { id: def && def.id });
+    if (!this._offline) this.emit("weeklyDone", { id: def && def.id, streak: st.weeklyStreak }); // (it. 4297) la série aussi
     this.openChest({ golden: true });
     for (let i = 0; i < extra; i++) this.openChest({ golden: true }); // (it. 4263)
   }
