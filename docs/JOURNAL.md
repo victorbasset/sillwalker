@@ -5,6 +5,8 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4325) quest-pace 12 h × 3 graines (partie neuve) : 147 accomplies ; seules « zone » (mur du joueur simulé, 369 min) et « spend » (il n'achète
+  rien, connu it. 4043) restent non finies ; aucune sorte nouvelle bloquée (flawless jamais tirée sans ascension, voulu). Jeu inchangé.
 - 2026-12-05 (it. 4324) Semaine simulée (168 h, guerrier) avec la victoire parfaite et la Carapace dorée : record 374 (it. 4293 : 361 ; repère 350), 45 courses, aucune
   erreur ; progression régulière. Jeu inchangé.
 - 2026-12-05 (it. 4323) stall-check STALL_DAYMOD=all avec la Carapace dorée : 120 parties, 0 figées. Jeu inchangé.
