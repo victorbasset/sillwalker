@@ -293,7 +293,7 @@ export class MiniRenderer {
           : m.shimmer ? outlinedFrames(set.normal, "#ffe27a", this.dpr)
           // (it. 1020) monstre sombre : contour très discret, comme sur la bande
           : isDarkSprite(set.normal) ? outlinedFrames(set.normal, "rgba(220, 228, 245, 0.35)", this.dpr) : set.normal);
-        a.fly = set.fly;
+        a.fly = set.fly; a.plain = set.normal; // (it. 4332) sprite sans contour : contour or de la Carapace dorée
         if (m.boss && !m.final && !m.art) a.addCrown();
         if (m.final) a.el.classList.add("final");
         if (m.elite) a.el.classList.add("elite");
@@ -308,6 +308,9 @@ export class MiniRenderer {
     }
     if (this.monActor) {
       const a = this.monActor, alive = m === R.mon;
+      // (it. 4332) Carapace dorée : contour or pendant la carapace (images en cache, rien n'est redessiné ensuite)
+      const gilded = alive && m.goldShell > 0;
+      if (a.gilded !== gilded) { a.gilded = gilded; a.reframe(gilded ? (a.goldFrames ||= outlinedFrames(a.plain, "#ffd34d", this.dpr)) : null); }
       a.show(Math.floor(R.time * 4) % 2);
       let y = GROUND - a.h + P;
       if (a.fly) y -= 12 + (alive ? Math.sin(R.time * 5) * 2 : 0);
