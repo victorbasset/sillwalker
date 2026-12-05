@@ -5,6 +5,7 @@ Revue générale toutes les 10 itérations (prochaine : itération 71).
 
 ## Fait
 
+- 2026-12-05 (it. 4330) mem-watch panneau ouvert sur le Bestiaire, 10 min : réel 650 → 672 Mo en 2 min (mise en route) puis 671-679 Mo, plat. Jeu inchangé.
 - 2026-12-05 (it. 4329) Édition 322 (filon épuisé ; victoires parfaites d'affilée et leur nombre dans les Statistiques), 10 langues (japonais : « Boss vaincus » cité
   comme 「撃破したボス」, i18n-quotes) ; devlog à jour. npm test 516, autotest 353/353, lang-overflow propre.
 - 2026-12-05 (it. 4328) Victoires parfaites d'affilée (R.perfectRun, remis à zéro par un boss qui touche le héros) : « Parfait ×N ! +or » sur la bande dès deux
